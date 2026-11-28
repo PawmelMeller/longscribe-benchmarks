@@ -1,0 +1,70 @@
+run_dir,product,configuration,run_role,outcome,scope,corpus,scoring_method,wer,substitutions,deletions,insertions,reference_words
+runs/descript,Descript,Descript Free plan,first_run,completed,global,,global_word_alignment,0.1900658895083629,230,178,342,3946
+runs/descript,Descript,Descript Free plan,first_run,completed,corpus,librispeech_test_clean,global_word_alignment,0.03508771929824561,4,1,1,171
+runs/descript,Descript,Descript Free plan,first_run,completed,corpus,librispeech_test_other,global_word_alignment,0.025974025974025976,2,0,4,231
+runs/descript,Descript,Descript Free plan,first_run,completed,corpus,ami_corpus,global_word_alignment,0.1724137931034483,105,73,122,1740
+runs/descript,Descript,Descript Free plan,first_run,completed,corpus,icsi_meeting_corpus,global_word_alignment,0.24279379157427938,119,104,215,1804
+runs/happy-scribe,Happy Scribe,"Happy Scribe, machine generated, English (US), existing account with 0 min balance",first_run,limit,global,,,,,,,
+runs/longscribe-accurate,LongScribe,LongScribe Accurate,first_run,completed,global,,global_word_alignment,0.2146477445514445,193,509,145,3946
+runs/longscribe-accurate,LongScribe,LongScribe Accurate,first_run,completed,corpus,librispeech_test_clean,global_word_alignment,0.029239766081871343,3,1,1,171
+runs/longscribe-accurate,LongScribe,LongScribe Accurate,first_run,completed,corpus,librispeech_test_other,global_word_alignment,0.030303030303030304,4,1,2,231
+runs/longscribe-accurate,LongScribe,LongScribe Accurate,first_run,completed,corpus,ami_corpus,global_word_alignment,0.20862068965517241,52,276,35,1740
+runs/longscribe-accurate,LongScribe,LongScribe Accurate,first_run,completed,corpus,icsi_meeting_corpus,global_word_alignment,0.2616407982261641,134,231,107,1804
+runs/longscribe-high-accuracy,LongScribe,LongScribe High Accuracy,first_run,completed,global,,global_word_alignment,0.3038520020273695,198,178,823,3946
+runs/longscribe-high-accuracy,LongScribe,LongScribe High Accuracy,first_run,completed,corpus,librispeech_test_clean,global_word_alignment,0.03508771929824561,4,1,1,171
+runs/longscribe-high-accuracy,LongScribe,LongScribe High Accuracy,first_run,completed,corpus,librispeech_test_other,global_word_alignment,0.025974025974025976,2,0,4,231
+runs/longscribe-high-accuracy,LongScribe,LongScribe High Accuracy,first_run,completed,corpus,ami_corpus,global_word_alignment,0.44482758620689655,75,95,604,1740
+runs/longscribe-high-accuracy,LongScribe,LongScribe High Accuracy,first_run,completed,corpus,icsi_meeting_corpus,global_word_alignment,0.22893569844789358,117,82,214,1804
+runs/longscribe-high-accuracy-repeat-1,LongScribe,"LongScribe High Accuracy (repeat 1 of 4, after fix #1595)",post_fix_repeat,completed,global,,global_word_alignment,0.17384693360364928,193,188,305,3946
+runs/longscribe-high-accuracy-repeat-1,LongScribe,"LongScribe High Accuracy (repeat 1 of 4, after fix #1595)",post_fix_repeat,completed,corpus,librispeech_test_clean,global_word_alignment,0.03508771929824561,4,1,1,171
+runs/longscribe-high-accuracy-repeat-1,LongScribe,"LongScribe High Accuracy (repeat 1 of 4, after fix #1595)",post_fix_repeat,completed,corpus,librispeech_test_other,global_word_alignment,0.025974025974025976,2,0,4,231
+runs/longscribe-high-accuracy-repeat-1,LongScribe,"LongScribe High Accuracy (repeat 1 of 4, after fix #1595)",post_fix_repeat,completed,corpus,ami_corpus,global_word_alignment,0.1511494252873563,63,104,96,1740
+runs/longscribe-high-accuracy-repeat-1,LongScribe,"LongScribe High Accuracy (repeat 1 of 4, after fix #1595)",post_fix_repeat,completed,corpus,icsi_meeting_corpus,global_word_alignment,0.2278270509977827,124,83,204,1804
+runs/longscribe-high-accuracy-repeat-2,LongScribe,"LongScribe High Accuracy (repeat 2 of 4, after fix #1595)",post_fix_repeat,completed,global,,global_word_alignment,0.17764825139381651,200,186,315,3946
+runs/longscribe-high-accuracy-repeat-2,LongScribe,"LongScribe High Accuracy (repeat 2 of 4, after fix #1595)",post_fix_repeat,completed,corpus,librispeech_test_clean,global_word_alignment,0.03508771929824561,4,1,1,171
+runs/longscribe-high-accuracy-repeat-2,LongScribe,"LongScribe High Accuracy (repeat 2 of 4, after fix #1595)",post_fix_repeat,completed,corpus,librispeech_test_other,global_word_alignment,0.025974025974025976,2,0,4,231
+runs/longscribe-high-accuracy-repeat-2,LongScribe,"LongScribe High Accuracy (repeat 2 of 4, after fix #1595)",post_fix_repeat,completed,corpus,ami_corpus,global_word_alignment,0.15977011494252874,68,101,109,1740
+runs/longscribe-high-accuracy-repeat-2,LongScribe,"LongScribe High Accuracy (repeat 2 of 4, after fix #1595)",post_fix_repeat,completed,corpus,icsi_meeting_corpus,global_word_alignment,0.2278270509977827,126,84,201,1804
+runs/longscribe-high-accuracy-repeat-3,LongScribe,"LongScribe High Accuracy (repeat 3 of 4, after fix #1595)",post_fix_repeat,completed,global,,global_word_alignment,0.17688798783578308,194,187,317,3946
+runs/longscribe-high-accuracy-repeat-3,LongScribe,"LongScribe High Accuracy (repeat 3 of 4, after fix #1595)",post_fix_repeat,completed,corpus,librispeech_test_clean,global_word_alignment,0.03508771929824561,4,1,1,171
+runs/longscribe-high-accuracy-repeat-3,LongScribe,"LongScribe High Accuracy (repeat 3 of 4, after fix #1595)",post_fix_repeat,completed,corpus,librispeech_test_other,global_word_alignment,0.025974025974025976,2,0,4,231
+runs/longscribe-high-accuracy-repeat-3,LongScribe,"LongScribe High Accuracy (repeat 3 of 4, after fix #1595)",post_fix_repeat,completed,corpus,ami_corpus,global_word_alignment,0.15172413793103448,64,104,96,1740
+runs/longscribe-high-accuracy-repeat-3,LongScribe,"LongScribe High Accuracy (repeat 3 of 4, after fix #1595)",post_fix_repeat,completed,corpus,icsi_meeting_corpus,global_word_alignment,0.23392461197339245,124,82,216,1804
+runs/longscribe-high-accuracy-repeat-4,LongScribe,"LongScribe High Accuracy (repeat 4 of 4, after fix #1595)",post_fix_repeat,completed,global,,global_word_alignment,0.18144956918398378,206,190,320,3946
+runs/longscribe-high-accuracy-repeat-4,LongScribe,"LongScribe High Accuracy (repeat 4 of 4, after fix #1595)",post_fix_repeat,completed,corpus,librispeech_test_clean,global_word_alignment,0.03508771929824561,4,1,1,171
+runs/longscribe-high-accuracy-repeat-4,LongScribe,"LongScribe High Accuracy (repeat 4 of 4, after fix #1595)",post_fix_repeat,completed,corpus,librispeech_test_other,global_word_alignment,0.025974025974025976,2,0,4,231
+runs/longscribe-high-accuracy-repeat-4,LongScribe,"LongScribe High Accuracy (repeat 4 of 4, after fix #1595)",post_fix_repeat,completed,corpus,ami_corpus,global_word_alignment,0.16091954022988506,66,106,108,1740
+runs/longscribe-high-accuracy-repeat-4,LongScribe,"LongScribe High Accuracy (repeat 4 of 4, after fix #1595)",post_fix_repeat,completed,corpus,icsi_meeting_corpus,global_word_alignment,0.23503325942350334,134,83,207,1804
+runs/longscribe-high-accuracy-rerun-after-fix,LongScribe,LongScribe High Accuracy (rerun after fix #1595),post_fix_repeat,completed,global,,global_word_alignment,0.17435377597567156,204,178,306,3946
+runs/longscribe-high-accuracy-rerun-after-fix,LongScribe,LongScribe High Accuracy (rerun after fix #1595),post_fix_repeat,completed,corpus,librispeech_test_clean,global_word_alignment,0.03508771929824561,4,1,1,171
+runs/longscribe-high-accuracy-rerun-after-fix,LongScribe,LongScribe High Accuracy (rerun after fix #1595),post_fix_repeat,completed,corpus,librispeech_test_other,global_word_alignment,0.025974025974025976,2,0,4,231
+runs/longscribe-high-accuracy-rerun-after-fix,LongScribe,LongScribe High Accuracy (rerun after fix #1595),post_fix_repeat,completed,corpus,ami_corpus,global_word_alignment,0.15344827586206897,70,99,98,1740
+runs/longscribe-high-accuracy-rerun-after-fix,LongScribe,LongScribe High Accuracy (rerun after fix #1595),post_fix_repeat,completed,corpus,icsi_meeting_corpus,global_word_alignment,0.22671840354767184,128,78,203,1804
+runs/longscribe-standard,LongScribe,LongScribe Standard,first_run,completed,global,,global_word_alignment,0.21642169285352256,192,506,156,3946
+runs/longscribe-standard,LongScribe,LongScribe Standard,first_run,completed,corpus,librispeech_test_clean,global_word_alignment,0.03508771929824561,4,1,1,171
+runs/longscribe-standard,LongScribe,LongScribe Standard,first_run,completed,corpus,librispeech_test_other,global_word_alignment,0.03896103896103896,4,1,4,231
+runs/longscribe-standard,LongScribe,LongScribe Standard,first_run,completed,corpus,ami_corpus,global_word_alignment,0.2,56,260,32,1740
+runs/longscribe-standard,LongScribe,LongScribe Standard,first_run,completed,corpus,icsi_meeting_corpus,global_word_alignment,0.2721729490022173,128,244,119,1804
+runs/notta,Notta,"Notta Free plan, English, auto speaker identification (default on)",first_run,limit,global,,,,,,,
+runs/otter,Otter.ai,"Otter Basic (free) plan, existing account",first_run,limit,global,,,,,,,
+runs/otter-pro-trial-new-account,"Otter.ai (new account, Pro trial)","Otter free Pro trial on a NEW account created 2026-11-28 by Google sign-in (not a free plan), English (US)",new_account_pro_trial,completed,global,,global_word_alignment,0.18373035985808414,178,356,191,3946
+runs/otter-pro-trial-new-account,"Otter.ai (new account, Pro trial)","Otter free Pro trial on a NEW account created 2026-11-28 by Google sign-in (not a free plan), English (US)",new_account_pro_trial,completed,corpus,librispeech_test_clean,global_word_alignment,0.04093567251461988,4,1,2,171
+runs/otter-pro-trial-new-account,"Otter.ai (new account, Pro trial)","Otter free Pro trial on a NEW account created 2026-11-28 by Google sign-in (not a free plan), English (US)",new_account_pro_trial,completed,corpus,librispeech_test_other,global_word_alignment,0.03463203463203463,3,1,4,231
+runs/otter-pro-trial-new-account,"Otter.ai (new account, Pro trial)","Otter free Pro trial on a NEW account created 2026-11-28 by Google sign-in (not a free plan), English (US)",new_account_pro_trial,completed,corpus,ami_corpus,global_word_alignment,0.16436781609195403,52,197,37,1740
+runs/otter-pro-trial-new-account,"Otter.ai (new account, Pro trial)","Otter free Pro trial on a NEW account created 2026-11-28 by Google sign-in (not a free plan), English (US)",new_account_pro_trial,completed,corpus,icsi_meeting_corpus,global_word_alignment,0.23503325942350334,119,157,148,1804
+runs/rev,Rev,"Rev Free plan, AI transcription (45 AI min/month)",first_run,completed,global,,global_word_alignment,0.22250380131779016,181,570,127,3946
+runs/rev,Rev,"Rev Free plan, AI transcription (45 AI min/month)",first_run,completed,corpus,librispeech_test_clean,global_word_alignment,0.05263157894736842,6,2,1,171
+runs/rev,Rev,"Rev Free plan, AI transcription (45 AI min/month)",first_run,completed,corpus,librispeech_test_other,global_word_alignment,0.047619047619047616,6,1,4,231
+runs/rev,Rev,"Rev Free plan, AI transcription (45 AI min/month)",first_run,completed,corpus,ami_corpus,global_word_alignment,0.2103448275862069,38,309,19,1740
+runs/rev,Rev,"Rev Free plan, AI transcription (45 AI min/month)",first_run,completed,corpus,icsi_meeting_corpus,global_word_alignment,0.2727272727272727,131,258,103,1804
+runs/sonix,Sonix,"Sonix free trial (30 min), English",first_run,completed,global,,global_word_alignment,0.17308667004561581,181,274,228,3946
+runs/sonix,Sonix,"Sonix free trial (30 min), English",first_run,completed,corpus,librispeech_test_clean,global_word_alignment,0.023391812865497075,3,1,0,171
+runs/sonix,Sonix,"Sonix free trial (30 min), English",first_run,completed,corpus,librispeech_test_other,global_word_alignment,0.025974025974025976,3,0,3,231
+runs/sonix,Sonix,"Sonix free trial (30 min), English",first_run,completed,corpus,ami_corpus,global_word_alignment,0.15172413793103448,54,154,56,1740
+runs/sonix,Sonix,"Sonix free trial (30 min), English",first_run,completed,corpus,icsi_meeting_corpus,global_word_alignment,0.22671840354767184,121,119,169,1804
+runs/transkriptor,Transkriptor,"Transkriptor free trial (shown as 'Trial, remaining: 90'), English (United States), 'free partial transcription' (default in the setup wizard)",first_run,limit,global,,,,,,,
+runs/turboscribe,TurboScribe,"TurboScribe Free, Whale mode",first_run,completed,global,,global_word_alignment,0.22681196147997973,202,535,158,3946
+runs/turboscribe,TurboScribe,"TurboScribe Free, Whale mode",first_run,completed,corpus,librispeech_test_clean,global_word_alignment,0.029239766081871343,3,1,1,171
+runs/turboscribe,TurboScribe,"TurboScribe Free, Whale mode",first_run,completed,corpus,librispeech_test_other,global_word_alignment,0.03896103896103896,4,1,4,231
+runs/turboscribe,TurboScribe,"TurboScribe Free, Whale mode",first_run,completed,corpus,ami_corpus,global_word_alignment,0.22241379310344828,60,289,38,1740
+runs/turboscribe,TurboScribe,"TurboScribe Free, Whale mode",first_run,completed,corpus,icsi_meeting_corpus,global_word_alignment,0.2738359201773836,135,244,115,1804

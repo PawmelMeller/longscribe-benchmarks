@@ -1,0 +1,1249 @@
+{
+  "benchmark": "LongScribe Reproducible Public-Corpus Transcription Benchmark (public30)",
+  "protocol": "PROTOCOL_PUBLIC30.md (v3.1)",
+  "selection_seed": "longscribe-public30-2026-11-28",
+  "status": "frozen",
+  "built": "2026-11-28",
+  "combined_wav": {
+    "file": "longscribe-public30-combined.wav",
+    "sha256": "4e11fcf368bf91f590ceae225c53d3dba07570e15e72f65a05e95828311f63b4",
+    "bytes": 44795884,
+    "duration_s": 1399.87,
+    "format": "WAV PCM16 mono 16 kHz",
+    "gap_seconds": 2.0
+  },
+  "clip_count": 30,
+  "s0_excluded_sessions": [
+    "Bdb001",
+    "Bed002",
+    "Bed006",
+    "Bed009",
+    "Bed012",
+    "Bed015",
+    "Bed016",
+    "Bmr001",
+    "Bmr002",
+    "Bmr005",
+    "Bmr010",
+    "Bmr012",
+    "Bmr014",
+    "Bmr021",
+    "Bmr022",
+    "Bmr026",
+    "Bmr027",
+    "Bmr031",
+    "Bro003",
+    "Bro014",
+    "Bro016",
+    "Bro017",
+    "Bro021",
+    "Bro024",
+    "Bro025",
+    "Bsr001",
+    "EN2002d",
+    "EN2009b",
+    "EN2009d",
+    "ES2002b",
+    "ES2004a",
+    "ES2005b",
+    "ES2007a",
+    "ES2008a",
+    "ES2009d",
+    "ES2011a",
+    "ES2011d",
+    "ES2012b",
+    "ES2015a",
+    "ES2015c",
+    "ES2016b",
+    "IN1002",
+    "IS1000a",
+    "IS1001a",
+    "IS1001c",
+    "IS1002c",
+    "IS1003a",
+    "IS1003b",
+    "IS1004b",
+    "TS3003c",
+    "TS3004b",
+    "TS3006a",
+    "TS3006c",
+    "TS3009c",
+    "TS3012d"
+  ],
+  "s0_excluded_librispeech_speakers": [
+    "03",
+    "05",
+    "121",
+    "367",
+    "533",
+    "1089",
+    "1188",
+    "1221",
+    "1284",
+    "1320",
+    "1580",
+    "1688",
+    "1995",
+    "2033",
+    "2094",
+    "2300",
+    "2414",
+    "2609",
+    "3005",
+    "3080",
+    "3331",
+    "3528",
+    "3538",
+    "3764",
+    "3997",
+    "4198",
+    "4294",
+    "5442",
+    "5484",
+    "5764",
+    "6070",
+    "6128",
+    "7018",
+    "7105",
+    "7902",
+    "8131",
+    "8280",
+    "8461"
+  ],
+  "s0_scanned_files_count": 390,
+  "selection_log": [
+    {
+      "candidate": "test-clean/1089",
+      "skipped": "S0_seen_in_earlier_research"
+    },
+    {
+      "candidate": "test-clean/61",
+      "skipped": "no_utterance_12_to_35s"
+    },
+    {
+      "candidate": "test-other/3764",
+      "skipped": "S0_seen_in_earlier_research"
+    },
+    {
+      "candidate": "test-other/7018",
+      "skipped": "S0_seen_in_earlier_research"
+    },
+    {
+      "candidate": "test-other/8280",
+      "skipped": "S0_seen_in_earlier_research"
+    },
+    {
+      "candidate": "test-other/4294",
+      "skipped": "S0_seen_in_earlier_research"
+    },
+    {
+      "candidate": "test-other/5442",
+      "skipped": "S0_seen_in_earlier_research"
+    },
+    {
+      "candidate": "test-other/3005",
+      "skipped": "S0_seen_in_earlier_research"
+    },
+    {
+      "candidate": "test-other/7902",
+      "skipped": "S0_seen_in_earlier_research"
+    },
+    {
+      "candidate": "test-other/4198",
+      "skipped": "S0_seen_in_earlier_research"
+    },
+    {
+      "candidate": "test-other/3538",
+      "skipped": "S0_seen_in_earlier_research"
+    },
+    {
+      "candidate": "test-other/8461",
+      "skipped": "S0_seen_in_earlier_research"
+    },
+    {
+      "candidate": "test-other/5484",
+      "skipped": "S0_seen_in_earlier_research"
+    },
+    {
+      "candidate": "test-other/7105",
+      "skipped": "S0_seen_in_earlier_research"
+    },
+    {
+      "candidate": "test-other/8131",
+      "skipped": "S0_seen_in_earlier_research"
+    },
+    {
+      "candidate": "test-other/2033",
+      "skipped": "S0_seen_in_earlier_research"
+    },
+    {
+      "candidate": "test-other/3080",
+      "skipped": "S0_seen_in_earlier_research"
+    },
+    {
+      "candidate": "test-other/533",
+      "skipped": "S0_seen_in_earlier_research"
+    },
+    {
+      "candidate": "test-other/367",
+      "skipped": "S0_seen_in_earlier_research"
+    },
+    {
+      "candidate": "test-other/3528",
+      "skipped": "S0_seen_in_earlier_research"
+    },
+    {
+      "candidate": "test-other/6938",
+      "skipped": "no_utterance_12_to_35s"
+    },
+    {
+      "candidate": "test-other/2414",
+      "skipped": "S0_seen_in_earlier_research"
+    },
+    {
+      "candidate": "test-other/3331",
+      "skipped": "S0_seen_in_earlier_research"
+    },
+    {
+      "candidate": "test-other/1688",
+      "skipped": "S0_seen_in_earlier_research"
+    },
+    {
+      "candidate": "test-other/6128",
+      "skipped": "S0_seen_in_earlier_research"
+    },
+    {
+      "candidate": "test-other/2609",
+      "skipped": "S0_seen_in_earlier_research"
+    },
+    {
+      "candidate": "test-other/6070",
+      "skipped": "S0_seen_in_earlier_research"
+    },
+    {
+      "candidate": "test-other/3997",
+      "skipped": "S0_seen_in_earlier_research"
+    },
+    {
+      "candidate": "ami-corpus-ts3005d-01440",
+      "skipped": "audio_fetch_failed: HTTP Error 503: Service Unavailable"
+    },
+    {
+      "candidate": "ami-corpus-ts3007c-01260",
+      "skipped": "audio_fetch_failed: HTTP Error 503: Service Unavailable"
+    },
+    {
+      "candidate": "ami-corpus-ts3006c-01980",
+      "skipped": "S0_seen_in_earlier_research"
+    },
+    {
+      "candidate": "ami-corpus-en2002d-00360",
+      "skipped": "S0_seen_in_earlier_research"
+    },
+    {
+      "candidate": "ami-corpus-ts3004b-01800",
+      "skipped": "S0_seen_in_earlier_research"
+    },
+    {
+      "candidate": "ami-corpus-es2010d-00900",
+      "skipped": "audio_fetch_failed: Source is not uncompressed mono PCM16 16kHz"
+    },
+    {
+      "candidate": "ami-corpus-es2011d-00180",
+      "skipped": "S0_seen_in_earlier_research"
+    },
+    {
+      "candidate": "ami-corpus-es2015a-00180",
+      "skipped": "S0_seen_in_earlier_research"
+    },
+    {
+      "candidate": "ami-corpus-is1001c-00540",
+      "skipped": "S0_seen_in_earlier_research"
+    },
+    {
+      "candidate": "ami-corpus-es2012b-01620",
+      "skipped": "S0_seen_in_earlier_research"
+    },
+    {
+      "candidate": "ami-corpus-es2016b-00360",
+      "skipped": "S0_seen_in_earlier_research"
+    },
+    {
+      "candidate": "ami-corpus-en2009b-00360",
+      "skipped": "S0_seen_in_earlier_research"
+    },
+    {
+      "candidate": "ami-corpus-ts3006d-00900",
+      "skipped": "audio_fetch_failed: HTTP Error 503: Service Unavailable"
+    },
+    {
+      "candidate": "ami-corpus-en2006a-02880",
+      "skipped": "audio_fetch_failed: HTTP Error 403: Forbidden"
+    },
+    {
+      "candidate": "ami-corpus-en2001e-01440",
+      "skipped": "audio_fetch_failed: HTTP Error 403: Forbidden"
+    },
+    {
+      "candidate": "icsi-meeting-corpus-bed012-00360",
+      "skipped": "S0_seen_in_earlier_research"
+    },
+    {
+      "candidate": "icsi-meeting-corpus-bmr031-01620",
+      "skipped": "S0_seen_in_earlier_research"
+    },
+    {
+      "candidate": "icsi-meeting-corpus-bed015-02880",
+      "skipped": "S0_seen_in_earlier_research"
+    }
+  ],
+  "clips": [
+    {
+      "group": "librispeech_test_clean",
+      "source_id": "5683-32879-0017",
+      "session": "speaker-5683",
+      "source_audio_url": "https://www.openslr.org/resources/12/test-clean.tar.gz",
+      "source_member": "LibriSpeech/test-clean/5683/32879/5683-32879-0017.flac",
+      "source_flac_sha256": "080d203ada25b5d494ed5556475f252fbe4fc876cf76d328a38b0b3f67b6eab7",
+      "reference_words_raw": 39,
+      "edge_words_not_scored": 0,
+      "partial_words_not_scored": 0,
+      "speakers_in_reference": [
+        "5683"
+      ],
+      "clip_id": "01-librispeech-5683-32879-0017",
+      "order": 1,
+      "combined_start_s": 0.0,
+      "combined_end_s": 14.59,
+      "duration_s": 14.59,
+      "clip_wav_sha256": "93c45ae2db130be432629fc34cd319f9d015aefcd598181984bd13edffca0979",
+      "reference_file": "references/01-librispeech-5683-32879-0017.txt",
+      "reference_sha256": "1b80d7caf0f4dc08516ea9439a38d9e31c423274aa1cf5911b85d58acb727464",
+      "licence": "CC BY 4.0"
+    },
+    {
+      "group": "librispeech_test_clean",
+      "source_id": "8555-284447-0006",
+      "session": "speaker-8555",
+      "source_audio_url": "https://www.openslr.org/resources/12/test-clean.tar.gz",
+      "source_member": "LibriSpeech/test-clean/8555/284447/8555-284447-0006.flac",
+      "source_flac_sha256": "eecf50e8a8bbdb1946e6b7de1f4237432295f157b2d9e375b9389262e32df3e7",
+      "reference_words_raw": 37,
+      "edge_words_not_scored": 0,
+      "partial_words_not_scored": 0,
+      "speakers_in_reference": [
+        "8555"
+      ],
+      "clip_id": "02-librispeech-8555-284447-0006",
+      "order": 2,
+      "combined_start_s": 16.59,
+      "combined_end_s": 29.545,
+      "duration_s": 12.955,
+      "clip_wav_sha256": "6942d7da583b4b9bea4a790cc28ec6d66be5530d516f2a9920224a642a9fdfae",
+      "reference_file": "references/02-librispeech-8555-284447-0006.txt",
+      "reference_sha256": "26388e1bc5c55302892a81a0531713df849eb38d7a692f774d0c22a078b631fa",
+      "licence": "CC BY 4.0"
+    },
+    {
+      "group": "librispeech_test_clean",
+      "source_id": "908-31957-0015",
+      "session": "speaker-908",
+      "source_audio_url": "https://www.openslr.org/resources/12/test-clean.tar.gz",
+      "source_member": "LibriSpeech/test-clean/908/31957/908-31957-0015.flac",
+      "source_flac_sha256": "2b72170c78dd5773f8b38774900759e6fe867ca93f5c9ba5993e03adf0255312",
+      "reference_words_raw": 40,
+      "edge_words_not_scored": 0,
+      "partial_words_not_scored": 0,
+      "speakers_in_reference": [
+        "908"
+      ],
+      "clip_id": "03-librispeech-908-31957-0015",
+      "order": 3,
+      "combined_start_s": 31.545,
+      "combined_end_s": 53.01,
+      "duration_s": 21.465,
+      "clip_wav_sha256": "f0fa31ee1c1dbb6d861f53659d5f745d7f3f7c5f5366c9ce62c13e70a59ffda9",
+      "reference_file": "references/03-librispeech-908-31957-0015.txt",
+      "reference_sha256": "a255e2c05b625ab936b03706725bf9d0fb099192217667257cc8522d4f4a9e36",
+      "licence": "CC BY 4.0"
+    },
+    {
+      "group": "librispeech_test_clean",
+      "source_id": "672-122797-0006",
+      "session": "speaker-672",
+      "source_audio_url": "https://www.openslr.org/resources/12/test-clean.tar.gz",
+      "source_member": "LibriSpeech/test-clean/672/122797/672-122797-0006.flac",
+      "source_flac_sha256": "5aaba86de6556521ec716151d53a6ac1894dfbc3400e09d91e821dc97cfff362",
+      "reference_words_raw": 24,
+      "edge_words_not_scored": 0,
+      "partial_words_not_scored": 0,
+      "speakers_in_reference": [
+        "672"
+      ],
+      "clip_id": "04-librispeech-672-122797-0006",
+      "order": 4,
+      "combined_start_s": 55.01,
+      "combined_end_s": 68.96,
+      "duration_s": 13.95,
+      "clip_wav_sha256": "a9340331a302009860a667c4bba2316045d955a969b57ed7b9c3bf5f21bab0fe",
+      "reference_file": "references/04-librispeech-672-122797-0006.txt",
+      "reference_sha256": "b1293e4272c9689881f6692a1929582eb2d7bd7b08068b0c35a51aeae0760fea",
+      "licence": "CC BY 4.0"
+    },
+    {
+      "group": "librispeech_test_clean",
+      "source_id": "7021-79730-0009",
+      "session": "speaker-7021",
+      "source_audio_url": "https://www.openslr.org/resources/12/test-clean.tar.gz",
+      "source_member": "LibriSpeech/test-clean/7021/79730/7021-79730-0009.flac",
+      "source_flac_sha256": "80924053b1e96fc27d89daaa64c55bb2e5a58d9f674fd44abd2427975e94df70",
+      "reference_words_raw": 30,
+      "edge_words_not_scored": 0,
+      "partial_words_not_scored": 0,
+      "speakers_in_reference": [
+        "7021"
+      ],
+      "clip_id": "05-librispeech-7021-79730-0009",
+      "order": 5,
+      "combined_start_s": 70.96,
+      "combined_end_s": 83.545,
+      "duration_s": 12.585,
+      "clip_wav_sha256": "d2d46bad4420fa08c77468322f9a1f4c1625393763a46ddef9dc9fcee7b9d8b4",
+      "reference_file": "references/05-librispeech-7021-79730-0009.txt",
+      "reference_sha256": "b5c3eaf1f386f8d9ab0e358bd9cc51027648dbe03d78e7db0ec7a3fdb9f80362",
+      "licence": "CC BY 4.0"
+    },
+    {
+      "group": "librispeech_test_other",
+      "source_id": "1998-29455-0026",
+      "session": "speaker-1998",
+      "source_audio_url": "https://www.openslr.org/resources/12/test-other.tar.gz",
+      "source_member": "LibriSpeech/test-other/1998/29455/1998-29455-0026.flac",
+      "source_flac_sha256": "9869ec4be6d31e5c2a44e488ea62464d6ecd5900dd7e2ec49367c08af6e04a34",
+      "reference_words_raw": 41,
+      "edge_words_not_scored": 0,
+      "partial_words_not_scored": 0,
+      "speakers_in_reference": [
+        "1998"
+      ],
+      "clip_id": "06-librispeech-1998-29455-0026",
+      "order": 6,
+      "combined_start_s": 85.545,
+      "combined_end_s": 98.385,
+      "duration_s": 12.84,
+      "clip_wav_sha256": "22c1f545e3a5a4b0d323d14ad929f16292285377be548e2e106533484bb9b5cf",
+      "reference_file": "references/06-librispeech-1998-29455-0026.txt",
+      "reference_sha256": "b4e17325bc63e42d0c6b695d7bd816d4fa476fc5323ac42d4eaedd30bcb714c1",
+      "licence": "CC BY 4.0"
+    },
+    {
+      "group": "librispeech_test_other",
+      "source_id": "7975-280085-0015",
+      "session": "speaker-7975",
+      "source_audio_url": "https://www.openslr.org/resources/12/test-other.tar.gz",
+      "source_member": "LibriSpeech/test-other/7975/280085/7975-280085-0015.flac",
+      "source_flac_sha256": "d9a2509f408c0f0325cead09156642cb26d95f978fe1fa42553efbbfa3257df3",
+      "reference_words_raw": 52,
+      "edge_words_not_scored": 0,
+      "partial_words_not_scored": 0,
+      "speakers_in_reference": [
+        "7975"
+      ],
+      "clip_id": "07-librispeech-7975-280085-0015",
+      "order": 7,
+      "combined_start_s": 100.385,
+      "combined_end_s": 113.745,
+      "duration_s": 13.36,
+      "clip_wav_sha256": "d6136eb43189282cbf93d1b6e1bde8097865fb223a43eb088be8a5214374add6",
+      "reference_file": "references/07-librispeech-7975-280085-0015.txt",
+      "reference_sha256": "8ab38c11c88f18be9cb2ddb537ce038ea564112a4411785ea3d99fc04a4054f4",
+      "licence": "CC BY 4.0"
+    },
+    {
+      "group": "librispeech_test_other",
+      "source_id": "4350-9170-0057",
+      "session": "speaker-4350",
+      "source_audio_url": "https://www.openslr.org/resources/12/test-other.tar.gz",
+      "source_member": "LibriSpeech/test-other/4350/9170/4350-9170-0057.flac",
+      "source_flac_sha256": "1c2fad9092ae44dfe4f0c7ae725188710f91359dc25465929d92d1aab055ee0d",
+      "reference_words_raw": 54,
+      "edge_words_not_scored": 0,
+      "partial_words_not_scored": 0,
+      "speakers_in_reference": [
+        "4350"
+      ],
+      "clip_id": "08-librispeech-4350-9170-0057",
+      "order": 8,
+      "combined_start_s": 115.745,
+      "combined_end_s": 130.06,
+      "duration_s": 14.315,
+      "clip_wav_sha256": "ff76f2ab940104e6178eb9a6dc91edb8bf0f00adc6bb0819c4de959956a0ce5f",
+      "reference_file": "references/08-librispeech-4350-9170-0057.txt",
+      "reference_sha256": "71b1bf962835755e3afa05f6d28068f92dd5b5ee15da445af176cd0d1daabf05",
+      "licence": "CC BY 4.0"
+    },
+    {
+      "group": "librispeech_test_other",
+      "source_id": "6432-63722-0004",
+      "session": "speaker-6432",
+      "source_audio_url": "https://www.openslr.org/resources/12/test-other.tar.gz",
+      "source_member": "LibriSpeech/test-other/6432/63722/6432-63722-0004.flac",
+      "source_flac_sha256": "2e098b2c46b2d59262b1127caf0998ecb5d0a1e9f6717bdc8de5e54fe58b76e0",
+      "reference_words_raw": 42,
+      "edge_words_not_scored": 0,
+      "partial_words_not_scored": 0,
+      "speakers_in_reference": [
+        "6432"
+      ],
+      "clip_id": "09-librispeech-6432-63722-0004",
+      "order": 9,
+      "combined_start_s": 132.06,
+      "combined_end_s": 145.75,
+      "duration_s": 13.69,
+      "clip_wav_sha256": "3a000b57faa2cff0426cb3ad98b956238dc90810bc725ed01c05d662d33c60b7",
+      "reference_file": "references/09-librispeech-6432-63722-0004.txt",
+      "reference_sha256": "bb9974e2189c2f7082f6f437b4472b308f4efb101f0e29700a42fedd54f5b56e",
+      "licence": "CC BY 4.0"
+    },
+    {
+      "group": "librispeech_test_other",
+      "source_id": "4852-28319-0003",
+      "session": "speaker-4852",
+      "source_audio_url": "https://www.openslr.org/resources/12/test-other.tar.gz",
+      "source_member": "LibriSpeech/test-other/4852/28319/4852-28319-0003.flac",
+      "source_flac_sha256": "f5bc237a36f79453a82c839909dd69aaec35d69fee94a4488e891830fd92bf7b",
+      "reference_words_raw": 41,
+      "edge_words_not_scored": 0,
+      "partial_words_not_scored": 0,
+      "speakers_in_reference": [
+        "4852"
+      ],
+      "clip_id": "10-librispeech-4852-28319-0003",
+      "order": 10,
+      "combined_start_s": 147.75,
+      "combined_end_s": 159.87,
+      "duration_s": 12.12,
+      "clip_wav_sha256": "bafdaeceb498cdbe6c7f5ff3e5bb5e24f46a44d2a95fa0c7482a31ba8d031b89",
+      "reference_file": "references/10-librispeech-4852-28319-0003.txt",
+      "reference_sha256": "c1abe70d377b84de4e0f34a1c25839c3617e2fb733f80dc0c0977c07946054d1",
+      "licence": "CC BY 4.0"
+    },
+    {
+      "group": "ami_corpus",
+      "source_id": "ami-corpus-is1009b-01080",
+      "session": "IS1009b",
+      "source_start_s": 1080,
+      "source_end_s": 1140,
+      "source_audio_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/IS1009b.Mix-Headset.wav",
+      "source_etag": "\"3ea233d-3f023ce222dc0\"",
+      "source_byte_range": [
+        34560044,
+        36480043
+      ],
+      "reference_words_raw": 160,
+      "edge_words_not_scored": 0,
+      "partial_words_not_scored": 2,
+      "speakers_in_reference": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "annotation_archive": "ami_public_manual_1.6.2.zip",
+      "annotation_archive_sha256": "b56e5babb2496b8795deeeda7e71178d7fbc9963f94276cf2a3f4b56ebbc9f9d",
+      "annotation_archive_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusAnnotations/ami_public_manual_1.6.2.zip",
+      "clip_id": "11-ami-ami-corpus-is1009b-01080",
+      "order": 11,
+      "combined_start_s": 161.87,
+      "combined_end_s": 221.87,
+      "duration_s": 60.0,
+      "clip_wav_sha256": "d2c2c240a5457ca41cff9f0e12a50eea2355904b0513401057fc12a72e071032",
+      "reference_file": "references/11-ami-ami-corpus-is1009b-01080.txt",
+      "reference_sha256": "3fe38fa3ec6c509881c37699a9edecdf2a280632e00b0f5dbeb04073e900fdb7",
+      "licence": "CC BY 4.0",
+      "reference_order": "speaker turns (gap < 1.0 s) ordered by start"
+    },
+    {
+      "group": "ami_corpus",
+      "source_id": "ami-corpus-is1000b-00900",
+      "session": "IS1000b",
+      "source_start_s": 900,
+      "source_end_s": 960,
+      "source_audio_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/IS1000b.Mix-Headset.wav",
+      "source_etag": "\"4785ecc-3f02489d41b00\"",
+      "source_byte_range": [
+        28800044,
+        30720043
+      ],
+      "reference_words_raw": 125,
+      "edge_words_not_scored": 2,
+      "partial_words_not_scored": 1,
+      "speakers_in_reference": [
+        "A",
+        "B",
+        "D"
+      ],
+      "annotation_archive": "ami_public_manual_1.6.2.zip",
+      "annotation_archive_sha256": "b56e5babb2496b8795deeeda7e71178d7fbc9963f94276cf2a3f4b56ebbc9f9d",
+      "annotation_archive_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusAnnotations/ami_public_manual_1.6.2.zip",
+      "clip_id": "12-ami-ami-corpus-is1000b-00900",
+      "order": 12,
+      "combined_start_s": 223.87,
+      "combined_end_s": 283.87,
+      "duration_s": 60.0,
+      "clip_wav_sha256": "ed4d155cb3854b8258317c177145c610c08d2583296db46f3a1b304f8f5b7d4b",
+      "reference_file": "references/12-ami-ami-corpus-is1000b-00900.txt",
+      "reference_sha256": "bdb577840563907e2c08c08c01db2b31b549f003d64c98df1db729bc13abc4ec",
+      "licence": "CC BY 4.0",
+      "reference_order": "speaker turns (gap < 1.0 s) ordered by start"
+    },
+    {
+      "group": "ami_corpus",
+      "source_id": "ami-corpus-es2011b-01260",
+      "session": "ES2011b",
+      "source_start_s": 1260,
+      "source_end_s": 1320,
+      "source_audio_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2011b.Mix-Headset.wav",
+      "source_etag": "\"3041ad8-3fc2cdf6794c0\"",
+      "source_byte_range": [
+        40320044,
+        42240043
+      ],
+      "reference_words_raw": 212,
+      "edge_words_not_scored": 2,
+      "partial_words_not_scored": 7,
+      "speakers_in_reference": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "annotation_archive": "ami_public_manual_1.6.2.zip",
+      "annotation_archive_sha256": "b56e5babb2496b8795deeeda7e71178d7fbc9963f94276cf2a3f4b56ebbc9f9d",
+      "annotation_archive_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusAnnotations/ami_public_manual_1.6.2.zip",
+      "clip_id": "13-ami-ami-corpus-es2011b-01260",
+      "order": 13,
+      "combined_start_s": 285.87,
+      "combined_end_s": 345.87,
+      "duration_s": 60.0,
+      "clip_wav_sha256": "b0f116f1f36ac9008a0641c8b54cd73164e990963be3c6330e0c310f4c4680be",
+      "reference_file": "references/13-ami-ami-corpus-es2011b-01260.txt",
+      "reference_sha256": "40e66fd2ffc1130e39665da8e36ae9994b747c3458300064d31b4f6d9dd6d385",
+      "licence": "CC BY 4.0",
+      "reference_order": "speaker turns (gap < 1.0 s) ordered by start"
+    },
+    {
+      "group": "ami_corpus",
+      "source_id": "ami-corpus-ts3012a-00720",
+      "session": "TS3012a",
+      "source_start_s": 720,
+      "source_end_s": 780,
+      "source_audio_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/TS3012a.Mix-Headset.wav",
+      "source_etag": "\"1a39ad6-4046d4156da40\"",
+      "source_byte_range": [
+        23040044,
+        24960043
+      ],
+      "reference_words_raw": 195,
+      "edge_words_not_scored": 3,
+      "partial_words_not_scored": 0,
+      "speakers_in_reference": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "annotation_archive": "ami_public_manual_1.6.2.zip",
+      "annotation_archive_sha256": "b56e5babb2496b8795deeeda7e71178d7fbc9963f94276cf2a3f4b56ebbc9f9d",
+      "annotation_archive_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusAnnotations/ami_public_manual_1.6.2.zip",
+      "clip_id": "14-ami-ami-corpus-ts3012a-00720",
+      "order": 14,
+      "combined_start_s": 347.87,
+      "combined_end_s": 407.87,
+      "duration_s": 60.0,
+      "clip_wav_sha256": "18ba0ef8e7442cf2f0aa3a4f864b9e1453dba355f740947ee339eea0a9027bd8",
+      "reference_file": "references/14-ami-ami-corpus-ts3012a-00720.txt",
+      "reference_sha256": "011e1f52068c9173990dffb2a7869c011d260fd694a0dff2bfa18da60eff4f69",
+      "licence": "CC BY 4.0",
+      "reference_order": "speaker turns (gap < 1.0 s) ordered by start"
+    },
+    {
+      "group": "ami_corpus",
+      "source_id": "ami-corpus-es2016c-01620",
+      "session": "ES2016c",
+      "source_start_s": 1620,
+      "source_end_s": 1680,
+      "source_audio_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2016c.Mix-Headset.wav",
+      "source_etag": "\"4672582-3fc69a63e5340\"",
+      "source_byte_range": [
+        51840044,
+        53760043
+      ],
+      "reference_words_raw": 139,
+      "edge_words_not_scored": 2,
+      "partial_words_not_scored": 4,
+      "speakers_in_reference": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "annotation_archive": "ami_public_manual_1.6.2.zip",
+      "annotation_archive_sha256": "b56e5babb2496b8795deeeda7e71178d7fbc9963f94276cf2a3f4b56ebbc9f9d",
+      "annotation_archive_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusAnnotations/ami_public_manual_1.6.2.zip",
+      "clip_id": "15-ami-ami-corpus-es2016c-01620",
+      "order": 15,
+      "combined_start_s": 409.87,
+      "combined_end_s": 469.87,
+      "duration_s": 60.0,
+      "clip_wav_sha256": "57a757dd912c40e9aed4ef894cb6b6c08880a26a28dbf0aa803042e5b2d64f35",
+      "reference_file": "references/15-ami-ami-corpus-es2016c-01620.txt",
+      "reference_sha256": "e660b9c59a5b1535835be5e431fbf0161c7eb5f737937805ac2e4e69bad3a98c",
+      "licence": "CC BY 4.0",
+      "reference_order": "speaker turns (gap < 1.0 s) ordered by start"
+    },
+    {
+      "group": "ami_corpus",
+      "source_id": "ami-corpus-es2003b-01800",
+      "session": "ES2003b",
+      "source_start_s": 1800,
+      "source_end_s": 1860,
+      "source_audio_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2003b.Mix-Headset.wav",
+      "source_etag": "\"4062ed8-3f24a8e4c51c0\"",
+      "source_byte_range": [
+        57600044,
+        59520043
+      ],
+      "reference_words_raw": 183,
+      "edge_words_not_scored": 2,
+      "partial_words_not_scored": 4,
+      "speakers_in_reference": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "annotation_archive": "ami_public_manual_1.6.2.zip",
+      "annotation_archive_sha256": "b56e5babb2496b8795deeeda7e71178d7fbc9963f94276cf2a3f4b56ebbc9f9d",
+      "annotation_archive_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusAnnotations/ami_public_manual_1.6.2.zip",
+      "clip_id": "16-ami-ami-corpus-es2003b-01800",
+      "order": 16,
+      "combined_start_s": 471.87,
+      "combined_end_s": 531.87,
+      "duration_s": 60.0,
+      "clip_wav_sha256": "e863c17fc492e47db2500e99fb01163f36473a2f94ea9009737ab9f53ccaaa1f",
+      "reference_file": "references/16-ami-ami-corpus-es2003b-01800.txt",
+      "reference_sha256": "30ce6940f5d7e0ba5ac14df12b46adfd00cc6efe8560d436a8cfd5660dddf238",
+      "licence": "CC BY 4.0",
+      "reference_order": "speaker turns (gap < 1.0 s) ordered by start"
+    },
+    {
+      "group": "ami_corpus",
+      "source_id": "ami-corpus-es2014c-01980",
+      "session": "ES2014c",
+      "source_start_s": 1980,
+      "source_end_s": 2040,
+      "source_audio_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2014c.Mix-Headset.wav",
+      "source_etag": "\"4561ed8-3fc553d7aa700\"",
+      "source_byte_range": [
+        63360044,
+        65280043
+      ],
+      "reference_words_raw": 199,
+      "edge_words_not_scored": 3,
+      "partial_words_not_scored": 3,
+      "speakers_in_reference": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "annotation_archive": "ami_public_manual_1.6.2.zip",
+      "annotation_archive_sha256": "b56e5babb2496b8795deeeda7e71178d7fbc9963f94276cf2a3f4b56ebbc9f9d",
+      "annotation_archive_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusAnnotations/ami_public_manual_1.6.2.zip",
+      "clip_id": "17-ami-ami-corpus-es2014c-01980",
+      "order": 17,
+      "combined_start_s": 533.87,
+      "combined_end_s": 593.87,
+      "duration_s": 60.0,
+      "clip_wav_sha256": "3fcb81a0090232985e786601911e3305915d7b97ad5e642756f0c3926c0000ad",
+      "reference_file": "references/17-ami-ami-corpus-es2014c-01980.txt",
+      "reference_sha256": "d98b8a1ebc1bf422aca59c77fd4cade9e9159d22b5fbf1affd54ea9c10318a0f",
+      "licence": "CC BY 4.0",
+      "reference_order": "speaker turns (gap < 1.0 s) ordered by start"
+    },
+    {
+      "group": "ami_corpus",
+      "source_id": "ami-corpus-es2006d-01620",
+      "session": "ES2006d",
+      "source_start_s": 1620,
+      "source_end_s": 1680,
+      "source_audio_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2006d.Mix-Headset.wav",
+      "source_etag": "\"3c0aad8-3f24aa7fcdb80\"",
+      "source_byte_range": [
+        51840044,
+        53760043
+      ],
+      "reference_words_raw": 211,
+      "edge_words_not_scored": 2,
+      "partial_words_not_scored": 4,
+      "speakers_in_reference": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "annotation_archive": "ami_public_manual_1.6.2.zip",
+      "annotation_archive_sha256": "b56e5babb2496b8795deeeda7e71178d7fbc9963f94276cf2a3f4b56ebbc9f9d",
+      "annotation_archive_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusAnnotations/ami_public_manual_1.6.2.zip",
+      "clip_id": "18-ami-ami-corpus-es2006d-01620",
+      "order": 18,
+      "combined_start_s": 595.87,
+      "combined_end_s": 655.87,
+      "duration_s": 60.0,
+      "clip_wav_sha256": "b3d6131620b75e6d7a817b92dc3b427efd922bf886b7677b49c6c36687b108ae",
+      "reference_file": "references/18-ami-ami-corpus-es2006d-01620.txt",
+      "reference_sha256": "7e839569eae53e62a1c016b3a6efa99c3c32aa7c21cb2f79fa6ec8a60200ea7f",
+      "licence": "CC BY 4.0",
+      "reference_order": "speaker turns (gap < 1.0 s) ordered by start"
+    },
+    {
+      "group": "ami_corpus",
+      "source_id": "ami-corpus-in1014-03240",
+      "session": "IN1014",
+      "source_start_s": 3240,
+      "source_end_s": 3300,
+      "source_audio_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/IN1014.Mix-Headset.wav",
+      "source_etag": "\"70b28d8-405d8b85cb1c0\"",
+      "source_byte_range": [
+        103680044,
+        105600043
+      ],
+      "reference_words_raw": 201,
+      "edge_words_not_scored": 2,
+      "partial_words_not_scored": 5,
+      "speakers_in_reference": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "annotation_archive": "ami_public_manual_1.6.2.zip",
+      "annotation_archive_sha256": "b56e5babb2496b8795deeeda7e71178d7fbc9963f94276cf2a3f4b56ebbc9f9d",
+      "annotation_archive_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusAnnotations/ami_public_manual_1.6.2.zip",
+      "clip_id": "19-ami-ami-corpus-in1014-03240",
+      "order": 19,
+      "combined_start_s": 657.87,
+      "combined_end_s": 717.87,
+      "duration_s": 60.0,
+      "clip_wav_sha256": "96ebd04532932fc2474d79611e4d3f6c61e5407185790de8ca86f6c3e628d68c",
+      "reference_file": "references/19-ami-ami-corpus-in1014-03240.txt",
+      "reference_sha256": "eb97a2269e2bc4272b14f539672010cf8cf0fb601c1ae8628f596fd6b86b319a",
+      "licence": "CC BY 4.0",
+      "reference_order": "speaker turns (gap < 1.0 s) ordered by start"
+    },
+    {
+      "group": "ami_corpus",
+      "source_id": "ami-corpus-ib4010-01620",
+      "session": "IB4010",
+      "source_start_s": 1620,
+      "source_end_s": 1680,
+      "source_audio_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/IB4010.Mix-Headset.wav",
+      "source_etag": "\"5a59582-3f5292509de80\"",
+      "source_byte_range": [
+        51840044,
+        53760043
+      ],
+      "reference_words_raw": 150,
+      "edge_words_not_scored": 2,
+      "partial_words_not_scored": 0,
+      "speakers_in_reference": [
+        "A",
+        "B",
+        "C"
+      ],
+      "annotation_archive": "ami_public_manual_1.6.2.zip",
+      "annotation_archive_sha256": "b56e5babb2496b8795deeeda7e71178d7fbc9963f94276cf2a3f4b56ebbc9f9d",
+      "annotation_archive_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusAnnotations/ami_public_manual_1.6.2.zip",
+      "clip_id": "20-ami-ami-corpus-ib4010-01620",
+      "order": 20,
+      "combined_start_s": 719.87,
+      "combined_end_s": 779.87,
+      "duration_s": 60.0,
+      "clip_wav_sha256": "0477838059504f6342da525cd481390f76288065e71b5a29becc58bc17688ed9",
+      "reference_file": "references/20-ami-ami-corpus-ib4010-01620.txt",
+      "reference_sha256": "adac2fac95465e530f892fd97bff75fcebd471ff2cf2d48635150400975923a5",
+      "licence": "CC BY 4.0",
+      "reference_order": "speaker turns (gap < 1.0 s) ordered by start"
+    },
+    {
+      "group": "icsi_meeting_corpus",
+      "source_id": "icsi-meeting-corpus-bmr008-01620",
+      "session": "Bmr008",
+      "source_start_s": 1620,
+      "source_end_s": 1680,
+      "source_audio_url": "https://groups.inf.ed.ac.uk/ami/ICSIsignals/NXT/Bmr008.interaction.wav",
+      "source_etag": "\"7cfa12c-53837069f1940\"",
+      "source_byte_range": [
+        51840044,
+        53760043
+      ],
+      "reference_words_raw": 231,
+      "edge_words_not_scored": 2,
+      "partial_words_not_scored": 0,
+      "speakers_in_reference": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "annotation_archive": "ICSI_core_NXT.zip",
+      "annotation_archive_sha256": "cf4860245b9ca9c9ed11a66e5a74cfea2a99a686a52f7580aa0a6bc2225895a9",
+      "annotation_archive_url": "https://groups.inf.ed.ac.uk/ami/ICSICorpusAnnotations/ICSI_core_NXT.zip",
+      "clip_id": "21-icsi-icsi-meeting-corpus-bmr008-01620",
+      "order": 21,
+      "combined_start_s": 781.87,
+      "combined_end_s": 841.87,
+      "duration_s": 60.0,
+      "clip_wav_sha256": "28058a66000872d8afc12452ed894b8f45c9f051aa31cf39109967059ac3d320",
+      "reference_file": "references/21-icsi-icsi-meeting-corpus-bmr008-01620.txt",
+      "reference_sha256": "b08443d6bb66457758f5fdc5742e1ea824603f55ebf320afc38273f300297657",
+      "licence": "CC BY 4.0",
+      "reference_order": "speaker turns (gap < 1.0 s) ordered by start"
+    },
+    {
+      "group": "icsi_meeting_corpus",
+      "source_id": "icsi-meeting-corpus-bmr016-01440",
+      "session": "Bmr016",
+      "source_start_s": 1440,
+      "source_end_s": 1500,
+      "source_audio_url": "https://groups.inf.ed.ac.uk/ami/ICSIsignals/NXT/Bmr016.interaction.wav",
+      "source_etag": "\"781a6d8-5383708c46a40\"",
+      "source_byte_range": [
+        46080044,
+        48000043
+      ],
+      "reference_words_raw": 211,
+      "edge_words_not_scored": 2,
+      "partial_words_not_scored": 0,
+      "speakers_in_reference": [
+        "C",
+        "D",
+        "F",
+        "G"
+      ],
+      "annotation_archive": "ICSI_core_NXT.zip",
+      "annotation_archive_sha256": "cf4860245b9ca9c9ed11a66e5a74cfea2a99a686a52f7580aa0a6bc2225895a9",
+      "annotation_archive_url": "https://groups.inf.ed.ac.uk/ami/ICSICorpusAnnotations/ICSI_core_NXT.zip",
+      "clip_id": "22-icsi-icsi-meeting-corpus-bmr016-01440",
+      "order": 22,
+      "combined_start_s": 843.87,
+      "combined_end_s": 903.87,
+      "duration_s": 60.0,
+      "clip_wav_sha256": "64a73ec1902380a274b469c68214d063c05641a757bde8456fd0f77d3c4e78a8",
+      "reference_file": "references/22-icsi-icsi-meeting-corpus-bmr016-01440.txt",
+      "reference_sha256": "6b78d0f1ddf432d151f4e634dce1917721966796aeaf007dd3098c7e220e5ac5",
+      "licence": "CC BY 4.0",
+      "reference_order": "speaker turns (gap < 1.0 s) ordered by start"
+    },
+    {
+      "group": "icsi_meeting_corpus",
+      "source_id": "icsi-meeting-corpus-bro013-00900",
+      "session": "Bro013",
+      "source_start_s": 900,
+      "source_end_s": 960,
+      "source_audio_url": "https://groups.inf.ed.ac.uk/ami/ICSIsignals/NXT/Bro013.interaction.wav",
+      "source_etag": "\"4587582-538370fae6f40\"",
+      "source_byte_range": [
+        28800044,
+        30720043
+      ],
+      "reference_words_raw": 140,
+      "edge_words_not_scored": 0,
+      "partial_words_not_scored": 0,
+      "speakers_in_reference": [
+        "A",
+        "E"
+      ],
+      "annotation_archive": "ICSI_core_NXT.zip",
+      "annotation_archive_sha256": "cf4860245b9ca9c9ed11a66e5a74cfea2a99a686a52f7580aa0a6bc2225895a9",
+      "annotation_archive_url": "https://groups.inf.ed.ac.uk/ami/ICSICorpusAnnotations/ICSI_core_NXT.zip",
+      "clip_id": "23-icsi-icsi-meeting-corpus-bro013-00900",
+      "order": 23,
+      "combined_start_s": 905.87,
+      "combined_end_s": 965.87,
+      "duration_s": 60.0,
+      "clip_wav_sha256": "0624c90be502f5ef60d68ec996086f0791d1c8585cce90ce8e112f8735102b2a",
+      "reference_file": "references/23-icsi-icsi-meeting-corpus-bro013-00900.txt",
+      "reference_sha256": "eed1fba398c91047da69110051f09cf041b6010375f38ba4e63c2c46ac16bb25",
+      "licence": "CC BY 4.0",
+      "reference_order": "speaker turns (gap < 1.0 s) ordered by start"
+    },
+    {
+      "group": "icsi_meeting_corpus",
+      "source_id": "icsi-meeting-corpus-bmr018-01620",
+      "session": "Bmr018",
+      "source_start_s": 1620,
+      "source_end_s": 1680,
+      "source_audio_url": "https://groups.inf.ed.ac.uk/ami/ICSIsignals/NXT/Bmr018.interaction.wav",
+      "source_etag": "\"686d92c-5383709017340\"",
+      "source_byte_range": [
+        51840044,
+        53760043
+      ],
+      "reference_words_raw": 179,
+      "edge_words_not_scored": 2,
+      "partial_words_not_scored": 0,
+      "speakers_in_reference": [
+        "B",
+        "D",
+        "E"
+      ],
+      "annotation_archive": "ICSI_core_NXT.zip",
+      "annotation_archive_sha256": "cf4860245b9ca9c9ed11a66e5a74cfea2a99a686a52f7580aa0a6bc2225895a9",
+      "annotation_archive_url": "https://groups.inf.ed.ac.uk/ami/ICSICorpusAnnotations/ICSI_core_NXT.zip",
+      "clip_id": "24-icsi-icsi-meeting-corpus-bmr018-01620",
+      "order": 24,
+      "combined_start_s": 967.87,
+      "combined_end_s": 1027.87,
+      "duration_s": 60.0,
+      "clip_wav_sha256": "b7daba860cbddce54c3b4534a2019a82945a114690aa9d587d094cdef4b79f0d",
+      "reference_file": "references/24-icsi-icsi-meeting-corpus-bmr018-01620.txt",
+      "reference_sha256": "2c12760afd4b216c4b75a8d99c4426e082082a458a8e02eeb4e01eb93616d188",
+      "licence": "CC BY 4.0",
+      "reference_order": "speaker turns (gap < 1.0 s) ordered by start"
+    },
+    {
+      "group": "icsi_meeting_corpus",
+      "source_id": "icsi-meeting-corpus-bmr015-02160",
+      "session": "Bmr015",
+      "source_start_s": 2160,
+      "source_end_s": 2220,
+      "source_audio_url": "https://groups.inf.ed.ac.uk/ami/ICSIsignals/NXT/Bmr015.interaction.wav",
+      "source_etag": "\"5ac4982-5383708876140\"",
+      "source_byte_range": [
+        69120044,
+        71040043
+      ],
+      "reference_words_raw": 202,
+      "edge_words_not_scored": 2,
+      "partial_words_not_scored": 0,
+      "speakers_in_reference": [
+        "A",
+        "F"
+      ],
+      "annotation_archive": "ICSI_core_NXT.zip",
+      "annotation_archive_sha256": "cf4860245b9ca9c9ed11a66e5a74cfea2a99a686a52f7580aa0a6bc2225895a9",
+      "annotation_archive_url": "https://groups.inf.ed.ac.uk/ami/ICSICorpusAnnotations/ICSI_core_NXT.zip",
+      "clip_id": "25-icsi-icsi-meeting-corpus-bmr015-02160",
+      "order": 25,
+      "combined_start_s": 1029.87,
+      "combined_end_s": 1089.87,
+      "duration_s": 60.0,
+      "clip_wav_sha256": "e503de2d7400f2741daae8935fb461dc92d6f6d29f9b1a79433ff701d84b3bb1",
+      "reference_file": "references/25-icsi-icsi-meeting-corpus-bmr015-02160.txt",
+      "reference_sha256": "b7d06e43427091084f612a67229d8e5be60f5085076d63d8b2a80723fc333c20",
+      "licence": "CC BY 4.0",
+      "reference_order": "speaker turns (gap < 1.0 s) ordered by start"
+    },
+    {
+      "group": "icsi_meeting_corpus",
+      "source_id": "icsi-meeting-corpus-bmr020-02880",
+      "session": "Bmr020",
+      "source_start_s": 2880,
+      "source_end_s": 2940,
+      "source_audio_url": "https://groups.inf.ed.ac.uk/ami/ICSIsignals/NXT/Bmr020.interaction.wav",
+      "source_etag": "\"6655ad8-53837097b8540\"",
+      "source_byte_range": [
+        92160044,
+        94080043
+      ],
+      "reference_words_raw": 217,
+      "edge_words_not_scored": 2,
+      "partial_words_not_scored": 0,
+      "speakers_in_reference": [
+        "B",
+        "C",
+        "F"
+      ],
+      "annotation_archive": "ICSI_core_NXT.zip",
+      "annotation_archive_sha256": "cf4860245b9ca9c9ed11a66e5a74cfea2a99a686a52f7580aa0a6bc2225895a9",
+      "annotation_archive_url": "https://groups.inf.ed.ac.uk/ami/ICSICorpusAnnotations/ICSI_core_NXT.zip",
+      "clip_id": "26-icsi-icsi-meeting-corpus-bmr020-02880",
+      "order": 26,
+      "combined_start_s": 1091.87,
+      "combined_end_s": 1151.87,
+      "duration_s": 60.0,
+      "clip_wav_sha256": "a6958bef6c63895f238d51f27bd7868238ca3cd22e67fb52b69bf9f38796375f",
+      "reference_file": "references/26-icsi-icsi-meeting-corpus-bmr020-02880.txt",
+      "reference_sha256": "49e93030bb2bddd832bea9e2e0169d6bcdeb32e4cba235b2de0d59ea137bc5ef",
+      "licence": "CC BY 4.0",
+      "reference_order": "speaker turns (gap < 1.0 s) ordered by start"
+    },
+    {
+      "group": "icsi_meeting_corpus",
+      "source_id": "icsi-meeting-corpus-bns001-05040",
+      "session": "Bns001",
+      "source_start_s": 5040,
+      "source_end_s": 5100,
+      "source_audio_url": "https://groups.inf.ed.ac.uk/ami/ICSIsignals/NXT/Bns001.interaction.wav",
+      "source_etag": "\"b67f2d8-538370cb37ec0\"",
+      "source_byte_range": [
+        161280044,
+        163200043
+      ],
+      "reference_words_raw": 124,
+      "edge_words_not_scored": 2,
+      "partial_words_not_scored": 0,
+      "speakers_in_reference": [
+        "D"
+      ],
+      "annotation_archive": "ICSI_core_NXT.zip",
+      "annotation_archive_sha256": "cf4860245b9ca9c9ed11a66e5a74cfea2a99a686a52f7580aa0a6bc2225895a9",
+      "annotation_archive_url": "https://groups.inf.ed.ac.uk/ami/ICSICorpusAnnotations/ICSI_core_NXT.zip",
+      "clip_id": "27-icsi-icsi-meeting-corpus-bns001-05040",
+      "order": 27,
+      "combined_start_s": 1153.87,
+      "combined_end_s": 1213.87,
+      "duration_s": 60.0,
+      "clip_wav_sha256": "3592e6a47c6eb43ac0638f877242fe84a4bdfe4da49b594c282a41fbfc35f4ac",
+      "reference_file": "references/27-icsi-icsi-meeting-corpus-bns001-05040.txt",
+      "reference_sha256": "f2fc325185b0bb3e73128e13443b55aaa575833b561db061c8bd2353b1ad485e",
+      "licence": "CC BY 4.0",
+      "reference_order": "speaker turns (gap < 1.0 s) ordered by start"
+    },
+    {
+      "group": "icsi_meeting_corpus",
+      "source_id": "icsi-meeting-corpus-bro004-02520",
+      "session": "Bro004",
+      "source_start_s": 2520,
+      "source_end_s": 2580,
+      "source_audio_url": "https://groups.inf.ed.ac.uk/ami/ICSIsignals/NXT/Bro004.interaction.wav",
+      "source_etag": "\"80684d8-538370e127280\"",
+      "source_byte_range": [
+        80640044,
+        82560043
+      ],
+      "reference_words_raw": 166,
+      "edge_words_not_scored": 2,
+      "partial_words_not_scored": 0,
+      "speakers_in_reference": [
+        "B",
+        "D",
+        "E",
+        "F"
+      ],
+      "annotation_archive": "ICSI_core_NXT.zip",
+      "annotation_archive_sha256": "cf4860245b9ca9c9ed11a66e5a74cfea2a99a686a52f7580aa0a6bc2225895a9",
+      "annotation_archive_url": "https://groups.inf.ed.ac.uk/ami/ICSICorpusAnnotations/ICSI_core_NXT.zip",
+      "clip_id": "28-icsi-icsi-meeting-corpus-bro004-02520",
+      "order": 28,
+      "combined_start_s": 1215.87,
+      "combined_end_s": 1275.87,
+      "duration_s": 60.0,
+      "clip_wav_sha256": "ae4338f2871ccd20afbed49177625ec9a8fc1c17e42ae8f1ad9e1a96730b5084",
+      "reference_file": "references/28-icsi-icsi-meeting-corpus-bro004-02520.txt",
+      "reference_sha256": "4e7c7f5b4ee2c743a039db829f74346922ebccb9de29a0eae1a1d2d3029c3219",
+      "licence": "CC BY 4.0",
+      "reference_order": "speaker turns (gap < 1.0 s) ordered by start"
+    },
+    {
+      "group": "icsi_meeting_corpus",
+      "source_id": "icsi-meeting-corpus-bmr029-01260",
+      "session": "Bmr029",
+      "source_start_s": 1260,
+      "source_end_s": 1320,
+      "source_audio_url": "https://groups.inf.ed.ac.uk/ami/ICSIsignals/NXT/Bmr029.interaction.wav",
+      "source_etag": "\"4f403d8-538370c1ae840\"",
+      "source_byte_range": [
+        40320044,
+        42240043
+      ],
+      "reference_words_raw": 165,
+      "edge_words_not_scored": 2,
+      "partial_words_not_scored": 0,
+      "speakers_in_reference": [
+        "C",
+        "F"
+      ],
+      "annotation_archive": "ICSI_core_NXT.zip",
+      "annotation_archive_sha256": "cf4860245b9ca9c9ed11a66e5a74cfea2a99a686a52f7580aa0a6bc2225895a9",
+      "annotation_archive_url": "https://groups.inf.ed.ac.uk/ami/ICSICorpusAnnotations/ICSI_core_NXT.zip",
+      "clip_id": "29-icsi-icsi-meeting-corpus-bmr029-01260",
+      "order": 29,
+      "combined_start_s": 1277.87,
+      "combined_end_s": 1337.87,
+      "duration_s": 60.0,
+      "clip_wav_sha256": "cfde977002fa776edab5c583274ff6bd808e1fe5ab982184a768fb6e632137cd",
+      "reference_file": "references/29-icsi-icsi-meeting-corpus-bmr029-01260.txt",
+      "reference_sha256": "4715f151e3d90333d190594b4fb21233d88955b7fd97aef4394dab7afd190864",
+      "licence": "CC BY 4.0",
+      "reference_order": "speaker turns (gap < 1.0 s) ordered by start"
+    },
+    {
+      "group": "icsi_meeting_corpus",
+      "source_id": "icsi-meeting-corpus-bed010-00180",
+      "session": "Bed010",
+      "source_start_s": 180,
+      "source_end_s": 240,
+      "source_audio_url": "https://groups.inf.ed.ac.uk/ami/ICSIsignals/NXT/Bed010.interaction.wav",
+      "source_etag": "\"617d1d8-5383702a0c280\"",
+      "source_byte_range": [
+        5760044,
+        7680043
+      ],
+      "reference_words_raw": 183,
+      "edge_words_not_scored": 2,
+      "partial_words_not_scored": 0,
+      "speakers_in_reference": [
+        "B",
+        "D",
+        "E"
+      ],
+      "annotation_archive": "ICSI_core_NXT.zip",
+      "annotation_archive_sha256": "cf4860245b9ca9c9ed11a66e5a74cfea2a99a686a52f7580aa0a6bc2225895a9",
+      "annotation_archive_url": "https://groups.inf.ed.ac.uk/ami/ICSICorpusAnnotations/ICSI_core_NXT.zip",
+      "clip_id": "30-icsi-icsi-meeting-corpus-bed010-00180",
+      "order": 30,
+      "combined_start_s": 1339.87,
+      "combined_end_s": 1399.87,
+      "duration_s": 60.0,
+      "clip_wav_sha256": "2025b01d5cbe516786acf6230ec6d4ba81e183eb5958878d49a634a6920898a5",
+      "reference_file": "references/30-icsi-icsi-meeting-corpus-bed010-00180.txt",
+      "reference_sha256": "3609bf0e021a6daec739f7166a1aef885ea4cb58fe337d2de2c82b56bc4a1623",
+      "licence": "CC BY 4.0",
+      "reference_order": "speaker turns (gap < 1.0 s) ordered by start"
+    }
+  ],
+  "upload_file": {
+    "file": "longscribe-public30-combined.mp3",
+    "sha256": "d982a558f08d801e526ac6e7b79992d525bcb0942cc306e9992c0e7036272d4f",
+    "bytes": 8400044,
+    "duration_s": 1399.87,
+    "encoding": "MP3 (libmp3lame, ffmpeg 9.0.1), 48 kbit/s CBR, mono, 16 kHz, bitexact, no metadata",
+    "derived_from": "combined_wav",
+    "reason": "upload automation limit of 10 MB per file; MP3 accepted by every tested product"
+  },
+  "source_archives": {
+    "librispeech_test_clean": {
+      "url": "https://www.openslr.org/resources/12/test-clean.tar.gz",
+      "md5": "32fa31d27d2e1cad72775fee3f4849a9",
+      "sha256": "39fde525e59672dc6d1551919b1478f724438a95aa55f874b576be21967e6c23"
+    },
+    "librispeech_test_other": {
+      "url": "https://www.openslr.org/resources/12/test-other.tar.gz",
+      "md5": "fb5a50374b501bb3bac4815ee91d3135",
+      "sha256": "d09c181bba5cf717b3dee7d4d592af11a3ee3a09e08ae025c5506f6ebe961c29"
+    },
+    "ami_manual_annotations_1.6.2": {
+      "url": "https://groups.inf.ed.ac.uk/ami/AMICorpusAnnotations/ami_public_manual_1.6.2.zip",
+      "sha256": "b56e5babb2496b8795deeeda7e71178d7fbc9963f94276cf2a3f4b56ebbc9f9d"
+    },
+    "icsi_core_nxt_1.0": {
+      "url": "https://groups.inf.ed.ac.uk/ami/ICSICorpusAnnotations/ICSI_core_NXT.zip",
+      "sha256": "cf4860245b9ca9c9ed11a66e5a74cfea2a99a686a52f7580aa0a6bc2225895a9"
+    }
+  },
+  "attribution": "LibriSpeech (Panayotov et al., 2015, OpenSLR SLR12), AMI Meeting Corpus and ICSI Meeting Corpus (University of Edinburgh), all CC BY 4.0. Clips are cut from the originals without other modification."
+}

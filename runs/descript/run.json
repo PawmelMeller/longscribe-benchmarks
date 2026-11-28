@@ -1,0 +1,18 @@
+{
+  "product": "Descript",
+  "configuration": "Descript Free plan",
+  "provider": "not disclosed",
+  "model": "not disclosed",
+  "outcome": "completed",
+  "export_file": "export.srt",
+  "export_format": "Export > Subtitles > SubRip (.srt), defaults: 42 characters per line, 2 lines per card, speakers off",
+  "upload_file_sha256": "d982a558f08d801e526ac6e7b79992d525bcb0942cc306e9992c0e7036272d4f",
+  "settings": {"language": "product default (no language selector shown in the Transcribe upload flow)", "other": "defaults"},
+  "account": "Free plan, existing account signed in with Google",
+  "upload_started_utc": "2026-11-28T14:28:00Z (approx.)",
+  "completed_observed_utc": "2026-11-28T14:30:00Z (approx.; not polled continuously)",
+  "processing_note": "Upload and transcription took roughly 2 minutes in total; not a precise measurement.",
+  "operator_note": "The first export attempt produced no file (browser save-file picker); the page's showSaveFilePicker was disabled so the normal download was used. Content unaffected.",
+  "run_date": "2026-11-28",
+  "operator": "Claude (browser automation in the owner's Chrome)"
+}

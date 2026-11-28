@@ -1,0 +1,17 @@
+{
+  "product": "Rev",
+  "configuration": "Rev Free plan, AI transcription (45 AI min/month)",
+  "provider": "not disclosed",
+  "model": "not disclosed (AI transcript; the human-verified upgrade was not ordered)",
+  "outcome": "completed",
+  "export_file": "export.srt",
+  "export_format": "Download Transcript > Captions > SubRip (.srt), defaults",
+  "upload_file_sha256": "d982a558f08d801e526ac6e7b79992d525bcb0942cc306e9992c0e7036272d4f",
+  "settings": {"language": "no language selector shown (product default)", "other": "defaults; uploaded to 'My files'"},
+  "account": "Free plan; new account created via Google sign-in on 2026-11-28; one onboarding question (industry) answered 'Technology'",
+  "upload_started_utc": "2026-11-28T15:20:00Z (approx.)",
+  "completed_observed_utc": "within ~1.5 min of upload when first checked; not polled continuously",
+  "processing_note": "Upper bound only; not a precise measurement.",
+  "run_date": "2026-11-28",
+  "operator": "Claude (browser automation in the owner's Chrome)"
+}

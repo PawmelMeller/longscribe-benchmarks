@@ -1,0 +1,25 @@
+{
+  "product": "TurboScribe",
+  "configuration": "TurboScribe Free, Whale mode",
+  "provider": "not disclosed",
+  "model": "not disclosed (mode 'Wieloryb' / Whale, labelled most accurate by the product)",
+  "outcome": "completed",
+  "export_file": "export.srt",
+  "export_format": "SRT via 'Pobierz SRT' (default: max 8 words per segment)",
+  "upload_file_sha256": "d982a558f08d801e526ac6e7b79992d525bcb0942cc306e9992c0e7036272d4f",
+  "settings": {
+    "language": "English (product default for this account)",
+    "mode": "Whale (default selected)",
+    "speaker_recognition": "default (not changed)"
+  },
+  "account": "Free plan, signed in with Google (existing account)",
+  "submit_clicked_utc": "2026-11-28T14:22:30.7Z",
+  "completed_observed_utc": "2026-11-28T14:25:27Z",
+  "processing_note": "Not polled continuously: 61% at ~14:24, finished when next checked. Completion is therefore only bounded: at most about 3 min after submit. Not usable as a precise processing time.",
+  "run_date": "2026-11-28",
+  "operator": "Claude (browser automation in the owner's Chrome)",
+  "free_plan_watermark": "Free plan inserts a Polish promotional sentence at the start of the SRT/TXT ('(Ztranskrybowane przez TurboScribe. Przejdz na Nielimitowany, aby usunac te wiadomosc.)'). Scored as delivered AND with this sentence removed; both reported, the removal is disclosed.",
+  "promo_strip_regexes": [
+    "\\(\\s*Ztranskrybowane przez TurboScribe\\.[^)]*\\)"
+  ]
+}

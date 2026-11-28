@@ -1,0 +1,13 @@
+{
+  "product": "Otter.ai",
+  "configuration": "Otter Basic (free) plan, existing account",
+  "provider": "not disclosed",
+  "model": "not disclosed",
+  "outcome": "limit",
+  "outcome_detail": "After sign-in, the home page showed 'You have no imports left. Upgrade to Otter Business for unlimited imports.' The free plan's lifetime import allowance (3, per Otter's pricing page) was already used on this account. The Import button opened no upload dialog and no file input was available, so the file was never submitted. No paid plan was bought (owner decision 2026-11-28).",
+  "upload_file_sha256": "d982a558f08d801e526ac6e7b79992d525bcb0942cc306e9992c0e7036272d4f",
+  "account": "Existing account; the owner completed the Google sign-in by hand in the browser",
+  "attempt_utc": "2026-11-28T15:50Z (approx.)",
+  "run_date": "2026-11-28",
+  "operator": "Claude (browser automation in the owner's Chrome)"
+}

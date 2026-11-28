@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use the public30 results, please cite this dataset and credit the source corpora."
+title: "LongScribe public30 English Transcription Benchmark Results"
+type: dataset
+authors:
+  - name: LongScribe
+version: "0.9.0"
+date-released: "2026-11-28"
+abstract: >-
+  Word error rates and outcome codes for product runs on a single English
+  audio file compiled from 30 public-corpus clips, scored under protocol v3.1.
+  LongScribe is the publisher and a participant.
+repository-code: "https://github.com/PawmelMeller/longscribe-benchmarks"
+url: "https://longscribe.com/research/transcription-benchmark-2026-11-28/"
+license: CC-BY-4.0
+keywords:
+  - automatic speech recognition
+  - word error rate
+  - transcription benchmark
+  - English

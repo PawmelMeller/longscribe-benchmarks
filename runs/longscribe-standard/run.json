@@ -1,0 +1,26 @@
+{
+  "product": "LongScribe",
+  "configuration": "LongScribe Standard",
+  "provider": "Groq",
+  "model": "whisper-large-v3-turbo",
+  "outcome": "completed",
+  "export_file": "export.srt",
+  "export_format": "SRT (job download endpoint, same as the UI download button)",
+  "upload_file_sha256": "d982a558f08d801e526ac6e7b79992d525bcb0942cc306e9992c0e7036272d4f",
+  "settings": {
+    "transcription_quality": "fast",
+    "language": "en",
+    "transcript_source": "auto (file upload, so Whisper/Scribe)",
+    "find_speakers": false,
+    "translate_to_english": false
+  },
+  "account": "LongScribe owner account (admin, no plan limits)",
+  "plan_note": "Accurate needs Premium; High Accuracy needs the High Accuracy plan",
+  "job_id": "abc427100c3f4a629ca5d300ec4ef0d7",
+  "submit_clicked_utc": "2026-11-28T13:13:15.943Z",
+  "job_created_utc": "2026-11-28T13:13:17.318069+00:00",
+  "job_completed_utc": "2026-11-28T13:13:26.763820+00:00",
+  "processing_seconds_job_created_to_completed": 9.4,
+  "run_date": "2026-11-28",
+  "operator": "Claude (browser automation in the owner's Chrome)"
+}

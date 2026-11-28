@@ -1,0 +1,19 @@
+{
+  "product": "Otter.ai (new account, Pro trial)",
+  "configuration": "Otter free Pro trial on a NEW account created 2026-11-28 by Google sign-in (not a free plan), English (US)",
+  "provider": "not disclosed",
+  "model": "not disclosed",
+  "outcome": "completed",
+  "comparability_note": "NOT comparable with the free-plan runs. The first Otter account (free Basic plan) had no imports left (see ../otter/run.json, outcome limit). This run used a second Google account that had no Otter account before; signing in created it and started a 7-day Pro trial with 10 imports. The owner chose to run it on this basis. It is reported separately and never used to rank Otter against free-plan products.",
+  "export_file": "export.srt",
+  "export_format": "Export > Transcript > srt, defaults (speaker names ON, so each speaker change is prefixed 'Unknown: '; Otter branding not removed). The summary txt exported in the same zip is not scored.",
+  "upload_file_sha256": "d982a558f08d801e526ac6e7b79992d525bcb0942cc306e9992c0e7036272d4f",
+  "settings": {"language": "English (US)", "other": "defaults"},
+  "account": "second Google account of the owner, new Otter account + Pro trial",
+  "upload_started_utc": "2026-11-28T16:11:08.9Z",
+  "completed_observed_utc": "about 4-5 minutes after upload started (progress bar: 0% at ~16:12, 47% at ~16:14, done at ~16:15; not polled continuously)",
+  "promo_strip_regexes": ["Unknown:"],
+  "label_strip_note": "Speaker prefixes 'Unknown:' are product labels, not transcript words. Primary figure is as delivered; the second figure removes them.",
+  "run_date": "2026-11-28",
+  "operator": "Claude (browser automation in the owner's Chrome)"
+}

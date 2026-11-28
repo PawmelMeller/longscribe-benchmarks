@@ -1,0 +1,25 @@
+{
+  "product": "LongScribe",
+  "configuration": "LongScribe High Accuracy (repeat 1 of 4, after fix #1595)",
+  "provider": "ElevenLabs",
+  "model": "scribe_v2",
+  "outcome": "completed",
+  "export_file": "export.srt",
+  "export_format": "SRT (job download endpoint, same as the UI download button)",
+  "upload_file_sha256": "d982a558f08d801e526ac6e7b79992d525bcb0942cc306e9992c0e7036272d4f",
+  "settings": {
+    "transcription_quality": "high_accuracy",
+    "language": "en",
+    "find_speakers": false,
+    "translate_to_english": false
+  },
+  "account": "LongScribe owner account (admin, no plan limits)",
+  "job_id": "61cc5ee42ae346e2995d37693898f868",
+  "submit_clicked_utc": "2026-11-28T17:04:41.6Z",
+  "job_created_utc": "2026-11-28T17:04:43.9Z",
+  "job_completed_utc": "2026-11-28T17:04:54.7Z",
+  "run_date": "2026-11-28",
+  "operator": "Claude (browser automation in the owner's Chrome)",
+  "prod_commit": "4196303fb0e447159a737f67f3ce68a5afc37d7f",
+  "disclosure": "One of four extra LongScribe-only High Accuracy repeats requested to measure run-to-run variation. Competitors got one attempt, so none of the repeats is used to rank High Accuracy against a competitor; they are reported as a LongScribe stability range."
+}
