@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, please cite it."
+title: "Free AI Transcription Tools Benchmark (protocol)"
+type: dataset
+authors:
+  - name: LongScribe
+version: "1.0.0"
+date-released: "2026-11-29"
+url: "https://github.com/PawmelMeller/longscribe-benchmarks/tree/main/free-tools"
+abstract: >-
+  Pre-registered protocol for measuring what free AI transcription plans deliver: accuracy on three short
+  recordings (English, Spanish, Polish), real free limits and exports. LongScribe is the publisher and a
+  participant in the comparison. No product results are included in this release.

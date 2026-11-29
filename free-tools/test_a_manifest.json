@@ -1,0 +1,197 @@
+{
+  "manifest_version": "free-tools-test-a-draft-1",
+  "seed": "free-tools-2026-11-29-seed42",
+  "normalization": "asr-text-v1",
+  "languages": {
+    "en": {
+      "fleurs_config": "en_us",
+      "split": "test",
+      "tsv_sha256": "74c046239374deeb60fa63f258f907388093a32bcaa3140965f70ef05c79f7ca",
+      "speech_seconds": 120.0,
+      "gap_seconds": 1.0,
+      "utterances": [
+        {
+          "id": "1888",
+          "file_name": "6605272483833286221.wav",
+          "raw_transcription": "Re-entry shock comes on sooner than culture shock (there's less of a honeymoon phase), lasts longer, and can be more severe."
+        },
+        {
+          "id": "1788",
+          "file_name": "6269047638238623389.wav",
+          "raw_transcription": "USA Gymnastics supports the United States Olympic Committee's letter and accepts the absolute need of the Olympic family to promote a safe environment for all of our athletes."
+        },
+        {
+          "id": "1989",
+          "file_name": "17555259562398245870.wav",
+          "raw_transcription": "He was also engaged in engraving banknotes for many countries, recent examples of his work including the Prime Ministerial portraits on the front of the new Canadian $5 and $100 bills."
+        },
+        {
+          "id": "1740",
+          "file_name": "16327101627424867030.wav",
+          "raw_transcription": "The pyramid sound and light show is one of the most interesting things in the area for kids."
+        },
+        {
+          "id": "1882",
+          "file_name": "2919974750836990238.wav",
+          "raw_transcription": "Scientists hope to understand how planets form, especially how the Earth formed, since comets collided with the Earth long ago."
+        },
+        {
+          "id": "1759",
+          "file_name": "2880067776280655708.wav",
+          "raw_transcription": "Dr. Malar Balasubramanian, 29, was found in Blue Ash, Ohio, a suburb approximately 15 miles north of Cincinnati lying on the ground beside the road in a T-shirt and underwear in an apparently heavily medicated state."
+        },
+        {
+          "id": "1828",
+          "file_name": "5204109021824689215.wav",
+          "raw_transcription": "A search of the Internet for 'Hostile environment course' will probably provide the address of a local company."
+        },
+        {
+          "id": "1941",
+          "file_name": "12200368278244671662.wav",
+          "raw_transcription": "These couples may choose to make an adoption plan for their baby."
+        },
+        {
+          "id": "1914",
+          "file_name": "10335587906469246566.wav",
+          "raw_transcription": "Twentieth century research has shown that there are two pools of genetic variation: hidden and expressed."
+        },
+        {
+          "id": "1960",
+          "file_name": "4498640649175127270.wav",
+          "raw_transcription": "He was reportedly aged in his 20s. In a statement, Bieber said \"[w]hile I was not present nor directly involved with this tragic accident, my thoughts and prayers are with the family of the victim.\""
+        },
+        {
+          "id": "1958",
+          "file_name": "941860798944293989.wav",
+          "raw_transcription": "The city is in stark contrast to the rest of the country's cities, because it has more of an Arabic flair than of an African."
+        }
+      ],
+      "reference_text": "Re-entry shock comes on sooner than culture shock (there's less of a honeymoon phase), lasts longer, and can be more severe. USA Gymnastics supports the United States Olympic Committee's letter and accepts the absolute need of the Olympic family to promote a safe environment for all of our athletes. He was also engaged in engraving banknotes for many countries, recent examples of his work including the Prime Ministerial portraits on the front of the new Canadian $5 and $100 bills. The pyramid sound and light show is one of the most interesting things in the area for kids. Scientists hope to understand how planets form, especially how the Earth formed, since comets collided with the Earth long ago. Dr. Malar Balasubramanian, 29, was found in Blue Ash, Ohio, a suburb approximately 15 miles north of Cincinnati lying on the ground beside the road in a T-shirt and underwear in an apparently heavily medicated state. A search of the Internet for 'Hostile environment course' will probably provide the address of a local company. These couples may choose to make an adoption plan for their baby. Twentieth century research has shown that there are two pools of genetic variation: hidden and expressed. He was reportedly aged in his 20s. In a statement, Bieber said \"[w]hile I was not present nor directly involved with this tragic accident, my thoughts and prayers are with the family of the victim.\" The city is in stark contrast to the rest of the country's cities, because it has more of an Arabic flair than of an African."
+    },
+    "es": {
+      "fleurs_config": "es_419",
+      "split": "test",
+      "tsv_sha256": "d107a93a4f54a18ac25cd470bb4cdadce14fb075b0c1d1542258e274d209ec09",
+      "speech_seconds": 121.38,
+      "gap_seconds": 1.0,
+      "utterances": [
+        {
+          "id": "1775",
+          "file_name": "396495317012864761.wav",
+          "raw_transcription": "A través de la grabación de videos, se han producido importantes hallazgos en la interpretación de micorexpresiones, que son movimientos en el rostro de tan solo unos milisegundos de duración."
+        },
+        {
+          "id": "1969",
+          "file_name": "17175691719508788120.wav",
+          "raw_transcription": "Indica que la posición más efectiva donde colocar el objeto central es la intersección que se forma entre las líneas horizontales y verticales que dividen la imagen en tercios (ver ejemplo)."
+        },
+        {
+          "id": "1747",
+          "file_name": "10501369679438238184.wav",
+          "raw_transcription": "Los luchadores compañeros de Luna también le rindieron homenaje."
+        },
+        {
+          "id": "1776",
+          "file_name": "10859546879791578252.wav",
+          "raw_transcription": "Se realizaron, durante la noche, entre 150 y 200 copias, a las que actualmente se conoce como las «Copias Dunlap»."
+        },
+        {
+          "id": "1967",
+          "file_name": "17072029438344835566.wav",
+          "raw_transcription": "Durante la reunión llevada a cabo con el primer ministro, Layton había solicitado que se introdujeran cambios en la ley ambiental de los conservadores, apelando a una «modificación exhaustiva y completa de su redacción»."
+        },
+        {
+          "id": "1954",
+          "file_name": "17344229230594783590.wav",
+          "raw_transcription": "Su defensa disciplinada, sus habilidades de manejo del balón y el excelente trabajo en equipo los llevaron a destacarse y quedó claro que este era el equipo a derrotar."
+        },
+        {
+          "id": "1716",
+          "file_name": "1378067436955121301.wav",
+          "raw_transcription": "Según la página web de noticias de entretenimiento TMZ, el fotógrafo detuvo el vehículo del lado contrario del bulevar Sepulveda e intentó tomar fotografías de la parada policial antes de cruzar la calle y seguir, lo que causó que el agente de la patrulla caminera de California que realizaba la detención de vehículos le diera dos veces la orden de volver a cruzar."
+        },
+        {
+          "id": "1732",
+          "file_name": "8674178385637747736.wav",
+          "raw_transcription": "El período histórico europeo en el que se sitúan estos acontecimientos se conoce habitualmente como Alta Edad Media, entre los siglos XI, XII y XIII (es decir, entre los años 1000 y 1300 d. C.)."
+        }
+      ],
+      "reference_text": "A través de la grabación de videos, se han producido importantes hallazgos en la interpretación de micorexpresiones, que son movimientos en el rostro de tan solo unos milisegundos de duración. Indica que la posición más efectiva donde colocar el objeto central es la intersección que se forma entre las líneas horizontales y verticales que dividen la imagen en tercios (ver ejemplo). Los luchadores compañeros de Luna también le rindieron homenaje. Se realizaron, durante la noche, entre 150 y 200 copias, a las que actualmente se conoce como las «Copias Dunlap». Durante la reunión llevada a cabo con el primer ministro, Layton había solicitado que se introdujeran cambios en la ley ambiental de los conservadores, apelando a una «modificación exhaustiva y completa de su redacción». Su defensa disciplinada, sus habilidades de manejo del balón y el excelente trabajo en equipo los llevaron a destacarse y quedó claro que este era el equipo a derrotar. Según la página web de noticias de entretenimiento TMZ, el fotógrafo detuvo el vehículo del lado contrario del bulevar Sepulveda e intentó tomar fotografías de la parada policial antes de cruzar la calle y seguir, lo que causó que el agente de la patrulla caminera de California que realizaba la detención de vehículos le diera dos veces la orden de volver a cruzar. El período histórico europeo en el que se sitúan estos acontecimientos se conoce habitualmente como Alta Edad Media, entre los siglos XI, XII y XIII (es decir, entre los años 1000 y 1300 d. C.)."
+    },
+    "pl": {
+      "fleurs_config": "pl_pl",
+      "split": "test",
+      "tsv_sha256": "e7fe94fab2b204a863153a1ac1590606c2ee966c58e57b2778d9afe36206c521",
+      "speech_seconds": 123.42,
+      "gap_seconds": 1.0,
+      "utterances": [
+        {
+          "id": "1717",
+          "file_name": "11886958945612102402.wav",
+          "raw_transcription": "Topologia podwodna sprawia, że przepływ powrotny odbywa się głównie na kilku głębszych poziomach i może się tam kształtować szybki prąd skierowany do wód głębinowych."
+        },
+        {
+          "id": "1968",
+          "file_name": "3096824947899601929.wav",
+          "raw_transcription": "Niektóre rejsy mają Berlin w programie wycieczki. Powyższa mapa jasno pokazuje, że Berlin nie jest położony nad morzem ani w jego pobliżu, więc wizyta w tym mieście nie jest wliczona w cenę rejsu."
+        },
+        {
+          "id": "1920",
+          "file_name": "15361189307257147952.wav",
+          "raw_transcription": "Zwykle mają specjalne oferty obejmujące posiłki, napoje i rozrywkę, aby zapewnić gościom dobry nastrój i zatrzymać ich u siebie."
+        },
+        {
+          "id": "1914",
+          "file_name": "12249051410640446122.wav",
+          "raw_transcription": "Z badań naukowych przeprowadzonych na przestrzeni dwudziestego stulecia wynika, że są dwie pule zmienności genetycznej – jedna ukryta, a druga wyrażona."
+        },
+        {
+          "id": "1933",
+          "file_name": "8593573331264294037.wav",
+          "raw_transcription": "Wreszcie istnieje wiele małych kotów (wliczając te domowe), które zjadają o wiele więcej małych zdobyczy, np. owadów, gryzoni, jaszczurek i ptaków."
+        },
+        {
+          "id": "1947",
+          "file_name": "5509769762645431084.wav",
+          "raw_transcription": "Przed pojawieniem się oddziałów wojskowych Haiti nie doświadczyło problemów związanych z tą chorobą od czasów XIX stulecia."
+        },
+        {
+          "id": "2007",
+          "file_name": "7986053541130351285.wav",
+          "raw_transcription": "Korpus Inżynieryjny Stanów Zjednoczonych ustalił, że jeśli spadnie jeszcze 6 cali deszczu, uszkodzone wcześniej wały przeciwpowodziowe mogą zostać zerwane."
+        },
+        {
+          "id": "1998",
+          "file_name": "4505684398785813158.wav",
+          "raw_transcription": "Mają stopy z łuskami i pazurami, składają jaja oraz chodzą na dwóch tylnych nogach, tak jak T-Rex."
+        },
+        {
+          "id": "1731",
+          "file_name": "2597126848807539190.wav",
+          "raw_transcription": "Na archipelagach i jeziorach jacht nie jest koniecznie wymagany."
+        },
+        {
+          "id": "1942",
+          "file_name": "16191036587187617199.wav",
+          "raw_transcription": "Nasze domy wytwarzamy z roślin, tak samo jak nasze ubrania. Większość naszego pożywienia to też rośliny. Bez roślin zwierzęta nie mogłyby przetrwać."
+        },
+        {
+          "id": "1681",
+          "file_name": "16673732442142373962.wav",
+          "raw_transcription": "Nie jest to jednak jedyna metoda; eksperyment to test, który pozwala odrzucić jedną lub więcej możliwych hipotez. Stawianie pytań i dokonywanie obserwacji również nadają kierunek badaniom naukowym."
+        },
+        {
+          "id": "1820",
+          "file_name": "9588805489817082920.wav",
+          "raw_transcription": "Ludzie piszą teraz wiadomości, używając ekranów komputerowych i w ogóle nie potrzebują temperówek."
+        },
+        {
+          "id": "1909",
+          "file_name": "5524002372776443934.wav",
+          "raw_transcription": "W przypadku wirtualnych zespołów obowiązują takie same standardy doskonałości, ale istnieją drobne różnice."
+        }
+      ],
+      "reference_text": "Topologia podwodna sprawia, że przepływ powrotny odbywa się głównie na kilku głębszych poziomach i może się tam kształtować szybki prąd skierowany do wód głębinowych. Niektóre rejsy mają Berlin w programie wycieczki. Powyższa mapa jasno pokazuje, że Berlin nie jest położony nad morzem ani w jego pobliżu, więc wizyta w tym mieście nie jest wliczona w cenę rejsu. Zwykle mają specjalne oferty obejmujące posiłki, napoje i rozrywkę, aby zapewnić gościom dobry nastrój i zatrzymać ich u siebie. Z badań naukowych przeprowadzonych na przestrzeni dwudziestego stulecia wynika, że są dwie pule zmienności genetycznej – jedna ukryta, a druga wyrażona. Wreszcie istnieje wiele małych kotów (wliczając te domowe), które zjadają o wiele więcej małych zdobyczy, np. owadów, gryzoni, jaszczurek i ptaków. Przed pojawieniem się oddziałów wojskowych Haiti nie doświadczyło problemów związanych z tą chorobą od czasów XIX stulecia. Korpus Inżynieryjny Stanów Zjednoczonych ustalił, że jeśli spadnie jeszcze 6 cali deszczu, uszkodzone wcześniej wały przeciwpowodziowe mogą zostać zerwane. Mają stopy z łuskami i pazurami, składają jaja oraz chodzą na dwóch tylnych nogach, tak jak T-Rex. Na archipelagach i jeziorach jacht nie jest koniecznie wymagany. Nasze domy wytwarzamy z roślin, tak samo jak nasze ubrania. Większość naszego pożywienia to też rośliny. Bez roślin zwierzęta nie mogłyby przetrwać. Nie jest to jednak jedyna metoda; eksperyment to test, który pozwala odrzucić jedną lub więcej możliwych hipotez. Stawianie pytań i dokonywanie obserwacji również nadają kierunek badaniom naukowym. Ludzie piszą teraz wiadomości, używając ekranów komputerowych i w ogóle nie potrzebują temperówek. W przypadku wirtualnych zespołów obowiązują takie same standardy doskonałości, ale istnieją drobne różnice."
+    }
+  }
+}
