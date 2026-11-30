@@ -32,3 +32,14 @@ could be downloaded. Studio has no setting that turns automatic captions off; it
 Runs completed before this amendment with clean before and after checks stay valid. Two runs were affected:
 `youtube-native/ytb26-c03` (track present before and after) and `downsub/ytb26-c01` (track present only after).
 Both are labelled `ambiguous_caption_status` and may be repeated once under change 3.
+
+## Tooling added after registration (no change to metrics)
+
+- `scripts/run_log.py` writes `run.json` with caption checks before and after each run, UTC times, the outcome and
+  the raw export (byte-exact; captured inside the page, not edited).
+- `scripts/strip_ui.py`: when the only export is copied text containing UI timestamps, a `hypothesis.txt` is
+  derived by mechanically removing timestamp lines, time labels and header comment lines. Words are never
+  changed. `score.py` scores `hypothesis_file` when present and the raw export otherwise.
+- whisper.cpp (category C, local) uses `ggml-small` (multilingual) with default parameters and `-l auto`, on
+  the MP4 audio track decoded to 16 kHz mono PCM. The protocol did not name a model; this choice was made before
+  any whisper.cpp run.

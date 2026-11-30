@@ -199,9 +199,17 @@ def main(argv=None) -> int:
     rows = []
     for run_json in sorted(args.runs.glob("*/*/run.json")):
         run = json.loads(run_json.read_text(encoding="utf-8"))
+        if run["video_id"] not in videos:  # real-world functional set (r01-r03): no reference, never scored
+            rows.append({k: run.get(k) for k in ("product", "product_key", "video_id", "outcome")}
+                        | {"scored": False, "functional_only": True,
+                           "run_path": str(run_json.parent.relative_to(args.runs)).replace("\\", "/")})
+            continue
         video = videos[run["video_id"]]
         ref = (args.refs / f"{run['video_id']}.ref.txt").read_text(encoding="utf-8")
-        raw = run_json.parent / run["raw_file"] if run.get("raw_file") else None
+        # hypothesis_file: text-only copy of a copied-text export whose UI timestamps were stripped mechanically
+        # (amendment v1.1.0); the raw export stays in raw_file.
+        scored_name = run.get("hypothesis_file") or run.get("raw_file")
+        raw = run_json.parent / scored_name if scored_name else None
         row = score_run(run, raw, ref, video)
         row["test_c_eligible"] = caption_ok(run, video["caption_state"])
         row["run_path"] = str(run_json.parent.relative_to(args.runs)).replace("\\", "/")

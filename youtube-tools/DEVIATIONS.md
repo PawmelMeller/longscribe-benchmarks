@@ -44,3 +44,8 @@ Each entry: date, affected runs, what changed, effect on metrics. The registered
   under `PROTOCOL_AMENDMENT_1.1.0.md` (3-hour stability window, one repeat of ambiguous runs, exclusion rule).
   Completed so far: YouTube native, YouTubeTranscript.com and DownSub on p01, p02, c01–c04 and c08–c10. All 27
   returned "no captions". The time of each batched caption-extractor run is marked as not comparable.
+- **N-009 (2026-11-30) Amendment v1.2.0 replaces the 3-hour window.** An automatic track also came back on c02
+  at 10:04 UTC (deleted at 10:06). With the reviewer, the silence window was replaced by checks before, every 5
+  minutes during, and after each run. Test C is renamed "Transcription when YouTube captions are unavailable";
+  it does not claim that a product ran its own speech recognition (`PROTOCOL_AMENDMENT_1.2.0.md`). Tracks that
+  came back and were deleted: c03 (seen 09:34), c01 (09:45), c02 (10:04).
