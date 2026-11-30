@@ -3,7 +3,7 @@
 Publisher and participant: **LongScribe** (longscribe.com). This is not an independent study. The protocol, dataset,
 scoring code and every run record are public so that others can check the results.
 
-Status: registered by a public commit and the tag `youtube-transcription-protocol-v1.0.0` in
+Status: registered by a public commit and the tag `youtube-transcription-protocol-v1.0.0` (manifest hash correction: `v1.0.1`, see DEVIATIONS N-006) in
 `PawmelMeller/longscribe-benchmarks` **before any ranked run**. The only product interactions before registration
 were the qualification pilot on three public third-party videos (Section 6), which never enters a ranking. Changes
 after registration are recorded in `DEVIATIONS.md` with date, affected runs and effect. This file is not edited

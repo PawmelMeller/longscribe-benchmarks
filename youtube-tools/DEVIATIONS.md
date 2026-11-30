@@ -19,3 +19,9 @@ Each entry: date, affected runs, what changed, effect on metrics. The registered
   US government videos was added (PROTOCOL §4.2). No product had seen any dataset video.
 - **N-005 (2026-11-30) Pilot video Q3 is music only.** Found during the pilot with a local whisper.cpp check; Q3
   rows cannot show whether a tool transcribes speech (`pilot/README.md`).
+- **N-006 (2026-11-30) Manifest hash correction, registration tag v1.0.1.** The first registration
+  (`youtube-transcription-protocol-v1.0.0`, commit 0c413c2) listed `reference_sha256` and `srt_sha256` of files that
+  Windows had written with CRLF line endings, while git publishes them with LF, so the published files did not match
+  their hashes. The builder now writes LF explicitly; the 40 hashes were recomputed on the LF bytes (text content
+  unchanged; audio, PCM and MP4 hashes unchanged) and re-registered as `youtube-transcription-protocol-v1.0.1`
+  before any ranked run. The v1.0.0 tag is kept as published.

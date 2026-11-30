@@ -415,9 +415,10 @@ def main(argv=None) -> int:
         }
         if build:
             ref_path = out / f"ytb26-{vid}.ref.txt"
-            ref_path.write_text(reference + "\n", encoding="utf-8")
+            # newline="\n": hashes must not depend on the OS (Windows text mode would write CRLF)
+            ref_path.write_text(reference + "\n", encoding="utf-8", newline="\n")
             srt_path = out / f"ytb26-{vid}.srt"
-            srt_path.write_text(to_srt(pieces), encoding="utf-8")
+            srt_path.write_text(to_srt(pieces), encoding="utf-8", newline="\n")
             mp4 = out / f"ytb26-{vid}.mp4"
             corpus = source["corpus"]
             make_video(pcm, mp4, f"LongScribe test video ytb26-{vid}",
@@ -429,7 +430,7 @@ def main(argv=None) -> int:
 
     (out / "dataset_manifest.json").write_text(
         json.dumps({"dataset": "ytb26-controlled", "seed": SEED, "videos": rows}, indent=2, ensure_ascii=False),
-        encoding="utf-8")
+        encoding="utf-8", newline="\n")
     return 0
 
 
