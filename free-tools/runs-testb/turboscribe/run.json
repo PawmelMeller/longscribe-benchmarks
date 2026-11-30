@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0.0",
+  "protocol_version": "1.0.0",
+  "run_id": "B-turboscribe-primary-01",
+  "test_id": "B",
+  "variant": "primary",
+  "attempt": 1,
+  "product": {
+    "id": "turboscribe",
+    "name": "TurboScribe Free (Whale mode, default)",
+    "platform": "web",
+    "processing_location": "server",
+    "url": "https://turboscribe.ai"
+  },
+  "account": {
+    "required": true,
+    "plan": "free",
+    "fresh_account": false,
+    "admin": false,
+    "trial_active": false,
+    "payment_method_added": false,
+    "amount_paid": 0,
+    "auth_method": "existing owner account (same account as Test A, public30 account)",
+    "quota_note": "dashboard showed 0 of 3 daily transcriptions before upload; 1 of 3 after"
+  },
+  "input": {
+    "file_name": "longscribe-public30-combined.mp3",
+    "sha256": "d982a558f08d801e526ac6e7b79992d525bcb0942cc306e9992c0e7036272d4f",
+    "duration_seconds": 1399.87,
+    "language": "en"
+  },
+  "configuration": {
+    "mode": "Whale (default)",
+    "language_selection": "explicit (English)",
+    "settings_source": "ui_defaults_plus_language",
+    "srt_export": "default 'max words per segment' = 8"
+  },
+  "timing": {
+    "transcription_triggered_at_utc": "2026-11-30T16:01:08Z",
+    "completed_observed_at_utc": "2026-11-30T16:04:01Z",
+    "elapsed_upper_bound_seconds": 173,
+    "timing_precision": "upper_bound",
+    "note": "dashboard polled; status reached 99% at about 16:03:45Z"
+  },
+  "outcome": {
+    "status": "completed",
+    "export_format": "srt",
+    "watermark": true,
+    "ads_observed": true,
+    "watermark_note": "1 promotional line in parentheses prepended to the first SRT cue ('Ztranskrybowane przez TurboScribe. Przejdz na Nielimitowany, aby usunac te wiadomosc.')"
+  },
+  "artifacts": {
+    "raw_transcript_path": "export.srt",
+    "raw_transcript_sha256": "c16fd4d1fdfe992c57cd0faf1c40e9f31741ba9ce3364ef02aaffc92ab85b0a0"
+  },
+  "scoring": {
+    "scorer": "public30 (jiwer, Whisper English normalizer)",
+    "wer": 0.2268,
+    "substitutions": 202,
+    "deletions": 535,
+    "insertions": 158,
+    "reference_words": 3946,
+    "deleted_share": 0.136,
+    "clip_sum_wer": 0.2326,
+    "clip_sum_wer_ci95": [
+      0.1947,
+      0.2638
+    ],
+    "per_group_wer": {
+      "librispeech_test_clean": 0.0643,
+      "librispeech_test_other": 0.039,
+      "ami_corpus": 0.2259,
+      "icsi_meeting_corpus": 0.2799
+    },
+    "promo_stripped": {
+      "wer": 0.2268,
+      "note": "identical: the Whisper English normalizer already drops text in parentheses, so the promotional line does not affect WER"
+    }
+  },
+  "protocol_deviations": [
+    "Existing owner account (fresh_account false), same as Test A; shown separately from fresh-account results.",
+    "Run on 2026-11-30 after the daily quota reset (D-016)."
+  ],
+  "notes": []
+}

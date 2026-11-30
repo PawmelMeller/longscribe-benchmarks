@@ -1,0 +1,4 @@
+lang,product,variant,ref_words,S,D,I,wer,cer,word_coverage,elapsed_upper_bound_s,rtf
+en,longscribe-admin,primary,263,1,169,1,0.6502,0.6412,0.365,15,
+es,longscribe-admin,primary,251,12,3,0,0.0598,0.0267,0.984,15,
+pl,longscribe-admin,primary,255,14,1,0,0.0588,0.0415,0.988,15,

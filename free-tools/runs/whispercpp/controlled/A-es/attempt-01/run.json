@@ -1,0 +1,87 @@
+{
+  "schema_version": "1.0.0",
+  "protocol_version": "1.0.0",
+  "protocol_tag": "free-transcription-protocol-v1.0.0",
+  "run_id": "A-es-whispercpp-controlled-01",
+  "test_id": "A",
+  "variant": "controlled",
+  "attempt": 1,
+  "retry_of": null,
+  "product": {
+    "id": "whispercpp",
+    "name": "whisper.cpp",
+    "version": "release b5907 (whisper-bin-x64.zip)",
+    "platform": "windows",
+    "processing_location": "local",
+    "installer_sha256": "ecca07b277d943e9b9f4712856a144b857271a6b333104e511e1988e80db582b"
+  },
+  "account": {
+    "required": false,
+    "plan": "free",
+    "admin": false,
+    "trial_active": false,
+    "payment_method_added": false,
+    "amount_paid": 0
+  },
+  "input": {
+    "file_id": "A-es",
+    "file_name": "test-a-es.mp3",
+    "sha256": "cfa0b35fd09b9cdbf89e34827b1b6b37f026165f4b5da039cb846f5d859cb772",
+    "size_bytes": 2071892,
+    "language": "es",
+    "speech_duration_seconds": 121.38
+  },
+  "configuration": {
+    "model_name": "small (multilingual)",
+    "model_file": "ggml-small.bin",
+    "model_sha256": "1be3a9b2063867b937e64e2ec7483364a79917e157fa98c5d94b5c1fffea987b",
+    "quantization": "none",
+    "device": "cpu",
+    "threads": 4,
+    "language_requested": "es",
+    "language_selection": "explicit",
+    "task": "transcribe",
+    "command_line": "<scratchpad>\\whispercpp-bin\\Release\\whisper-cli.exe -m <scratchpad>\\local-tools-dl\\models\\ggml-small.bin -f test-a\\test-a-es.mp3 -l es -t 4 -p 1 -ng -otxt -of runs\\whispercpp\\controlled\\A-es\\attempt-01\\transcript"
+  },
+  "environment": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "cpu": "AMD Ryzen 3 5300U",
+    "gpu_used": false
+  },
+  "timing": {
+    "started_at_utc": "2026-11-29T11:55:35Z",
+    "ended_at_utc": "2026-11-29T12:01:18Z",
+    "elapsed_seconds": 343.09,
+    "real_time_factor": 2.827,
+    "timeout_seconds": 3600
+  },
+  "outcome": {
+    "status": "completed",
+    "exit_code": 0,
+    "export_format": "txt",
+    "watermark": false,
+    "ads_observed": false
+  },
+  "artifacts": {
+    "raw_transcript_path": "transcript.txt",
+    "raw_transcript_sha256": "e1ea8f42b3e7da1535bf85f957f745b9b8e1f7a19ee7876734a09bfdc2a4f07e",
+    "logs": [
+      "stdout.log",
+      "stderr.log"
+    ]
+  },
+  "scoring": {
+    "normalizer": "asr-text-v1",
+    "wer": 0.1155,
+    "cer": 0.0284,
+    "substitutions": 20,
+    "deletions": 3,
+    "insertions": 6,
+    "reference_words": 251,
+    "hypothesis_words": 254,
+    "coverage_ratio_words": 1.012,
+    "confidence_interval": null
+  },
+  "protocol_deviations": [],
+  "notes": []
+}

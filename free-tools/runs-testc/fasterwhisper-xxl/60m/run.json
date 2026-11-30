@@ -1,0 +1,39 @@
+{
+  "run_id": "C-fasterwhisper-xxl-60m-01",
+  "test_id": "C",
+  "product": {
+    "id": "fasterwhisper-xxl",
+    "processing_location": "local"
+  },
+  "input": {
+    "file_name": "testc-60m00s.mp3",
+    "duration_seconds": 3600.0,
+    "language": "en"
+  },
+  "configuration": {
+    "model_name": "small",
+    "device": "cpu",
+    "threads": 4
+  },
+  "timing": {
+    "started_at_utc": "2026-11-29T18:32:56Z",
+    "elapsed_seconds": 2328.0,
+    "timing_precision": "exact"
+  },
+  "outcome": {
+    "status": "completed",
+    "exit_code": 0
+  },
+  "scoring": {
+    "normalizer": "asr-text-v1",
+    "wer": 0.2898,
+    "S": 827,
+    "D": 1151,
+    "I": 150,
+    "N": 7342,
+    "hyp_words": 6341
+  },
+  "notes": [
+    "Word coverage 0.86 (6341 of 7342); 1151 deletions. Audio is 16 kbit/s MP3 (see Test C protocol deviations)."
+  ]
+}

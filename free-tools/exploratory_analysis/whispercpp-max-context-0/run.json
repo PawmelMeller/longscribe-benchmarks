@@ -1,0 +1,31 @@
+{
+  "post_hoc": true,
+  "eligible_for_ranking": false,
+  "purpose": "diagnose the 74.2% result: one parameter changed (--max-context 0), everything else as in runs-testb/whispercpp",
+  "started_at_utc": "2026-11-29T22:45:40Z",
+  "elapsed_seconds": 823.6,
+  "status": "completed",
+  "command": "whisper-cli -m ggml-small.bin -f longscribe-public30-combined.mp3 -l en -t 4 -ng -mc 0 -osrt",
+  "scoring": {
+    "scorer": "public30 scripts/score_public30.py unchanged (jiwer 3.1.0, whisper-normalizer EnglishTextNormalizer)",
+    "wer": 0.2656,
+    "S": 268,
+    "D": 585,
+    "I": 195,
+    "N": 3946,
+    "deleted_share": 0.148,
+    "clip_sum_wer_ci95": [
+      0.2319,
+      0.3151
+    ],
+    "baseline_rescored_same_session": {
+      "run": "runs-testb/whispercpp",
+      "wer": 0.7415,
+      "S": 1166,
+      "D": 536,
+      "I": 1224
+    },
+    "details": "score.json"
+  },
+  "note": "Post-hoc only. Does not replace the registered 74.2% Test B result; not eligible for ranking."
+}

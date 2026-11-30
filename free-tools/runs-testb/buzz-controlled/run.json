@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0.0",
+  "protocol_version": "1.0.0",
+  "run_id": "B-buzz-controlled-01",
+  "test_id": "B",
+  "variant": "controlled",
+  "attempt": 1,
+  "product": {
+    "id": "buzz",
+    "name": "Buzz 1.4.5",
+    "version": "1.4.5",
+    "platform": "windows",
+    "processing_location": "local"
+  },
+  "account": {
+    "required": false,
+    "plan": "free",
+    "amount_paid": 0
+  },
+  "input": {
+    "file_name": "longscribe-public30-combined.mp3 (copied as testb.mp3)",
+    "sha256": "d982a558f08d801e526ac6e7b79992d525bcb0942cc306e9992c0e7036272d4f",
+    "duration_seconds": 1399.87,
+    "language": "en"
+  },
+  "configuration": {
+    "model": "whisper.cpp small",
+    "language_selection": "explicit (en)",
+    "command_line": "Buzz.exe add --task transcribe --model-type whispercpp --model-size small --language en --srt testb.mp3",
+    "environment_variables": {
+      "BUZZ_FORCE_CPU": "true",
+      "BUZZ_WHISPERCPP_N_THREADS": "4",
+      "BUZZ_REDUCE_GPU_MEMORY": "false"
+    },
+    "cpu_use_confirmed": false
+  },
+  "timing": {
+    "started_at_utc": "2026-11-29T17:21:33Z",
+    "elapsed_seconds": 1183.2,
+    "timing_precision": "contended",
+    "note": "ran while Chrome uploads, Clipchamp work and Python scoring used the CPU"
+  },
+  "outcome": {
+    "status": "completed",
+    "export_format": "srt"
+  },
+  "artifacts": {
+    "raw_transcript_path": "export.srt",
+    "raw_transcript_sha256": "97c233e199f5c48ae8e4fc1c4e6e16c1f34ca1b7efb158200914369605655cd9"
+  },
+  "scoring": {
+    "scorer": "public30 (jiwer, Whisper English normalizer)",
+    "wer": 0.2636,
+    "substitutions": 256,
+    "deletions": 635,
+    "insertions": 149,
+    "reference_words": 3946,
+    "clip_sum_wer": 0.2904,
+    "clip_sum_wer_ci95": [
+      0.2398,
+      0.3367
+    ],
+    "per_group_wer": {
+      "librispeech_test_clean": 0.0936,
+      "librispeech_test_other": 0.0563,
+      "ami_corpus": 0.3063,
+      "icsi_meeting_corpus": 0.3237
+    }
+  },
+  "protocol_deviations": [
+    "Time includes application start and was measured while browser tests used the CPU: not ranked."
+  ],
+  "notes": []
+}

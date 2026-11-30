@@ -1,0 +1,4 @@
+lang,product,variant,ref_words,S,D,I,wer,cer,word_coverage,elapsed_upper_bound_s,rtf
+en,whisperweb,primary,263,16,51,19,0.327,0.2979,0.885,354,
+es,whisperweb,primary,251,35,11,241,1.1434,0.2917,1.9,310,
+pl,whisperweb,primary,255,81,16,51,0.5804,0.2749,1.129,252,

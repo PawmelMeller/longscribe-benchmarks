@@ -1,0 +1,40 @@
+{
+  "run_id": "C-buzz-primary-60m-01",
+  "test_id": "C",
+  "variant": "primary",
+  "product": {
+    "id": "buzz-primary",
+    "name": "Buzz 1.4.5",
+    "processing_location": "local"
+  },
+  "input": {
+    "file_name": "testc-60m00s.mp3",
+    "duration_seconds": 3600.0,
+    "language": "en"
+  },
+  "configuration": {
+    "model_name": "whisper tiny (Buzz Primary)",
+    "device": "default"
+  },
+  "timing": {
+    "started_at_utc": "2026-11-29T20:53:20Z",
+    "elapsed_seconds": 571.4,
+    "timing_precision": "exact (script clock, sequential, no parallel load)"
+  },
+  "outcome": {
+    "status": "completed",
+    "export_format": "srt"
+  },
+  "scoring": {
+    "normalizer": "asr-text-v1",
+    "wer": 0.5902,
+    "S": 1669,
+    "D": 2417,
+    "I": 247,
+    "N": 7342,
+    "hyp_words": 5172
+  },
+  "notes": [
+    "Script scripts/run_buzz_testc.ps1; Buzz started via CLI with explicit model args (see D-001, D-006)."
+  ]
+}

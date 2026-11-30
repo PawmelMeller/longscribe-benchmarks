@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0.0",
+  "protocol_version": "1.0.0",
+  "run_id": "B-buzz-primary-01",
+  "test_id": "B",
+  "variant": "primary",
+  "attempt": 1,
+  "product": {
+    "id": "buzz",
+    "name": "Buzz 1.4.5",
+    "version": "1.4.5",
+    "platform": "windows",
+    "processing_location": "local"
+  },
+  "account": {
+    "required": false,
+    "plan": "free",
+    "amount_paid": 0
+  },
+  "input": {
+    "file_name": "longscribe-public30-combined.mp3 (copied as testb.mp3)",
+    "sha256": "d982a558f08d801e526ac6e7b79992d525bcb0942cc306e9992c0e7036272d4f",
+    "duration_seconds": 1399.87,
+    "language": "en"
+  },
+  "configuration": {
+    "model": "whisper tiny",
+    "language_selection": "explicit (en)",
+    "command_line": "Buzz.exe add --task transcribe --model-type whisper --model-size tiny --language en --srt testb.mp3"
+  },
+  "timing": {
+    "started_at_utc": "2026-11-29T17:17:07Z",
+    "elapsed_seconds": 260.9,
+    "timing_precision": "contended",
+    "note": "ran while a Chrome tab was uploading and a Python scoring job ran"
+  },
+  "outcome": {
+    "status": "completed",
+    "export_format": "srt"
+  },
+  "artifacts": {
+    "raw_transcript_path": "export.srt",
+    "raw_transcript_sha256": "bb8ea25a17d6481edfafa907cc2e4761868c6f62cfafbab9f5fc3e2fa83ace2d"
+  },
+  "scoring": {
+    "scorer": "public30 (jiwer, Whisper English normalizer)",
+    "wer": 0.3173,
+    "substitutions": 521,
+    "deletions": 556,
+    "insertions": 175,
+    "reference_words": 3946,
+    "clip_sum_wer": 0.3464,
+    "clip_sum_wer_ci95": [
+      0.2939,
+      0.394
+    ],
+    "per_group_wer": {
+      "librispeech_test_clean": 0.1345,
+      "librispeech_test_other": 0.1342,
+      "ami_corpus": 0.3839,
+      "icsi_meeting_corpus": 0.3575
+    }
+  },
+  "protocol_deviations": [
+    "Time includes application start and was measured while browser tests used the CPU: not ranked."
+  ],
+  "notes": []
+}

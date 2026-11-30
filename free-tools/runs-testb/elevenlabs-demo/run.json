@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0.0",
+  "protocol_version": "1.0.0",
+  "run_id": "B-elevenlabs-demo-primary-01",
+  "test_id": "B",
+  "variant": "primary",
+  "attempt": 2,
+  "retry_of": "B-elevenlabs-demo-primary-01 attempt 1 (Unable to Process Request at 16:57:18Z)",
+  "product": {
+    "id": "elevenlabs-demo",
+    "name": "ElevenLabs public Speech to Text demo (Scribe v3), anonymous, NOT the Free plan",
+    "platform": "web",
+    "url": "https://elevenlabs.io/pl/speech-to-text"
+  },
+  "account": {
+    "required": false,
+    "plan": "none (anonymous demo)",
+    "auth_method": "none",
+    "amount_paid": 0,
+    "note": "The browser had been signed in to an owner account with a larger credit balance; on the owner's instruction it was signed out before the retry, and that account was not used for any result."
+  },
+  "input": {
+    "file_name": "longscribe-public30-combined.mp3",
+    "sha256": "d982a558f08d801e526ac6e7b79992d525bcb0942cc306e9992c0e7036272d4f",
+    "duration_seconds": 1399.87,
+    "language": "en (automatic)"
+  },
+  "timing": {
+    "retry_started_at_utc": "2026-11-29T17:12:18Z",
+    "timing_precision": "not measured (result visible within about 60 s)"
+  },
+  "outcome": {
+    "status": "completed",
+    "retry_used": true,
+    "export_format": "on-page text copied through the clipboard",
+    "watermark": false
+  },
+  "artifacts": {
+    "raw_transcript_path": "export.txt",
+    "raw_transcript_sha256": "f2128b781713a8a071ba7a4ef40aa6dfa4a0011c76d00d23419bb5e15d2f9d9c"
+  },
+  "scoring": {
+    "scorer": "public30 (jiwer, Whisper English normalizer)",
+    "wer": 0.1733,
+    "substitutions": 177,
+    "deletions": 264,
+    "insertions": 243,
+    "reference_words": 3946,
+    "per_clip": "not available (text has no timestamps), so no bootstrap interval"
+  },
+  "protocol_deviations": [
+    "First attempt failed with 'Unable to Process Request'; the single permitted retry succeeded after sign-out (the retry conditions changed because the browser session had become signed in).",
+    "Speaker labels removed from the page text before scoring."
+  ],
+  "notes": [
+    "Retry-assisted completion."
+  ]
+}

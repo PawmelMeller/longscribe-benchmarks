@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0.0",
+  "protocol_version": "1.0.0",
+  "run_id": "C-longscribe-admin-fast-60m-01",
+  "test_id": "C",
+  "variant": "Automatic (Fastest)",
+  "product": {
+    "id": "longscribe",
+    "platform": "web",
+    "processing_location": "server"
+  },
+  "account": {
+    "plan": "administrator",
+    "admin": true,
+    "amount_paid": 0
+  },
+  "input": {
+    "file_name": "testc-60m00s.mp3",
+    "duration_seconds": 3600.0,
+    "language": "en"
+  },
+  "timing": {
+    "started_at_utc": "2026-11-29T22:06:26Z",
+    "elapsed_seconds_approx": 100,
+    "timing_precision": "upper bound (polled)"
+  },
+  "outcome": {
+    "status": "completed_incomplete",
+    "export_format": "srt",
+    "last_cue_seconds": 3541
+  },
+  "scoring": {
+    "normalizer": "asr-text-v1",
+    "wer": 0.6189,
+    "S": 131,
+    "D": 4387,
+    "I": 26,
+    "N": 7342,
+    "hyp_words": 2981
+  },
+  "protocol_deviations": [
+    "Administrator account (D-011); not a Free-plan result.",
+    "16 kbit/s MP3 (D-013)."
+  ],
+  "notes": [
+    "Only 2981 of 7342 reference words (41%) returned although the last cue is at 59:01: incomplete, excluded from complete-results ranking."
+  ]
+}

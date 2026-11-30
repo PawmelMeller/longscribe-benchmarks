@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0.0",
+  "protocol_version": "1.0.0",
+  "run_id": "A-en-elevenlabs-demo-primary-01",
+  "test_id": "A",
+  "variant": "primary",
+  "attempt": 1,
+  "product": {
+    "id": "elevenlabs-demo",
+    "name": "ElevenLabs public Speech to Text demo (Scribe v3), no account",
+    "platform": "web",
+    "processing_location": "server",
+    "url": "https://elevenlabs.io/pl/speech-to-text",
+    "note": "This is the anonymous web demo, NOT the account-based Free plan (10,000 credits per month) that the protocol lists. Tested separately and labeled as demo."
+  },
+  "account": {
+    "required": false,
+    "plan": "none (anonymous demo)",
+    "trial_active": false,
+    "payment_method_added": false,
+    "amount_paid": 0,
+    "auth_method": "none"
+  },
+  "input": {
+    "file_id": "A-en",
+    "file_name": "test-a-en.mp3",
+    "sha256": "6a0d41db4ac0aa69be31c0399037dfb8219a01da0dde347c48539fe55720f564",
+    "language": "en"
+  },
+  "configuration": {
+    "model_name": "Scribe v3 (as labeled on page)",
+    "language_selection": "automatic",
+    "settings_source": "page_defaults"
+  },
+  "timing": {
+    "elapsed_seconds": null,
+    "note": "result appeared within about 25 s of upload; exact time not measured."
+  },
+  "outcome": {
+    "status": "completed",
+    "export_format": "on-page text, copied through page script",
+    "watermark": false,
+    "ads_observed": true,
+    "ads_note": "Black Friday banner on the page."
+  },
+  "artifacts": {
+    "raw_transcript_path": "transcript.txt",
+    "raw_transcript_sha256": "5c2e417ff6119f4794104e82865ff04bf49d09bf1a561cc61eaf858049e21b66"
+  },
+  "scoring": {
+    "normalizer": "asr-text-v1",
+    "wer": 0.0342,
+    "cer": 0.0195,
+    "substitutions": 4,
+    "deletions": 2,
+    "insertions": 3,
+    "reference_words": 263,
+    "hypothesis_words": 263,
+    "coverage_ratio_words": 1.012
+  },
+  "protocol_deviations": [
+    "No file export: text was read from the page with a script. Speaker labels ('Speaker N' in Polish UI, 'Mowca N') were removed before saving and are not scored. The page text was transcribed from tool output in two slices and joined by hand, so a copy error is possible (checked word count 263 = reference word count).",
+    "The anonymous demo is not the Free plan listed in the protocol."
+  ],
+  "notes": []
+}

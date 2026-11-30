@@ -1,13 +1,19 @@
 cff-version: 1.2.0
-message: "If you use this benchmark, please cite it."
-title: "Free AI Transcription Tools Benchmark (protocol)"
+message: "If you use these results, please cite this benchmark and credit the source corpora (FLEURS, LibriSpeech, AMI, ICSI)."
+title: "Free AI Transcription Tools Benchmark 2026: Accuracy, Verified Free Limits and Export Restrictions"
 type: dataset
 authors:
   - name: LongScribe
 version: "1.0.0"
-date-released: "2026-11-29"
-url: "https://github.com/PawmelMeller/longscribe-benchmarks/tree/main/free-tools"
+date-released: "2026-11-30"
+url: "https://longscribe.com/research/free-ai-transcription-benchmark/"
+repository-code: "https://github.com/PawmelMeller/longscribe-benchmarks"
+license: CC-BY-4.0
 abstract: >-
-  Pre-registered protocol for measuring what free AI transcription plans deliver: accuracy on three short
-  recordings (English, Spanish, Polish), real free limits and exports. LongScribe is the publisher and a
-  participant in the comparison. No product results are included in this release.
+  Word error rates, completeness, free-plan limits and export behaviour of free AI transcription tools on
+  English, Spanish and Polish recordings (FLEURS, public30) including 23 and 60 minute files. Protocol v1.0.0,
+  results frozen 30 November 2026. LongScribe is the publisher and a participant; its results are never ranked.
+keywords:
+  - automatic speech recognition
+  - word error rate
+  - transcription benchmark

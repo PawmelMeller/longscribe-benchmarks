@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0.0",
+  "protocol_version": "1.0.0",
+  "run_id": "A-es-elevenlabs-demo-primary-01",
+  "test_id": "A",
+  "variant": "primary",
+  "attempt": 1,
+  "retry_of": null,
+  "product": {"id": "elevenlabs-demo", "name": "ElevenLabs public Speech to Text demo (anonymous, not the Free plan)", "url": "https://elevenlabs.io/pl/speech-to-text"},
+  "input": {"file_id": "A-es", "file_name": "test-a-es.mp3", "language": "es"},
+  "timing": {"attempt_1_at_utc": "2026-11-29T15:00:50Z", "attempt_2_retry_at_utc": "2026-11-29T15:11:53Z"},
+  "outcome": {
+    "status": "technical_error",
+    "failure_code": "demo_unable_to_process_request",
+    "failure_message": "Toast 'Unable to Process Request. An unexpected error occurred while processing your audio. Please try again or contact support if the issue persists.' on the first attempt; the same error on the single permitted retry made 10 minutes later with the identical file.",
+    "retry_used": true,
+    "transcript_complete": false
+  },
+  "scoring": {"eligible": false, "exclusion_reason": "no transcript produced"},
+  "protocol_deviations": [],
+  "notes": ["The English file worked on the same page within about 25 s. The Polish file was left in the processing state (see A-pl). The cause was not investigated: no API, no account, no different file."]
+}

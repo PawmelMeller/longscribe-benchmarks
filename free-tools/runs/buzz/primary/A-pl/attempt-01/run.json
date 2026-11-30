@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0.0",
+  "protocol_version": "1.0.0",
+  "protocol_tag": "free-transcription-protocol-v1.0.0",
+  "run_id": "A-pl-buzz-primary-01",
+  "test_id": "A",
+  "variant": "primary",
+  "attempt": 1,
+  "retry_of": null,
+  "product": {
+    "id": "buzz",
+    "name": "Buzz",
+    "version": "1.4.5",
+    "platform": "windows",
+    "processing_location": "local",
+    "installer_sha256": "523f5b04e80bc45d44559fc689d8678a181e8837791aaca5722c3ec3dd1db2e1"
+  },
+  "account": {
+    "required": false,
+    "plan": "free",
+    "admin": false,
+    "trial_active": false,
+    "payment_method_added": false,
+    "amount_paid": 0
+  },
+  "input": {
+    "file_id": "A-pl",
+    "file_name": "test-a-pl.mp3",
+    "sha256": "85a66d0db04c4f8ab05193f22f2df49be57f28b2fff44b8485ae24dfd7e10eb0",
+    "language": "pl",
+    "speech_duration_seconds": 123.42
+  },
+  "configuration": {
+    "model_type": "whisper",
+    "model_name": "tiny",
+    "language_requested": "pl",
+    "language_selection": "explicit",
+    "task": "transcribe",
+    "command_line": "Buzz.exe add --task transcribe --model-type whisper --model-size tiny --language pl --txt test-a-pl.mp3",
+    "model_sha256": null,
+    "settings_source": "cli_arguments"
+  },
+  "environment": {
+    "os": "Windows 11",
+    "cpu": "AMD Ryzen 3 5300U",
+    "gpu_used": null
+  },
+  "timing": {
+    "elapsed_seconds": null,
+    "timeout_seconds": 3600
+  },
+  "outcome": {
+    "status": "completed",
+    "export_format": "txt",
+    "watermark": false,
+    "ads_observed": false
+  },
+  "artifacts": {
+    "raw_transcript_path": "transcript.txt",
+    "raw_transcript_sha256": "fc14a20b4b72b2f13664c54b21bcb396dc86dd7cdca2834f29c4e7e8b0bef023"
+  },
+  "scoring": {
+    "normalizer": "asr-text-v1",
+    "wer": 0.4667,
+    "cer": 0.1492,
+    "substitutions": 89,
+    "deletions": 10,
+    "insertions": 20,
+    "reference_words": 255,
+    "hypothesis_words": 264,
+    "coverage_ratio_words": 1.035,
+    "confidence_interval": null
+  },
+  "protocol_deviations": [
+    "Model type and size were passed explicitly on the command line (whisper/tiny), matching the default reported by ChatGPT from the 1.4.5 source; the application's own default was not verified in its UI.",
+    "Elapsed time is measured by an automation script from process start to appearance of the txt file plus a 5 s buffer, so it includes application start and any model download.",
+    "Timing script matched the wrong file name pattern for ES, so the PL job was started while ES was still processing. Jobs were queued in one Buzz instance; ES and PL elapsed times are not comparable and PL elapsed is not reported. Transcripts are unaffected and were not regenerated."
+  ],
+  "notes": []
+}

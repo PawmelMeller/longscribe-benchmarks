@@ -1,0 +1,5 @@
+{"schema_version":"1.0.0","protocol_version":"1.0.0","run_id":"C-whisperweb-30m01s-01","test_id":"C","product":{"id":"whisperweb","platform":"web","processing_location":"local"},
+"input":{"file_name":"testc-30m01s.mp3","duration_seconds":1801.0,"language":"en"},
+"timestamp_utc":"2026-11-29T18:07:00Z",
+"outcome":{"status":"limit_reached","limit_type":"duration","message_observed":"This file exceeds the 30 minute limit (free plan: up to 200 MB and 30 min per file)","transcription_started":false},
+"notes":["Rejected at selection, before any processing. Limit matches the vendor's stated 30 min free limit; 1801 s is refused, which shows the limit is enforced to the second (or by rounding up)."]}

@@ -1,0 +1,21 @@
+# Results frozen 2026-11-30
+
+Decision of the methodology reviewer (ChatGPT, 2026-11-30 ~16:35Z): every product has a final status in Tests A, B and C, nothing is pending, so the results are frozen. No further transcriptions or diagnostics.
+
+- Frozen data: `results/final_results.csv` and `results/final_results.json` (built by `scripts/build_final_results.py` from `results/completeness_all.csv`, labels only, no rescoring), `results/testB_scored_all.json`, `results/testA_*.csv`, and the per-run `run.json` / `score.json` files.
+- Git tag: `free-tools-results-frozen-20261130` on the commit that adds this file.
+- After this tag, changes to result values need a new deviation entry; report text, presentation and checks may still change.
+- Post-hoc work is separate: `exploratory_analysis/` (D-020), not eligible for ranking. Only one diagnostic was run; the reviewer decided no more are needed.
+- TurboScribe 30:01: status `completed_with_truncation`, limit `truncated_at_1800_seconds`, no speech lost in this file (D-021).
+- Report: `report/free-tools-benchmark.html`; `python scripts/check_report_numbers.py` checks all 49 WER values on the page against `results/final_results.csv` and the 6 visible FAQ answers against the FAQPage JSON-LD (55 checks, 0 mismatches on 2026-11-30).
+- Report text review round 2 (reviewer, 2026-11-30 ~19:35Z): TL;DR, FAQ, licences, schema.org and citation added and revised (Riverside 60 min stated as 52% of reference words deleted; existing-account rule stated; normalizers per test; hardware; paired bootstrap disclosed as not pre-registered; limits dated; 120 min not tested; ICSI attribution; corrections section). A local path left in `exploratory_analysis/whispercpp-max-context-0/stderr.log` was redacted (as in D-017).
+- Owner decisions needed before publication:
+  1. Licence of our own material (reviewer proposal: CC BY 4.0 for results, tables, report and metadata; MIT for scoring code; third-party audio, references, product transcripts and screenshots excluded).
+  2. Whether product-generated transcripts (`export.*` files) are published, after checking each service's terms; if not, publish scores and run records only.
+  3. Approval to publish the page, the public repository and a Zenodo archive.
+- At publication: add `url`, `datePublished`, `dateModified`, `license`, `distribution` (CSV/JSON URLs), `isAccessibleForFree` and the DOI (if any) to the JSON-LD and the citation; run a personal-data and token scan of the exact public package.
+- Reviewer verdict 2026-11-30 ~19:50Z: `READY_FOR_OWNER_APPROVAL`. No further experiments or methodology changes. Riverside 60 min 52% checked as D/N = 3847/7342 = 0.524 from `results/completeness_all.csv` (not 1 - coverage). Remaining: owner approval of publication and licences, vendor terms check before publishing product transcripts, publication metadata, then rerun the 55-check.
+- 2026-11-30 ~19:35Z: owner asked for an ordinary LongScribe Free run before publication; reviewer accepted it as supplemental study D-022 (post-freeze, excluded from the ranking). Test A done on a fresh Free account (EN 65.0%% incomplete, ES 6.0%%, PL 6.3%%); B and C quota_blocked_at_test_date. Report updated (Test A table, TL;DR, FAQ, disclosure, not-tested list); the checker now also verifies the supplemental row against `results/testA_longscribe_free_primary.csv` (58 checks, 0 mismatches). Correction: the 2026-11-29 abuse-protection refusal of a regular Free account (runs-testb/longscribe-free/STATUS.md) is real and now stated in the report and D-022.
+- 2026-11-30 ~21:10Z: LongScribe Free after fix (D-023): EN 21.7%, ES 6.0%, PL 5.9% on a second fresh Free account after ASR fixes #1625-#1627 and the admin un-flag fix #1628. Report updated; checker 61 checks, 0 mismatches. Tag free-tools-supplemental-longscribe-postfix-20261130.
+- 2026-11-30 ~21:20Z: LongScribe Fastest 60 min after fix, administrator verification (D-024): 37.4% WER (was 61.9%), 33.3% deleted, still incomplete. Report row added; checker 62 checks, 0 mismatches.
+- 2026-11-30 ~21:45Z: VAD root-cause fix (#1629, #1630). LongScribe Fastest 60 min, admin verification (D-025): 12.5% WER, complete (Test C row now shows this; 37.4% interim in the footnote). Admin check of Test A EN: 13.7%. Checker 62 checks, 0 mismatches.

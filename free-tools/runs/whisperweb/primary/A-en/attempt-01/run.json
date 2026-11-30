@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0.0",
+  "protocol_version": "1.0.0",
+  "run_id": "A-en-whisperweb-primary-01",
+  "test_id": "A",
+  "variant": "primary",
+  "attempt": 1,
+  "product": {
+    "id": "whisperweb",
+    "name": "Whisper Web (free, local in-browser)",
+    "version": null,
+    "platform": "web",
+    "processing_location": "local_browser",
+    "url": "https://whisperweb.dev/pl"
+  },
+  "account": {
+    "required": false,
+    "plan": "free",
+    "trial_active": false,
+    "payment_method_added": false,
+    "amount_paid": 0
+  },
+  "input": {
+    "file_id": "A-en",
+    "file_name": "test-a-en.mp3",
+    "language": "en"
+  },
+  "configuration": {
+    "model_name": "whisper-tiny.en (152MB) default",
+    "multilingual": false,
+    "quantized": false,
+    "language_selection": "model is English-only",
+    "settings_source": "ui_defaults"
+  },
+  "environment": {
+    "os": "Windows 11",
+    "cpu": "AMD Ryzen 3 5300U",
+    "browser": "Chrome (extension-controlled)",
+    "browser_version": null
+  },
+  "timing": {
+    "started_at_utc": "2026-11-29T14:30:31Z",
+    "transcript_available_at_utc": null,
+    "export_completed_at_utc": "2026-11-29T14:36:25Z",
+    "elapsed_seconds": null,
+    "elapsed_upper_bound_seconds": 354,
+    "note": "completion time not observed; first observation of finished result was before the TXT download at 14:36:25Z. Includes cold model download."
+  },
+  "outcome": {
+    "status": "completed",
+    "export_format": "txt",
+    "watermark": false,
+    "ads_observed": true,
+    "ads_note": "Upsell banner for Unlimited under the result; Black Friday banner on page."
+  },
+  "artifacts": {
+    "raw_transcript_path": "transcript.txt",
+    "raw_transcript_sha256": "54c41f92209a22fbba432c2e2c6225ff17521a2fb10c06ab080c3821abcb811b"
+  },
+  "scoring": {
+    "normalizer": "asr-text-v1",
+    "wer": 0.327,
+    "cer": 0.2979,
+    "substitutions": 16,
+    "deletions": 51,
+    "insertions": 19,
+    "reference_words": 263,
+    "hypothesis_words": 230,
+    "coverage_ratio_words": 0.885
+  },
+  "protocol_deviations": [
+    "No screenshot of settings saved to disk for this run (viewed in the browser only).",
+    "Network traffic was not captured, so the producer's local-processing claim was not independently checked."
+  ],
+  "notes": []
+}

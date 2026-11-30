@@ -1,0 +1,87 @@
+{
+  "schema_version": "1.0.0",
+  "protocol_version": "1.0.0",
+  "run_id": "C-turboscribe-30m01s-01",
+  "test_id": "C",
+  "attempt": 1,
+  "product": {
+    "id": "turboscribe",
+    "name": "TurboScribe Free (Whale mode, default)",
+    "platform": "web",
+    "processing_location": "server"
+  },
+  "account": {
+    "plan": "free",
+    "fresh_account": false,
+    "admin": false,
+    "amount_paid": 0,
+    "auth_method": "existing owner account (same as Test A and B)"
+  },
+  "input": {
+    "file_name": "testc-30m01s.mp3",
+    "sha256": "d56403817b8def1404ff3cce6324943e79ed68e7c6851434fabad623273191c1",
+    "duration_seconds": 1801.0,
+    "language": "en"
+  },
+  "configuration": {
+    "mode": "Whale (default)",
+    "language_selection": "explicit (English)",
+    "srt_export": "default 'max words per segment' = 8"
+  },
+  "timing": {
+    "transcription_triggered_at_utc": "2026-11-30T16:07:40Z",
+    "completed_observed_at_utc": "2026-11-30T16:10:07Z",
+    "elapsed_upper_bound_seconds": 147,
+    "timing_precision": "upper_bound",
+    "note": "dashboard polled"
+  },
+  "outcome": {
+    "status": "completed_with_truncation",
+    "limit_reached": true,
+    "export_format": "srt",
+    "watermark": true,
+    "ads_observed": true,
+    "last_cue_start_seconds": 1786,
+    "watermark_note": "1 promotional line in parentheses prepended to the first SRT cue",
+    "limit_type": "duration",
+    "processed_duration_shown": "30m (dashboard, after processing; '30m 1s' while queued); player length 30:00",
+    "message_observed": "Ten plik jest dłuższy niż 30 minut. Przejdź na Nielimitowany, aby transkrybować pliki do 10 godzin. (This file is longer than 30 minutes. Upgrade to Unlimited to transcribe files up to 10 hours.)",
+    "transcription_started": true,
+    "limit": "truncated_at_1800_seconds",
+    "speech_lost": false
+  },
+  "artifacts": {
+    "raw_transcript_path": "export.srt",
+    "raw_transcript_sha256": "c97899cd6b2dbe93f1d608a58978e6e1d5d8a9f5fc508eaf9ad30aafa5f4a2e5"
+  },
+  "scoring": {
+    "scorer": "score_c_any (jiwer + scripts/transcription_metrics.normalize_text), same as other Test C runs",
+    "wer": 0.2158,
+    "S": 121,
+    "D": 635,
+    "I": 37,
+    "N": 3674,
+    "hyp_words": 3076,
+    "deleted_share": 0.173,
+    "completeness": "complete",
+    "promo_stripped": {
+      "wer": 0.2131,
+      "S": 121,
+      "D": 635,
+      "I": 27,
+      "N": 3674,
+      "hyp_words": 3066,
+      "note": "same transcript with the promotional line removed by a fixed regex; raw is primary"
+    }
+  },
+  "protocol_deviations": [
+    "Existing owner account (fresh_account false); shown separately from fresh-account results."
+  ],
+  "notes": [
+    "The file was accepted and processed to 30:00 only; the transcript page shows a banner about the 30-minute free-plan limit. No rejection at upload.",
+    "Speech in this file ends at 1797.16 s (the extra 2 s vs 29:59 are trailing silence), so the truncation removed no speech here and WER equals the 29:59 run.",
+    "The SRT export is byte-identical to runs-testc/turboscribe/29m59s/export.srt.",
+    "This test shows the limit behaviour (truncate at 30:00), not how much speech is lost on longer files."
+  ],
+  "tldr_wording_agreed_with_reviewer": "TurboScribe accepted a 30:01 audio file but applied its 30-minute free-plan limit by truncating the final second rather than rejecting the upload. No speech was lost in this particular test."
+}

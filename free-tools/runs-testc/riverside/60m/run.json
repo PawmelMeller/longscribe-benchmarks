@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0.0",
+  "protocol_version": "1.0.0",
+  "run_id": "C-riverside-60m-01",
+  "test_id": "C",
+  "variant": "primary",
+  "attempt": 1,
+  "product": {
+    "id": "riverside",
+    "name": "Riverside free transcription tool",
+    "platform": "web",
+    "processing_location": "server"
+  },
+  "account": {
+    "required": false,
+    "plan": "free",
+    "auth_method": "none",
+    "amount_paid": 0
+  },
+  "input": {
+    "file_name": "testc-60m00s.mp3",
+    "sha256": "42b59afa16c14354a40fc0a4dff1707c18e7d5c4d6bf57a8ef4deaadcdde8bed",
+    "duration_seconds": 3600.0,
+    "language": "en",
+    "bitrate": "16k",
+    "bytes": 7200344,
+    "source": "FLEURS en_us test, unique sentences, no looping"
+  },
+  "timing": {
+    "transcription_triggered_at_utc": "2026-11-29T17:20:52Z",
+    "srt_downloaded_at_utc": "2026-11-29T17:22:07Z",
+    "elapsed_upper_bound_seconds": 75,
+    "timing_precision": "upper_bound"
+  },
+  "outcome": {
+    "status": "completed",
+    "transcribed_duration_seconds": 3542,
+    "coverage_ratio_time": 0.986,
+    "coverage_ratio_words": 0.482,
+    "export_format": "srt",
+    "full_text_accessible": true,
+    "watermark": false,
+    "verified_free_transcript_minutes": null
+  },
+  "scoring": {
+    "normalizer": "asr-text-v1",
+    "wer": 0.5503,
+    "substitutions": 164,
+    "deletions": 3847,
+    "insertions": 29,
+    "reference_words": 7342,
+    "note": "Accuracy is secondary here: 16 kbit/s MP3 (upload tool is limited to 10 MB)."
+  },
+  "protocol_deviations": [
+    "Audio encoded at 16 kbit/s mono 16 kHz to fit the tester's 10 MB upload limit."
+  ],
+  "notes": [
+    "No length or file-count limit was hit at 60 minutes; the last cue ends at 3542 s while speech plus gaps end at 3592.5 s.",
+    "Only ~48% of reference words were transcribed (3524 of 7342) although the last cue is at 3542 s: the output is incomplete, so the 55% WER is mostly deletions. Not a clean pass at 60 min."
+  ]
+}

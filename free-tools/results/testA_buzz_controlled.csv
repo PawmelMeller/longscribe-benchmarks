@@ -1,0 +1,4 @@
+lang,product,variant,ref_words,S,D,I,wer,cer,word_coverage,elapsed_s,rtf
+en,buzz,controlled,263,10,73,1,0.3194,0.2833,0.731,208.3,1.736
+es,buzz,controlled,251,22,3,5,0.1195,0.0316,1.008,241.6,1.99
+pl,buzz,controlled,255,26,1,5,0.1255,0.0368,1.012,332.7,2.696

@@ -1,0 +1,4 @@
+lang,product,variant,ref_words,S,D,I,wer,cer,word_coverage,elapsed_s,rtf
+en,turboscribe,primary,263,6,32,21,0.2243,0.2549,0.962,,
+es,turboscribe,primary,251,7,3,21,0.1235,0.1418,1.068,,
+pl,turboscribe,primary,255,6,0,20,0.102,0.1124,1.075,,

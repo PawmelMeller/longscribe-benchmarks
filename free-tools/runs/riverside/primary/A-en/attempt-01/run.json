@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0.0",
+  "protocol_version": "1.0.0",
+  "run_id": "A-en-riverside-primary-01",
+  "test_id": "A",
+  "variant": "primary",
+  "attempt": 1,
+  "product": {
+    "id": "riverside",
+    "name": "Riverside free transcription tool",
+    "platform": "web",
+    "processing_location": "server",
+    "url": "https://riverside.com/transcription"
+  },
+  "account": {
+    "required": false,
+    "plan": "free",
+    "trial_active": false,
+    "payment_method_added": false,
+    "amount_paid": 0,
+    "auth_method": "none"
+  },
+  "input": {
+    "file_id": "A-en",
+    "file_name": "test-a-en.mp3",
+    "sha256": "6a0d41db4ac0aa69be31c0399037dfb8219a01da0dde347c48539fe55720f564",
+    "language": "en",
+    "speech_duration_seconds": 120.0
+  },
+  "configuration": {
+    "language_requested": "English",
+    "language_selection": "explicit",
+    "model_name": null,
+    "form_choices": {
+      "what_to_transcribe": "Other",
+      "use": "Other"
+    },
+    "settings_source": "ui"
+  },
+  "environment": {
+    "os": "Windows 11",
+    "browser": "Chrome (extension-controlled)",
+    "country": "PL"
+  },
+  "timing": {
+    "transcription_triggered_at_utc": "2026-11-29T14:50:40Z",
+    "elapsed_seconds": null,
+    "elapsed_upper_bound_seconds": 20,
+    "note": "Result screen was already showing Ready at the first check, about 10 s wait after the click plus tool overhead (upper bound 20 s); exact completion time not measured."
+  },
+  "outcome": {
+    "status": "completed",
+    "export_format": "txt",
+    "watermark": false,
+    "ads_observed": true,
+    "ads_note": "Promotional side panel for Riverside Studio ('Try Riverside for Free'); no ads in the TXT file."
+  },
+  "artifacts": {
+    "raw_transcript_path": "transcript.txt",
+    "raw_transcript_sha256": "69c71b9b6ddf5e71c86e54b7ed8412d5efb75c8e1e1d3bf9038c45784d0b34d7"
+  },
+  "scoring": {
+    "normalizer": "asr-text-v1",
+    "wer": 0.2319,
+    "cer": 0.2216,
+    "substitutions": 4,
+    "deletions": 57,
+    "insertions": 0,
+    "reference_words": 263,
+    "hypothesis_words": 206,
+    "coverage_ratio_words": 0.792
+  },
+  "protocol_deviations": [
+    "Cookies: 'Deny all' chosen on first visit. No settings screenshots saved to disk. SRT export was not downloaded."
+  ],
+  "notes": []
+}

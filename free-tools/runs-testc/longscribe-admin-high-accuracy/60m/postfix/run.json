@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0.0",
+  "protocol_version": "1.0.0",
+  "run_id": "C-longscribe-admin-high-accuracy-60m-postfix-01",
+  "test_id": "C",
+  "variant": "High Accuracy (after product fix, PR 1620)",
+  "product": {
+    "id": "longscribe",
+    "platform": "web",
+    "processing_location": "server"
+  },
+  "account": {
+    "plan": "administrator",
+    "admin": true,
+    "amount_paid": 0
+  },
+  "input": {
+    "file_name": "testc-60m00s.mp3",
+    "duration_seconds": 3600.0,
+    "language": "en"
+  },
+  "timing": {
+    "started_at_utc": "2026-11-29T22:31:57Z",
+    "job_elapsed_seconds": 14.8,
+    "timing_precision": "server log (JOB_TIMING_SUMMARY total_ms=14797)"
+  },
+  "outcome": {
+    "status": "completed",
+    "export_format": "srt",
+    "last_cue_seconds": 3591
+  },
+  "scoring": {
+    "normalizer": "asr-text-v1",
+    "wer": 0.0466,
+    "S": 221,
+    "D": 56,
+    "I": 65,
+    "N": 7342,
+    "hyp_words": 7351
+  },
+  "protocol_deviations": [
+    "Administrator account (D-011).",
+    "Not a first attempt: attempts 1 and 2 failed with a product bug fixed in PR 1620 and deployed 2026-11-29 22:30Z (D-018)."
+  ],
+  "notes": [
+    "Server log shows SCRIBE_V2_CHUNK_SKIPPED_EMPTY for the empty tail chunk; the other 6 chunks returned 200."
+  ]
+}

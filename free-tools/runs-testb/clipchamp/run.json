@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0.0",
+  "protocol_version": "1.0.0",
+  "run_id": "B-clipchamp-primary-01",
+  "test_id": "B",
+  "variant": "primary",
+  "attempt": 1,
+  "product": {
+    "id": "clipchamp",
+    "name": "Microsoft Clipchamp (personal account, auto captions)",
+    "platform": "web"
+  },
+  "account": {
+    "required": true,
+    "plan": "free (personal Microsoft account)",
+    "fresh_account": false,
+    "admin": false,
+    "amount_paid": 0
+  },
+  "input": {
+    "file_name": "longscribe-public30-combined.mp3",
+    "sha256": "d982a558f08d801e526ac6e7b79992d525bcb0942cc306e9992c0e7036272d4f",
+    "duration_seconds": 1399.87,
+    "language": "en"
+  },
+  "configuration": {
+    "language_chosen": "English (United States)",
+    "workflow": "import, timeline, Captions, Transcribe media"
+  },
+  "timing": {
+    "transcription_triggered_at_utc": "2026-11-29T17:02:57Z",
+    "srt_downloaded_at_utc": "2026-11-29T17:11:05Z",
+    "elapsed_upper_bound_seconds": 488,
+    "timing_precision": "upper_bound",
+    "note": "the tab was busy while a local whisper.cpp run used the CPU; import of the 8 MB file took about 4 minutes before this"
+  },
+  "outcome": {
+    "status": "completed",
+    "export_format": "srt",
+    "watermark": false
+  },
+  "artifacts": {
+    "raw_transcript_path": "export.srt",
+    "raw_transcript_sha256": "94171ef4c2d7c809312bfbb1e5d701b05de2a1249f8e2762514d2c602cb0c5d6"
+  },
+  "scoring": {
+    "scorer": "public30 (jiwer, Whisper English normalizer)",
+    "wer": 0.2207,
+    "substitutions": 183,
+    "deletions": 553,
+    "insertions": 135,
+    "reference_words": 3946,
+    "clip_sum_wer": 0.2225,
+    "clip_sum_wer_ci95": [
+      0.1864,
+      0.2503
+    ],
+    "per_group_wer": {
+      "librispeech_test_clean": 0.0292,
+      "librispeech_test_other": 0.0346,
+      "ami_corpus": 0.2161,
+      "icsi_meeting_corpus": 0.2711
+    }
+  },
+  "protocol_deviations": [
+    "Existing owner Microsoft account (fresh_account false)."
+  ],
+  "notes": []
+}

@@ -1,0 +1,280 @@
+<title>Free Transcription Benchmark</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap">
+<style>
+/* Layout: LongScribe benchmark page look. Dark-first, Manrope 800 headings, DM Sans body, surface cards r14, white pill CTA. */
+:root{
+  --bg:#171717; --panel:#212121; --fg:#f5f5f5; --muted:#b4b4b4; --line:#424242; --head:#2d2d2d;
+  --accent:#7ee0c6; --accent-soft:#1c3a33; --warn:#f0b95c; --warn-soft:#3b2e14; --bad:#f08a8a; --bad-soft:#3f2020; --bar:#f5f5f5;
+  --pill-bg:#f5f5f5; --pill-fg:#171717;
+  --display:Manrope,system-ui,sans-serif; --sans:"DM Sans",system-ui,sans-serif; --mono:ui-monospace,SFMono-Regular,Menlo,monospace;
+  color-scheme:dark;
+}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){
+  --bg:#fafafa; --panel:#ffffff; --fg:#171717; --muted:#5e5e5e; --line:#dcdcdc; --head:#f0f0f0;
+  --accent:#0b6e5c; --accent-soft:#dcefe9; --warn:#a15c07; --warn-soft:#fbecd2; --bad:#a63030; --bad-soft:#f7dddd; --bar:#171717;
+  --pill-bg:#171717; --pill-fg:#fafafa; color-scheme:light}}
+:root[data-theme="light"]{
+  --bg:#fafafa; --panel:#ffffff; --fg:#171717; --muted:#5e5e5e; --line:#dcdcdc; --head:#f0f0f0;
+  --accent:#0b6e5c; --accent-soft:#dcefe9; --warn:#a15c07; --warn-soft:#fbecd2; --bad:#a63030; --bad-soft:#f7dddd; --bar:#171717;
+  --pill-bg:#171717; --pill-fg:#fafafa; color-scheme:light}
+body{background:var(--bg);color:var(--fg);font-family:var(--sans);font-size:16px;line-height:1.6;
+  padding-block:0 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.top{max-width:900px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 0;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:12px;font-family:var(--display);font-weight:700;font-size:18px}
+.brand img{width:32px;height:32px;border-radius:8px}
+.pill{display:inline-block;background:var(--pill-bg);color:var(--pill-fg);border-radius:999px;padding:10px 20px;font-weight:600;font-size:14px;text-decoration:none}
+main{max-width:900px;margin:0 auto;display:grid;gap:44px;padding-top:40px}
+h1,h2,h3{font-family:var(--display);line-height:1.15;text-wrap:balance;margin:0;color:var(--fg)}
+h1{font-size:clamp(34px,7vw,56px);font-weight:800;letter-spacing:-.02em} h2{font-size:26px;font-weight:800;margin-bottom:10px} h3{font-size:17px;font-weight:700;margin:20px 0 6px}
+p{margin:0 0 12px;max-width:70ch;color:var(--muted)} .muted{color:var(--muted)} .small{font-size:13.5px}
+.kicker{font-size:11.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin-bottom:12px;font-weight:600}
+.status{display:inline-block;background:var(--warn-soft);color:var(--warn);border-radius:999px;padding:4px 12px;font-size:12px;font-weight:600;margin-top:6px}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.box.disc{border-left:4px solid var(--warn)}
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--panel)}
+table{border-collapse:collapse;width:100%;font-size:14.5px;font-variant-numeric:tabular-nums;color:var(--fg)}
+th,td{text-align:left;padding:11px 13px;border-bottom:1px solid var(--line);white-space:nowrap}
+th{background:var(--head);font-size:12.5px;font-weight:600;color:var(--fg)}
+tr:last-child td{border-bottom:0} td.n,th.n{text-align:right}
+tr.sep td{background:var(--head);color:var(--muted);font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.06em}
+.tag{font-size:11.5px;font-weight:600;border-radius:999px;padding:2px 10px;background:var(--accent-soft);color:var(--accent)}
+.tag.w{background:var(--warn-soft);color:var(--warn)} .tag.b{background:var(--bad-soft);color:var(--bad)}
+.bars{display:grid;gap:9px;margin:14px 0}
+.bar{display:grid;grid-template-columns:minmax(130px,190px) 1fr 64px;gap:12px;align-items:center;font-size:14.5px;color:var(--fg)}
+.bar .t{height:14px;background:var(--head);border-radius:999px;overflow:hidden}
+.bar .t i{display:block;height:100%;background:var(--bar);border-radius:999px} .bar.x .t i{background:var(--bad)} .bar.o .t i{background:var(--muted);opacity:.7}
+.bar b{font-weight:700;text-align:right}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.grid .box{min-width:0} .grid h3{margin-top:0;font-size:14px;color:var(--muted);font-family:var(--sans);font-weight:600} .big{font-family:var(--display);font-size:34px;font-weight:800;letter-spacing:-.01em}
+ul{margin:6px 0 0;padding-left:20px;color:var(--muted)} li{margin:5px 0;max-width:70ch} li b{color:var(--fg)}
+code{font-size:12.5px;background:var(--head);padding:1px 6px;border-radius:5px;color:var(--fg)}
+@media (max-width:520px){.bar{grid-template-columns:1fr 60px}.bar .t{grid-column:1/-1;order:3}}
+</style>
+<div class="top"><div class="brand"><img alt="" src="data:image/png;base64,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" width="32" height="32"><span>LongScribe</span></div><a class="pill" href="https://longscribe.com/" target="_blank" rel="noopener">Transcribe for free &rarr;</a></div>
+
+
+<main>
+<header>
+  <div class="kicker">Publisher-run benchmark &middot; Draft</div>
+  <h1>Free AI Transcription Tools Benchmark 2026: Accuracy, Verified Free Limits and Export Restrictions</h1>
+  <p class="muted" style="margin-top:12px">Tested on English, Spanish and Polish recordings, with additional 23-minute and 60-minute English transcription tests. We report accuracy, the free limits we hit, and what did not finish. 14 products were considered: 9 produced results, 5 could not be tested (blocked, paywalled or sign-up failed). We report 95% confidence intervals, but no significance tests were pre-registered, so differences of a few points are descriptive.</p>
+  <span class="status">Results frozen 30 November 2026 &middot; not yet published</span>
+</header>
+
+<section class="box" id="tldr">
+  <h3 style="margin-top:0">TL;DR</h3>
+  <ul class="small" style="margin:0">
+    <li><b>Lowest WER among ranked free products, on our recordings:</b> Clipchamp, in Test B (22.1%), on the 60 minute file (7.0%) and on the English and Polish clips. On the 23 minute recording Clipchamp, TurboScribe (22.7%) and Faster-Whisper small (23.3%) were within 1.2 percentage points of each other; these small differences should not be generalized beyond that recording.</li>
+    <li><b>Limits behave differently</b> (observed 29 and 30 November 2026): Whisper Web rejected our 30:01 test file; TurboScribe accepted it and cut it at 30:00, which removed only trailing silence, so no speech was lost; Riverside accepted the 60 minute file, but 52% of the reference words were missing from its transcript.</li>
+    <li><b>Local tools</b>, in the configurations we tested, need no account and keep audio on your computer, but took 10 to 49 minutes for 60 minutes of audio on a laptop CPU (AMD Ryzen 3 5300U, 4 threads).</li>
+    <li><b>LongScribe</b> publishes this benchmark. Its main results come from an administrator account. A supplemental Free-plan run of Test A exposed an English transcription bug in LongScribe, which we fixed (65.0% to 21.7% WER). None of these results are ranked.</li>
+  </ul>
+</section>
+
+<section class="box disc">
+  <h3 style="margin-top:0">Disclosure</h3>
+  <p class="small" style="margin:0">LongScribe publishes this benchmark and took part in it. Our results sit in a separate table because we tested on an admin account, which is not what a free user gets. A supplemental Test A run on a fresh Free account was added after the results were frozen (deviation D-022). The protocol was registered before testing (v1.0.0, public). Deviations are listed at the bottom.</p>
+</section>
+
+<section class="box">
+  <h3 style="margin-top:0">How results are labeled</h3>
+  <p class="small" style="margin:0 0 8px"><b>Primary results</b> are first attempts under protocol v1.0.0. <b>Deviations</b> (different account, retry, rule applied after the data) are marked and listed at the bottom. <b>Post-hoc runs</b> are shown separately and never replace a primary result or count as a completed test.</p>
+  <p class="small" style="margin:0"><b>Complete or incomplete:</b> a transcript is marked incomplete when more than 20% of the reference words are missing (deleted). The same rule is applied in tests A, B and C. We set the 20% line after seeing the results, so treat it as a descriptive cut, not a frozen criterion (deviation D-019). Incomplete runs stay in the tables and are left out of any ranking of complete results.</p>
+  <p class="small" style="margin:8px 0 0"><b>Existing accounts:</b> Clipchamp and TurboScribe ran on existing accounts rather than fresh ones (deviations D-009 and D-021). Both are ranked under the same rule and labeled.</p>
+</section>
+
+<section>
+  <h2>What we found</h2>
+  <div class="grid">
+    <div class="box"><h3>Most accurate, 60 min</h3><div class="big">7.0%</div><p class="small muted" style="margin:6px 0 0">Clipchamp word error rate on a 60 minute English file, with 98% of the words transcribed. LongScribe High Accuracy reached 4.7% after a bug fix, on an administrator account, so it is not ranked.</p></div>
+    <div class="box"><h3>Accepted, but incomplete</h3><div class="big">52%</div><p class="small muted" style="margin:6px 0 0">Share of reference words missing from Riverside's transcript of the same 60 minute file. It took the file and finished in about a minute, yet about half the speech is missing.</p></div>
+    <div class="box"><h3>A hard limit, to the second</h3><div class="big">30:00</div><p class="small muted" style="margin:6px 0 0">Whisper Web accepted a 29:59 file and refused 30:01. Its free plan states 30 minutes and 200 MB per file.</p></div>
+    <div class="box"><h3>Same limit, applied differently</h3><div class="big">30:00</div><p class="small muted" style="margin:6px 0 0">TurboScribe accepted a 30:01 audio file but applied its 30-minute free-plan limit by truncating the final second rather than rejecting the upload, with a banner on the transcript page. No speech was lost in this particular test.</p></div>
+    <div class="box"><h3>Local tools are slow</h3><div class="big">10 to 49 min</div><p class="small muted" style="margin:6px 0 0">Time to transcribe 60 minutes on a laptop CPU (4 threads): Buzz Tiny 9.5 min, Faster-Whisper small 39 min, whisper.cpp small 49 min.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Test B: a 23 minute English file</h2>
+  <p>Thirty public-corpus clips joined into one 23.3 minute file. Word error rate (WER), lower is better. Scored with the Whisper English normalizer.</p>
+  <div class="bars" role="img" aria-label="Test B word error rate by tool">
+    <div class="bar"><span>Clipchamp</span><span class="t"><i style="width:22.1%"></i></span><b>22.1%</b></div>
+    <div class="bar"><span>TurboScribe</span><span class="t"><i style="width:22.7%"></i></span><b>22.7%</b></div>
+    <div class="bar"><span>Faster-Whisper small</span><span class="t"><i style="width:23.3%"></i></span><b>23.3%</b></div>
+    <div class="bar"><span>Buzz small</span><span class="t"><i style="width:26.4%"></i></span><b>26.4%</b></div>
+    <div class="bar x"><span>Riverside (incomplete)</span><span class="t"><i style="width:27.9%"></i></span><b>27.9%</b></div>
+    <div class="bar"><span>Whisper Web tiny</span><span class="t"><i style="width:29.9%"></i></span><b>29.9%</b></div>
+    <div class="bar"><span>Buzz tiny</span><span class="t"><i style="width:31.7%"></i></span><b>31.7%</b></div>
+    <div class="bar x"><span>whisper.cpp small</span><span class="t"><i style="width:74.2%"></i></span><b>74.2%</b></div>
+    <div class="bar o"><span>LongScribe High Accuracy&dagger;</span><span class="t"><i style="width:18.2%"></i></span><b>18.2%</b></div>
+    <div class="bar o"><span>LongScribe Fastest&dagger;</span><span class="t"><i style="width:21.5%"></i></span><b>21.5%</b></div>
+    <div class="bar o"><span>ElevenLabs demo*</span><span class="t"><i style="width:17.3%"></i></span><b>17.3%</b></div>
+  </div>
+  <p class="small muted">Riverside is marked incomplete by the 20% rule: 21.1% of the reference words are missing (831 of 3,946). &dagger;LongScribe, publisher result on an administrator account (no plan limits; High Accuracy is a paid plan that admins can use). Not a Free-plan result and not part of the ranking. Test B takes about 30 to 40 seconds on both qualities. 95% CI Fastest 19.0 to 25.5, High Accuracy 18.7 to 26.3 (clip-sum method).</p>
+  <p class="small muted">*Public demo, outside the free-plan ranking, single run after one retry, no confidence interval. whisper.cpp produced about 1,200 inserted words from repetition loops; the result stays as recorded and is not tuned. Faster-Whisper 95% CI 19.6 to 26.8, Whisper Web 25.9 to 35.1, TurboScribe 19.5 to 26.4. Clipchamp and TurboScribe ran on existing accounts. TurboScribe Test B ran one day after its Test A, once the daily free limit had reset (deviation D-021); its promotional line is in parentheses, which the normalizer removes, so it does not change the WER.</p>
+  <p class="small muted"><b>Post-hoc diagnostic, not ranked:</b> re-running whisper.cpp small with a single change, <code>--max-context 0</code> (no previous-text prompt), gave 26.6% WER (95% CI 23.2 to 31.5) on the same file, so most of the 74.2% comes from repetition loops. This does not replace the recorded result and does not show that context was the only cause. The run started before the results were frozen (deviation D-020); it was the only diagnostic.</p>
+</section>
+
+<section>
+  <h2>Test C: long recordings</h2>
+  <p>English speech from FLEURS, whole utterances, no looping, encoded at 16 kbit/s for the 60 minute file. Coverage is the number of words in the output divided by the number of reference words. Repeated text can inflate it, so read it together with WER and the deletion count; it is not the share of the recording that was processed.</p>
+  <div class="scroll"><table>
+    <tr><th>Tool</th><th>Length</th><th class="n">WER</th><th class="n">Coverage</th><th class="n">Time</th><th>Outcome</th></tr>
+    <tr><td>Clipchamp</td><td>60 min</td><td class="n">7.0%</td><td class="n">98%</td><td class="n">&le; 16 min</td><td><span class="tag">completed</span></td></tr>
+    <tr><td>Faster-Whisper small</td><td>60 min</td><td class="n">29.0%</td><td class="n">86%</td><td class="n">39 min</td><td><span class="tag">completed</span></td></tr>
+    <tr><td>whisper.cpp small</td><td>60 min</td><td class="n">35.5%</td><td class="n">78%</td><td class="n">49 min</td><td><span class="tag b">incomplete, 23% missing</span></td></tr>
+    <tr><td>Buzz small</td><td>60 min</td><td class="n">45.0%</td><td class="n">65%</td><td class="n">34 min</td><td><span class="tag b">incomplete, 36% missing</span></td></tr>
+    <tr><td>Buzz tiny</td><td>60 min</td><td class="n">59.0%</td><td class="n">70%</td><td class="n">9.5 min</td><td><span class="tag b">incomplete, 33% missing</span></td></tr>
+    <tr><td>Riverside</td><td>60 min</td><td class="n">55.0%</td><td class="n">48%</td><td class="n">&le; 75 s</td><td><span class="tag b">incomplete, 52% missing</span></td></tr>
+    <tr><td>Whisper Web tiny</td><td>29:59</td><td class="n">21.3%</td><td class="n">94%</td><td class="n">&le; 25 min</td><td><span class="tag">completed</span></td></tr>
+    <tr><td>Whisper Web tiny</td><td>30:01</td><td class="n">&ndash;</td><td class="n">&ndash;</td><td class="n">&ndash;</td><td><span class="tag b">refused, 30 min limit</span></td></tr>
+    <tr><td>TurboScribe</td><td>29:59</td><td class="n">21.6%</td><td class="n">84%</td><td class="n">&le; 3 min</td><td><span class="tag">completed</span></td></tr>
+    <tr><td>TurboScribe</td><td>30:01</td><td class="n">21.6%</td><td class="n">84%</td><td class="n">&le; 3 min</td><td><span class="tag w">truncated at 30:00, no speech lost</span></td></tr>
+    <tr class="sep"><td colspan="6">LongScribe, publisher result on an administrator account, not ranked</td></tr>
+    <tr><td>LongScribe Fastest&dagger;</td><td>60 min</td><td class="n">61.9%</td><td class="n">41%</td><td class="n">&le; 2 min</td><td><span class="tag b">incomplete, 60% missing</span></td></tr>
+    <tr><td>LongScribe Fastest after fix&dagger;</td><td>60 min, after fix</td><td class="n">12.5%</td><td class="n">96%</td><td class="n">28 s</td><td><span class="tag">completed</span></td></tr>
+    <tr><td>LongScribe High Accuracy&dagger;</td><td>60 min, after fix</td><td class="n">4.7%</td><td class="n">100%</td><td class="n">&le; 15 s</td><td><span class="tag">completed</span></td></tr>
+    <tr><td>LongScribe High Accuracy&dagger;</td><td>60 min, first two attempts</td><td class="n">&ndash;</td><td class="n">&ndash;</td><td class="n">&ndash;</td><td><span class="tag b">error, fixed</span></td></tr>
+    <tr><td>All tools</td><td>120 min</td><td class="n">&ndash;</td><td class="n">&ndash;</td><td class="n">&ndash;</td><td><span class="tag w">not tested</span></td></tr>
+  </table></div>
+  <p class="small muted" style="margin-top:8px">&dagger;LongScribe Fastest after fix (deviations D-024, D-025): our speech-detection step missed quiet speech next to loud speech, so most of this file never reached transcription. A first fix that re-read the gaps cut the error from 61.9% to 37.4%; fixing the detection itself gave 12.5% with 95% of the words present. Administrator account, verification only, not ranked. LongScribe High Accuracy failed twice on the 60 minute file with a provider error (HTTP 400, invalid audio). We found the cause (an empty last audio chunk was sent to the provider), fixed it the same day, and re-ran: 4.7% WER with every word returned. That run is not a first attempt on the same software, so it is labeled and does not replace the two failures in any ranking or count of completed tests. Cause: the duration probe rounds up, which scheduled an empty last chunk that the provider rejected; fix deployed 29 November 2026 (pull request 1620, deviation D-018). The 15 seconds is server processing time from the job log, not upload time. Fastest returned 41% of the words and is tracked as a product issue. Incomplete runs (more than 20% of words missing) are excluded from any ranking of complete results. Of the complete 60 minute runs only Clipchamp (7.0%) and Faster-Whisper (29.0%) qualify among the ranked tools. TurboScribe (existing account, run one day after its Test A, D-021) completed the 29:59 file with 17.3% of reference words missing and a promotional line at the start; without that line WER is 21.3%. Its 30:01 file was processed only to 30:00 with an upgrade banner; speech in the file ends at 29:57, so the output is identical to the 29:59 run and this test shows how the limit is applied, not how much speech is lost on longer files. Browser and web tools block or are polled while they work, so their times are upper bounds. Local times were measured on an AMD Ryzen 3 5300U with no other job running. 120 minute files were not built: we have about 58 minutes of unique English sentences and did not loop audio.</p>
+</section>
+
+<section>
+  <h2>Test A: three short clips</h2>
+  <p>About 2 minutes each of English, Spanish and Polish read speech (FLEURS, CC BY 4.0). Raw WER with our published normalizer, lower is better. Under the 20% rule four English clips are incomplete: Riverside (21.7% of words missing), Buzz small (27.8%), whisper.cpp (44.5%) and LongScribe on the administrator account (64.3%). Their English WER is shown for completeness.</p>
+  <div class="scroll"><table>
+    <tr><th>Tool</th><th class="n">English</th><th class="n">Spanish</th><th class="n">Polish</th><th>Note</th></tr>
+    <tr><td>Clipchamp</td><td class="n">11.0%</td><td class="n">7.2%</td><td class="n">3.1%</td><td class="small muted">existing Microsoft account</td></tr>
+    <tr><td>Riverside</td><td class="n">23.2%</td><td class="n">6.8%</td><td class="n">9.8%</td><td></td></tr>
+    <tr><td>TurboScribe</td><td class="n">22.4%</td><td class="n">12.3%</td><td class="n">10.2%</td><td class="small muted">existing account; adds a promo line, 14.8 / 4.4 / 2.4% without it</td></tr>
+    <tr><td>Buzz small</td><td class="n">31.9%</td><td class="n">11.9%</td><td class="n">12.6%</td><td class="small muted">local, CPU</td></tr>
+    <tr><td>whisper.cpp small</td><td class="n">47.1%</td><td class="n">11.6%</td><td class="n">15.7%</td><td class="small muted">local, skipped 4 of 11 English sentences</td></tr>
+    <tr><td>Faster-Whisper small</td><td class="n">30.0%</td><td class="n">28.3%</td><td class="n">65.1%</td><td class="small muted">local; timestamps in text, 16.4 / 10.8 / 16.1% without</td></tr>
+    <tr><td>Buzz tiny</td><td class="n">35.4%</td><td class="n">23.1%</td><td class="n">46.7%</td><td class="small muted">local, default model</td></tr>
+    <tr><td>Whisper Web</td><td class="n">32.7%</td><td class="n">114.3%</td><td class="n">58.0%</td><td class="small muted">browser; Spanish output ended in a repetition loop</td></tr>
+    <tr class="sep"><td colspan="5">Shown separately, not ranked as free plans</td></tr>
+    <tr><td>ElevenLabs public demo</td><td class="n">3.4%</td><td class="n">error</td><td class="n">timeout</td><td class="small muted">demo page, no account</td></tr>
+    <tr><td>LongScribe (publisher result, administrator account; excluded from the free-plan ranking)</td><td class="n">65.0%</td><td class="n">6.0%</td><td class="n">5.9%</td><td class="small muted">7 of 11 English sentences missing; limits differ from a free user's</td></tr>
+    <tr><td>LongScribe Free (publisher supplemental result, tested after the freeze; excluded from the ranking)</td><td class="n">65.0%</td><td class="n">6.0%</td><td class="n">6.3%</td><td class="small muted">fresh Free account, defaults; same 7 English sentences missing</td></tr>
+    <tr><td>LongScribe Free after fix (publisher supplemental result; excluded from the ranking)</td><td class="n">21.7%</td><td class="n">6.0%</td><td class="n">5.9%</td><td class="small muted">second fresh Free account, after our ASR fix; 2 English sentences still missing</td></tr>
+  </table></div>
+  <p class="small muted" style="margin-top:8px">LongScribe Free (D-022): before signup we removed our own one-account-per-network daily limit, and the owner cleared an automatic abuse flag that had set the new account to 0 minutes. The account then had the ordinary Free allowance (1,000 minutes, 3 jobs) and no extra credit. The files were given as public links instead of uploads. The public files match our Test A files byte for byte, but we could not hash the copy the server downloaded (it was deleted after each job). Its timing is not compared. LongScribe Free after fix (D-023): the English loss came from our speech-detection step dropping two thirds of the audio; we patched it and re-ran Test A on a second fresh Free account. A later fix of the detection itself (D-025) was checked only on the administrator account (English 13.7%), because both Free test accounts had used their monthly jobs. That account also needed an admin to clear an automatic flag, which first required fixing a bug that undid such clearances. The links carried an extra parameter so the result was not served from our cache.</p>
+</section>
+
+<section>
+  <h2>Not tested</h2>
+  <ul>
+    <li><b>LongScribe on the Free plan, Tests B and C:</b> on 29 November our own abuse protection refused a regular Free account. A fresh Free account on 30 November (D-022) used its three monthly jobs on Test A, so Tests B and C were blocked by the job limit.</li>
+    <li><b>Google Pinpoint:</b> file upload could not be driven by our tooling.</li>
+    <li><b>Adobe Podcast:</b> account creation failed twice with an unknown error.</li>
+    <li><b>Otter and Fireflies:</b> the account was on a trial (Otter), and onboarding required calendar access (Fireflies).</li>
+    <li><b>VEED:</b> transcript export is behind a paywall.</li>
+    <li><b>120 minute files:</b> not tested for any product. The FLEURS split we use has only about 58 minutes of unique English sentences, and we did not loop audio (deviation D-014).</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Method and deviations</h2>
+  <ul>
+    <li>Protocol v1.0.0 was published before testing. First attempt is the result; one retry only for technical errors after 10 minutes; completed transcripts are never regenerated.</li>
+    <li>Test B audio is built from public corpora; the combined file is not public, so Test B is only partly reproducible. Test A and Test C inputs are rebuilt from a published manifest with fixed seeds and checksums.</li>
+    <li>Hardware for local tools: a laptop with an AMD Ryzen 3 5300U CPU, 4 threads, no GPU acceleration. Local tools ran in sequence on that CPU. whisper.cpp, Buzz and Faster-Whisper were run from the command line with explicit model and language; Subtitle Edit was tested at engine level (Faster-Whisper-XXL r245.4), not through its window.</li>
+    <li>Bitrate: the 60 minute file is a real 16 kbit/s mono MP3 (16 kHz sample rate), the 29:59 and 30:01 files are 32 kbit/s.</li>
+    <li>Test B audio (public30) is not publicly available, so Test B cannot be fully reproduced from outside.</li>
+    <li>Browser tools were driven through an existing session; their timings are upper bounds.</li>
+    <li>Buzz Primary used an explicit <code>tiny</code> model flag. Buzz Controlled requested CPU and 4 threads through environment variables, not confirmed in the app.</li>
+    <li>Whisper Web: Test A Spanish and Polish used the multilingual model; Test B and C used the default English-only model.</li>
+    <li>The 60 minute Test C file is 16 kbit/s MP3 to fit the tester's 10 MB upload cap, so accuracy there is secondary to completeness.</li>
+    <li>TurboScribe's free plan allows three files a day. Test A used them on 29 November; Test B and Test C ran on 30 November on the same account after the limit reset. A second existing account was refused by the service ("one account per person") and no other workaround was used.</li>
+    <li>Confidence intervals are 95% bootstrap intervals. A paired bootstrap on Test B, produced by the scorer but not pre-registered as a test, puts the Clipchamp minus Faster-Whisper small difference at &minus;2.7 to &minus;0.02 percentage points; that gap is small and close to zero.</li>
+    <li>Free-plan limits, prices and product behaviour were observed on 29 and 30 November 2026 and may have changed since.</li>
+    <li>Results were frozen on 30 November 2026 (tag <code>free-tools-results-frozen-20261130</code>). Every number on this page comes from <code>results/final_results.csv</code> and is checked automatically against it.</li>
+  </ul>
+  <p class="small muted" style="margin-top:10px">Data and scripts: <code>benchmarks/transcription/free-tools/</code> in the LongScribe repository, pull request 1616 (draft). Tests ran on 29 and 30 November 2026.</p>
+</section>
+
+<section id="faq">
+  <h2>FAQ</h2>
+  <h3>Which free transcription tool was the most accurate?</h3>
+  <p>Among complete, ranked free results, Clipchamp had the lowest word error rate in Test B (22.1%), on the 60 minute file (7.0%) and on the English (11.0%) and Polish (3.1%) clips. Riverside was lowest on the Spanish clip (6.8%). Clipchamp and TurboScribe ran on existing accounts, not fresh ones; both are ranked under the same rule and labeled. These numbers describe our recordings, not every kind of audio.</p>
+  <h3>Can a free plan transcribe a one hour recording?</h3>
+  <p>Some can. Clipchamp and Faster-Whisper small returned complete transcripts of the 60 minute file. Buzz and whisper.cpp finished it but were incomplete, with more than 20% of the words missing. Riverside accepted the file, but 52% of the reference words were missing. Whisper Web rejected our 30:01 test file, and TurboScribe's free plan cut it at 30:00 and allows three files a day. These limits were observed on 29 and 30 November 2026 and may change.</p>
+  <h3>Are local tools such as Buzz, whisper.cpp or Faster-Whisper better?</h3>
+  <p>In the configurations we tested they keep audio on your computer and need no account, but on a laptop CPU they took 10 to 49 minutes for 60 minutes of audio, and accuracy depends on the model. whisper.cpp small, with our registered configuration, fell into repetition loops on the 23 minute file.</p>
+  <h3>What does WER mean here?</h3>
+  <p>Word error rate: substituted, deleted and inserted words divided by the number of words in the reference transcript, after text normalization that is the same for every tool within a test: our asr-text-v1 normalizer in Tests A and C, the Whisper English normalizer in Test B. Lower is better. A transcript is marked incomplete when more than 20% of the reference words are deleted.</p>
+  <h3>Why is LongScribe not ranked?</h3>
+  <p>LongScribe publishes this benchmark. Its main runs used an administrator account, because on 29 November our own abuse protection refused a regular Free account. A supplemental Free-plan run of Test A on a fresh account, made after the results were frozen, gave 65.0% WER in English (incomplete), 6.0% in Spanish and 6.3% in Polish. The English loss was a LongScribe bug, which we fixed; a second fresh Free account then gave 21.7%, 6.0% and 5.9%. None of these LongScribe results are ranked.</p>
+  <h3>Can I reproduce the results?</h3>
+  <p>The test audio and the scoring can be reproduced: Tests A and C are rebuilt from public FLEURS audio with our manifest, seeds and checksums; Test B only partly, because its source clips are public but the joined file is not published. Re-running a cloud service may give a different transcript, because its model can change. Scores, run records and scripts are published with the benchmark.</p>
+</section>
+
+<section>
+  <h2>Data, licences and privacy</h2>
+  <ul>
+    <li><b>Test A and C audio:</b> FLEURS (Google), CC BY 4.0, dataset revision <code>70bb2e84b976b7e960aa89f1c648e09c59f894dd</code>.</li>
+    <li><b>Test B audio:</b> clips from LibriSpeech (Panayotov et al., 2015, OpenSLR SLR12), the AMI Meeting Corpus (University of Edinburgh) and the ICSI Meeting Corpus (International Computer Science Institute, Berkeley; distributed by the University of Edinburgh), all CC BY 4.0. Clips are cut from the originals without other changes.</li>
+    <li><b>Personal data:</b> all test audio is public corpus speech. No account names, e-mail addresses or screenshots of accounts are published, and LongScribe customer data was not used.</li>
+    <li><b>Funding and conflict of interest:</b> the benchmark was run and paid for by LongScribe, which competes with the tools tested. No other vendor funded, designed or reviewed it.</li>
+    <li><b>Licence of this benchmark's own material:</b> pending owner approval before publication. Third-party audio, reference transcripts, product-generated transcripts and screenshots are excluded from any blanket licence.</li>
+  </ul>
+</section>
+
+<section id="corrections">
+  <h2>Corrections and vendor responses</h2>
+  <p>Vendors and readers are welcome to report factual errors, give technical explanations or send reproducible counter-evidence. Verified corrections will be listed in a public changelog, and the original results will stay available next to any correction.</p>
+</section>
+
+<section id="cite">
+  <h2>Cite this benchmark</h2>
+  <p class="small">LongScribe (2026). <i>Free AI Transcription Tools Benchmark 2026: Accuracy, Verified Free Limits and Export Restrictions.</i> Protocol v1.0.0, results frozen 30 November 2026 (tag <code>free-tools-results-frozen-20261130</code>).</p>
+</section>
+</main>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "#article",
+      "headline": "Free AI Transcription Tools Benchmark 2026: Accuracy, Verified Free Limits and Export Restrictions",
+      "description": "Publisher-run benchmark of free transcription tools on English, Spanish and Polish recordings, with 23 and 60 minute English tests: word error rate, completeness and free-plan limits.",
+      "author": {"@type": "Organization", "name": "LongScribe", "url": "https://longscribe.com/"},
+      "publisher": {"@type": "Organization", "name": "LongScribe", "url": "https://longscribe.com/"},
+      "dateCreated": "2026-11-30",
+      "inLanguage": "en",
+      "about": ["Speech recognition", "Transcription software", "Word error rate"]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "#dataset",
+      "name": "Free AI Transcription Tools Benchmark 2026 results",
+      "description": "Per-run word error rate, substitution, deletion and insertion counts, completeness and ranking labels for 49 runs across Tests A, B and C. Results frozen 30 November 2026.",
+      "creator": {"@type": "Organization", "name": "LongScribe"},
+      "version": "free-tools-results-frozen-20261130",
+      "temporalCoverage": "2026-11-29/2026-11-30",
+      "measurementTechnique": "Word error rate (jiwer) after text normalization; incomplete when more than 20% of reference words are deleted",
+      "isBasedOn": [
+        {"@type": "Dataset", "name": "FLEURS", "license": "https://creativecommons.org/licenses/by/4.0/"},
+        {"@type": "Dataset", "name": "LibriSpeech", "license": "https://creativecommons.org/licenses/by/4.0/"},
+        {"@type": "Dataset", "name": "AMI Meeting Corpus", "license": "https://creativecommons.org/licenses/by/4.0/"},
+        {"@type": "Dataset", "name": "ICSI Meeting Corpus", "license": "https://creativecommons.org/licenses/by/4.0/"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "#faq",
+      "mainEntity": [
+        {"@type": "Question", "name": "Which free transcription tool was the most accurate?", "acceptedAnswer": {"@type": "Answer", "text": "Among complete, ranked free results, Clipchamp had the lowest word error rate in Test B (22.1%), on the 60 minute file (7.0%) and on the English (11.0%) and Polish (3.1%) clips. Riverside was lowest on the Spanish clip (6.8%). Clipchamp and TurboScribe ran on existing accounts, not fresh ones; both are ranked under the same rule and labeled. These numbers describe our recordings, not every kind of audio."}},
+        {"@type": "Question", "name": "Can a free plan transcribe a one hour recording?", "acceptedAnswer": {"@type": "Answer", "text": "Some can. Clipchamp and Faster-Whisper small returned complete transcripts of the 60 minute file. Buzz and whisper.cpp finished it but were incomplete, with more than 20% of the words missing. Riverside accepted the file, but 52% of the reference words were missing. Whisper Web rejected our 30:01 test file, and TurboScribe's free plan cut it at 30:00 and allows three files a day. These limits were observed on 29 and 30 November 2026 and may change."}},
+        {"@type": "Question", "name": "Are local tools such as Buzz, whisper.cpp or Faster-Whisper better?", "acceptedAnswer": {"@type": "Answer", "text": "In the configurations we tested they keep audio on your computer and need no account, but on a laptop CPU they took 10 to 49 minutes for 60 minutes of audio, and accuracy depends on the model. whisper.cpp small, with our registered configuration, fell into repetition loops on the 23 minute file."}},
+        {"@type": "Question", "name": "What does WER mean here?", "acceptedAnswer": {"@type": "Answer", "text": "Word error rate: substituted, deleted and inserted words divided by the number of words in the reference transcript, after text normalization that is the same for every tool within a test: our asr-text-v1 normalizer in Tests A and C, the Whisper English normalizer in Test B. Lower is better. A transcript is marked incomplete when more than 20% of the reference words are deleted."}},
+        {"@type": "Question", "name": "Why is LongScribe not ranked?", "acceptedAnswer": {"@type": "Answer", "text": "LongScribe publishes this benchmark. Its main runs used an administrator account, because on 29 November our own abuse protection refused a regular Free account. A supplemental Free-plan run of Test A on a fresh account, made after the results were frozen, gave 65.0% WER in English (incomplete), 6.0% in Spanish and 6.3% in Polish. The English loss was a LongScribe bug, which we fixed; a second fresh Free account then gave 21.7%, 6.0% and 5.9%. None of these LongScribe results are ranked."}},
+        {"@type": "Question", "name": "Can I reproduce the results?", "acceptedAnswer": {"@type": "Answer", "text": "The test audio and the scoring can be reproduced: Tests A and C are rebuilt from public FLEURS audio with our manifest, seeds and checksums; Test B only partly, because its source clips are public but the joined file is not published. Re-running a cloud service may give a different transcript, because its model can change. Scores, run records and scripts are published with the benchmark."}}
+      ]
+    }
+  ]
+}
+</script>

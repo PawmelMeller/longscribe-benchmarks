@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0.0",
+  "protocol_version": "1.0.0",
+  "run_id": "A-es-whisperweb-primary-01",
+  "test_id": "A",
+  "variant": "primary",
+  "attempt": 1,
+  "product": {
+    "id": "whisperweb",
+    "name": "Whisper Web (free, local in-browser)",
+    "platform": "web",
+    "processing_location": "local_browser",
+    "url": "https://whisperweb.dev/pl"
+  },
+  "account": {
+    "required": false,
+    "plan": "free",
+    "trial_active": false,
+    "payment_method_added": false,
+    "amount_paid": 0
+  },
+  "input": {
+    "file_id": "A-es",
+    "file_name": "test-a-es.mp3",
+    "language": "es"
+  },
+  "configuration": {
+    "model_name": "whisper-tiny (152MB, multilingual)",
+    "multilingual": true,
+    "quantized": false,
+    "language_requested": "Spanish/Castilian",
+    "language_selection": "explicit",
+    "settings_source": "ui_defaults_plus_multilingual_and_language"
+  },
+  "environment": {
+    "os": "Windows 11",
+    "cpu": "AMD Ryzen 3 5300U",
+    "browser": "Chrome (extension-controlled)"
+  },
+  "timing": {
+    "started_at_utc": "2026-11-29T14:37:43Z",
+    "export_completed_at_utc": "2026-11-29T14:42:53Z",
+    "elapsed_seconds": null,
+    "elapsed_upper_bound_seconds": 310,
+    "note": "page blocked during WASM inference; completion first observed before the TXT download at 14:42:53. Model likely cached (warm) after the EN run."
+  },
+  "outcome": {
+    "status": "completed",
+    "export_format": "txt",
+    "watermark": false,
+    "ads_observed": true
+  },
+  "artifacts": {
+    "raw_transcript_path": "transcript.txt",
+    "raw_transcript_sha256": "314146726afe4046b6eeefebe41ce8d0cff7374a55473545cd0fde93f20e615d"
+  },
+  "scoring": {
+    "normalizer": "asr-text-v1",
+    "wer": 1.1434,
+    "cer": 0.2917,
+    "substitutions": 35,
+    "deletions": 11,
+    "insertions": 241,
+    "reference_words": 251,
+    "hypothesis_words": 477,
+    "coverage_ratio_words": 1.9
+  },
+  "protocol_deviations": [
+    "Default model whisper-tiny.en cannot transcribe Spanish: Multilingual was ticked and the language chosen explicitly (minimum change needed for the test to be possible)."
+  ],
+  "notes": [
+    "Output ends in a repetition loop (about 200 repeated letter Y tokens) after the correct start, so insertions (241) dominate and WER exceeds 100%. First attempt kept as primary per protocol; hypothesis words are 1.9x the reference words. Ranking eligibility is decided by the frozen completeness criteria."
+  ]
+}

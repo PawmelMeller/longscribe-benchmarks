@@ -1,0 +1,25 @@
+{
+  "run_id": "C-longscribe-admin-high-accuracy-60m-01",
+  "test_id": "C",
+  "variant": "High Accuracy",
+  "product": {
+    "id": "longscribe"
+  },
+  "account": {
+    "plan": "administrator",
+    "admin": true
+  },
+  "input": {
+    "file_name": "testc-60m00s.mp3",
+    "duration_seconds": 3600.0,
+    "language": "en"
+  },
+  "outcome": {
+    "status": "technical_error",
+    "attempts": 2,
+    "error": "ASR provider HTTP 400 invalid_audio 'File is corrupted' on both attempts"
+  },
+  "protocol_deviations": [
+    "Administrator account (D-011)."
+  ]
+}

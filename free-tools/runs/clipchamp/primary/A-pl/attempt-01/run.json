@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0.0",
+  "protocol_version": "1.0.0",
+  "run_id": "A-pl-clipchamp-primary-01",
+  "test_id": "A",
+  "variant": "primary",
+  "attempt": 1,
+  "product": {
+    "id": "clipchamp",
+    "name": "Microsoft Clipchamp (personal account, auto captions)",
+    "platform": "web",
+    "processing_location": "server",
+    "url": "https://app.clipchamp.com"
+  },
+  "account": {
+    "required": true,
+    "plan": "free (personal Microsoft account)",
+    "fresh_account": false,
+    "admin": false,
+    "trial_active": false,
+    "payment_method_added": false,
+    "amount_paid": 0,
+    "auth_method": "owner's existing Microsoft account"
+  },
+  "input": {
+    "file_id": "A-pl",
+    "file_name": "test-a-pl.mp3",
+    "sha256": "85a66d0db04c4f8ab05193f22f2df49be57f28b2fff44b8485ae24dfd7e10eb0",
+    "language": "pl"
+  },
+  "configuration": {
+    "language_selection": "explicit",
+    "language_chosen": "Polish (Poland)",
+    "workflow": "import audio, add to timeline, Captions panel, Transcribe media",
+    "settings_source": "ui"
+  },
+  "timing": {
+    "transcription_triggered_at_utc": "2026-11-29T15:42:29Z",
+    "srt_downloaded_at_utc": "2026-11-29T15:43:45Z",
+    "elapsed_upper_bound_seconds": 76,
+    "note": "includes my polling gaps; completion not observed exactly"
+  },
+  "outcome": {
+    "status": "completed",
+    "export_format": "srt",
+    "export_note": "Only SRT is offered; text was made by removing cue numbers and time ranges (fixed rule). No promotional text seen.",
+    "watermark": false
+  },
+  "artifacts": {
+    "raw_export_path": "export.srt",
+    "raw_transcript_path": "transcript.txt",
+    "raw_transcript_sha256": "62af93ae9af04b46aec96916f4f2d6ca241892a553f4fda595dd1f769e738353"
+  },
+  "scoring": {
+    "normalizer": "asr-text-v1",
+    "wer": 0.0314,
+    "cer": 0.0221,
+    "substitutions": 6,
+    "deletions": 1,
+    "insertions": 1,
+    "reference_words": 255,
+    "hypothesis_words": 254,
+    "coverage_ratio_words": 0.996
+  },
+  "protocol_deviations": [
+    "Existing owner Microsoft account used (fresh_account false). Spanish variant chosen: Mexico (closest to FLEURS es_419).",
+    "Audio had to be imported into a video project and added to a timeline; the file input was reached with a page script because the picker is a native dialog."
+  ],
+  "notes": []
+}

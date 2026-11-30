@@ -1,0 +1,4 @@
+lang,product,variant,ref_words,S,D,I,wer,cer,word_coverage,elapsed_upper_bound_s,rtf
+en,longscribe-free-postfix,primary,263,5,51,1,0.2167,0.1948,0.806,5,
+es,longscribe-free-postfix,primary,251,12,3,0,0.0598,0.0267,0.984,4,
+pl,longscribe-free-postfix,primary,255,14,1,0,0.0588,0.0415,0.988,4,

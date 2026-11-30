@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0.0",
+  "protocol_version": "1.0.0",
+  "run_id": "A-pl-longscribe-admin-primary-01",
+  "test_id": "A",
+  "variant": "primary",
+  "attempt": 1,
+  "product": {
+    "id": "longscribe",
+    "name": "LongScribe, default quality 'Automatic (Fastest)' (Standard), publisher's own product",
+    "platform": "web",
+    "processing_location": "server",
+    "url": "https://longscribe.com"
+  },
+  "account": {
+    "required": true,
+    "plan": "owner admin account (not a normal Free user)",
+    "fresh_account": false,
+    "admin": true,
+    "trial_active": false,
+    "payment_method_added": false,
+    "amount_paid": 0,
+    "auth_method": "existing owner account, signed in in the browser",
+    "note": "The protocol asks for a fresh non-admin Free account. The owner instructed to use the admin account, so this result is NOT a public Free-plan result. Limits and quotas of the admin account may differ from a normal Free user."
+  },
+  "input": {
+    "file_id": "A-pl",
+    "file_name": "test-a-pl.mp3",
+    "sha256": "85a66d0db04c4f8ab05193f22f2df49be57f28b2fff44b8485ae24dfd7e10eb0",
+    "language": "pl"
+  },
+  "configuration": {
+    "quality": "Automatic (Fastest) (default)",
+    "language_selection": "explicit",
+    "language_chosen": "Polish",
+    "settings_source": "ui_defaults_plus_language"
+  },
+  "timing": {
+    "transcription_triggered_at_utc": "2026-11-29T15:50:21Z",
+    "elapsed_upper_bound_seconds": 15,
+    "note": "Ready within one 10 s wait plus overhead"
+  },
+  "outcome": {
+    "status": "completed",
+    "export_format": "txt",
+    "watermark": false,
+    "ads_observed": false
+  },
+  "artifacts": {
+    "raw_transcript_path": "transcript.txt",
+    "raw_transcript_sha256": "629482da18112f4e6358a226712640805b6fce6dc725da48a3b33699dadf497e"
+  },
+  "scoring": {
+    "normalizer": "asr-text-v1",
+    "wer": 0.0588,
+    "cer": 0.0415,
+    "substitutions": 14,
+    "deletions": 1,
+    "insertions": 0,
+    "reference_words": 255,
+    "hypothesis_words": 252,
+    "coverage_ratio_words": 0.988
+  },
+  "protocol_deviations": [
+    "Admin account used on the owner's instruction instead of a fresh non-admin Free account (D-011).",
+    "The admin home page shows other users' activity; none of it was recorded or copied."
+  ],
+  "notes": []
+}

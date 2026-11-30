@@ -1,0 +1,2 @@
+test,product,ref_words,S,D,I,wer_pct,deletion_rate,completeness
+C-60m00s,longscribe-admin-fast/60m/vadfix,7342,446,380,91,12.5,0.052,complete

@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0.0",
+  "protocol_version": "1.0.0",
+  "run_id": "A-en-longscribe-free-primary-01",
+  "test_id": "A",
+  "attempt": 1,
+  "label": "Publisher supplemental result - Free plan, administrator-assisted account activation, tested after the original results freeze. Excluded from the ranking.",
+  "product": {
+    "id": "longscribe",
+    "name": "LongScribe Free, default quality 'Automatic (Fastest)', publisher's own product",
+    "platform": "web",
+    "processing_location": "server",
+    "url": "https://longscribe.com"
+  },
+  "account": {
+    "plan": "free",
+    "fresh_account": true,
+    "admin": false,
+    "amount_paid": 0,
+    "extra_credits": false,
+    "notes": [
+      "Created 2026-11-30 by the owner after the per-network daily signup limit was removed from the product (PR #1624, deployed before signup).",
+      "Automatic free-tier abuse flag (0 minutes) cleared by the owner through the admin panel before any job; result: 1000 min and 3 jobs, the ordinary Free allowance."
+    ]
+  },
+  "input": {
+    "file_id": "A-en",
+    "file_name": "test-a-en.mp3",
+    "sha256": "6a0d41db4ac0aa69be31c0399037dfb8219a01da0dde347c48539fe55720f564",
+    "language": "en",
+    "input_method": "public direct URL (raw.githubusercontent.com, longscribe-benchmarks main/free-tools/test-a)",
+    "input_note": "Public file SHA-256 equals the local Test A file. The backend's temporary copy was deleted after the job, so its hash could not be checked; the server log shows a 2.00 MiB download for EN and the job durations (132/130/137 s) match the files."
+  },
+  "configuration": {
+    "quality": "Automatic (Fastest) (default)",
+    "transcript_source": "Auto - existing captions (default)",
+    "language_selection": "explicit",
+    "language_chosen": "English",
+    "translate_to_english": false,
+    "find_speakers": false,
+    "settings_source": "ui_defaults_plus_language"
+  },
+  "job": {
+    "job_id": "01ba952fd01b4e2694940f85d5cca599",
+    "status": "completed",
+    "source": "whisper",
+    "asr_profile": "fast",
+    "retry_count": 0,
+    "demo_preview": 0,
+    "duration_seconds": 132
+  },
+  "timing": {
+    "job_created_at_utc": "2026-11-30T19:26:06.600024+00:00",
+    "job_completed_at_utc": "2026-11-30T19:26:15.628339+00:00",
+    "elapsed_seconds_server": 9,
+    "note": "Server job timestamps. Input path (URL) differs from file upload, so timing is not compared with other products (D-022)."
+  },
+  "artifacts": {
+    "raw_transcript_path": "transcript.txt",
+    "export_format": "txt (download/txt)",
+    "raw_transcript_sha256": "9304c1773aec09bae10059bcbcc0f36395224577f8fba9f14d2a9e968f3924ac"
+  },
+  "scoring": {
+    "scorer": "scripts/free_tools_bench.py score (asr-text-v1)",
+    "wer": 0.6502,
+    "S": 1,
+    "D": 169,
+    "I": 1,
+    "N": 263,
+    "cer": 0.6412,
+    "hyp_words": 95,
+    "deleted_share": 0.643,
+    "completeness": "incomplete"
+  },
+  "eligible_for_ranking": false,
+  "protocol_deviations": [
+    "D-022"
+  ]
+}

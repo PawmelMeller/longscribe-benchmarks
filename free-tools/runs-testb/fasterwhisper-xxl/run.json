@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0.0",
+  "protocol_version": "1.0.0",
+  "run_id": "B-fasterwhisper-xxl-controlled-01",
+  "test_id": "B",
+  "variant": "controlled",
+  "attempt": 1,
+  "product": {
+    "id": "fasterwhisper-xxl",
+    "name": "Faster-Whisper-XXL r245.4 (engine of Subtitle Edit)",
+    "version": "faster-whisper-xxl.exe 1.1.1",
+    "platform": "windows",
+    "processing_location": "local"
+  },
+  "account": {
+    "required": false,
+    "plan": "free",
+    "amount_paid": 0
+  },
+  "input": {
+    "file_name": "longscribe-public30-combined.mp3",
+    "sha256": "d982a558f08d801e526ac6e7b79992d525bcb0942cc306e9992c0e7036272d4f",
+    "duration_seconds": 1399.87,
+    "language": "en"
+  },
+  "configuration": {
+    "model_name": "small (multilingual)",
+    "device": "cpu",
+    "threads": 4,
+    "language_selection": "explicit",
+    "command_line": "<scratchpad>/fw-xxl/Faster-Whisper-XXL/faster-whisper-xxl.exe <scratchpad>\\testb\\longscribe-public30-combined.mp3 -m small -l en -d cpu --threads 4 -f srt -o runs-testb\\fasterwhisper-xxl",
+    "other_options": "engine defaults"
+  },
+  "environment": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "cpu": "AMD Ryzen 3 5300U",
+    "gpu_used": false
+  },
+  "timing": {
+    "started_at_utc": "2026-11-29T16:12:40Z",
+    "ended_at_utc": "2026-11-29T16:39:57Z",
+    "elapsed_seconds": 1635.93,
+    "real_time_factor": 1.169,
+    "timing_precision": "exact (external perf_counter)",
+    "timeout_seconds": 10800
+  },
+  "outcome": {
+    "status": "completed",
+    "exit_code": 0,
+    "export_format": "srt"
+  },
+  "artifacts": {
+    "raw_transcript_path": "export.srt",
+    "raw_transcript_sha256": "08f862570310bf67206e94b89b69af4354cd6898953856ceafe18b92667aacd8",
+    "logs": [
+      "stdout.log",
+      "stderr.log"
+    ]
+  },
+  "scoring": {
+    "scorer": "scripts/score_public30.py (jiwer, Whisper English normalizer, public repo)",
+    "normalizer": "Whisper English normalizer (public30)",
+    "wer": 0.2331,
+    "substitutions": 225,
+    "deletions": 548,
+    "insertions": 147,
+    "reference_words": 3946,
+    "clip_sum_wer": 0.2359,
+    "clip_sum_wer_ci95": [
+      0.1964,
+      0.268
+    ],
+    "per_group_wer": {
+      "librispeech_test_clean": 0.0468,
+      "librispeech_test_other": 0.0519,
+      "ami_corpus": 0.2374,
+      "icsi_meeting_corpus": 0.2761
+    }
+  },
+  "protocol_deviations": [],
+  "notes": [
+    "Test B file is not published (privacy of meeting participants), so this result is reproducible only with the owner's copy of the file (same SHA-256). Engine ran with explicit English; the public30 historical admin-account results are not mixed with this."
+  ]
+}

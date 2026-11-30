@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0.0",
+  "protocol_version": "1.0.0",
+  "run_id": "A-pl-whisperweb-primary-01",
+  "test_id": "A",
+  "variant": "primary",
+  "attempt": 1,
+  "product": {
+    "id": "whisperweb",
+    "name": "Whisper Web (free, local in-browser)",
+    "platform": "web",
+    "processing_location": "local_browser",
+    "url": "https://whisperweb.dev/pl"
+  },
+  "account": {
+    "required": false,
+    "plan": "free",
+    "trial_active": false,
+    "payment_method_added": false,
+    "amount_paid": 0
+  },
+  "input": {
+    "file_id": "A-pl",
+    "file_name": "test-a-pl.mp3",
+    "language": "pl"
+  },
+  "configuration": {
+    "model_name": "whisper-tiny (152MB, multilingual)",
+    "multilingual": true,
+    "quantized": false,
+    "language_requested": "Polish",
+    "language_selection": "explicit",
+    "settings_source": "ui_defaults_plus_multilingual_and_language"
+  },
+  "environment": {
+    "os": "Windows 11",
+    "cpu": "AMD Ryzen 3 5300U",
+    "browser": "Chrome (extension-controlled)"
+  },
+  "timing": {
+    "started_at_utc": "2026-11-29T14:45:05Z",
+    "export_completed_at_utc": "2026-11-29T14:49:17Z",
+    "elapsed_seconds": null,
+    "elapsed_upper_bound_seconds": 252,
+    "note": "upper bound: completion was first observed after about 14:48, before the TXT download at 14:49:17. Warm model cache."
+  },
+  "outcome": {
+    "status": "completed",
+    "export_format": "txt",
+    "watermark": false,
+    "ads_observed": true
+  },
+  "artifacts": {
+    "raw_transcript_path": "transcript.txt",
+    "raw_transcript_sha256": "03d2ba81eb1a78ce0bf883a7b3fd678a7e5c87e0bbedb89a43c0a679c9206e98"
+  },
+  "scoring": {
+    "normalizer": "asr-text-v1",
+    "wer": 0.5804,
+    "cer": 0.2749,
+    "substitutions": 81,
+    "deletions": 16,
+    "insertions": 51,
+    "reference_words": 255,
+    "hypothesis_words": 288,
+    "coverage_ratio_words": 1.129
+  },
+  "protocol_deviations": [
+    "Default model whisper-tiny.en cannot transcribe Polish: Multilingual ticked and language chosen explicitly (see DEVIATIONS.md D-004)."
+  ],
+  "notes": []
+}

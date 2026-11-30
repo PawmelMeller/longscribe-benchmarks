@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0.0",
+  "protocol_version": "1.0.0",
+  "run_id": "B-longscribe-admin-ha-01",
+  "test_id": "B",
+  "variant": "High Accuracy",
+  "product": {
+    "id": "longscribe",
+    "name": "LongScribe web app",
+    "platform": "web",
+    "processing_location": "server"
+  },
+  "account": {
+    "required": true,
+    "plan": "administrator (unlimited, High Accuracy available without the paid plan)",
+    "admin": true,
+    "amount_paid": 0
+  },
+  "input": {
+    "file_name": "longscribe-public30-combined.mp3",
+    "sha256": "d982a558f08d801e526ac6e7b79992d525bcb0942cc306e9992c0e7036272d4f",
+    "duration_seconds": 1399.87,
+    "language": "en"
+  },
+  "configuration": {
+    "quality": "High Accuracy",
+    "source": "AI audio",
+    "language_selection": "explicit English"
+  },
+  "timing": {
+    "started_at_utc": "2026-11-29T22:02:10Z",
+    "elapsed_seconds_approx": 30,
+    "timing_precision": "upper bound (polled)"
+  },
+  "outcome": {
+    "status": "completed",
+    "export_format": "srt"
+  },
+  "scoring": {
+    "scorer": "scripts/score_public30.py (jiwer, Whisper English normalizer)",
+    "wer": 0.1817,
+    "S": 193,
+    "D": 203,
+    "I": 321,
+    "N": 3946
+  },
+  "protocol_deviations": [
+    "Administrator account (D-011); not a Free-plan result; excluded from the Free ranking."
+  ],
+  "notes": [
+    "First attempt of this variant. A regular Free account was blocked by abuse protection before Test B ran (see runs-testb/longscribe-free/STATUS.md)."
+  ]
+}

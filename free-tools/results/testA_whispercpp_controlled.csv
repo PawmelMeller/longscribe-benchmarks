@@ -1,0 +1,4 @@
+lang,product,variant,ref_words,S,D,I,wer,cer,word_coverage,elapsed_s,rtf
+en,whispercpp,controlled,263,6,117,1,0.4715,0.4594,0.558,261.42,2.179
+es,whispercpp,controlled,251,20,3,6,0.1155,0.0284,1.012,343.09,2.827
+pl,whispercpp,controlled,255,32,1,7,0.1569,0.0508,1.016,401.95,3.257

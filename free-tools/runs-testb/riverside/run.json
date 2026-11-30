@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0.0",
+  "protocol_version": "1.0.0",
+  "run_id": "B-riverside-primary-01",
+  "test_id": "B",
+  "variant": "primary",
+  "attempt": 1,
+  "product": {
+    "id": "riverside",
+    "name": "Riverside free transcription tool",
+    "platform": "web",
+    "processing_location": "server"
+  },
+  "account": {
+    "required": false,
+    "plan": "free",
+    "auth_method": "none",
+    "amount_paid": 0
+  },
+  "input": {
+    "file_name": "longscribe-public30-combined.mp3",
+    "sha256": "d982a558f08d801e526ac6e7b79992d525bcb0942cc306e9992c0e7036272d4f",
+    "duration_seconds": 1399.87,
+    "language": "en"
+  },
+  "configuration": {
+    "language_selection": "explicit (English)",
+    "form_choices": {
+      "what": "Other",
+      "use": "Other"
+    }
+  },
+  "timing": {
+    "transcription_triggered_at_utc": "2026-11-29T16:56:36Z",
+    "srt_downloaded_at_utc": "2026-11-29T16:58:03Z",
+    "elapsed_upper_bound_seconds": 87,
+    "timing_precision": "upper_bound",
+    "note": "measured from the click to the SRT download by wall clock; a whisper.cpp run was using the CPU at the same time, which does not affect a server-side tool"
+  },
+  "outcome": {
+    "status": "completed",
+    "export_format": "srt",
+    "watermark": false
+  },
+  "artifacts": {
+    "raw_transcript_path": "export.srt",
+    "raw_transcript_sha256": "8c837ac57b8ec4cbd607a3a6e0075ab8a43d226317422917fcfa1b3e7275533d"
+  },
+  "scoring": {
+    "scorer": "public30 (jiwer, Whisper English normalizer)",
+    "wer": 0.2793,
+    "substitutions": 151,
+    "deletions": 831,
+    "insertions": 120,
+    "reference_words": 3946,
+    "clip_sum_wer": 0.3274,
+    "clip_sum_wer_ci95": [
+      0.279,
+      0.3706
+    ],
+    "per_group_wer": {
+      "librispeech_test_clean": 0.1754,
+      "librispeech_test_other": 0.2641,
+      "ami_corpus": 0.3092,
+      "icsi_meeting_corpus": 0.3675
+    }
+  },
+  "protocol_deviations": [],
+  "notes": [
+    "831 deletions: large stretches of the recording are missing from the export, as in Test A English."
+  ]
+}

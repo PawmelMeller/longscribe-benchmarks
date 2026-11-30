@@ -1,0 +1,4 @@
+lang,product,variant,ref_words,S,D,I,wer,cer,word_coverage,elapsed_s,rtf
+en,buzz,primary,263,40,44,9,0.3536,0.2873,0.873,206.5,
+es,buzz,primary,251,40,5,13,0.2311,0.0924,1.032,190.0,
+pl,buzz,primary,255,89,10,20,0.4667,0.1492,1.035,,

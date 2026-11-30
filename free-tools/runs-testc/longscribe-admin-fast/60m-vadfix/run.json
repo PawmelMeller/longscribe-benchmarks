@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0.0",
+  "protocol_version": "1.0.0",
+  "run_id": "C-longscribe-admin-fast-60m-vadfix-01",
+  "test_id": "C",
+  "label": "Publisher verification after product fixes - administrator account, tested after the original results freeze. Not a benchmark run; excluded from the ranking.",
+  "product": {
+    "id": "longscribe",
+    "name": "LongScribe, Automatic (Fastest), after ASR fixes #1625-#1627 and VAD fixes #1629-#1630",
+    "platform": "web",
+    "processing_location": "server",
+    "deployed_commit": "3758d1c1"
+  },
+  "account": {
+    "plan": "administrator",
+    "admin": true,
+    "amount_paid": 0
+  },
+  "input": {
+    "file_name": "testc-60m00s.mp3",
+    "sha256": "42b59afa16c14354a40fc0a4dff1707c18e7d5c4d6bf57a8ef4deaadcdde8bed",
+    "duration_seconds": 3600.0,
+    "language": "en",
+    "input_method": "file upload in the web app"
+  },
+  "configuration": {
+    "quality": "Automatic (Fastest) (default)",
+    "language_selection": "explicit",
+    "language_chosen": "English",
+    "translate_to_english": false,
+    "find_speakers": false
+  },
+  "job": {
+    "job_id": "d208a14cc83d40a28fa16e87dbcf187c",
+    "status": "completed",
+    "asr_profile": "fast"
+  },
+  "timing": {
+    "job_created_at_utc": "2026-11-30T21:43:11.665598+00:00",
+    "job_completed_at_utc": "2026-11-30T21:43:40.029320+00:00",
+    "elapsed_seconds_server": 28
+  },
+  "outcome": {
+    "status": "completed",
+    "export_format": "srt",
+    "cues": 475,
+    "last_cue_start": "00:59:38"
+  },
+  "artifacts": {
+    "raw_transcript_path": "export.srt",
+    "raw_transcript_sha256": "835841aeb2774d699f93102acb1d617171a4afaedeae990ead739828ff079a4a",
+    "note": "SRT read from the production job_exports table; byte-identical (SHA-256) to the browser download."
+  },
+  "scoring": {
+    "scorer": "score_c_any (jiwer + scripts/transcription_metrics.normalize_text), same as other Test C runs",
+    "wer": 0.1249,
+    "S": 446,
+    "D": 380,
+    "I": 91,
+    "N": 7342,
+    "hyp_words": 7053,
+    "deleted_share": 0.052,
+    "completeness": "complete"
+  },
+  "eligible_for_ranking": false,
+  "protocol_deviations": [
+    "D-025"
+  ]
+}

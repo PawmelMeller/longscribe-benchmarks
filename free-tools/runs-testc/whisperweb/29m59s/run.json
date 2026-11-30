@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0.0",
+  "protocol_version": "1.0.0",
+  "run_id": "C-whisperweb-29m59s-01",
+  "test_id": "C",
+  "product": {
+    "id": "whisperweb",
+    "platform": "web",
+    "processing_location": "local"
+  },
+  "input": {
+    "file_name": "testc-29m59s.mp3",
+    "duration_seconds": 1799.0,
+    "language": "en"
+  },
+  "configuration": {
+    "model_name": "whisper-tiny.en (default)"
+  },
+  "timing": {
+    "started_at_utc": "2026-11-29T18:05:45Z",
+    "observed_done_by_utc": "2026-11-29T18:30:00Z",
+    "elapsed_upper_bound_seconds": 1455,
+    "timing_precision": "upper_bound"
+  },
+  "outcome": {
+    "status": "completed",
+    "export_format": "srt",
+    "limit_note": "29:59 accepted; 30:01 refused (see 30m01s run)"
+  },
+  "artifacts": {
+    "raw_transcript_path": "export.srt"
+  },
+  "notes": [
+    "tiny.en; 29:59 fits the 30 min free limit."
+  ],
+  "scoring": {
+    "normalizer": "asr-text-v1",
+    "scorer": "jiwer process_words (reproduces the earlier DP result for Riverside: 0.5503)",
+    "wer": 0.2128,
+    "S": 328,
+    "D": 338,
+    "I": 116,
+    "N": 3674,
+    "hyp_words": 3452
+  }
+}

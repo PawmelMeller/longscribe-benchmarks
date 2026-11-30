@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0.0",
+  "protocol_version": "1.0.0",
+  "run_id": "A-en-fasterwhisper-xxl-controlled-01",
+  "test_id": "A",
+  "variant": "controlled",
+  "attempt": 1,
+  "retry_of": null,
+  "product": {
+    "id": "fasterwhisper-xxl",
+    "name": "Faster-Whisper-XXL standalone (engine used by Subtitle Edit)",
+    "version": "faster-whisper-xxl.exe 1.1.1",
+    "release": "r245.4 windows",
+    "platform": "windows",
+    "processing_location": "local",
+    "installer_sha256": "237dee23939cdabfc96ef859fc5e584b842c3a5557e0d2ca744e1f87c14c5844 (own hash; the vendor publishes none)"
+  },
+  "account": {
+    "required": false,
+    "plan": "free",
+    "amount_paid": 0
+  },
+  "input": {
+    "file_id": "A-en",
+    "file_name": "test-a-en.mp3",
+    "sha256": "6a0d41db4ac0aa69be31c0399037dfb8219a01da0dde347c48539fe55720f564",
+    "language": "en",
+    "speech_duration_seconds": 120.0
+  },
+  "configuration": {
+    "model_name": "small (multilingual)",
+    "device": "cpu",
+    "threads": 4,
+    "language_selection": "explicit",
+    "other_options": "engine defaults",
+    "command_line": "<scratchpad>\\fw-xxl\\Faster-Whisper-XXL\\faster-whisper-xxl.exe test-a\\test-a-en.mp3 -m small -l en -d cpu --threads 4 -f txt -o runs\\fasterwhisper-xxl\\controlled\\A-en\\attempt-01"
+  },
+  "environment": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "cpu": "AMD Ryzen 3 5300U",
+    "gpu_used": false
+  },
+  "timing": {
+    "started_at_utc": "2026-11-29T15:22:32Z",
+    "ended_at_utc": "2026-11-29T15:23:30Z",
+    "elapsed_seconds": 57.75,
+    "real_time_factor": 0.481,
+    "timeout_seconds": 3600,
+    "note": "includes the first-run model download for EN"
+  },
+  "outcome": {
+    "status": "completed",
+    "exit_code": 0,
+    "export_format": "txt",
+    "export_note": "TXT export has a time range in front of every segment (10 segments)."
+  },
+  "artifacts": {
+    "raw_transcript_path": "transcript.txt",
+    "raw_transcript_sha256": "0dee8542bdfb8027a870fc4aa003f5ea879e7b58320c1471d2867e85102e387a",
+    "logs": [
+      "stdout.log",
+      "stderr.log"
+    ]
+  },
+  "scoring": {
+    "normalizer": "asr-text-v1",
+    "wer": 0.3004,
+    "cer": 0.2549,
+    "substitutions": 14,
+    "deletions": 28,
+    "insertions": 37,
+    "reference_words": 263,
+    "hypothesis_words": 260,
+    "coverage_ratio_words": 1.0,
+    "confidence_interval": null,
+    "timestamp_stripped": {
+      "wer": 0.1635,
+      "cer": 0.1437,
+      "substitutions": 10,
+      "deletions": 32,
+      "insertions": 1,
+      "coverage_ratio_words": 0.885,
+      "note": "same transcript with segment time ranges removed by a fixed regex; the raw scores above stay the primary result"
+    }
+  },
+  "protocol_deviations": [
+    "Engine run from the command line, not through the Subtitle Edit window (D-007).",
+    "Raw and timestamp-stripped WER are both reported."
+  ],
+  "notes": []
+}

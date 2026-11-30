@@ -1,0 +1,2 @@
+test,product,ref_words,S,D,I,wer_pct,deletion_rate,completeness
+C-60m00s,longscribe-admin-fast/60m/postfix,7342,246,2442,55,37.4,0.333,incomplete

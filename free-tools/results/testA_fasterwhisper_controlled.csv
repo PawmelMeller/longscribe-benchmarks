@@ -1,0 +1,4 @@
+lang,product,variant,ref_words,S,D,I,wer,cer,word_coverage,elapsed_s,rtf
+en,fasterwhisper-xxl,controlled,263,14,28,37,0.3004,0.2549,1.0,57.75,0.481
+es,fasterwhisper-xxl,controlled,251,17,4,50,0.2829,0.1734,1.139,65.73,0.542
+pl,fasterwhisper-xxl,controlled,255,35,1,130,0.651,0.3866,1.365,83.75,0.679

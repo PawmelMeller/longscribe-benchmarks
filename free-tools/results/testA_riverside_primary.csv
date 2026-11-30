@@ -1,0 +1,4 @@
+lang,product,variant,ref_words,S,D,I,wer,cer,word_coverage,elapsed_upper_bound_s,rtf
+en,riverside,primary,263,4,57,0,0.2319,0.2216,0.792,20,
+es,riverside,primary,251,10,6,1,0.0677,0.0267,0.98,20,
+pl,riverside,primary,255,15,9,1,0.098,0.0575,0.965,20,

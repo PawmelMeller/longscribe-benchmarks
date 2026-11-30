@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "protocol_version": "1.0.0",
+  "run_id": "A-en-veed-primary-01",
+  "test_id": "A",
+  "variant": "primary",
+  "attempt": 1,
+  "product": {"id": "veed", "name": "VEED audio-to-text tool (guest, no account)", "platform": "web", "processing_location": "server", "url": "https://www.veed.io/tools/audio-to-text"},
+  "account": {"required": false, "plan": "free (guest)", "trial_active": false, "payment_method_added": false, "amount_paid": 0, "auth_method": "none"},
+  "input": {"file_id": "A-en", "file_name": "test-a-en.mp3", "language": "en"},
+  "configuration": {"language_selection": "explicit (English US preselected, 'Auto-subtitle in English' clicked)", "settings_source": "ui"},
+  "timing": {"transcription_triggered_at_utc": "2026-11-29T15:03:00Z", "note": "transcript appeared within about 10 s of the click; exact time not measured"},
+  "outcome": {
+    "status": "export_blocked",
+    "transcript_produced_in_editor": true,
+    "export_available": false,
+    "export_paywall": "Clicking Download for the text/subtitle formats (.SRT, .VTT, .TXT) opened 'Unlock Subtitle Downloads In Multiple Formats' with paid Creator and Pro plans. No format was downloaded.",
+    "watermark": null,
+    "ads_observed": true
+  },
+  "scoring": {"eligible": false, "exclusion_reason": "no exportable transcript on the free path; accuracy not scored. ES and PL were not run because the same export paywall applies."},
+  "protocol_deviations": [],
+  "notes": ["The subtitle text was visible in the editor, but no copy-to-clipboard or download was available on the free path. Upgrade was not clicked."]
+}

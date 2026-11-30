@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0.0",
+  "protocol_version": "1.0.0",
+  "test_id": "C",
+  "run_id": "C-clipchamp-60m-01",
+  "product": {
+    "id": "clipchamp",
+    "platform": "web",
+    "processing_location": "cloud"
+  },
+  "input": {
+    "file_name": "testc-60m00s.mp3",
+    "duration_seconds": 3600.0,
+    "language": "en"
+  },
+  "timing": {
+    "started_at_utc": "2026-11-29T17:35:42Z",
+    "ended_at_utc_approx": "2026-11-29T17:51:00Z",
+    "elapsed_seconds_approx": 918,
+    "timing_precision": "upper bound (observed by polling)"
+  },
+  "outcome": {
+    "status": "completed",
+    "export_format": "srt"
+  },
+  "artifacts": {
+    "raw_transcript_path": "export.srt"
+  },
+  "notes": [
+    "Word coverage 0.98."
+  ],
+  "scoring": {
+    "normalizer": "asr-text-v1",
+    "scorer": "jiwer process_words (reproduces the earlier DP result for Riverside: 0.5503)",
+    "wer": 0.07,
+    "S": 302,
+    "D": 162,
+    "I": 50,
+    "N": 7342,
+    "hyp_words": 7230
+  }
+}

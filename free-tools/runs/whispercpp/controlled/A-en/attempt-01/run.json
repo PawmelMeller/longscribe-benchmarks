@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0.0",
+  "protocol_version": "1.0.0",
+  "protocol_tag": "free-transcription-protocol-v1.0.0",
+  "run_id": "A-en-whispercpp-controlled-01",
+  "test_id": "A",
+  "variant": "controlled",
+  "attempt": 1,
+  "retry_of": null,
+  "product": {
+    "id": "whispercpp",
+    "name": "whisper.cpp",
+    "version": "release b5907 (whisper-bin-x64.zip)",
+    "platform": "windows",
+    "processing_location": "local",
+    "installer_sha256": "ecca07b277d943e9b9f4712856a144b857271a6b333104e511e1988e80db582b"
+  },
+  "account": {
+    "required": false,
+    "plan": "free",
+    "admin": false,
+    "trial_active": false,
+    "payment_method_added": false,
+    "amount_paid": 0
+  },
+  "input": {
+    "file_id": "A-en",
+    "file_name": "test-a-en.mp3",
+    "sha256": "6a0d41db4ac0aa69be31c0399037dfb8219a01da0dde347c48539fe55720f564",
+    "size_bytes": 2097812,
+    "language": "en",
+    "speech_duration_seconds": 120.0
+  },
+  "configuration": {
+    "model_name": "small (multilingual)",
+    "model_file": "ggml-small.bin",
+    "model_sha256": "1be3a9b2063867b937e64e2ec7483364a79917e157fa98c5d94b5c1fffea987b",
+    "quantization": "none",
+    "device": "cpu",
+    "threads": 4,
+    "language_requested": "en",
+    "language_selection": "explicit",
+    "task": "transcribe",
+    "command_line": "<scratchpad>\\whispercpp-bin\\Release\\whisper-cli.exe -m <scratchpad>\\local-tools-dl\\models\\ggml-small.bin -f test-a\\test-a-en.mp3 -l en -t 4 -p 1 -ng -otxt -of runs\\whispercpp\\controlled\\A-en\\attempt-01\\transcript"
+  },
+  "environment": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "cpu": "AMD Ryzen 3 5300U",
+    "gpu_used": false
+  },
+  "timing": {
+    "started_at_utc": "2026-11-29T11:51:13Z",
+    "ended_at_utc": "2026-11-29T11:55:35Z",
+    "elapsed_seconds": 261.42,
+    "real_time_factor": 2.179,
+    "timeout_seconds": 3600
+  },
+  "outcome": {
+    "status": "completed",
+    "exit_code": 0,
+    "export_format": "txt",
+    "watermark": false,
+    "ads_observed": false
+  },
+  "artifacts": {
+    "raw_transcript_path": "transcript.txt",
+    "raw_transcript_sha256": "7dcbf8bc2fdbdb52fa1ed0e62fde464d19cd96352abcfb877bb0bc043a540595",
+    "logs": [
+      "stdout.log",
+      "stderr.log"
+    ]
+  },
+  "scoring": {
+    "normalizer": "asr-text-v1",
+    "wer": 0.4715,
+    "cer": 0.4594,
+    "substitutions": 6,
+    "deletions": 117,
+    "insertions": 1,
+    "reference_words": 263,
+    "hypothesis_words": 145,
+    "coverage_ratio_words": 0.558,
+    "confidence_interval": null
+  },
+  "protocol_deviations": [],
+  "notes": [
+    "Output omitted 4 of 11 reference utterances entirely (re-entry shock, banknote engraving, Dr Balasubramanian, Bieber statement). Deletions are skipped sentences, not word-level misrecognition. First attempt kept as primary per protocol; no regeneration."
+  ]
+}

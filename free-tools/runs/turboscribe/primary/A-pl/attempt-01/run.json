@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0.0",
+  "protocol_version": "1.0.0",
+  "run_id": "A-pl-turboscribe-primary-01",
+  "test_id": "A",
+  "variant": "primary",
+  "attempt": 1,
+  "product": {
+    "id": "turboscribe",
+    "name": "TurboScribe Free (Whale mode, default)",
+    "platform": "web",
+    "processing_location": "server",
+    "url": "https://turboscribe.ai"
+  },
+  "account": {
+    "required": true,
+    "plan": "free",
+    "fresh_account": false,
+    "admin": false,
+    "trial_active": false,
+    "payment_method_added": false,
+    "amount_paid": 0,
+    "auth_method": "existing owner account (public30 account)",
+    "quota_note": "daily limit of 3 files; all 3 used by Test A"
+  },
+  "input": {
+    "file_id": "A-pl",
+    "file_name": "test-a-pl.mp3",
+    "sha256": "85a66d0db04c4f8ab05193f22f2df49be57f28b2fff44b8485ae24dfd7e10eb0",
+    "language": "pl"
+  },
+  "configuration": {
+    "mode": "Whale (default)",
+    "language_selection": "explicit",
+    "settings_source": "ui_defaults_plus_language"
+  },
+  "timing": {
+    "transcription_triggered_at_utc": "2026-11-29T15:09:09Z",
+    "elapsed_seconds": null,
+    "note": "finished within about 20 to 40 s; exact time not measured"
+  },
+  "outcome": {
+    "status": "completed",
+    "export_format": "txt",
+    "watermark": true,
+    "ads_observed": true,
+    "watermark_note": "2 promotional lines in the TXT export ('Ztranskrybowane przez TurboScribe. Przejdz na Nielimitowany, aby usunac te wiadomosc.'), at the start and the end"
+  },
+  "artifacts": {
+    "raw_transcript_path": "transcript.txt",
+    "raw_transcript_sha256": "d72716ef5f09cff5af25ede29cf1797e5cc1791144e9fca43762c62dc80c2ece"
+  },
+  "scoring": {
+    "normalizer": "asr-text-v1",
+    "wer": 0.102,
+    "cer": 0.1124,
+    "substitutions": 6,
+    "deletions": 0,
+    "insertions": 20,
+    "reference_words": 255,
+    "hypothesis_words": 274,
+    "coverage_ratio_words": 1.075,
+    "promo_lines_in_export": 2,
+    "promo_stripped": {
+      "wer": 0.0235,
+      "cer": 0.0147,
+      "substitutions": 6,
+      "deletions": 0,
+      "insertions": 0,
+      "note": "same transcript with the promotional line removed by a fixed regex; raw scores above are the primary result"
+    }
+  },
+  "protocol_deviations": [
+    "Existing owner account used (fresh_account false), as decided with the reviewer. Results are shown separately from fresh-account results.",
+    "Both raw and promo-stripped WER are reported; the promotional line is also reported as a watermark/ads finding."
+  ],
+  "notes": []
+}

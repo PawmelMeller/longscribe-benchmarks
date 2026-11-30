@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0.0",
+  "protocol_version": "1.0.0",
+  "run_id": "A-pl-elevenlabs-demo-primary-01",
+  "test_id": "A",
+  "variant": "primary",
+  "attempt": 1,
+  "product": {"id": "elevenlabs-demo", "name": "ElevenLabs public Speech to Text demo (anonymous, not the Free plan)", "url": "https://elevenlabs.io/pl/speech-to-text"},
+  "input": {"file_id": "A-pl", "file_name": "test-a-pl.mp3", "language": "pl"},
+  "timing": {"started_at_utc": "2026-11-29T15:01:40Z", "timeout_seconds": 3600, "timeout_at_utc": "2026-11-29T16:01:40Z"},
+  "outcome": {"status": "pending", "note": "Still in the 'TRANSCRIPTION, please wait' state at 15:12Z, over 10 minutes after upload (English took about 25 s). Final status is timeout if it is still running at the 60-minute timeout; no retry while the original job is active."},
+  "scoring": {"eligible": null},
+  "protocol_deviations": [],
+  "notes": []
+}

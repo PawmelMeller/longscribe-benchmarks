@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0.0",
+  "protocol_version": "1.0.0",
+  "run_id": "C-turboscribe-29m59s-01",
+  "test_id": "C",
+  "attempt": 1,
+  "product": {
+    "id": "turboscribe",
+    "name": "TurboScribe Free (Whale mode, default)",
+    "platform": "web",
+    "processing_location": "server"
+  },
+  "account": {
+    "plan": "free",
+    "fresh_account": false,
+    "admin": false,
+    "amount_paid": 0,
+    "auth_method": "existing owner account (same as Test A and B)"
+  },
+  "input": {
+    "file_name": "testc-29m59s.mp3",
+    "sha256": "689be4724219f93bc1bfdef216c3c5392c5c28932cda524a45be1078682ad4bb",
+    "duration_seconds": 1799.0,
+    "language": "en"
+  },
+  "configuration": {
+    "mode": "Whale (default)",
+    "language_selection": "explicit (English)",
+    "srt_export": "default 'max words per segment' = 8"
+  },
+  "timing": {
+    "transcription_triggered_at_utc": "2026-11-30T16:04:39Z",
+    "completed_observed_at_utc": "2026-11-30T16:07:14Z",
+    "elapsed_upper_bound_seconds": 155,
+    "timing_precision": "upper_bound",
+    "note": "dashboard polled"
+  },
+  "outcome": {
+    "status": "completed",
+    "limit_reached": false,
+    "export_format": "srt",
+    "watermark": true,
+    "ads_observed": true,
+    "last_cue_start_seconds": 1786,
+    "watermark_note": "1 promotional line in parentheses prepended to the first SRT cue"
+  },
+  "artifacts": {
+    "raw_transcript_path": "export.srt",
+    "raw_transcript_sha256": "c97899cd6b2dbe93f1d608a58978e6e1d5d8a9f5fc508eaf9ad30aafa5f4a2e5"
+  },
+  "scoring": {
+    "scorer": "score_c_any (jiwer + scripts/transcription_metrics.normalize_text), same as other Test C runs",
+    "wer": 0.2158,
+    "S": 121,
+    "D": 635,
+    "I": 37,
+    "N": 3674,
+    "hyp_words": 3076,
+    "deleted_share": 0.173,
+    "completeness": "complete",
+    "promo_stripped": {
+      "wer": 0.2131,
+      "S": 121,
+      "D": 635,
+      "I": 27,
+      "N": 3674,
+      "hyp_words": 3066,
+      "note": "same transcript with the promotional line removed by a fixed regex; raw is primary"
+    }
+  },
+  "protocol_deviations": [
+    "Existing owner account (fresh_account false); shown separately from fresh-account results."
+  ],
+  "notes": []
+}

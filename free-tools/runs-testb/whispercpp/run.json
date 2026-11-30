@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0.0",
+  "protocol_version": "1.0.0",
+  "run_id": "B-whispercpp-controlled-01",
+  "test_id": "B",
+  "variant": "controlled",
+  "attempt": 1,
+  "product": {
+    "id": "whispercpp",
+    "name": "whisper.cpp release b5907",
+    "version": "b5907",
+    "platform": "windows",
+    "processing_location": "local"
+  },
+  "account": {
+    "required": false,
+    "plan": "free",
+    "amount_paid": 0
+  },
+  "input": {
+    "file_name": "longscribe-public30-combined.mp3",
+    "sha256": "d982a558f08d801e526ac6e7b79992d525bcb0942cc306e9992c0e7036272d4f",
+    "duration_seconds": 1399.87,
+    "language": "en"
+  },
+  "configuration": {
+    "model_name": "small (multilingual)",
+    "device": "cpu",
+    "threads": 4,
+    "language_selection": "explicit",
+    "command_line": "<scratchpad>/whispercpp-bin/Release/whisper-cli.exe -m <scratchpad>/local-tools-dl/models/ggml-small.bin -f <scratchpad>\\testb\\longscribe-public30-combined.mp3 -l en -t 4 -p 1 -ng -osrt -of runs-testb\\whispercpp\\export",
+    "model_file": "ggml-small.bin"
+  },
+  "environment": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "cpu": "AMD Ryzen 3 5300U",
+    "gpu_used": false
+  },
+  "timing": {
+    "started_at_utc": "2026-11-29T16:39:57Z",
+    "ended_at_utc": "2026-11-29T17:10:25Z",
+    "elapsed_seconds": 1828.25,
+    "real_time_factor": 1.306,
+    "timing_precision": "contended: other CPU work (browser tests) ran at the same time",
+    "timeout_seconds": 10800
+  },
+  "outcome": {
+    "status": "completed",
+    "exit_code": 0,
+    "export_format": "srt"
+  },
+  "artifacts": {
+    "raw_transcript_path": "export.srt",
+    "raw_transcript_sha256": "a4b8649d799bde6cd5cc1b8ea66411cb52047e0b0bf8c0867061cf1ae389a725",
+    "logs": [
+      "stdout.log",
+      "stderr.log"
+    ]
+  },
+  "scoring": {
+    "scorer": "public30 (jiwer, Whisper English normalizer)",
+    "wer": 0.7415,
+    "substitutions": 1166,
+    "deletions": 536,
+    "insertions": 1224,
+    "reference_words": 3946,
+    "clip_sum_wer": 0.7648,
+    "clip_sum_wer_ci95": [
+      0.4765,
+      1.0808
+    ],
+    "per_group_wer": {
+      "librispeech_test_clean": 0.0468,
+      "librispeech_test_other": 0.0779,
+      "ami_corpus": 1.0678,
+      "icsi_meeting_corpus": 0.6286
+    }
+  },
+  "protocol_deviations": [],
+  "notes": [
+    "1224 insertions and AMI WER above 100%: the output contains long repetition loops. Elapsed time is contaminated by browser tests that ran in parallel on the same CPU."
+  ]
+}

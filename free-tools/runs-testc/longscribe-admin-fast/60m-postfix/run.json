@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0.0",
+  "protocol_version": "1.0.0",
+  "run_id": "C-longscribe-admin-fast-60m-postfix-01",
+  "test_id": "C",
+  "label": "Publisher verification after a product fix - administrator account, tested after the original results freeze. Not a benchmark run; excluded from the ranking.",
+  "product": {
+    "id": "longscribe",
+    "name": "LongScribe, Automatic (Fastest), after ASR fixes #1625-#1627",
+    "platform": "web",
+    "processing_location": "server",
+    "deployed_commit": "e5b0203a"
+  },
+  "account": {
+    "plan": "administrator",
+    "admin": true,
+    "amount_paid": 0
+  },
+  "input": {
+    "file_name": "testc-60m00s.mp3",
+    "sha256": "42b59afa16c14354a40fc0a4dff1707c18e7d5c4d6bf57a8ef4deaadcdde8bed",
+    "duration_seconds": 3600.0,
+    "language": "en",
+    "input_method": "file upload in the web app"
+  },
+  "configuration": {
+    "quality": "Automatic (Fastest) (default)",
+    "language_selection": "explicit",
+    "language_chosen": "English",
+    "translate_to_english": false,
+    "find_speakers": false
+  },
+  "job": {
+    "job_id": "770f684d808f496ca9e12744654b31df",
+    "status": "completed",
+    "asr_profile": "fast",
+    "retry_count": 0,
+    "duration_seconds": 3601
+  },
+  "timing": {
+    "job_created_at_utc": "2026-11-30T21:17:08.864074+00:00",
+    "job_completed_at_utc": "2026-11-30T21:18:27.908493+00:00",
+    "elapsed_seconds_server": 79
+  },
+  "outcome": {
+    "status": "completed_incomplete",
+    "export_format": "srt",
+    "cues": 370,
+    "last_cue_start": "00:58:34"
+  },
+  "artifacts": {
+    "raw_transcript_path": "export.srt",
+    "raw_transcript_sha256": "ba992b6b1d488fa54d6fd0b19cd361de415d3cda99a7429ae5e769e43e4f6f52",
+    "note": "SRT read from the production job_exports table; byte-identical (SHA-256) to the browser download."
+  },
+  "scoring": {
+    "scorer": "score_c_any (jiwer + scripts/transcription_metrics.normalize_text), same as other Test C runs",
+    "wer": 0.3736,
+    "S": 246,
+    "D": 2442,
+    "I": 55,
+    "N": 7342,
+    "hyp_words": 4955,
+    "deleted_share": 0.333,
+    "completeness": "incomplete"
+  },
+  "eligible_for_ranking": false,
+  "protocol_deviations": [
+    "D-024"
+  ],
+  "notes": [
+    "Server logs show the VAD gate keeping 186-273 s of speech per 600 s chunk; the refill re-transcribes at most 4 stretched windows per chunk, so part of the dropped speech remains missing."
+  ]
+}

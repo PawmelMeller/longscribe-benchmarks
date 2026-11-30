@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0.0",
+  "protocol_version": "1.0.0",
+  "protocol_tag": "free-transcription-protocol-v1.0.0",
+  "run_id": "A-en-buzz-controlled-01",
+  "test_id": "A",
+  "variant": "controlled",
+  "attempt": 1,
+  "retry_of": null,
+  "product": {
+    "id": "buzz",
+    "name": "Buzz",
+    "version": "1.4.5",
+    "platform": "windows",
+    "processing_location": "local",
+    "installer_sha256": "523f5b04e80bc45d44559fc689d8678a181e8837791aaca5722c3ec3dd1db2e1"
+  },
+  "account": {
+    "required": false,
+    "plan": "free",
+    "admin": false,
+    "trial_active": false,
+    "payment_method_added": false,
+    "amount_paid": 0
+  },
+  "input": {
+    "file_id": "A-en",
+    "file_name": "test-a-en.mp3",
+    "sha256": "6a0d41db4ac0aa69be31c0399037dfb8219a01da0dde347c48539fe55720f564",
+    "language": "en",
+    "speech_duration_seconds": 120.0
+  },
+  "configuration": {
+    "model_type": "whispercpp",
+    "model_name": "small",
+    "language_requested": "en",
+    "language_selection": "explicit",
+    "task": "transcribe",
+    "device": "cpu_requested",
+    "threads": 4,
+    "quantization": null,
+    "model_sha256": null,
+    "settings_source": "cli_and_environment",
+    "environment_variables": {
+      "BUZZ_FORCE_CPU": "true",
+      "BUZZ_WHISPERCPP_N_THREADS": "4",
+      "BUZZ_REDUCE_GPU_MEMORY": "false"
+    },
+    "command_line": "Buzz.exe add --task transcribe --model-type whispercpp --model-size small --language en --txt test-a-en.mp3"
+  },
+  "environment": {
+    "os": "Windows 11",
+    "cpu": "AMD Ryzen 3 5300U",
+    "gpu_used": null
+  },
+  "timing": {
+    "started_at_utc": "2026-11-29T14:22:29.2692263Z",
+    "ended_at_utc": "2026-11-29T14:25:57.5741882Z",
+    "elapsed_seconds": 208.3,
+    "real_time_factor": 1.736,
+    "timeout_seconds": 3600
+  },
+  "outcome": {
+    "status": "completed",
+    "export_format": "txt",
+    "watermark": false,
+    "ads_observed": false
+  },
+  "artifacts": {
+    "raw_transcript_path": "transcript.txt",
+    "raw_transcript_sha256": "1d04eaa3627a9b8bbf1aed95fad396505f77b12b0e6e041495f9751d72070177"
+  },
+  "scoring": {
+    "normalizer": "asr-text-v1",
+    "wer": 0.3194,
+    "cer": 0.2833,
+    "substitutions": 10,
+    "deletions": 73,
+    "insertions": 1,
+    "reference_words": 263,
+    "hypothesis_words": 190,
+    "coverage_ratio_words": 0.731,
+    "confidence_interval": null
+  },
+  "protocol_deviations": [],
+  "notes": [
+    "CPU use and thread count were requested through environment variables; no log confirming them was captured, so they are unverified. Model file hash of Buzz's own cached ggml-small not recorded. Elapsed includes application start and, on the first job, a possible model download. Buzz adds its own whisper.cpp decoding parameters, so this is not an identical engine configuration to the whisper.cpp run."
+  ]
+}

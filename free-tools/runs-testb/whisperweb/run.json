@@ -1,0 +1,10 @@
+{"schema_version":"1.0.0","protocol_version":"1.0.0","run_id":"B-whisperweb-primary-01","test_id":"B","variant":"primary","attempt":1,
+"product":{"id":"whisperweb","name":"Whisper Web (whisperweb.dev, in-browser)","platform":"web","processing_location":"local (WASM/WebGPU in browser)"},
+"account":{"required":false,"plan":"free","amount_paid":0},
+"input":{"file_name":"longscribe-public30-combined.mp3","sha256":"d982a558f08d801e526ac6e7b79992d525bcb0942cc306e9992c0e7036272d4f","duration_seconds":1399.87,"language":"en"},
+"configuration":{"model_name":"whisper-tiny.en (default, 152 MB)","multilingual":false,"quantized":false,"language_selection":"English-only model"},
+"timing":{"transcription_started_at_utc":"2026-11-29T17:46:45Z","observed_done_by_utc":"2026-11-29T18:03:00Z","elapsed_upper_bound_seconds":975,"timing_precision":"upper_bound","note":"page blocked during inference; CPU shared with other jobs (Clipchamp tab, python scoring)"},
+"outcome":{"status":"completed","export_format":"srt","watermark":false},
+"artifacts":{"raw_transcript_path":"export.srt","also":"export.txt"},
+"scoring":{"scorer":"scripts/score_public30.py (jiwer, Whisper English normalizer)","wer":0.2990,"ci95":[0.2594,0.3512],"S":459,"D":464,"I":257,"N":3946},
+"protocol_deviations":[],"notes":["Free plan limit is 30 min / 200 MB per file; the 23.3 min file is within it."]}
