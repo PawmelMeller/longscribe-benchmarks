@@ -1,0 +1,4 @@
+id,youtube_id,url,channel,duration_s,selected_utc,caption_state_at_selection,rights_note,use
+r01,_43Ei9eQVww,https://www.youtube.com/watch?v=_43Ei9eQVww,NASA,3677,2026-11-30,"manual (2 English tracks) + automatic",US federal government work (NASA); functional only,"Tests A, D, E, F; no WER; no transcript text published"
+r02,TwKmY8wu7cQ,https://www.youtube.com/watch?v=TwKmY8wu7cQ,CISA,2461,2026-11-30,automatic only,US federal government work (CISA); functional only,"Tests A, D, E, F; no WER; no transcript text published"
+r03,SLqi22MdCFU,https://www.youtube.com/watch?v=SLqi22MdCFU,"House Science, Space, and Technology Committee",11028,2026-11-30,to record at first run,US federal government work (House committee); functional only,"Tests A, D, E, F; no WER; no transcript text published"

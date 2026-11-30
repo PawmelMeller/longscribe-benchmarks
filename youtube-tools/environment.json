@@ -1,0 +1,13 @@
+{
+  "recorded_at_utc": "2026-11-30",
+  "os": "Windows-11-10.0.26300-SP0",
+  "cpu": "AMD64 Family 23 Model 104 Stepping 1, AuthenticAMD",
+  "python": "3.12.0",
+  "ffmpeg": "ffmpeg version 9.0.1-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+  "yt_dlp": "2026.8.19",
+  "jiwer": "3.1.0",
+  "whisper_normalizer": "0.1.12",
+  "browser": "Claude desktop app built-in browser pane (Chromium-based); Chrome extension not connected at registration",
+  "tester_location_country": "PL",
+  "notes": "Local machine: AMD Ryzen 3 5300U, 15.3 GB RAM, no discrete GPU (same as free-tools benchmark)"
+}

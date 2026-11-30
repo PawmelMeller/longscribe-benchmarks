@@ -1,0 +1,4 @@
+pilot_id,youtube_id,url,duration_s,channel,caption_state_checked_utc,manual_tracks,auto_tracks,licence_note
+Q1,_T8cn2J13-4,https://www.youtube.com/watch?v=_T8cn2J13-4,331,NASA,2026-11-29T23:14Z,en,157,US government work (NASA media guidelines); used for functional checks only
+Q2,lRkB7z88Nlg,https://www.youtube.com/watch?v=lRkB7z88Nlg,187,CBC News,2026-11-29T23:14Z,none,157,third-party copyrighted; functional checks only; no transcript text published
+Q3,7XzhtWcepos,https://www.youtube.com/watch?v=7XzhtWcepos,60,NASA,2026-11-29T23:14Z,none,0,"US government work; functional checks only. FOUND AFTER USE: music only, no speech (local whisper.cpp small: [MUSIC PLAYING]); an empty or no-caption result on Q3 is correct and does not show whether a tool transcribes audio"
