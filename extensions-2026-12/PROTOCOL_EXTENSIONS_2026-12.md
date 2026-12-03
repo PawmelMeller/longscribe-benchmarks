@@ -239,4 +239,8 @@ labelled `exploratory` and shown in a separate section.
   languages and benchmarks; (c) FLEURS metadata used here carries no speaker identity, so Test A and Test C
   sentence units may share speakers and their intervals may be too narrow; (d) the Bonferroni-adjusted bootstrap
   intervals rest on few draws in each tail (about 9 to 25 of 10,000 for 7 to 28 pairs), which the exact or Monte
-  Carlo permutation p-values do not.
+  Carlo permutation p-values do not; (e) the permutation test is exact under exchangeability of the two products'
+  error counts within each independent cluster; clusters with a zero difference carry no information, so the
+  smallest attainable p-value is 2/2^k for k clusters with a non-zero difference; Monte Carlo p-values use
+  (b+1)/(M+1). Sensitivity columns, which do not change any label: Holm-adjusted p-values and the same test on the
+  unweighted mean of per-cluster WER differences (the word-weighted statistic lets large clusters dominate).

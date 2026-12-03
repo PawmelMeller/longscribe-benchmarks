@@ -4,7 +4,7 @@ title: "YouTube Transcription Tools Benchmark 2026"
 type: dataset
 authors:
   - name: LongScribe
-version: "results-1.0.0"
+version: "results-1.0.1"
 date-released: "2026-12-03"
 url: "https://github.com/PawmelMeller/longscribe-benchmarks/tree/main/youtube-tools"
 abstract: >-

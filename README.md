@@ -5,9 +5,9 @@ participant in each of them. None of them is an independent evaluation.
 
 | Benchmark | Report | Current release | Folder |
 | --- | --- | --- | --- |
-| public30 English WER benchmark | https://longscribe.com/research/transcription-benchmark-2026-11-28/ | 1.0.0 (re-analysis; 0.9.0 files at the root), tag `transcription-benchmark-2026-11-28-v1.0.0` | `public30/v1.0.0/`, root files |
-| Free AI Transcription Tools Benchmark 2026 | https://longscribe.com/research/free-ai-transcription-benchmark/ | 1.1.0 analysis, tag `free-ai-transcription-benchmark-2026-v1.1.0` (1.0.0 DOI 10.5281/zenodo.24712359) | `free-tools/` |
-| YouTube Transcription Tools Benchmark 2026 | https://longscribe.com/research/youtube-transcription-tools-benchmark/ | results 1.0.0, tag `youtube-transcription-tools-benchmark-2026-results-v1.0.0` (protocol 1.2.0) | `youtube-tools/` |
+| public30 English WER benchmark | https://longscribe.com/research/transcription-benchmark-2026-11-28/ | 1.0.0 (re-analysis; 0.9.0 files at the root), tag `transcription-benchmark-2026-11-28-v1.0.1` | `public30/v1.0.0/`, root files |
+| Free AI Transcription Tools Benchmark 2026 | https://longscribe.com/research/free-ai-transcription-benchmark/ | 1.1.0 analysis, tag `free-ai-transcription-benchmark-2026-v1.1.1` (1.0.0 DOI 10.5281/zenodo.24712359) | `free-tools/` |
+| YouTube Transcription Tools Benchmark 2026 | https://longscribe.com/research/youtube-transcription-tools-benchmark/ | results 1.0.0, tag `youtube-transcription-tools-benchmark-2026-results-v1.0.1` (protocol 1.2.0) | `youtube-tools/` |
 
 The 2026-12 upgrade (`extensions-2026-12/`) adds a frozen extension protocol, a re-analysis of all three benchmarks
 on their stored data (no product was re-run), a byte-exact public reconstruction of the public30 test set, pinned

@@ -4,7 +4,7 @@ title: "Free AI Transcription Tools Benchmark 2026: Accuracy, Verified Free Limi
 type: dataset
 authors:
   - name: LongScribe
-version: "1.1.0"
+version: "1.1.1"
 date-released: "2026-12-03"
 url: "https://longscribe.com/research/free-ai-transcription-benchmark/"
 repository-code: "https://github.com/PawmelMeller/longscribe-benchmarks"

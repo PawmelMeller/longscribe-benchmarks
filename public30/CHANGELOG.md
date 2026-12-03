@@ -1,5 +1,13 @@
 # Changelog: public30 English WER benchmark
 
+## 1.0.1 (2026-12-03, tag `transcription-benchmark-2026-11-28-v1.0.1`)
+- Permutation check review: zero-difference clusters excluded from the smallest attainable p-value, Monte Carlo
+  p-values as (b+1)/(M+1), Holm and unweighted-statistic sensitivity columns (C-3 (e)). No label changed. Files stay
+  in `v1.0.0/` (the folder names the minor line).
+- Integrity fix: in the 1.0.0 tag some files (here: `clean-env-reproduction/*`, `speaker_clusters.json`) were stored with different
+  line endings than the bytes hashed in `SHA256SUMS`, so `sha256sum -c` failed on a fresh clone. Content was
+  otherwise identical. This release stores the exact hashed bytes; a fresh clone verifies.
+
 ## 1.0.0 (2026-12-03, tag `transcription-benchmark-2026-11-28-v1.0.0`)
 - Re-analysis of the 2026-11-28 runs under `extensions-2026-12/PROTOCOL_EXTENSIONS_2026-12.md` section 2. No new
   product run; historical global WER, S/D/I and outcomes reproduced exactly.
