@@ -1,0 +1,271 @@
+{
+  "manifest_version": "free-tools-2026-12-extension-1",
+  "seed": "free-tools-2026-12-ext",
+  "rule": "Rule (frozen in PROTOCOL_EXTENSIONS_2026-12.md, section 8, before any wave run): rank the FLEURS test utterances\nwhose sentence id was not used in Test A (any language) or Test C by sha256(\"free-tools-2026-12-ext|\" + id), ties\nbroken by file name, and take the first utterance of each of the first 11 distinct sentence ids per language.\nThe output manifest has the same shape as test_a_manifest.json, so build_test_a_audio.py builds the audio.",
+  "fleurs_revision": "70bb2e84b976b7e960aa89f1c648e09c59f894dd",
+  "excluded_sentence_ids": 328,
+  "normalization": "asr-text-v1",
+  "languages": {
+    "en": {
+      "fleurs_config": "en_us",
+      "split": "test",
+      "tsv_sha256": "74c046239374deeb60fa63f258f907388093a32bcaa3140965f70ef05c79f7ca",
+      "speech_seconds": 110.98,
+      "gap_seconds": 1.0,
+      "reference_text": "The Three Kingdoms was one of the bloodiest eras in Ancient China’s history thousands of people died fighting to sit in the highest seat in the grand palace at Xi’an. The commission was Martelly's response to widespread anti-regime protests that started in October. There may be more maria on the near side because the crust is thinner. It was easier for lava to rise up to the surface. There is no universal definition for which manufactured items are antiques. Some tax agencies define goods older than 100 years as antiques. Greenland was settled sparsely. In the Norse sagas they say that Erik the Red was exiled from Iceland for murder, and when travelling further west, found Greenland and named it Greenland. In some areas boiling water for a minute is enough, in others several minutes are needed. Many German baked goods also feature almonds, hazelnuts, and other tree nuts. Popular cakes often pair particularly well with a cup of strong coffee. \"He [Wales] basically lied to us from the start. First, by acting as if this was for legal reasons. Second, by pretending he was listening to us, right up to his art deletion.\" Elements like calcium and potassium are considered metals. Of course, there are also metals like silver and gold. Several large television screens were installed in various places in Rome to let the people watch the ceremony. So, it is likely that the notation was added simply as a label.",
+      "utterances": [
+        {
+          "id": "1948",
+          "file_name": "17656538893065595043.wav",
+          "raw_transcription": "The Three Kingdoms was one of the bloodiest eras in Ancient China’s history thousands of people died fighting to sit in the highest seat in the grand palace at Xi’an.",
+          "num_samples": 190080,
+          "gender": "FEMALE"
+        },
+        {
+          "id": "1966",
+          "file_name": "776561182148076732.wav",
+          "raw_transcription": "The commission was Martelly's response to widespread anti-regime protests that started in October.",
+          "num_samples": 136320,
+          "gender": "MALE"
+        },
+        {
+          "id": "1754",
+          "file_name": "4807942348083346744.wav",
+          "raw_transcription": "There may be more maria on the near side because the crust is thinner. It was easier for lava to rise up to the surface.",
+          "num_samples": 143360,
+          "gender": "MALE"
+        },
+        {
+          "id": "1718",
+          "file_name": "16249020005264010985.wav",
+          "raw_transcription": "There is no universal definition for which manufactured items are antiques. Some tax agencies define goods older than 100 years as antiques.",
+          "num_samples": 188800,
+          "gender": "MALE"
+        },
+        {
+          "id": "1784",
+          "file_name": "14572481585322233862.wav",
+          "raw_transcription": "Greenland was settled sparsely. In the Norse sagas they say that Erik the Red was exiled from Iceland for murder, and when travelling further west, found Greenland and named it Greenland.",
+          "num_samples": 304320,
+          "gender": "MALE"
+        },
+        {
+          "id": "1674",
+          "file_name": "10492135991603561867.wav",
+          "raw_transcription": "In some areas boiling water for a minute is enough, in others several minutes are needed.",
+          "num_samples": 90240,
+          "gender": "FEMALE"
+        },
+        {
+          "id": "1916",
+          "file_name": "1803816418609037922.wav",
+          "raw_transcription": "Many German baked goods also feature almonds, hazelnuts, and other tree nuts. Popular cakes often pair particularly well with a cup of strong coffee.",
+          "num_samples": 167040,
+          "gender": "FEMALE"
+        },
+        {
+          "id": "1898",
+          "file_name": "1891517816131569989.wav",
+          "raw_transcription": "\"He [Wales] basically lied to us from the start. First, by acting as if this was for legal reasons. Second, by pretending he was listening to us, right up to his art deletion.\"",
+          "num_samples": 197760,
+          "gender": "FEMALE"
+        },
+        {
+          "id": "2006",
+          "file_name": "14384731673566706407.wav",
+          "raw_transcription": "Elements like calcium and potassium are considered metals. Of course, there are also metals like silver and gold.",
+          "num_samples": 99840,
+          "gender": "FEMALE"
+        },
+        {
+          "id": "1917",
+          "file_name": "13049690085129854387.wav",
+          "raw_transcription": "Several large television screens were installed in various places in Rome to let the people watch the ceremony.",
+          "num_samples": 164160,
+          "gender": "MALE"
+        },
+        {
+          "id": "1772",
+          "file_name": "14704091860070528032.wav",
+          "raw_transcription": "So, it is likely that the notation was added simply as a label.",
+          "num_samples": 93760,
+          "gender": "MALE"
+        }
+      ]
+    },
+    "es": {
+      "fleurs_config": "es_419",
+      "split": "test",
+      "tsv_sha256": "d107a93a4f54a18ac25cd470bb4cdadce14fb075b0c1d1542258e274d209ec09",
+      "speech_seconds": 134.52,
+      "gap_seconds": 1.0,
+      "reference_text": "Uno de los periodos más sanguinarios de la historia de Antigua China fue el de Los Tres Reinos, donde miles de personas murieron en una lucha por ocupar el trono del gran palacio en Xi'an. La comisión fue la forma en que Martelly respondió a las manifestaciones generalizadas que iniciaron en octubre en contra del régimen. Es posible que haya más mares en el lado cercano debido a que su corteza es más delgada, lo que facilitó a la lava ascender a la superficie. No ha un criterio universal que determine cuándo un bien manufacturado puede ser considerado una antigüedad. Algunas agencias impositivas tienen establecido que los objetos de más de 100 años son antigüedades. Muy pocos habitantes vivían en Groenlandia. Según las sagas nórdicas, Erik el Rojo fue exiliado de Islandia por homicidio y, durante un viaje que emprendió más hacia el oeste, descubrió la isla y le dio su nombre. En algunos, lugares basta con hervir agua durante un minuto, en otros, son necesarios varios más. Muchos de los productos alemanes que se preparan al horno tienen también almendras, avellanas y otros frutos secos. En general, los pasteles populares hacen una excelente combinación con una taza de café fuerte. «En esencia, él [Wales] nos mintió desde un comienzo. Por un lado, pretendiendo que lo hacía por rezones legales. Por el otro, fingiendo prestarnos atención hasta el momento en que eliminaba el contenido artístico». Se consideran metales a los elementos como el calcio y el potasio. Desde ya, también existen metales del tipo del oro y la plata. Se instalaron de grandes pantallas de televisión en diferentes puntos de Roma, para que todos pudieran ver la ceremonia. Por tanto, es probable que la anotación haya sido agregada tan solo como un rótulo.",
+      "utterances": [
+        {
+          "id": "1948",
+          "file_name": "12451823336871307682.wav",
+          "raw_transcription": "Uno de los periodos más sanguinarios de la historia de Antigua China fue el de Los Tres Reinos, donde miles de personas murieron en una lucha por ocupar el trono del gran palacio en Xi'an.",
+          "num_samples": 224640,
+          "gender": "FEMALE"
+        },
+        {
+          "id": "1966",
+          "file_name": "14655040787612125915.wav",
+          "raw_transcription": "La comisión fue la forma en que Martelly respondió a las manifestaciones generalizadas que iniciaron en octubre en contra del régimen.",
+          "num_samples": 155520,
+          "gender": "MALE"
+        },
+        {
+          "id": "1754",
+          "file_name": "11676731498738236511.wav",
+          "raw_transcription": "Es posible que haya más mares en el lado cercano debido a que su corteza es más delgada, lo que facilitó a la lava ascender a la superficie.",
+          "num_samples": 171840,
+          "gender": "MALE"
+        },
+        {
+          "id": "1718",
+          "file_name": "2477012259628804131.wav",
+          "raw_transcription": "No ha un criterio universal que determine cuándo un bien manufacturado puede ser considerado una antigüedad. Algunas agencias impositivas tienen establecido que los objetos de más de 100 años son antigüedades.",
+          "num_samples": 243840,
+          "gender": "FEMALE"
+        },
+        {
+          "id": "1784",
+          "file_name": "15192668776969760695.wav",
+          "raw_transcription": "Muy pocos habitantes vivían en Groenlandia. Según las sagas nórdicas, Erik el Rojo fue exiliado de Islandia por homicidio y, durante un viaje que emprendió más hacia el oeste, descubrió la isla y le dio su nombre.",
+          "num_samples": 274560,
+          "gender": "FEMALE"
+        },
+        {
+          "id": "1674",
+          "file_name": "13500300560093598250.wav",
+          "raw_transcription": "En algunos, lugares basta con hervir agua durante un minuto, en otros, son necesarios varios más.",
+          "num_samples": 145920,
+          "gender": "MALE"
+        },
+        {
+          "id": "1916",
+          "file_name": "15056356051588168889.wav",
+          "raw_transcription": "Muchos de los productos alemanes que se preparan al horno tienen también almendras, avellanas y otros frutos secos. En general, los pasteles populares hacen una excelente combinación con una taza de café fuerte.",
+          "num_samples": 247680,
+          "gender": "MALE"
+        },
+        {
+          "id": "1898",
+          "file_name": "12822090844588755069.wav",
+          "raw_transcription": "«En esencia, él [Wales] nos mintió desde un comienzo. Por un lado, pretendiendo que lo hacía por rezones legales. Por el otro, fingiendo prestarnos atención hasta el momento en que eliminaba el contenido artístico».",
+          "num_samples": 268800,
+          "gender": "MALE"
+        },
+        {
+          "id": "2006",
+          "file_name": "10603497797608861663.wav",
+          "raw_transcription": "Se consideran metales a los elementos como el calcio y el potasio. Desde ya, también existen metales del tipo del oro y la plata.",
+          "num_samples": 174720,
+          "gender": "MALE"
+        },
+        {
+          "id": "1917",
+          "file_name": "10776414556001102972.wav",
+          "raw_transcription": "Se instalaron de grandes pantallas de televisión en diferentes puntos de Roma, para que todos pudieran ver la ceremonia.",
+          "num_samples": 142080,
+          "gender": "MALE"
+        },
+        {
+          "id": "1772",
+          "file_name": "11296654271483134757.wav",
+          "raw_transcription": "Por tanto, es probable que la anotación haya sido agregada tan solo como un rótulo.",
+          "num_samples": 102720,
+          "gender": "MALE"
+        }
+      ]
+    },
+    "pl": {
+      "fleurs_config": "pl_pl",
+      "split": "test",
+      "tsv_sha256": "e7fe94fab2b204a863153a1ac1590606c2ee966c58e57b2778d9afe36206c521",
+      "speech_seconds": 109.2,
+      "gap_seconds": 1.0,
+      "reference_text": "Epoka Trzech Królestw zapisała się w dziejach starożytnych Chin jako okres wielkiego rozlewu krwi; tysiące ludzi poniosło śmierć, walcząc o najwyższy tron w wielkim pałacu w Xi'an. Komisja była reakcją Martelly'ego na szeroko rozpowszechnione protesty przeciw reżimowi, które rozpoczęły się w październiku. Nie istnieje jedna uniwersalna definicja, określająca, które wytwory ludzkie należy uznać za antyki. Niektóre agencje podatkowe traktują jako antyki wszelkie przedmioty mające ponad 100 lat. Grenlandia był słabo zaludniona. Według sag nordyckich Eryk Rudy został wypędzony z Islandii za popełnienie morderstwa, a w czasie podróży na zachód odkrył Grenlandię i nazwał ją Grenlandią. W zależności od obszaru wodę wystarczy gotować przez minutę albo potrzebne jest kilka minut. W skład wielu niemieckich wypieków wchodzą migdały, orzechy laskowe i inne orzechy. Popularne ciastka często pasują szczególnie dobrze do filiżanki mocnej kawy. „On [Wales] zwyczajnie oszukiwał nas od początku. Po pierwsze, zachowywał się tak, jak gdyby powodowały nim motywy prawne. Po drugie, udawał, że nas słucha aż do momentu usunięcia jego plików”. Wapń i potas to pierwiastki uznawane za metale. Oczywiście do metali zaliczają się również srebro i złoto. W Rzymie zainstalowano kilka dużych ekranów telewizyjnych, co umożliwiło ludziom oglądanie ceremonii. W związku z tym można założyć, że adnotację dodano w charakterze etykiety opisowej. Autobusy wyjeżdżają z międzyregionalnego dworca autobusowego (po drugiej stronie rzeki) przez cały dzień, chociaż większość odjeżdża między 6:30 a 7:30, zwłaszcza te kierujące się na wschód i do Jakaru / Bumthangu.",
+      "utterances": [
+        {
+          "id": "1948",
+          "file_name": "2309856151961819603.wav",
+          "raw_transcription": "Epoka Trzech Królestw zapisała się w dziejach starożytnych Chin jako okres wielkiego rozlewu krwi; tysiące ludzi poniosło śmierć, walcząc o najwyższy tron w wielkim pałacu w Xi'an.",
+          "num_samples": 186240,
+          "gender": "MALE"
+        },
+        {
+          "id": "1966",
+          "file_name": "2469928847591190356.wav",
+          "raw_transcription": "Komisja była reakcją Martelly'ego na szeroko rozpowszechnione protesty przeciw reżimowi, które rozpoczęły się w październiku.",
+          "num_samples": 105600,
+          "gender": "MALE"
+        },
+        {
+          "id": "1718",
+          "file_name": "5693474093355559731.wav",
+          "raw_transcription": "Nie istnieje jedna uniwersalna definicja, określająca, które wytwory ludzkie należy uznać za antyki. Niektóre agencje podatkowe traktują jako antyki wszelkie przedmioty mające ponad 100 lat.",
+          "num_samples": 205440,
+          "gender": "FEMALE"
+        },
+        {
+          "id": "1784",
+          "file_name": "3842313154754732006.wav",
+          "raw_transcription": "Grenlandia był słabo zaludniona. Według sag nordyckich Eryk Rudy został wypędzony z Islandii za popełnienie morderstwa, a w czasie podróży na zachód odkrył Grenlandię i nazwał ją Grenlandią.",
+          "num_samples": 188160,
+          "gender": "MALE"
+        },
+        {
+          "id": "1674",
+          "file_name": "15050516058044198906.wav",
+          "raw_transcription": "W zależności od obszaru wodę wystarczy gotować przez minutę albo potrzebne jest kilka minut.",
+          "num_samples": 117120,
+          "gender": "MALE"
+        },
+        {
+          "id": "1916",
+          "file_name": "14841726469392408656.wav",
+          "raw_transcription": "W skład wielu niemieckich wypieków wchodzą migdały, orzechy laskowe i inne orzechy. Popularne ciastka często pasują szczególnie dobrze do filiżanki mocnej kawy.",
+          "num_samples": 161280,
+          "gender": "FEMALE"
+        },
+        {
+          "id": "1898",
+          "file_name": "16115971684260973572.wav",
+          "raw_transcription": "„On [Wales] zwyczajnie oszukiwał nas od początku. Po pierwsze, zachowywał się tak, jak gdyby powodowały nim motywy prawne. Po drugie, udawał, że nas słucha aż do momentu usunięcia jego plików”.",
+          "num_samples": 184320,
+          "gender": "MALE"
+        },
+        {
+          "id": "2006",
+          "file_name": "11161418273711912951.wav",
+          "raw_transcription": "Wapń i potas to pierwiastki uznawane za metale. Oczywiście do metali zaliczają się również srebro i złoto.",
+          "num_samples": 103680,
+          "gender": "MALE"
+        },
+        {
+          "id": "1917",
+          "file_name": "1318685095484535159.wav",
+          "raw_transcription": "W Rzymie zainstalowano kilka dużych ekranów telewizyjnych, co umożliwiło ludziom oglądanie ceremonii.",
+          "num_samples": 134400,
+          "gender": "MALE"
+        },
+        {
+          "id": "1772",
+          "file_name": "14743462813580579524.wav",
+          "raw_transcription": "W związku z tym można założyć, że adnotację dodano w charakterze etykiety opisowej.",
+          "num_samples": 99840,
+          "gender": "FEMALE"
+        },
+        {
+          "id": "1730",
+          "file_name": "18272244526614340250.wav",
+          "raw_transcription": "Autobusy wyjeżdżają z międzyregionalnego dworca autobusowego (po drugiej stronie rzeki) przez cały dzień, chociaż większość odjeżdża między 6:30 a 7:30, zwłaszcza te kierujące się na wschód i do Jakaru / Bumthangu.",
+          "num_samples": 261120,
+          "gender": "MALE"
+        }
+      ]
+    }
+  }
+}
