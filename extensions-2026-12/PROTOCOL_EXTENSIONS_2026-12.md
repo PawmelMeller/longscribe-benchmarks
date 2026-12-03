@@ -244,3 +244,29 @@ labelled `exploratory` and shown in a separate section.
   smallest attainable p-value is 2/2^k for k clusters with a non-zero difference; Monte Carlo p-values use
   (b+1)/(M+1). Sensitivity columns, which do not change any label: Holm-adjusted p-values and the same test on the
   unweighted mean of per-cluster WER differences (the word-weighted statistic lets large clusters dominate).
+
+## 8. Addendum R: repeat-run and wave execution module (frozen 2026-12-03, before any run of the 2026-12 wave)
+
+Registered before any wave run, after the re-analysis results were known. It adds measurements, not decision rules
+for existing results.
+
+- **R-1 Repeat runs.** A repeat is a new upload of a byte-identical file (same SHA-256 as the earlier run) with the
+  same settings, on the same access class. It never replaces the first run, which stays the reported result. Repeats
+  are reported per product as: first-run WER, repeat WER, absolute difference, S/D/I of both, and whether the two
+  exports are byte-identical. Byte-identical exports are reported as "identical output", which is evidence of
+  deterministic decoding or caching, not of two independent measurements; they count as one observation (D-026).
+- **R-2 No pooling.** Repeat runs are not averaged into a product's result and are not used in paired comparisons
+  of section 1.6 or C-3. With at most two runs per product, no run-to-run interval is estimated; the differences
+  are descriptive.
+- **R-3 Order.** Value per credit, frozen in `EXPERIMENT_QUEUE_2026-12.md` (2026-12-03). Credits are spent in that
+  order; a product whose balance cannot be read is skipped, not guessed.
+- **R-4 Trial class.** Otter (second account) and Sonix run on existing trials: `existing_trial`, never ranked with
+  free plans, reported in a separate table. A run is stopped before any step that asks for a payment method, a plan
+  upgrade or a trial extension.
+- **R-5 Scoring.** Every wave run is scored with N0 (the test's historical normalizer), N1, N2, N3, S/D/I, deletion
+  share, word-count ratio and the repetition screen, exactly as in sections 3.1 and 4.1. Unattempted cells are
+  listed with reasons before any wave result is scored.
+- **R-6 Extension sentences (3.2(3)).** Built deterministically from FLEURS test (revision recorded in the manifest):
+  rank all test utterances not used in Test A or Test C by `sha256("free-tools-2026-12-ext|" + id)`, take the first
+  11 per language with distinct sentence ids, join with 1 s gaps, encode exactly like Test A. The manifest with
+  hashes is committed before the first upload.
