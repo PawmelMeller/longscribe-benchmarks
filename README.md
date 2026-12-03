@@ -9,6 +9,8 @@ participant in each of them. None of them is an independent evaluation.
 | Free AI Transcription Tools Benchmark 2026 | https://longscribe.com/research/free-ai-transcription-benchmark/ | 1.1.0 analysis, tag `free-ai-transcription-benchmark-2026-v1.1.1` (1.0.0 DOI 10.5281/zenodo.24712359) | `free-tools/` |
 | YouTube Transcription Tools Benchmark 2026 | https://longscribe.com/research/youtube-transcription-tools-benchmark/ | results 1.0.0, tag `youtube-transcription-tools-benchmark-2026-results-v1.0.1` (protocol 1.2.0) | `youtube-tools/` |
 
+**Statistical interpretation correction:** Read [the 2026-12-03 review note](STATISTICAL_REVIEW_CORRECTION_2026-12-03.md) alongside the release files. The re-analysis and sign-flip checks are conditional and post-hoc relative to the original results.
+
 The 2026-12 upgrade (`extensions-2026-12/`) adds a frozen extension protocol, a re-analysis of all three benchmarks
 on their stored data (no product was re-run), a byte-exact public reconstruction of the public30 test set, pinned
 requirements, integrity tests (`python -m pytest -q tests`) and a permutation robustness check of every paired
