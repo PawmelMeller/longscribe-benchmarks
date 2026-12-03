@@ -1,0 +1,12 @@
+# Statistical review correction, 2026-12-03
+
+This note qualifies the three 2026-12 re-analyses. It preserves the released files, numerical results and tags for reproducibility. It does not claim that a product ranking has been validated by independent replication.
+
+- **Timing:** The 2026-12 decision rule was recorded before running the re-analysis, but after the original results were known. It is not a prospective pre-registration with respect to the original study. The sign-flip check was added after those results and is post-hoc.
+- **Dependence:** public30 and free-tools Test B use 22 speaker-linked clusters, but the clips in each product run were concatenated into one upload. A common run or global alignment may create additional dependence across clusters. Test A and C sentence units may share speakers. YouTube FLEURS speaker identities were unavailable. Independence is an assumption, not an observed fact.
+- **Permutation:** The sign-flip p-values have their stated interpretation only if cluster contributions are independent and paired errors are exchangeable under the relevant null (or an equivalent sign-symmetry assumption holds). Sharing reference words does not establish exchangeability. A weak null of equal mean WER alone does not ensure exactness. Monte Carlo values are estimates, not exact enumeration. Passing this sensitivity check does not validate its assumptions or prove general superiority.
+- **Bootstrap:** Percentile intervals with few or dependent units can have poor coverage and may be too narrow; that is a risk, not a theorem about every interval here. The smallest Bonferroni-adjusted bootstrap tails use few of the 10,000 draws. Both intervals and permutation checks are conditional on the selected units and analysis.
+- **Multiplicity and small samples:** Corrections apply within each stated comparison set, not jointly across benchmarks, languages, outcomes or all exploratory analyses. Test C has one file per length; no pairwise inferential claim is made. Six or fewer YouTube units afford very limited power. A non-significant difference is not evidence of equivalence; no equivalence margin was specified.
+- **TurboScribe D-026:** The byte-identical Test B and public30 exports count as one observation, not two independent observations; they are not pooled as repeat runs and cannot estimate run-to-run variation.
+
+The original observed scores remain descriptive of the selected recordings and runs. New wave experiments are separate from these releases.
