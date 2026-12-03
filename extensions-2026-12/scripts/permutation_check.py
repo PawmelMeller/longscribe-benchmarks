@@ -8,8 +8,15 @@ difference is exchangeable. Exact enumeration up to 20 clusters, otherwise 200,0
 
 A pair "survives" when its two-sided p-value is below 0.05 / m (Bonferroni over the m pairs of its comparison set)
 AND it was already distinguishable under rule 1.6. Survival is a robustness label, not a new decision rule; the
-smallest attainable p-value with k clusters is 2 / 2**k, which is reported so readers can see when no result could
-have survived.
+smallest attainable p-value is 2 / 2**k for k clusters with a non-zero difference, which is reported so readers can
+see when no result could have survived.
+
+Assumptions and sensitivity (review of 2026-12-03): the test is exact under H0 that, within each independent cluster,
+the two products' error counts are exchangeable (both are scored on the same reference words). Clusters must be
+independent; dependence between pairs does not matter for Bonferroni, which holds under any dependence. Monte Carlo
+p-values use (b + 1) / (M + 1). Two sensitivity columns are added: Holm-adjusted p-values (uniformly at least as
+powerful as Bonferroni) and the same test on the unweighted mean of per-cluster WER differences, because the
+word-weighted statistic lets large clusters dominate (public30's largest cluster holds 38 % of the words).
 
 Usage: python permutation_check.py RESULTS_DIR OUT.json
 """
@@ -28,28 +35,50 @@ MC = 200_000
 
 
 def perm_p(d: np.ndarray) -> float:
+    d = d[d != 0]  # zero differences do not change the statistic under any sign
     k = len(d)
+    if k == 0:
+        return 1.0
     obs = abs(d.sum())
+    tol = 1e-9 * max(1.0, float(np.abs(d).sum()))
     if k <= 20:
         signs = np.array(list(itertools.product((1, -1), repeat=k)), dtype=np.int8)
-    else:
-        rng = np.random.default_rng(SEED)
-        signs = rng.choice(np.array([1, -1], dtype=np.int8), size=(MC, k))
-    stats = np.abs(signs @ d)
-    return float(np.mean(stats >= obs - 1e-9))
+        return float(np.mean(np.abs(signs @ d) >= obs - tol))
+    rng = np.random.default_rng(SEED)
+    signs = rng.choice(np.array([1, -1], dtype=np.int8), size=(MC, k))
+    b = int(np.sum(np.abs(signs @ d) >= obs - tol))
+    return (b + 1) / (MC + 1)
 
 
-def check(set_name: str, units: dict[str, np.ndarray], pairs: list[dict]) -> list[dict]:
+def holm(ps: list[float]) -> list[float]:
+    m = len(ps)
+    order = sorted(range(m), key=lambda i: ps[i])
+    adj, run = [0.0] * m, 0.0
+    for rank, i in enumerate(order):
+        run = max(run, min(1.0, (m - rank) * ps[i]))
+        adj[i] = run
+    return adj
+
+
+def check(set_name: str, units: dict[str, np.ndarray], pairs: list[dict], words: np.ndarray) -> list[dict]:
     m = len(pairs)
     out = []
     for q in pairs:
         d = units[q["a"]] - units[q["b"]]
         k = len(d)
+        knz = int(np.count_nonzero(d))
         p = perm_p(d)
-        out.append({"set": set_name, "a": q["a"], "b": q["b"], "clusters": k, "p_perm": p,
-                    "min_attainable_p": 2 / 2 ** k, "bonferroni_alpha": 0.05 / m,
+        p_unw = perm_p(d / words)
+        out.append({"set": set_name, "a": q["a"], "b": q["b"], "clusters": k, "clusters_nonzero": knz,
+                    "p_perm": p, "p_perm_unweighted": p_unw,
+                    "min_attainable_p": 2 / 2 ** knz if knz else 1.0, "bonferroni_alpha": 0.05 / m,
                     "distinguishable_rule_1_6": q["distinguishable_rule_1_6"],
                     "survives_permutation": bool(q["distinguishable_rule_1_6"] and p < 0.05 / m)})
+    for r, h, hu in zip(out, holm([r["p_perm"] for r in out]), holm([r["p_perm_unweighted"] for r in out])):
+        r["p_holm"] = h
+        r["p_holm_unweighted"] = hu
+        r["survives_holm"] = bool(r["distinguishable_rule_1_6"] and h < 0.05)
+        r["survives_unweighted"] = bool(r["distinguishable_rule_1_6"] and r["p_perm_unweighted"] < r["bonferroni_alpha"])
     return out
 
 
@@ -67,7 +96,10 @@ def public30(res: Path) -> list[dict]:
             e[cid[c["clip_id"]]] += c["S"] + c["D"] + c["I"]
         assert e.sum() == n["errors"], r["run"]
         units[r["run"]] = e
-    return check("public30 first runs", units, d["paired_differences"])
+        w = np.zeros(len(cl["clusters"]))
+        for c in n["per_clip"]:
+            w[cid[c["clip_id"]]] += c["N"]
+    return check("public30 first runs", units, d["paired_differences"], w)
 
 
 def free_tools(res: Path) -> list[dict]:
@@ -84,7 +116,8 @@ def free_tools(res: Path) -> list[dict]:
             parts = r["run"].split("/")
             key = f"{parts[1]}/{parts[2]}" if test == "A" else parts[1]
             units[key] = np.array(r["scores"]["N1"]["unit_errors"], dtype=float)
-        out += check(f"free-tools Test {test} {lang}", units, pairs)
+            words = np.array(r["scores"]["N1"]["unit_words"], dtype=float)
+        out += check(f"free-tools Test {test} {lang}", units, pairs, words)
     return out
 
 
@@ -99,9 +132,10 @@ def youtube(res: Path) -> list[dict]:
             e = np.array([rows[vid]["N1"]["errors"] for vid in c["videos"]], dtype=float)
             assert e.sum() == v["errors"], (name, p, e.sum(), v["errors"])
             units[p] = e
+            words = np.array([rows[vid]["N1"]["N"] for vid in c["videos"]], dtype=float)
         # videos inside one comparison set are independent clusters (clarification C-2) when their count matches
         assert c["independent_clusters"] == len(c["videos"]), name
-        out += check(f"youtube {name}", units, c["pairs"])
+        out += check(f"youtube {name}", units, c["pairs"], words)
     return out
 
 
@@ -110,15 +144,17 @@ def main(argv: list[str]) -> int:
     rows = public30(res) + free_tools(res) + youtube(res)
     out_path.write_text(json.dumps({"method": __doc__.split("\n\n")[1], "seed": SEED, "monte_carlo": MC,
                                     "pairs": rows}, indent=1) + "\n", encoding="utf-8", newline="\n")
-    by = defaultdict(lambda: [0, 0, 0])
+    by = defaultdict(lambda: [0, 0, 0, 0, 0])
     for r in rows:
         b = by[r["set"]]
         b[0] += 1
         b[1] += r["distinguishable_rule_1_6"]
         b[2] += r["survives_permutation"]
-    for s, (n, dist, surv) in by.items():
+        b[3] += r["survives_holm"]
+        b[4] += r["survives_unweighted"]
+    for s, (n, dist, surv, h, u) in by.items():
         k = next(r["clusters"] for r in rows if r["set"] == s)
-        print(f"{s:28s} pairs={n:2d} rule1.6={dist:2d} survive={surv:2d} clusters={k} "
+        print(f"{s:28s} pairs={n:2d} rule1.6={dist:2d} bonf={surv:2d} holm={h:2d} unweighted={u:2d} clusters={k} "
               f"min_p={2 / 2 ** k:.2g} alpha={0.05 / n:.2g}")
     for r in rows:
         if r["distinguishable_rule_1_6"] and not r["survives_permutation"]:

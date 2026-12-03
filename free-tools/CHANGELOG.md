@@ -1,5 +1,9 @@
 # Changelog: Free AI Transcription Tools Benchmark 2026
 
+## 1.1.1 (2026-12-03, tag `free-ai-transcription-benchmark-2026-v1.1.1`)
+- Permutation check review (C-3 (e)): zero-difference units, (b+1)/(M+1), Holm and unweighted sensitivity. No label
+  changed. Files stay in `analysis-v1.1.0/`.
+
 ## 1.1.0 (2026-12-03, tag `free-ai-transcription-benchmark-2026-v1.1.0`)
 - Analysis release; no new product runs. See `analysis-v1.1.0/README.md`.
 - Exact reproduction of all published WERs (N0); N1/N2/N3 normalization for every run.

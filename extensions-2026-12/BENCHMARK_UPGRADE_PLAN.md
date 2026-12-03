@@ -113,3 +113,15 @@ product). No external review has been received. These are the gaps that remain, 
 3. public30 extension clips (frozen module, not started) and spontaneous speech in Test A languages.
 4. An external reviewer (package: `EXTERNAL_REVIEW_PACKAGE.md`).
 5. Zenodo versions for all three releases and Hugging Face card updates (owner sessions).
+
+## 6. Review of 2026-12-03 (before publication)
+
+A second, stricter review of the statistics found that percentile cluster bootstraps are too narrow with few units.
+Clarification C-3 adds a paired sign-flip permutation check with Bonferroni within each comparison set
+(`scripts/permutation_check.py`, `results/permutation_check_2026-12.json`). Rule-1.6 labels are kept as
+pre-registered; only robust pairs are stated as findings on the pages. Robust / rule-1.6 pairs: public30 2/7,
+free-tools Test B 10/16, Test A English 1/5, Spanish 0/12, Polish 14/14, YouTube six-video set 0/2 (unreachable with
+6 units), c01-c03 0/0. Every page now states that "not distinguishable" is not equivalence and that multiplicity is
+controlled within sets only. D-026 now says the two identical TurboScribe exports count as one observation.
+Published releases: tags `transcription-benchmark-2026-11-28-v1.0.0`, `free-ai-transcription-benchmark-2026-v1.1.0`,
+`youtube-transcription-tools-benchmark-2026-results-v1.0.0` (public repository PR #1, merge commit b6004f7).

@@ -4,7 +4,7 @@ title: "LongScribe public30 English Transcription Benchmark Results"
 type: dataset
 authors:
   - name: LongScribe
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2026-12-03"
 abstract: >-
   Word error rates and outcome codes for product runs on a single English
