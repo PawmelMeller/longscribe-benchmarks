@@ -145,7 +145,8 @@ def main() -> int:
 
     ext = pub / "extensions-2026-12"
     ext.mkdir(exist_ok=True)
-    for f in ("PROTOCOL_EXTENSIONS_2026-12.md", "CREDIT_INVENTORY.csv", "BENCHMARK_UPGRADE_PLAN.md"):
+    for f in ("PROTOCOL_EXTENSIONS_2026-12.md", "CREDIT_INVENTORY.csv", "BENCHMARK_UPGRADE_PLAN.md",
+              "EXTERNAL_REVIEW_PACKAGE.md"):
         shutil.copy2(up / f, ext / f)
     sdir = ext / "scripts"
     sdir.mkdir(exist_ok=True)

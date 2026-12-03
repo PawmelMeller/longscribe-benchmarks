@@ -41,6 +41,14 @@ def public30_expected(data: dict) -> list[tuple[str, str]]:
         exp.append((f"{r['run']} global WER", pct(x["wer"])))
         for g, v in x["per_group"].items():
             exp.append((f"{r['run']} {g}", pct(v["wer"])))
+        if "ci95_cluster" in x:
+            lo, hi = x["ci95_cluster"]
+            exp.append((f"{r['run']} cluster interval", f"{pct(lo)}–{pct(hi)}"))
+            exp.append((f"{r['run']} S/D/I", f"{x['S']} / {x['D']} / {x['I']}"))
+    pairs = data.get("paired_differences") or []
+    if pairs:
+        k = sum(1 for q in pairs if q["distinguishable_rule_1_6"])
+        exp.append(("distinguishable first-run pairs", f"{k} of {len(pairs)}"))
     exp.append(("reference words after normalization", f"{data['results'][0].get('normalizations', {}).get('N1', {}).get('N', 3946):,}"))
     return exp
 
@@ -51,6 +59,12 @@ def youtube_expected(data: dict, cutoff_rows: int) -> list[tuple[str, str]]:
         c = data["comparisons"][set_name]
         for p, v in c["products"].items():
             exp.append((f"{set_name} {p} micro WER (N0)", pct(v["micro_wer_N0"], 2)))
+    for p, v in data["comparisons"]["six_c01_c04_c08_c09"]["products"].items():
+        lo, hi = v["ci95_cluster"]
+        exp.append((f"six-set {p} cluster interval", f"{100 * lo:.2f}–{100 * hi:.2f}%"))
+        exp.append((f"six-set {p} micro WER (N1)", pct(v["micro_wer_N1"], 2)))
+    pc = data["provenance_counts"]
+    exp.append(("ambiguous_source entries", f"{pc['ambiguous_source']} with an ambiguous source"))
     # c01-c03 are English, where N0 and N1 both use the Whisper English normalizer, so N is shared.
     core = data["comparisons"]["core3_c01_c03"]["products"]
     words = {v["N"] for v in core.values()}
