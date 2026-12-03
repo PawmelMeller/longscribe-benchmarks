@@ -1,0 +1,5 @@
+# Release folders are hashed byte-for-byte (SHA256SUMS): never convert line endings.
+public30/v1.0.0/** -text
+free-tools/analysis-v1.1.0/** -text
+youtube-tools/results-v1.0.0/** -text
+extensions-2026-12/** -text

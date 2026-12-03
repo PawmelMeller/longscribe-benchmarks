@@ -1,0 +1,5472 @@
+{
+ "benchmark": "public30",
+ "analysis": "extension_2026_12 (post-hoc relative to protocol v3.1)",
+ "protocol": "PROTOCOL_EXTENSIONS_2026-12.md section 2",
+ "manifest_sha256": "c6590494d5f4296e15336347d1b4f6009cf240d71d0069d7e2a32ab9a39613ef",
+ "clusters_sha256": "6c040e98753523dc5f93a243dbd4aef76cfbe37938721713c7c96d7a3080746f",
+ "units": {
+  "clips": 30,
+  "clusters": 22,
+  "corpus_groups": 4,
+  "upload_files": 1,
+  "run_directories": 17
+ },
+ "bootstrap": {
+  "cluster_draws": 10000,
+  "cluster_seed": 20261203,
+  "clip_draws": 2000,
+  "clip_seed": 20261128,
+  "statistic": "ratio of summed errors to summed reference words",
+  "interval": "percentile"
+ },
+ "bonferroni_level": 0.9976190476190476,
+ "comparison_pairs": 21,
+ "libraries": {
+  "jiwer": "3.1.0",
+  "whisper-normalizer": "0.1.12",
+  "numpy": "1.26.4"
+ },
+ "results": [
+  {
+   "run": "descript",
+   "product": "Descript",
+   "configuration": "Descript Free plan",
+   "outcome": "completed",
+   "access_class": "free",
+   "first_run_comparison_set": true,
+   "export_sha256": "fb03d75b4959dc79a4f27e6bc96fc520a40cfa4080345fe34da650f9fb32e7e2",
+   "normalizations": {
+    "N1": {
+     "N": 3946,
+     "S": 230,
+     "D": 178,
+     "I": 342,
+     "errors": 750,
+     "wer": 0.1900658895083629,
+     "deletion_share": 0.0451089711099848,
+     "insertion_share": 0.08667004561581348,
+     "word_count_ratio": 1.0415610745058286,
+     "longest_insert_run": 10,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "per_clip": [
+      {
+       "clip_id": "01-librispeech-5683-32879-0017",
+       "group": "librispeech_test_clean",
+       "S": 1,
+       "D": 0,
+       "I": 0,
+       "N": 39,
+       "wer": 0.02564102564102564
+      },
+      {
+       "clip_id": "02-librispeech-8555-284447-0006",
+       "group": "librispeech_test_clean",
+       "S": 1,
+       "D": 0,
+       "I": 1,
+       "N": 37,
+       "wer": 0.05405405405405406
+      },
+      {
+       "clip_id": "03-librispeech-908-31957-0015",
+       "group": "librispeech_test_clean",
+       "S": 1,
+       "D": 0,
+       "I": 0,
+       "N": 41,
+       "wer": 0.024390243902439025
+      },
+      {
+       "clip_id": "04-librispeech-672-122797-0006",
+       "group": "librispeech_test_clean",
+       "S": 0,
+       "D": 0,
+       "I": 0,
+       "N": 24,
+       "wer": 0.0
+      },
+      {
+       "clip_id": "05-librispeech-7021-79730-0009",
+       "group": "librispeech_test_clean",
+       "S": 1,
+       "D": 1,
+       "I": 0,
+       "N": 30,
+       "wer": 0.06666666666666667
+      },
+      {
+       "clip_id": "06-librispeech-1998-29455-0026",
+       "group": "librispeech_test_other",
+       "S": 2,
+       "D": 0,
+       "I": 0,
+       "N": 41,
+       "wer": 0.04878048780487805
+      },
+      {
+       "clip_id": "07-librispeech-7975-280085-0015",
+       "group": "librispeech_test_other",
+       "S": 0,
+       "D": 0,
+       "I": 0,
+       "N": 52,
+       "wer": 0.0
+      },
+      {
+       "clip_id": "08-librispeech-4350-9170-0057",
+       "group": "librispeech_test_other",
+       "S": 0,
+       "D": 0,
+       "I": 1,
+       "N": 54,
+       "wer": 0.018518518518518517
+      },
+      {
+       "clip_id": "09-librispeech-6432-63722-0004",
+       "group": "librispeech_test_other",
+       "S": 0,
+       "D": 0,
+       "I": 2,
+       "N": 42,
+       "wer": 0.047619047619047616
+      },
+      {
+       "clip_id": "10-librispeech-4852-28319-0003",
+       "group": "librispeech_test_other",
+       "S": 0,
+       "D": 0,
+       "I": 1,
+       "N": 42,
+       "wer": 0.023809523809523808
+      },
+      {
+       "clip_id": "11-ami-ami-corpus-is1009b-01080",
+       "group": "ami_corpus",
+       "S": 4,
+       "D": 4,
+       "I": 9,
+       "N": 138,
+       "wer": 0.12318840579710146
+      },
+      {
+       "clip_id": "12-ami-ami-corpus-is1000b-00900",
+       "group": "ami_corpus",
+       "S": 2,
+       "D": 0,
+       "I": 3,
+       "N": 114,
+       "wer": 0.043859649122807015
+      },
+      {
+       "clip_id": "13-ami-ami-corpus-es2011b-01260",
+       "group": "ami_corpus",
+       "S": 6,
+       "D": 9,
+       "I": 19,
+       "N": 225,
+       "wer": 0.1511111111111111
+      },
+      {
+       "clip_id": "14-ami-ami-corpus-ts3012a-00720",
+       "group": "ami_corpus",
+       "S": 12,
+       "D": 5,
+       "I": 22,
+       "N": 188,
+       "wer": 0.2074468085106383
+      },
+      {
+       "clip_id": "15-ami-ami-corpus-es2016c-01620",
+       "group": "ami_corpus",
+       "S": 5,
+       "D": 5,
+       "I": 15,
+       "N": 139,
+       "wer": 0.17985611510791366
+      },
+      {
+       "clip_id": "16-ami-ami-corpus-es2003b-01800",
+       "group": "ami_corpus",
+       "S": 8,
+       "D": 9,
+       "I": 14,
+       "N": 179,
+       "wer": 0.17318435754189945
+      },
+      {
+       "clip_id": "17-ami-ami-corpus-es2014c-01980",
+       "group": "ami_corpus",
+       "S": 18,
+       "D": 16,
+       "I": 14,
+       "N": 200,
+       "wer": 0.24
+      },
+      {
+       "clip_id": "18-ami-ami-corpus-es2006d-01620",
+       "group": "ami_corpus",
+       "S": 11,
+       "D": 19,
+       "I": 13,
+       "N": 215,
+       "wer": 0.2
+      },
+      {
+       "clip_id": "19-ami-ami-corpus-in1014-03240",
+       "group": "ami_corpus",
+       "S": 39,
+       "D": 6,
+       "I": 12,
+       "N": 196,
+       "wer": 0.29081632653061223
+      },
+      {
+       "clip_id": "20-ami-ami-corpus-ib4010-01620",
+       "group": "ami_corpus",
+       "S": 0,
+       "D": 0,
+       "I": 1,
+       "N": 146,
+       "wer": 0.00684931506849315
+      },
+      {
+       "clip_id": "21-icsi-icsi-meeting-corpus-bmr008-01620",
+       "group": "icsi_meeting_corpus",
+       "S": 32,
+       "D": 15,
+       "I": 22,
+       "N": 239,
+       "wer": 0.28870292887029286
+      },
+      {
+       "clip_id": "22-icsi-icsi-meeting-corpus-bmr016-01440",
+       "group": "icsi_meeting_corpus",
+       "S": 17,
+       "D": 19,
+       "I": 37,
+       "N": 210,
+       "wer": 0.3476190476190476
+      },
+      {
+       "clip_id": "23-icsi-icsi-meeting-corpus-bro013-00900",
+       "group": "icsi_meeting_corpus",
+       "S": 4,
+       "D": 13,
+       "I": 10,
+       "N": 134,
+       "wer": 0.20149253731343283
+      },
+      {
+       "clip_id": "24-icsi-icsi-meeting-corpus-bmr018-01620",
+       "group": "icsi_meeting_corpus",
+       "S": 2,
+       "D": 6,
+       "I": 22,
+       "N": 175,
+       "wer": 0.17142857142857143
+      },
+      {
+       "clip_id": "25-icsi-icsi-meeting-corpus-bmr015-02160",
+       "group": "icsi_meeting_corpus",
+       "S": 16,
+       "D": 6,
+       "I": 26,
+       "N": 200,
+       "wer": 0.24
+      },
+      {
+       "clip_id": "26-icsi-icsi-meeting-corpus-bmr020-02880",
+       "group": "icsi_meeting_corpus",
+       "S": 14,
+       "D": 17,
+       "I": 28,
+       "N": 214,
+       "wer": 0.2757009345794392
+      },
+      {
+       "clip_id": "27-icsi-icsi-meeting-corpus-bns001-05040",
+       "group": "icsi_meeting_corpus",
+       "S": 10,
+       "D": 3,
+       "I": 23,
+       "N": 120,
+       "wer": 0.3
+      },
+      {
+       "clip_id": "28-icsi-icsi-meeting-corpus-bro004-02520",
+       "group": "icsi_meeting_corpus",
+       "S": 6,
+       "D": 9,
+       "I": 14,
+       "N": 166,
+       "wer": 0.1746987951807229
+      },
+      {
+       "clip_id": "29-icsi-icsi-meeting-corpus-bmr029-01260",
+       "group": "icsi_meeting_corpus",
+       "S": 9,
+       "D": 3,
+       "I": 22,
+       "N": 167,
+       "wer": 0.20359281437125748
+      },
+      {
+       "clip_id": "30-icsi-icsi-meeting-corpus-bed010-00180",
+       "group": "icsi_meeting_corpus",
+       "S": 9,
+       "D": 13,
+       "I": 11,
+       "N": 179,
+       "wer": 0.18435754189944134
+      }
+     ],
+     "macro_wer_clips": 0.1437794942689645,
+     "per_group": {
+      "librispeech_test_clean": {
+       "wer": 0.03508771929824561,
+       "N": 171,
+       "S": 4,
+       "D": 1,
+       "I": 1,
+       "clips": 5,
+       "clusters": 5
+      },
+      "librispeech_test_other": {
+       "wer": 0.025974025974025976,
+       "N": 231,
+       "S": 2,
+       "D": 0,
+       "I": 4,
+       "clips": 5,
+       "clusters": 5
+      },
+      "ami_corpus": {
+       "wer": 0.1724137931034483,
+       "N": 1740,
+       "S": 105,
+       "D": 73,
+       "I": 122,
+       "clips": 10,
+       "clusters": 9
+      },
+      "icsi_meeting_corpus": {
+       "wer": 0.24279379157427938,
+       "N": 1804,
+       "S": 119,
+       "D": 104,
+       "I": 215,
+       "clips": 10,
+       "clusters": 3
+      }
+     },
+     "macro_wer_groups": 0.11906733248749982,
+     "ci95_cluster": [
+      0.12589425287635678,
+      0.22042831450552514
+     ],
+     "ci95_cluster_stratified": [
+      0.1400883188479824,
+      0.21416599588182805
+     ],
+     "ci95_clip_aligned": [
+      0.15336374795958857,
+      0.22118969610531847
+     ]
+    },
+    "N2": {
+     "N": 4016,
+     "S": 245,
+     "D": 223,
+     "I": 261,
+     "errors": 729,
+     "wer": 0.18152390438247012,
+     "deletion_share": 0.05552788844621514,
+     "insertion_share": 0.06499003984063745,
+     "word_count_ratio": 1.0094621513944224,
+     "longest_insert_run": 7
+    },
+    "N3": {
+     "N": 3946,
+     "S": 230,
+     "D": 178,
+     "I": 342,
+     "errors": 750,
+     "wer": 0.1900658895083629,
+     "deletion_share": 0.0451089711099848,
+     "insertion_share": 0.08667004561581348,
+     "word_count_ratio": 1.0415610745058286,
+     "longest_insert_run": 10
+    }
+   }
+  },
+  {
+   "run": "happy-scribe",
+   "product": "Happy Scribe",
+   "configuration": "Happy Scribe, machine generated, English (US), existing account with 0 min balance",
+   "outcome": "limit",
+   "access_class": "free",
+   "first_run_comparison_set": false
+  },
+  {
+   "run": "longscribe-accurate",
+   "product": "LongScribe",
+   "configuration": "LongScribe Accurate",
+   "outcome": "completed",
+   "access_class": "admin_diagnostic",
+   "first_run_comparison_set": true,
+   "export_sha256": "a01c9e024280e0d6a2078cd5c20efea9ac77a1d2ae78ca83ab62c3a0e8e6908d",
+   "normalizations": {
+    "N1": {
+     "N": 3946,
+     "S": 193,
+     "D": 509,
+     "I": 145,
+     "errors": 847,
+     "wer": 0.2146477445514445,
+     "deletion_share": 0.1289913836796756,
+     "insertion_share": 0.03674607197161683,
+     "word_count_ratio": 0.9077546882919412,
+     "longest_insert_run": 7,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "per_clip": [
+      {
+       "clip_id": "01-librispeech-5683-32879-0017",
+       "group": "librispeech_test_clean",
+       "S": 1,
+       "D": 0,
+       "I": 0,
+       "N": 39,
+       "wer": 0.02564102564102564
+      },
+      {
+       "clip_id": "02-librispeech-8555-284447-0006",
+       "group": "librispeech_test_clean",
+       "S": 1,
+       "D": 0,
+       "I": 1,
+       "N": 37,
+       "wer": 0.05405405405405406
+      },
+      {
+       "clip_id": "03-librispeech-908-31957-0015",
+       "group": "librispeech_test_clean",
+       "S": 0,
+       "D": 0,
+       "I": 0,
+       "N": 41,
+       "wer": 0.0
+      },
+      {
+       "clip_id": "04-librispeech-672-122797-0006",
+       "group": "librispeech_test_clean",
+       "S": 0,
+       "D": 0,
+       "I": 0,
+       "N": 24,
+       "wer": 0.0
+      },
+      {
+       "clip_id": "05-librispeech-7021-79730-0009",
+       "group": "librispeech_test_clean",
+       "S": 1,
+       "D": 1,
+       "I": 0,
+       "N": 30,
+       "wer": 0.06666666666666667
+      },
+      {
+       "clip_id": "06-librispeech-1998-29455-0026",
+       "group": "librispeech_test_other",
+       "S": 2,
+       "D": 0,
+       "I": 0,
+       "N": 41,
+       "wer": 0.04878048780487805
+      },
+      {
+       "clip_id": "07-librispeech-7975-280085-0015",
+       "group": "librispeech_test_other",
+       "S": 0,
+       "D": 0,
+       "I": 0,
+       "N": 52,
+       "wer": 0.0
+      },
+      {
+       "clip_id": "08-librispeech-4350-9170-0057",
+       "group": "librispeech_test_other",
+       "S": 0,
+       "D": 0,
+       "I": 1,
+       "N": 54,
+       "wer": 0.018518518518518517
+      },
+      {
+       "clip_id": "09-librispeech-6432-63722-0004",
+       "group": "librispeech_test_other",
+       "S": 0,
+       "D": 0,
+       "I": 0,
+       "N": 42,
+       "wer": 0.0
+      },
+      {
+       "clip_id": "10-librispeech-4852-28319-0003",
+       "group": "librispeech_test_other",
+       "S": 2,
+       "D": 1,
+       "I": 1,
+       "N": 42,
+       "wer": 0.09523809523809523
+      },
+      {
+       "clip_id": "11-ami-ami-corpus-is1009b-01080",
+       "group": "ami_corpus",
+       "S": 7,
+       "D": 23,
+       "I": 2,
+       "N": 138,
+       "wer": 0.2318840579710145
+      },
+      {
+       "clip_id": "12-ami-ami-corpus-is1000b-00900",
+       "group": "ami_corpus",
+       "S": 0,
+       "D": 11,
+       "I": 1,
+       "N": 114,
+       "wer": 0.10526315789473684
+      },
+      {
+       "clip_id": "13-ami-ami-corpus-es2011b-01260",
+       "group": "ami_corpus",
+       "S": 8,
+       "D": 34,
+       "I": 0,
+       "N": 225,
+       "wer": 0.18666666666666668
+      },
+      {
+       "clip_id": "14-ami-ami-corpus-ts3012a-00720",
+       "group": "ami_corpus",
+       "S": 3,
+       "D": 28,
+       "I": 7,
+       "N": 188,
+       "wer": 0.20212765957446807
+      },
+      {
+       "clip_id": "15-ami-ami-corpus-es2016c-01620",
+       "group": "ami_corpus",
+       "S": 3,
+       "D": 15,
+       "I": 1,
+       "N": 139,
+       "wer": 0.1366906474820144
+      },
+      {
+       "clip_id": "16-ami-ami-corpus-es2003b-01800",
+       "group": "ami_corpus",
+       "S": 8,
+       "D": 19,
+       "I": 3,
+       "N": 179,
+       "wer": 0.16759776536312848
+      },
+      {
+       "clip_id": "17-ami-ami-corpus-es2014c-01980",
+       "group": "ami_corpus",
+       "S": 6,
+       "D": 46,
+       "I": 2,
+       "N": 200,
+       "wer": 0.27
+      },
+      {
+       "clip_id": "18-ami-ami-corpus-es2006d-01620",
+       "group": "ami_corpus",
+       "S": 12,
+       "D": 53,
+       "I": 6,
+       "N": 215,
+       "wer": 0.3302325581395349
+      },
+      {
+       "clip_id": "19-ami-ami-corpus-in1014-03240",
+       "group": "ami_corpus",
+       "S": 4,
+       "D": 34,
+       "I": 10,
+       "N": 196,
+       "wer": 0.24489795918367346
+      },
+      {
+       "clip_id": "20-ami-ami-corpus-ib4010-01620",
+       "group": "ami_corpus",
+       "S": 1,
+       "D": 13,
+       "I": 3,
+       "N": 146,
+       "wer": 0.11643835616438356
+      },
+      {
+       "clip_id": "21-icsi-icsi-meeting-corpus-bmr008-01620",
+       "group": "icsi_meeting_corpus",
+       "S": 32,
+       "D": 27,
+       "I": 11,
+       "N": 239,
+       "wer": 0.2928870292887029
+      },
+      {
+       "clip_id": "22-icsi-icsi-meeting-corpus-bmr016-01440",
+       "group": "icsi_meeting_corpus",
+       "S": 21,
+       "D": 30,
+       "I": 15,
+       "N": 210,
+       "wer": 0.3142857142857143
+      },
+      {
+       "clip_id": "23-icsi-icsi-meeting-corpus-bro013-00900",
+       "group": "icsi_meeting_corpus",
+       "S": 10,
+       "D": 21,
+       "I": 2,
+       "N": 134,
+       "wer": 0.2462686567164179
+      },
+      {
+       "clip_id": "24-icsi-icsi-meeting-corpus-bmr018-01620",
+       "group": "icsi_meeting_corpus",
+       "S": 4,
+       "D": 14,
+       "I": 20,
+       "N": 175,
+       "wer": 0.21714285714285714
+      },
+      {
+       "clip_id": "25-icsi-icsi-meeting-corpus-bmr015-02160",
+       "group": "icsi_meeting_corpus",
+       "S": 11,
+       "D": 16,
+       "I": 12,
+       "N": 200,
+       "wer": 0.195
+      },
+      {
+       "clip_id": "26-icsi-icsi-meeting-corpus-bmr020-02880",
+       "group": "icsi_meeting_corpus",
+       "S": 21,
+       "D": 42,
+       "I": 13,
+       "N": 214,
+       "wer": 0.35514018691588783
+      },
+      {
+       "clip_id": "27-icsi-icsi-meeting-corpus-bns001-05040",
+       "group": "icsi_meeting_corpus",
+       "S": 15,
+       "D": 13,
+       "I": 11,
+       "N": 120,
+       "wer": 0.325
+      },
+      {
+       "clip_id": "28-icsi-icsi-meeting-corpus-bro004-02520",
+       "group": "icsi_meeting_corpus",
+       "S": 7,
+       "D": 22,
+       "I": 6,
+       "N": 166,
+       "wer": 0.21084337349397592
+      },
+      {
+       "clip_id": "29-icsi-icsi-meeting-corpus-bmr029-01260",
+       "group": "icsi_meeting_corpus",
+       "S": 8,
+       "D": 13,
+       "I": 11,
+       "N": 167,
+       "wer": 0.19161676646706588
+      },
+      {
+       "clip_id": "30-icsi-icsi-meeting-corpus-bed010-00180",
+       "group": "icsi_meeting_corpus",
+       "S": 5,
+       "D": 33,
+       "I": 6,
+       "N": 179,
+       "wer": 0.24581005586592178
+      }
+     ],
+     "macro_wer_clips": 0.1631564105513134,
+     "per_group": {
+      "librispeech_test_clean": {
+       "wer": 0.029239766081871343,
+       "N": 171,
+       "S": 3,
+       "D": 1,
+       "I": 1,
+       "clips": 5,
+       "clusters": 5
+      },
+      "librispeech_test_other": {
+       "wer": 0.030303030303030304,
+       "N": 231,
+       "S": 4,
+       "D": 1,
+       "I": 2,
+       "clips": 5,
+       "clusters": 5
+      },
+      "ami_corpus": {
+       "wer": 0.20862068965517241,
+       "N": 1740,
+       "S": 52,
+       "D": 276,
+       "I": 35,
+       "clips": 10,
+       "clusters": 9
+      },
+      "icsi_meeting_corpus": {
+       "wer": 0.2616407982261641,
+       "N": 1804,
+       "S": 134,
+       "D": 231,
+       "I": 107,
+       "clips": 10,
+       "clusters": 3
+      }
+     },
+     "macro_wer_groups": 0.13245107106655954,
+     "ci95_cluster": [
+      0.1567977097114795,
+      0.24154934450933968
+     ],
+     "ci95_cluster_stratified": [
+      0.1736165230761302,
+      0.23651227968333743
+     ],
+     "ci95_clip_aligned": [
+      0.1794031392701716,
+      0.24317173746761314
+     ]
+    },
+    "N2": {
+     "N": 4016,
+     "S": 190,
+     "D": 658,
+     "I": 112,
+     "errors": 960,
+     "wer": 0.23904382470119523,
+     "deletion_share": 0.16384462151394422,
+     "insertion_share": 0.027888446215139442,
+     "word_count_ratio": 0.8640438247011952,
+     "longest_insert_run": 6
+    },
+    "N3": {
+     "N": 3946,
+     "S": 193,
+     "D": 509,
+     "I": 145,
+     "errors": 847,
+     "wer": 0.2146477445514445,
+     "deletion_share": 0.1289913836796756,
+     "insertion_share": 0.03674607197161683,
+     "word_count_ratio": 0.9077546882919412,
+     "longest_insert_run": 7
+    }
+   }
+  },
+  {
+   "run": "longscribe-high-accuracy",
+   "product": "LongScribe",
+   "configuration": "LongScribe High Accuracy",
+   "outcome": "completed",
+   "access_class": "admin_diagnostic",
+   "first_run_comparison_set": true,
+   "export_sha256": "ddd889ddd84f8ac26bd3810b21948d9768edce3ad3f8c5b6c76a5a4a093e7e1a",
+   "normalizations": {
+    "N1": {
+     "N": 3946,
+     "S": 198,
+     "D": 178,
+     "I": 823,
+     "errors": 1199,
+     "wer": 0.3038520020273695,
+     "deletion_share": 0.0451089711099848,
+     "insertion_share": 0.20856563608717688,
+     "word_count_ratio": 1.163456664977192,
+     "longest_insert_run": 378,
+     "repeated_novel_6grams": 93,
+     "repetition_flag": true,
+     "per_clip": [
+      {
+       "clip_id": "01-librispeech-5683-32879-0017",
+       "group": "librispeech_test_clean",
+       "S": 1,
+       "D": 0,
+       "I": 0,
+       "N": 39,
+       "wer": 0.02564102564102564
+      },
+      {
+       "clip_id": "02-librispeech-8555-284447-0006",
+       "group": "librispeech_test_clean",
+       "S": 1,
+       "D": 0,
+       "I": 1,
+       "N": 37,
+       "wer": 0.05405405405405406
+      },
+      {
+       "clip_id": "03-librispeech-908-31957-0015",
+       "group": "librispeech_test_clean",
+       "S": 1,
+       "D": 0,
+       "I": 0,
+       "N": 41,
+       "wer": 0.024390243902439025
+      },
+      {
+       "clip_id": "04-librispeech-672-122797-0006",
+       "group": "librispeech_test_clean",
+       "S": 0,
+       "D": 0,
+       "I": 0,
+       "N": 24,
+       "wer": 0.0
+      },
+      {
+       "clip_id": "05-librispeech-7021-79730-0009",
+       "group": "librispeech_test_clean",
+       "S": 1,
+       "D": 1,
+       "I": 0,
+       "N": 30,
+       "wer": 0.06666666666666667
+      },
+      {
+       "clip_id": "06-librispeech-1998-29455-0026",
+       "group": "librispeech_test_other",
+       "S": 2,
+       "D": 0,
+       "I": 0,
+       "N": 41,
+       "wer": 0.04878048780487805
+      },
+      {
+       "clip_id": "07-librispeech-7975-280085-0015",
+       "group": "librispeech_test_other",
+       "S": 0,
+       "D": 0,
+       "I": 0,
+       "N": 52,
+       "wer": 0.0
+      },
+      {
+       "clip_id": "08-librispeech-4350-9170-0057",
+       "group": "librispeech_test_other",
+       "S": 0,
+       "D": 0,
+       "I": 1,
+       "N": 54,
+       "wer": 0.018518518518518517
+      },
+      {
+       "clip_id": "09-librispeech-6432-63722-0004",
+       "group": "librispeech_test_other",
+       "S": 0,
+       "D": 0,
+       "I": 2,
+       "N": 42,
+       "wer": 0.047619047619047616
+      },
+      {
+       "clip_id": "10-librispeech-4852-28319-0003",
+       "group": "librispeech_test_other",
+       "S": 0,
+       "D": 0,
+       "I": 1,
+       "N": 42,
+       "wer": 0.023809523809523808
+      },
+      {
+       "clip_id": "11-ami-ami-corpus-is1009b-01080",
+       "group": "ami_corpus",
+       "S": 9,
+       "D": 1,
+       "I": 503,
+       "N": 138,
+       "wer": 3.717391304347826
+      },
+      {
+       "clip_id": "12-ami-ami-corpus-is1000b-00900",
+       "group": "ami_corpus",
+       "S": 1,
+       "D": 8,
+       "I": 2,
+       "N": 114,
+       "wer": 0.09649122807017543
+      },
+      {
+       "clip_id": "13-ami-ami-corpus-es2011b-01260",
+       "group": "ami_corpus",
+       "S": 8,
+       "D": 6,
+       "I": 8,
+       "N": 225,
+       "wer": 0.09777777777777778
+      },
+      {
+       "clip_id": "14-ami-ami-corpus-ts3012a-00720",
+       "group": "ami_corpus",
+       "S": 12,
+       "D": 6,
+       "I": 16,
+       "N": 188,
+       "wer": 0.18085106382978725
+      },
+      {
+       "clip_id": "15-ami-ami-corpus-es2016c-01620",
+       "group": "ami_corpus",
+       "S": 3,
+       "D": 5,
+       "I": 15,
+       "N": 139,
+       "wer": 0.16546762589928057
+      },
+      {
+       "clip_id": "16-ami-ami-corpus-es2003b-01800",
+       "group": "ami_corpus",
+       "S": 10,
+       "D": 7,
+       "I": 16,
+       "N": 179,
+       "wer": 0.18435754189944134
+      },
+      {
+       "clip_id": "17-ami-ami-corpus-es2014c-01980",
+       "group": "ami_corpus",
+       "S": 17,
+       "D": 20,
+       "I": 9,
+       "N": 200,
+       "wer": 0.23
+      },
+      {
+       "clip_id": "18-ami-ami-corpus-es2006d-01620",
+       "group": "ami_corpus",
+       "S": 14,
+       "D": 17,
+       "I": 11,
+       "N": 215,
+       "wer": 0.19534883720930232
+      },
+      {
+       "clip_id": "19-ami-ami-corpus-in1014-03240",
+       "group": "ami_corpus",
+       "S": 1,
+       "D": 25,
+       "I": 23,
+       "N": 196,
+       "wer": 0.25
+      },
+      {
+       "clip_id": "20-ami-ami-corpus-ib4010-01620",
+       "group": "ami_corpus",
+       "S": 0,
+       "D": 0,
+       "I": 1,
+       "N": 146,
+       "wer": 0.00684931506849315
+      },
+      {
+       "clip_id": "21-icsi-icsi-meeting-corpus-bmr008-01620",
+       "group": "icsi_meeting_corpus",
+       "S": 28,
+       "D": 13,
+       "I": 31,
+       "N": 239,
+       "wer": 0.301255230125523
+      },
+      {
+       "clip_id": "22-icsi-icsi-meeting-corpus-bmr016-01440",
+       "group": "icsi_meeting_corpus",
+       "S": 16,
+       "D": 16,
+       "I": 33,
+       "N": 210,
+       "wer": 0.30952380952380953
+      },
+      {
+       "clip_id": "23-icsi-icsi-meeting-corpus-bro013-00900",
+       "group": "icsi_meeting_corpus",
+       "S": 7,
+       "D": 3,
+       "I": 10,
+       "N": 134,
+       "wer": 0.14925373134328357
+      },
+      {
+       "clip_id": "24-icsi-icsi-meeting-corpus-bmr018-01620",
+       "group": "icsi_meeting_corpus",
+       "S": 3,
+       "D": 6,
+       "I": 22,
+       "N": 175,
+       "wer": 0.17714285714285713
+      },
+      {
+       "clip_id": "25-icsi-icsi-meeting-corpus-bmr015-02160",
+       "group": "icsi_meeting_corpus",
+       "S": 15,
+       "D": 2,
+       "I": 25,
+       "N": 200,
+       "wer": 0.21
+      },
+      {
+       "clip_id": "26-icsi-icsi-meeting-corpus-bmr020-02880",
+       "group": "icsi_meeting_corpus",
+       "S": 16,
+       "D": 15,
+       "I": 31,
+       "N": 214,
+       "wer": 0.2897196261682243
+      },
+      {
+       "clip_id": "27-icsi-icsi-meeting-corpus-bns001-05040",
+       "group": "icsi_meeting_corpus",
+       "S": 11,
+       "D": 4,
+       "I": 21,
+       "N": 120,
+       "wer": 0.3
+      },
+      {
+       "clip_id": "28-icsi-icsi-meeting-corpus-bro004-02520",
+       "group": "icsi_meeting_corpus",
+       "S": 5,
+       "D": 9,
+       "I": 13,
+       "N": 166,
+       "wer": 0.16265060240963855
+      },
+      {
+       "clip_id": "29-icsi-icsi-meeting-corpus-bmr029-01260",
+       "group": "icsi_meeting_corpus",
+       "S": 8,
+       "D": 3,
+       "I": 18,
+       "N": 167,
+       "wer": 0.17365269461077845
+      },
+      {
+       "clip_id": "30-icsi-icsi-meeting-corpus-bed010-00180",
+       "group": "icsi_meeting_corpus",
+       "S": 8,
+       "D": 11,
+       "I": 10,
+       "N": 179,
+       "wer": 0.16201117318435754
+      }
+     ],
+     "macro_wer_clips": 0.25564079955422364,
+     "per_group": {
+      "librispeech_test_clean": {
+       "wer": 0.03508771929824561,
+       "N": 171,
+       "S": 4,
+       "D": 1,
+       "I": 1,
+       "clips": 5,
+       "clusters": 5
+      },
+      "librispeech_test_other": {
+       "wer": 0.025974025974025976,
+       "N": 231,
+       "S": 2,
+       "D": 0,
+       "I": 4,
+       "clips": 5,
+       "clusters": 5
+      },
+      "ami_corpus": {
+       "wer": 0.44482758620689655,
+       "N": 1740,
+       "S": 75,
+       "D": 95,
+       "I": 604,
+       "clips": 10,
+       "clusters": 9
+      },
+      "icsi_meeting_corpus": {
+       "wer": 0.22893569844789358,
+       "N": 1804,
+       "S": 117,
+       "D": 82,
+       "I": 214,
+       "clips": 10,
+       "clusters": 3
+      }
+     },
+     "macro_wer_groups": 0.18370625748176544,
+     "ci95_cluster": [
+      0.1314839618065005,
+      0.7052506256193211
+     ],
+     "ci95_cluster_stratified": [
+      0.14220953754264773,
+      0.600913493625149
+     ],
+     "ci95_clip_aligned": [
+      0.15221058171990912,
+      0.5791448927149923
+     ]
+    },
+    "N2": {
+     "N": 4016,
+     "S": 253,
+     "D": 218,
+     "I": 737,
+     "errors": 1208,
+     "wer": 0.300796812749004,
+     "deletion_share": 0.054282868525896415,
+     "insertion_share": 0.18351593625498008,
+     "word_count_ratio": 1.1292330677290836,
+     "longest_insert_run": 306
+    },
+    "N3": {
+     "N": 3946,
+     "S": 198,
+     "D": 178,
+     "I": 823,
+     "errors": 1199,
+     "wer": 0.3038520020273695,
+     "deletion_share": 0.0451089711099848,
+     "insertion_share": 0.20856563608717688,
+     "word_count_ratio": 1.163456664977192,
+     "longest_insert_run": 378
+    }
+   }
+  },
+  {
+   "run": "longscribe-high-accuracy-repeat-1",
+   "product": "LongScribe",
+   "configuration": "LongScribe High Accuracy (repeat 1 of 4, after fix #1595)",
+   "outcome": "completed",
+   "access_class": "admin_diagnostic",
+   "first_run_comparison_set": false,
+   "export_sha256": "419746be5dc8cdbaf79a53f21f098e7cad4d46559729c8a3abff068da3dfc8ba",
+   "normalizations": {
+    "N1": {
+     "N": 3946,
+     "S": 193,
+     "D": 188,
+     "I": 305,
+     "errors": 686,
+     "wer": 0.17384693360364928,
+     "deletion_share": 0.0476431829700963,
+     "insertion_share": 0.07729346173340092,
+     "word_count_ratio": 1.0296502787633046,
+     "longest_insert_run": 9,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "per_clip": [
+      {
+       "clip_id": "01-librispeech-5683-32879-0017",
+       "group": "librispeech_test_clean",
+       "S": 1,
+       "D": 0,
+       "I": 0,
+       "N": 39,
+       "wer": 0.02564102564102564
+      },
+      {
+       "clip_id": "02-librispeech-8555-284447-0006",
+       "group": "librispeech_test_clean",
+       "S": 1,
+       "D": 0,
+       "I": 1,
+       "N": 37,
+       "wer": 0.05405405405405406
+      },
+      {
+       "clip_id": "03-librispeech-908-31957-0015",
+       "group": "librispeech_test_clean",
+       "S": 1,
+       "D": 0,
+       "I": 0,
+       "N": 41,
+       "wer": 0.024390243902439025
+      },
+      {
+       "clip_id": "04-librispeech-672-122797-0006",
+       "group": "librispeech_test_clean",
+       "S": 0,
+       "D": 0,
+       "I": 0,
+       "N": 24,
+       "wer": 0.0
+      },
+      {
+       "clip_id": "05-librispeech-7021-79730-0009",
+       "group": "librispeech_test_clean",
+       "S": 1,
+       "D": 1,
+       "I": 0,
+       "N": 30,
+       "wer": 0.06666666666666667
+      },
+      {
+       "clip_id": "06-librispeech-1998-29455-0026",
+       "group": "librispeech_test_other",
+       "S": 2,
+       "D": 0,
+       "I": 0,
+       "N": 41,
+       "wer": 0.04878048780487805
+      },
+      {
+       "clip_id": "07-librispeech-7975-280085-0015",
+       "group": "librispeech_test_other",
+       "S": 0,
+       "D": 0,
+       "I": 0,
+       "N": 52,
+       "wer": 0.0
+      },
+      {
+       "clip_id": "08-librispeech-4350-9170-0057",
+       "group": "librispeech_test_other",
+       "S": 0,
+       "D": 0,
+       "I": 1,
+       "N": 54,
+       "wer": 0.018518518518518517
+      },
+      {
+       "clip_id": "09-librispeech-6432-63722-0004",
+       "group": "librispeech_test_other",
+       "S": 0,
+       "D": 0,
+       "I": 2,
+       "N": 42,
+       "wer": 0.047619047619047616
+      },
+      {
+       "clip_id": "10-librispeech-4852-28319-0003",
+       "group": "librispeech_test_other",
+       "S": 0,
+       "D": 0,
+       "I": 1,
+       "N": 42,
+       "wer": 0.023809523809523808
+      },
+      {
+       "clip_id": "11-ami-ami-corpus-is1009b-01080",
+       "group": "ami_corpus",
+       "S": 3,
+       "D": 7,
+       "I": 2,
+       "N": 138,
+       "wer": 0.08695652173913043
+      },
+      {
+       "clip_id": "12-ami-ami-corpus-is1000b-00900",
+       "group": "ami_corpus",
+       "S": 1,
+       "D": 8,
+       "I": 2,
+       "N": 114,
+       "wer": 0.09649122807017543
+      },
+      {
+       "clip_id": "13-ami-ami-corpus-es2011b-01260",
+       "group": "ami_corpus",
+       "S": 6,
+       "D": 8,
+       "I": 7,
+       "N": 225,
+       "wer": 0.09333333333333334
+      },
+      {
+       "clip_id": "14-ami-ami-corpus-ts3012a-00720",
+       "group": "ami_corpus",
+       "S": 13,
+       "D": 3,
+       "I": 13,
+       "N": 188,
+       "wer": 0.15425531914893617
+      },
+      {
+       "clip_id": "15-ami-ami-corpus-es2016c-01620",
+       "group": "ami_corpus",
+       "S": 3,
+       "D": 5,
+       "I": 15,
+       "N": 139,
+       "wer": 0.16546762589928057
+      },
+      {
+       "clip_id": "16-ami-ami-corpus-es2003b-01800",
+       "group": "ami_corpus",
+       "S": 10,
+       "D": 7,
+       "I": 13,
+       "N": 179,
+       "wer": 0.16759776536312848
+      },
+      {
+       "clip_id": "17-ami-ami-corpus-es2014c-01980",
+       "group": "ami_corpus",
+       "S": 15,
+       "D": 19,
+       "I": 8,
+       "N": 200,
+       "wer": 0.21
+      },
+      {
+       "clip_id": "18-ami-ami-corpus-es2006d-01620",
+       "group": "ami_corpus",
+       "S": 11,
+       "D": 22,
+       "I": 13,
+       "N": 215,
+       "wer": 0.21395348837209302
+      },
+      {
+       "clip_id": "19-ami-ami-corpus-in1014-03240",
+       "group": "ami_corpus",
+       "S": 1,
+       "D": 25,
+       "I": 22,
+       "N": 196,
+       "wer": 0.24489795918367346
+      },
+      {
+       "clip_id": "20-ami-ami-corpus-ib4010-01620",
+       "group": "ami_corpus",
+       "S": 0,
+       "D": 0,
+       "I": 1,
+       "N": 146,
+       "wer": 0.00684931506849315
+      },
+      {
+       "clip_id": "21-icsi-icsi-meeting-corpus-bmr008-01620",
+       "group": "icsi_meeting_corpus",
+       "S": 35,
+       "D": 10,
+       "I": 23,
+       "N": 239,
+       "wer": 0.28451882845188287
+      },
+      {
+       "clip_id": "22-icsi-icsi-meeting-corpus-bmr016-01440",
+       "group": "icsi_meeting_corpus",
+       "S": 15,
+       "D": 18,
+       "I": 33,
+       "N": 210,
+       "wer": 0.3142857142857143
+      },
+      {
+       "clip_id": "23-icsi-icsi-meeting-corpus-bro013-00900",
+       "group": "icsi_meeting_corpus",
+       "S": 5,
+       "D": 5,
+       "I": 10,
+       "N": 134,
+       "wer": 0.14925373134328357
+      },
+      {
+       "clip_id": "24-icsi-icsi-meeting-corpus-bmr018-01620",
+       "group": "icsi_meeting_corpus",
+       "S": 3,
+       "D": 6,
+       "I": 22,
+       "N": 175,
+       "wer": 0.17714285714285713
+      },
+      {
+       "clip_id": "25-icsi-icsi-meeting-corpus-bmr015-02160",
+       "group": "icsi_meeting_corpus",
+       "S": 15,
+       "D": 2,
+       "I": 24,
+       "N": 200,
+       "wer": 0.205
+      },
+      {
+       "clip_id": "26-icsi-icsi-meeting-corpus-bmr020-02880",
+       "group": "icsi_meeting_corpus",
+       "S": 17,
+       "D": 16,
+       "I": 30,
+       "N": 214,
+       "wer": 0.29439252336448596
+      },
+      {
+       "clip_id": "27-icsi-icsi-meeting-corpus-bns001-05040",
+       "group": "icsi_meeting_corpus",
+       "S": 12,
+       "D": 4,
+       "I": 21,
+       "N": 120,
+       "wer": 0.30833333333333335
+      },
+      {
+       "clip_id": "28-icsi-icsi-meeting-corpus-bro004-02520",
+       "group": "icsi_meeting_corpus",
+       "S": 6,
+       "D": 9,
+       "I": 13,
+       "N": 166,
+       "wer": 0.1686746987951807
+      },
+      {
+       "clip_id": "29-icsi-icsi-meeting-corpus-bmr029-01260",
+       "group": "icsi_meeting_corpus",
+       "S": 8,
+       "D": 2,
+       "I": 18,
+       "N": 167,
+       "wer": 0.16766467065868262
+      },
+      {
+       "clip_id": "30-icsi-icsi-meeting-corpus-bed010-00180",
+       "group": "icsi_meeting_corpus",
+       "S": 8,
+       "D": 11,
+       "I": 10,
+       "N": 179,
+       "wer": 0.16201117318435754
+      }
+     ],
+     "macro_wer_clips": 0.1326853218251392,
+     "per_group": {
+      "librispeech_test_clean": {
+       "wer": 0.03508771929824561,
+       "N": 171,
+       "S": 4,
+       "D": 1,
+       "I": 1,
+       "clips": 5,
+       "clusters": 5
+      },
+      "librispeech_test_other": {
+       "wer": 0.025974025974025976,
+       "N": 231,
+       "S": 2,
+       "D": 0,
+       "I": 4,
+       "clips": 5,
+       "clusters": 5
+      },
+      "ami_corpus": {
+       "wer": 0.1511494252873563,
+       "N": 1740,
+       "S": 63,
+       "D": 104,
+       "I": 96,
+       "clips": 10,
+       "clusters": 9
+      },
+      "icsi_meeting_corpus": {
+       "wer": 0.2278270509977827,
+       "N": 1804,
+       "S": 124,
+       "D": 83,
+       "I": 204,
+       "clips": 10,
+       "clusters": 3
+      }
+     },
+     "macro_wer_groups": 0.11000955538935264,
+     "ci95_cluster": [
+      0.1093640847081567,
+      0.20508888125875901
+     ],
+     "ci95_cluster_stratified": [
+      0.122931648254715,
+      0.19849193016195735
+     ],
+     "ci95_clip_aligned": [
+      0.1378391788720356,
+      0.20557373938698797
+     ]
+    },
+    "N2": {
+     "N": 4016,
+     "S": 227,
+     "D": 244,
+     "I": 243,
+     "errors": 714,
+     "wer": 0.17778884462151395,
+     "deletion_share": 0.060756972111553786,
+     "insertion_share": 0.06050796812749004,
+     "word_count_ratio": 0.9997509960159362,
+     "longest_insert_run": 7
+    },
+    "N3": {
+     "N": 3946,
+     "S": 193,
+     "D": 188,
+     "I": 305,
+     "errors": 686,
+     "wer": 0.17384693360364928,
+     "deletion_share": 0.0476431829700963,
+     "insertion_share": 0.07729346173340092,
+     "word_count_ratio": 1.0296502787633046,
+     "longest_insert_run": 9
+    }
+   }
+  },
+  {
+   "run": "longscribe-high-accuracy-repeat-2",
+   "product": "LongScribe",
+   "configuration": "LongScribe High Accuracy (repeat 2 of 4, after fix #1595)",
+   "outcome": "completed",
+   "access_class": "admin_diagnostic",
+   "first_run_comparison_set": false,
+   "export_sha256": "7dbc7c7ce63151d267ee11225e0a4ac44c6f61dc3b3a9e5a4f4b1d3fa2b79e02",
+   "normalizations": {
+    "N1": {
+     "N": 3946,
+     "S": 200,
+     "D": 186,
+     "I": 315,
+     "errors": 701,
+     "wer": 0.17764825139381651,
+     "deletion_share": 0.047136340598074,
+     "insertion_share": 0.07982767359351242,
+     "word_count_ratio": 1.0326913329954384,
+     "longest_insert_run": 9,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "per_clip": [
+      {
+       "clip_id": "01-librispeech-5683-32879-0017",
+       "group": "librispeech_test_clean",
+       "S": 1,
+       "D": 0,
+       "I": 0,
+       "N": 39,
+       "wer": 0.02564102564102564
+      },
+      {
+       "clip_id": "02-librispeech-8555-284447-0006",
+       "group": "librispeech_test_clean",
+       "S": 1,
+       "D": 0,
+       "I": 1,
+       "N": 37,
+       "wer": 0.05405405405405406
+      },
+      {
+       "clip_id": "03-librispeech-908-31957-0015",
+       "group": "librispeech_test_clean",
+       "S": 1,
+       "D": 0,
+       "I": 0,
+       "N": 41,
+       "wer": 0.024390243902439025
+      },
+      {
+       "clip_id": "04-librispeech-672-122797-0006",
+       "group": "librispeech_test_clean",
+       "S": 0,
+       "D": 0,
+       "I": 0,
+       "N": 24,
+       "wer": 0.0
+      },
+      {
+       "clip_id": "05-librispeech-7021-79730-0009",
+       "group": "librispeech_test_clean",
+       "S": 1,
+       "D": 1,
+       "I": 0,
+       "N": 30,
+       "wer": 0.06666666666666667
+      },
+      {
+       "clip_id": "06-librispeech-1998-29455-0026",
+       "group": "librispeech_test_other",
+       "S": 2,
+       "D": 0,
+       "I": 0,
+       "N": 41,
+       "wer": 0.04878048780487805
+      },
+      {
+       "clip_id": "07-librispeech-7975-280085-0015",
+       "group": "librispeech_test_other",
+       "S": 0,
+       "D": 0,
+       "I": 0,
+       "N": 52,
+       "wer": 0.0
+      },
+      {
+       "clip_id": "08-librispeech-4350-9170-0057",
+       "group": "librispeech_test_other",
+       "S": 0,
+       "D": 0,
+       "I": 1,
+       "N": 54,
+       "wer": 0.018518518518518517
+      },
+      {
+       "clip_id": "09-librispeech-6432-63722-0004",
+       "group": "librispeech_test_other",
+       "S": 0,
+       "D": 0,
+       "I": 2,
+       "N": 42,
+       "wer": 0.047619047619047616
+      },
+      {
+       "clip_id": "10-librispeech-4852-28319-0003",
+       "group": "librispeech_test_other",
+       "S": 0,
+       "D": 0,
+       "I": 1,
+       "N": 42,
+       "wer": 0.023809523809523808
+      },
+      {
+       "clip_id": "11-ami-ami-corpus-is1009b-01080",
+       "group": "ami_corpus",
+       "S": 3,
+       "D": 6,
+       "I": 5,
+       "N": 138,
+       "wer": 0.10144927536231885
+      },
+      {
+       "clip_id": "12-ami-ami-corpus-is1000b-00900",
+       "group": "ami_corpus",
+       "S": 1,
+       "D": 8,
+       "I": 2,
+       "N": 114,
+       "wer": 0.09649122807017543
+      },
+      {
+       "clip_id": "13-ami-ami-corpus-es2011b-01260",
+       "group": "ami_corpus",
+       "S": 10,
+       "D": 5,
+       "I": 10,
+       "N": 225,
+       "wer": 0.1111111111111111
+      },
+      {
+       "clip_id": "14-ami-ami-corpus-ts3012a-00720",
+       "group": "ami_corpus",
+       "S": 11,
+       "D": 6,
+       "I": 16,
+       "N": 188,
+       "wer": 0.17553191489361702
+      },
+      {
+       "clip_id": "15-ami-ami-corpus-es2016c-01620",
+       "group": "ami_corpus",
+       "S": 3,
+       "D": 5,
+       "I": 15,
+       "N": 139,
+       "wer": 0.16546762589928057
+      },
+      {
+       "clip_id": "16-ami-ami-corpus-es2003b-01800",
+       "group": "ami_corpus",
+       "S": 10,
+       "D": 7,
+       "I": 14,
+       "N": 179,
+       "wer": 0.17318435754189945
+      },
+      {
+       "clip_id": "17-ami-ami-corpus-es2014c-01980",
+       "group": "ami_corpus",
+       "S": 16,
+       "D": 19,
+       "I": 7,
+       "N": 200,
+       "wer": 0.21
+      },
+      {
+       "clip_id": "18-ami-ami-corpus-es2006d-01620",
+       "group": "ami_corpus",
+       "S": 13,
+       "D": 20,
+       "I": 13,
+       "N": 215,
+       "wer": 0.21395348837209302
+      },
+      {
+       "clip_id": "19-ami-ami-corpus-in1014-03240",
+       "group": "ami_corpus",
+       "S": 1,
+       "D": 25,
+       "I": 26,
+       "N": 196,
+       "wer": 0.2653061224489796
+      },
+      {
+       "clip_id": "20-ami-ami-corpus-ib4010-01620",
+       "group": "ami_corpus",
+       "S": 0,
+       "D": 0,
+       "I": 1,
+       "N": 146,
+       "wer": 0.00684931506849315
+      },
+      {
+       "clip_id": "21-icsi-icsi-meeting-corpus-bmr008-01620",
+       "group": "icsi_meeting_corpus",
+       "S": 35,
+       "D": 13,
+       "I": 23,
+       "N": 239,
+       "wer": 0.29707112970711297
+      },
+      {
+       "clip_id": "22-icsi-icsi-meeting-corpus-bmr016-01440",
+       "group": "icsi_meeting_corpus",
+       "S": 17,
+       "D": 16,
+       "I": 31,
+       "N": 210,
+       "wer": 0.3047619047619048
+      },
+      {
+       "clip_id": "23-icsi-icsi-meeting-corpus-bro013-00900",
+       "group": "icsi_meeting_corpus",
+       "S": 7,
+       "D": 3,
+       "I": 10,
+       "N": 134,
+       "wer": 0.14925373134328357
+      },
+      {
+       "clip_id": "24-icsi-icsi-meeting-corpus-bmr018-01620",
+       "group": "icsi_meeting_corpus",
+       "S": 3,
+       "D": 6,
+       "I": 22,
+       "N": 175,
+       "wer": 0.17714285714285713
+      },
+      {
+       "clip_id": "25-icsi-icsi-meeting-corpus-bmr015-02160",
+       "group": "icsi_meeting_corpus",
+       "S": 16,
+       "D": 2,
+       "I": 24,
+       "N": 200,
+       "wer": 0.21
+      },
+      {
+       "clip_id": "26-icsi-icsi-meeting-corpus-bmr020-02880",
+       "group": "icsi_meeting_corpus",
+       "S": 15,
+       "D": 16,
+       "I": 29,
+       "N": 214,
+       "wer": 0.2803738317757009
+      },
+      {
+       "clip_id": "27-icsi-icsi-meeting-corpus-bns001-05040",
+       "group": "icsi_meeting_corpus",
+       "S": 11,
+       "D": 4,
+       "I": 21,
+       "N": 120,
+       "wer": 0.3
+      },
+      {
+       "clip_id": "28-icsi-icsi-meeting-corpus-bro004-02520",
+       "group": "icsi_meeting_corpus",
+       "S": 6,
+       "D": 9,
+       "I": 13,
+       "N": 166,
+       "wer": 0.1686746987951807
+      },
+      {
+       "clip_id": "29-icsi-icsi-meeting-corpus-bmr029-01260",
+       "group": "icsi_meeting_corpus",
+       "S": 8,
+       "D": 4,
+       "I": 18,
+       "N": 167,
+       "wer": 0.17964071856287425
+      },
+      {
+       "clip_id": "30-icsi-icsi-meeting-corpus-bed010-00180",
+       "group": "icsi_meeting_corpus",
+       "S": 8,
+       "D": 11,
+       "I": 10,
+       "N": 179,
+       "wer": 0.16201117318435754
+      }
+     ],
+     "macro_wer_clips": 0.13525846840191308,
+     "per_group": {
+      "librispeech_test_clean": {
+       "wer": 0.03508771929824561,
+       "N": 171,
+       "S": 4,
+       "D": 1,
+       "I": 1,
+       "clips": 5,
+       "clusters": 5
+      },
+      "librispeech_test_other": {
+       "wer": 0.025974025974025976,
+       "N": 231,
+       "S": 2,
+       "D": 0,
+       "I": 4,
+       "clips": 5,
+       "clusters": 5
+      },
+      "ami_corpus": {
+       "wer": 0.15977011494252874,
+       "N": 1740,
+       "S": 68,
+       "D": 101,
+       "I": 109,
+       "clips": 10,
+       "clusters": 9
+      },
+      "icsi_meeting_corpus": {
+       "wer": 0.2278270509977827,
+       "N": 1804,
+       "S": 126,
+       "D": 84,
+       "I": 201,
+       "clips": 10,
+       "clusters": 3
+      }
+     },
+     "macro_wer_groups": 0.11216472780314576,
+     "ci95_cluster": [
+      0.11483374905089852,
+      0.20706268371655345
+     ],
+     "ci95_cluster_stratified": [
+      0.12767654808959156,
+      0.20118189799327546
+     ],
+     "ci95_clip_aligned": [
+      0.14268662062906198,
+      0.20761100715637168
+     ]
+    },
+    "N2": {
+     "N": 4016,
+     "S": 243,
+     "D": 236,
+     "I": 249,
+     "errors": 728,
+     "wer": 0.18127490039840638,
+     "deletion_share": 0.05876494023904383,
+     "insertion_share": 0.06200199203187251,
+     "word_count_ratio": 1.0032370517928286,
+     "longest_insert_run": 7
+    },
+    "N3": {
+     "N": 3946,
+     "S": 200,
+     "D": 186,
+     "I": 315,
+     "errors": 701,
+     "wer": 0.17764825139381651,
+     "deletion_share": 0.047136340598074,
+     "insertion_share": 0.07982767359351242,
+     "word_count_ratio": 1.0326913329954384,
+     "longest_insert_run": 9
+    }
+   }
+  },
+  {
+   "run": "longscribe-high-accuracy-repeat-3",
+   "product": "LongScribe",
+   "configuration": "LongScribe High Accuracy (repeat 3 of 4, after fix #1595)",
+   "outcome": "completed",
+   "access_class": "admin_diagnostic",
+   "first_run_comparison_set": false,
+   "export_sha256": "2a3f1c063e764cbdc2cbf831d05b2637ccd866cc8297d1ed57217e17f45982ce",
+   "normalizations": {
+    "N1": {
+     "N": 3946,
+     "S": 194,
+     "D": 187,
+     "I": 317,
+     "errors": 698,
+     "wer": 0.17688798783578308,
+     "deletion_share": 0.047389761784085147,
+     "insertion_share": 0.08033451596553472,
+     "word_count_ratio": 1.0329447541814496,
+     "longest_insert_run": 10,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "per_clip": [
+      {
+       "clip_id": "01-librispeech-5683-32879-0017",
+       "group": "librispeech_test_clean",
+       "S": 1,
+       "D": 0,
+       "I": 0,
+       "N": 39,
+       "wer": 0.02564102564102564
+      },
+      {
+       "clip_id": "02-librispeech-8555-284447-0006",
+       "group": "librispeech_test_clean",
+       "S": 1,
+       "D": 0,
+       "I": 1,
+       "N": 37,
+       "wer": 0.05405405405405406
+      },
+      {
+       "clip_id": "03-librispeech-908-31957-0015",
+       "group": "librispeech_test_clean",
+       "S": 1,
+       "D": 0,
+       "I": 0,
+       "N": 41,
+       "wer": 0.024390243902439025
+      },
+      {
+       "clip_id": "04-librispeech-672-122797-0006",
+       "group": "librispeech_test_clean",
+       "S": 0,
+       "D": 0,
+       "I": 0,
+       "N": 24,
+       "wer": 0.0
+      },
+      {
+       "clip_id": "05-librispeech-7021-79730-0009",
+       "group": "librispeech_test_clean",
+       "S": 1,
+       "D": 1,
+       "I": 0,
+       "N": 30,
+       "wer": 0.06666666666666667
+      },
+      {
+       "clip_id": "06-librispeech-1998-29455-0026",
+       "group": "librispeech_test_other",
+       "S": 2,
+       "D": 0,
+       "I": 0,
+       "N": 41,
+       "wer": 0.04878048780487805
+      },
+      {
+       "clip_id": "07-librispeech-7975-280085-0015",
+       "group": "librispeech_test_other",
+       "S": 0,
+       "D": 0,
+       "I": 0,
+       "N": 52,
+       "wer": 0.0
+      },
+      {
+       "clip_id": "08-librispeech-4350-9170-0057",
+       "group": "librispeech_test_other",
+       "S": 0,
+       "D": 0,
+       "I": 1,
+       "N": 54,
+       "wer": 0.018518518518518517
+      },
+      {
+       "clip_id": "09-librispeech-6432-63722-0004",
+       "group": "librispeech_test_other",
+       "S": 0,
+       "D": 0,
+       "I": 2,
+       "N": 42,
+       "wer": 0.047619047619047616
+      },
+      {
+       "clip_id": "10-librispeech-4852-28319-0003",
+       "group": "librispeech_test_other",
+       "S": 0,
+       "D": 0,
+       "I": 1,
+       "N": 42,
+       "wer": 0.023809523809523808
+      },
+      {
+       "clip_id": "11-ami-ami-corpus-is1009b-01080",
+       "group": "ami_corpus",
+       "S": 4,
+       "D": 7,
+       "I": 4,
+       "N": 138,
+       "wer": 0.10869565217391304
+      },
+      {
+       "clip_id": "12-ami-ami-corpus-is1000b-00900",
+       "group": "ami_corpus",
+       "S": 1,
+       "D": 8,
+       "I": 1,
+       "N": 114,
+       "wer": 0.08771929824561403
+      },
+      {
+       "clip_id": "13-ami-ami-corpus-es2011b-01260",
+       "group": "ami_corpus",
+       "S": 6,
+       "D": 6,
+       "I": 8,
+       "N": 225,
+       "wer": 0.08888888888888889
+      },
+      {
+       "clip_id": "14-ami-ami-corpus-ts3012a-00720",
+       "group": "ami_corpus",
+       "S": 12,
+       "D": 6,
+       "I": 17,
+       "N": 188,
+       "wer": 0.18617021276595744
+      },
+      {
+       "clip_id": "15-ami-ami-corpus-es2016c-01620",
+       "group": "ami_corpus",
+       "S": 2,
+       "D": 4,
+       "I": 13,
+       "N": 139,
+       "wer": 0.1366906474820144
+      },
+      {
+       "clip_id": "16-ami-ami-corpus-es2003b-01800",
+       "group": "ami_corpus",
+       "S": 10,
+       "D": 7,
+       "I": 12,
+       "N": 179,
+       "wer": 0.16201117318435754
+      },
+      {
+       "clip_id": "17-ami-ami-corpus-es2014c-01980",
+       "group": "ami_corpus",
+       "S": 16,
+       "D": 20,
+       "I": 3,
+       "N": 200,
+       "wer": 0.195
+      },
+      {
+       "clip_id": "18-ami-ami-corpus-es2006d-01620",
+       "group": "ami_corpus",
+       "S": 12,
+       "D": 21,
+       "I": 13,
+       "N": 215,
+       "wer": 0.21395348837209302
+      },
+      {
+       "clip_id": "19-ami-ami-corpus-in1014-03240",
+       "group": "ami_corpus",
+       "S": 1,
+       "D": 25,
+       "I": 24,
+       "N": 196,
+       "wer": 0.25510204081632654
+      },
+      {
+       "clip_id": "20-ami-ami-corpus-ib4010-01620",
+       "group": "ami_corpus",
+       "S": 0,
+       "D": 0,
+       "I": 1,
+       "N": 146,
+       "wer": 0.00684931506849315
+      },
+      {
+       "clip_id": "21-icsi-icsi-meeting-corpus-bmr008-01620",
+       "group": "icsi_meeting_corpus",
+       "S": 29,
+       "D": 12,
+       "I": 34,
+       "N": 239,
+       "wer": 0.3138075313807531
+      },
+      {
+       "clip_id": "22-icsi-icsi-meeting-corpus-bmr016-01440",
+       "group": "icsi_meeting_corpus",
+       "S": 17,
+       "D": 16,
+       "I": 31,
+       "N": 210,
+       "wer": 0.3047619047619048
+      },
+      {
+       "clip_id": "23-icsi-icsi-meeting-corpus-bro013-00900",
+       "group": "icsi_meeting_corpus",
+       "S": 7,
+       "D": 3,
+       "I": 10,
+       "N": 134,
+       "wer": 0.14925373134328357
+      },
+      {
+       "clip_id": "24-icsi-icsi-meeting-corpus-bmr018-01620",
+       "group": "icsi_meeting_corpus",
+       "S": 3,
+       "D": 6,
+       "I": 22,
+       "N": 175,
+       "wer": 0.17714285714285713
+      },
+      {
+       "clip_id": "25-icsi-icsi-meeting-corpus-bmr015-02160",
+       "group": "icsi_meeting_corpus",
+       "S": 15,
+       "D": 2,
+       "I": 26,
+       "N": 200,
+       "wer": 0.215
+      },
+      {
+       "clip_id": "26-icsi-icsi-meeting-corpus-bmr020-02880",
+       "group": "icsi_meeting_corpus",
+       "S": 17,
+       "D": 15,
+       "I": 30,
+       "N": 214,
+       "wer": 0.2897196261682243
+      },
+      {
+       "clip_id": "27-icsi-icsi-meeting-corpus-bns001-05040",
+       "group": "icsi_meeting_corpus",
+       "S": 13,
+       "D": 4,
+       "I": 21,
+       "N": 120,
+       "wer": 0.31666666666666665
+      },
+      {
+       "clip_id": "28-icsi-icsi-meeting-corpus-bro004-02520",
+       "group": "icsi_meeting_corpus",
+       "S": 8,
+       "D": 9,
+       "I": 14,
+       "N": 166,
+       "wer": 0.18674698795180722
+      },
+      {
+       "clip_id": "29-icsi-icsi-meeting-corpus-bmr029-01260",
+       "group": "icsi_meeting_corpus",
+       "S": 7,
+       "D": 4,
+       "I": 18,
+       "N": 167,
+       "wer": 0.17365269461077845
+      },
+      {
+       "clip_id": "30-icsi-icsi-meeting-corpus-bed010-00180",
+       "group": "icsi_meeting_corpus",
+       "S": 8,
+       "D": 11,
+       "I": 10,
+       "N": 179,
+       "wer": 0.16201117318435754
+      }
+     ],
+     "macro_wer_clips": 0.13464411527414816,
+     "per_group": {
+      "librispeech_test_clean": {
+       "wer": 0.03508771929824561,
+       "N": 171,
+       "S": 4,
+       "D": 1,
+       "I": 1,
+       "clips": 5,
+       "clusters": 5
+      },
+      "librispeech_test_other": {
+       "wer": 0.025974025974025976,
+       "N": 231,
+       "S": 2,
+       "D": 0,
+       "I": 4,
+       "clips": 5,
+       "clusters": 5
+      },
+      "ami_corpus": {
+       "wer": 0.15172413793103448,
+       "N": 1740,
+       "S": 64,
+       "D": 104,
+       "I": 96,
+       "clips": 10,
+       "clusters": 9
+      },
+      "icsi_meeting_corpus": {
+       "wer": 0.23392461197339245,
+       "N": 1804,
+       "S": 124,
+       "D": 82,
+       "I": 216,
+       "clips": 10,
+       "clusters": 3
+      }
+     },
+     "macro_wer_groups": 0.11167762379417463,
+     "ci95_cluster": [
+      0.11006339412496155,
+      0.20968069907717576
+     ],
+     "ci95_cluster_stratified": [
+      0.12352357629035628,
+      0.20248475891825635
+     ],
+     "ci95_clip_aligned": [
+      0.13980898103512407,
+      0.20963310173721247
+     ]
+    },
+    "N2": {
+     "N": 4016,
+     "S": 228,
+     "D": 244,
+     "I": 257,
+     "errors": 729,
+     "wer": 0.18152390438247012,
+     "deletion_share": 0.060756972111553786,
+     "insertion_share": 0.06399402390438247,
+     "word_count_ratio": 1.0032370517928286,
+     "longest_insert_run": 7
+    },
+    "N3": {
+     "N": 3946,
+     "S": 194,
+     "D": 187,
+     "I": 317,
+     "errors": 698,
+     "wer": 0.17688798783578308,
+     "deletion_share": 0.047389761784085147,
+     "insertion_share": 0.08033451596553472,
+     "word_count_ratio": 1.0329447541814496,
+     "longest_insert_run": 10
+    }
+   }
+  },
+  {
+   "run": "longscribe-high-accuracy-repeat-4",
+   "product": "LongScribe",
+   "configuration": "LongScribe High Accuracy (repeat 4 of 4, after fix #1595)",
+   "outcome": "completed",
+   "access_class": "admin_diagnostic",
+   "first_run_comparison_set": false,
+   "export_sha256": "78a414b045b9ed03387863f7d31762909454bdb693955c296c61777fa2e36738",
+   "normalizations": {
+    "N1": {
+     "N": 3946,
+     "S": 206,
+     "D": 190,
+     "I": 320,
+     "errors": 716,
+     "wer": 0.18144956918398378,
+     "deletion_share": 0.0481500253421186,
+     "insertion_share": 0.08109477952356817,
+     "word_count_ratio": 1.0329447541814496,
+     "longest_insert_run": 9,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "per_clip": [
+      {
+       "clip_id": "01-librispeech-5683-32879-0017",
+       "group": "librispeech_test_clean",
+       "S": 1,
+       "D": 0,
+       "I": 0,
+       "N": 39,
+       "wer": 0.02564102564102564
+      },
+      {
+       "clip_id": "02-librispeech-8555-284447-0006",
+       "group": "librispeech_test_clean",
+       "S": 1,
+       "D": 0,
+       "I": 1,
+       "N": 37,
+       "wer": 0.05405405405405406
+      },
+      {
+       "clip_id": "03-librispeech-908-31957-0015",
+       "group": "librispeech_test_clean",
+       "S": 1,
+       "D": 0,
+       "I": 0,
+       "N": 41,
+       "wer": 0.024390243902439025
+      },
+      {
+       "clip_id": "04-librispeech-672-122797-0006",
+       "group": "librispeech_test_clean",
+       "S": 0,
+       "D": 0,
+       "I": 0,
+       "N": 24,
+       "wer": 0.0
+      },
+      {
+       "clip_id": "05-librispeech-7021-79730-0009",
+       "group": "librispeech_test_clean",
+       "S": 1,
+       "D": 1,
+       "I": 0,
+       "N": 30,
+       "wer": 0.06666666666666667
+      },
+      {
+       "clip_id": "06-librispeech-1998-29455-0026",
+       "group": "librispeech_test_other",
+       "S": 2,
+       "D": 0,
+       "I": 0,
+       "N": 41,
+       "wer": 0.04878048780487805
+      },
+      {
+       "clip_id": "07-librispeech-7975-280085-0015",
+       "group": "librispeech_test_other",
+       "S": 0,
+       "D": 0,
+       "I": 0,
+       "N": 52,
+       "wer": 0.0
+      },
+      {
+       "clip_id": "08-librispeech-4350-9170-0057",
+       "group": "librispeech_test_other",
+       "S": 0,
+       "D": 0,
+       "I": 1,
+       "N": 54,
+       "wer": 0.018518518518518517
+      },
+      {
+       "clip_id": "09-librispeech-6432-63722-0004",
+       "group": "librispeech_test_other",
+       "S": 0,
+       "D": 0,
+       "I": 2,
+       "N": 42,
+       "wer": 0.047619047619047616
+      },
+      {
+       "clip_id": "10-librispeech-4852-28319-0003",
+       "group": "librispeech_test_other",
+       "S": 0,
+       "D": 0,
+       "I": 1,
+       "N": 42,
+       "wer": 0.023809523809523808
+      },
+      {
+       "clip_id": "11-ami-ami-corpus-is1009b-01080",
+       "group": "ami_corpus",
+       "S": 3,
+       "D": 8,
+       "I": 4,
+       "N": 138,
+       "wer": 0.10869565217391304
+      },
+      {
+       "clip_id": "12-ami-ami-corpus-is1000b-00900",
+       "group": "ami_corpus",
+       "S": 1,
+       "D": 8,
+       "I": 2,
+       "N": 114,
+       "wer": 0.09649122807017543
+      },
+      {
+       "clip_id": "13-ami-ami-corpus-es2011b-01260",
+       "group": "ami_corpus",
+       "S": 9,
+       "D": 6,
+       "I": 9,
+       "N": 225,
+       "wer": 0.10666666666666667
+      },
+      {
+       "clip_id": "14-ami-ami-corpus-ts3012a-00720",
+       "group": "ami_corpus",
+       "S": 11,
+       "D": 6,
+       "I": 16,
+       "N": 188,
+       "wer": 0.17553191489361702
+      },
+      {
+       "clip_id": "15-ami-ami-corpus-es2016c-01620",
+       "group": "ami_corpus",
+       "S": 3,
+       "D": 5,
+       "I": 14,
+       "N": 139,
+       "wer": 0.15827338129496402
+      },
+      {
+       "clip_id": "16-ami-ami-corpus-es2003b-01800",
+       "group": "ami_corpus",
+       "S": 10,
+       "D": 7,
+       "I": 13,
+       "N": 179,
+       "wer": 0.16759776536312848
+      },
+      {
+       "clip_id": "17-ami-ami-corpus-es2014c-01980",
+       "group": "ami_corpus",
+       "S": 15,
+       "D": 20,
+       "I": 10,
+       "N": 200,
+       "wer": 0.225
+      },
+      {
+       "clip_id": "18-ami-ami-corpus-es2006d-01620",
+       "group": "ami_corpus",
+       "S": 13,
+       "D": 21,
+       "I": 13,
+       "N": 215,
+       "wer": 0.2186046511627907
+      },
+      {
+       "clip_id": "19-ami-ami-corpus-in1014-03240",
+       "group": "ami_corpus",
+       "S": 1,
+       "D": 25,
+       "I": 26,
+       "N": 196,
+       "wer": 0.2653061224489796
+      },
+      {
+       "clip_id": "20-ami-ami-corpus-ib4010-01620",
+       "group": "ami_corpus",
+       "S": 0,
+       "D": 0,
+       "I": 1,
+       "N": 146,
+       "wer": 0.00684931506849315
+      },
+      {
+       "clip_id": "21-icsi-icsi-meeting-corpus-bmr008-01620",
+       "group": "icsi_meeting_corpus",
+       "S": 43,
+       "D": 12,
+       "I": 25,
+       "N": 239,
+       "wer": 0.33472803347280333
+      },
+      {
+       "clip_id": "22-icsi-icsi-meeting-corpus-bmr016-01440",
+       "group": "icsi_meeting_corpus",
+       "S": 15,
+       "D": 18,
+       "I": 34,
+       "N": 210,
+       "wer": 0.319047619047619
+      },
+      {
+       "clip_id": "23-icsi-icsi-meeting-corpus-bro013-00900",
+       "group": "icsi_meeting_corpus",
+       "S": 7,
+       "D": 3,
+       "I": 10,
+       "N": 134,
+       "wer": 0.14925373134328357
+      },
+      {
+       "clip_id": "24-icsi-icsi-meeting-corpus-bmr018-01620",
+       "group": "icsi_meeting_corpus",
+       "S": 3,
+       "D": 6,
+       "I": 22,
+       "N": 175,
+       "wer": 0.17714285714285713
+      },
+      {
+       "clip_id": "25-icsi-icsi-meeting-corpus-bmr015-02160",
+       "group": "icsi_meeting_corpus",
+       "S": 15,
+       "D": 2,
+       "I": 24,
+       "N": 200,
+       "wer": 0.205
+      },
+      {
+       "clip_id": "26-icsi-icsi-meeting-corpus-bmr020-02880",
+       "group": "icsi_meeting_corpus",
+       "S": 17,
+       "D": 16,
+       "I": 30,
+       "N": 214,
+       "wer": 0.29439252336448596
+      },
+      {
+       "clip_id": "27-icsi-icsi-meeting-corpus-bns001-05040",
+       "group": "icsi_meeting_corpus",
+       "S": 12,
+       "D": 4,
+       "I": 21,
+       "N": 120,
+       "wer": 0.30833333333333335
+      },
+      {
+       "clip_id": "28-icsi-icsi-meeting-corpus-bro004-02520",
+       "group": "icsi_meeting_corpus",
+       "S": 6,
+       "D": 9,
+       "I": 13,
+       "N": 166,
+       "wer": 0.1686746987951807
+      },
+      {
+       "clip_id": "29-icsi-icsi-meeting-corpus-bmr029-01260",
+       "group": "icsi_meeting_corpus",
+       "S": 8,
+       "D": 2,
+       "I": 18,
+       "N": 167,
+       "wer": 0.16766467065868262
+      },
+      {
+       "clip_id": "30-icsi-icsi-meeting-corpus-bed010-00180",
+       "group": "icsi_meeting_corpus",
+       "S": 8,
+       "D": 11,
+       "I": 10,
+       "N": 179,
+       "wer": 0.16201117318435754
+      }
+     ],
+     "macro_wer_clips": 0.1374914968500495,
+     "per_group": {
+      "librispeech_test_clean": {
+       "wer": 0.03508771929824561,
+       "N": 171,
+       "S": 4,
+       "D": 1,
+       "I": 1,
+       "clips": 5,
+       "clusters": 5
+      },
+      "librispeech_test_other": {
+       "wer": 0.025974025974025976,
+       "N": 231,
+       "S": 2,
+       "D": 0,
+       "I": 4,
+       "clips": 5,
+       "clusters": 5
+      },
+      "ami_corpus": {
+       "wer": 0.16091954022988506,
+       "N": 1740,
+       "S": 66,
+       "D": 106,
+       "I": 108,
+       "clips": 10,
+       "clusters": 9
+      },
+      "icsi_meeting_corpus": {
+       "wer": 0.23503325942350334,
+       "N": 1804,
+       "S": 134,
+       "D": 83,
+       "I": 207,
+       "clips": 10,
+       "clusters": 3
+      }
+     },
+     "macro_wer_groups": 0.11425363623141499,
+     "ci95_cluster": [
+      0.1154653421819537,
+      0.21306135517281272
+     ],
+     "ci95_cluster_stratified": [
+      0.1285352416607018,
+      0.20676494111334032
+     ],
+     "ci95_clip_aligned": [
+      0.1435318147431354,
+      0.21486905697032804
+     ]
+    },
+    "N2": {
+     "N": 4016,
+     "S": 270,
+     "D": 231,
+     "I": 240,
+     "errors": 741,
+     "wer": 0.18451195219123506,
+     "deletion_share": 0.0575199203187251,
+     "insertion_share": 0.05976095617529881,
+     "word_count_ratio": 1.0022410358565736,
+     "longest_insert_run": 7
+    },
+    "N3": {
+     "N": 3946,
+     "S": 206,
+     "D": 190,
+     "I": 320,
+     "errors": 716,
+     "wer": 0.18144956918398378,
+     "deletion_share": 0.0481500253421186,
+     "insertion_share": 0.08109477952356817,
+     "word_count_ratio": 1.0329447541814496,
+     "longest_insert_run": 9
+    }
+   }
+  },
+  {
+   "run": "longscribe-high-accuracy-rerun-after-fix",
+   "product": "LongScribe",
+   "configuration": "LongScribe High Accuracy (rerun after fix #1595)",
+   "outcome": "completed",
+   "access_class": "admin_diagnostic",
+   "first_run_comparison_set": false,
+   "export_sha256": "8467e4a8978fa3c9bc2d7fdbc3f1af3b66dbdd2d30ce4c69c9ab129a05cb37f9",
+   "normalizations": {
+    "N1": {
+     "N": 3946,
+     "S": 204,
+     "D": 178,
+     "I": 306,
+     "errors": 688,
+     "wer": 0.17435377597567156,
+     "deletion_share": 0.0451089711099848,
+     "insertion_share": 0.07754688291941206,
+     "word_count_ratio": 1.0324379118094273,
+     "longest_insert_run": 9,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "per_clip": [
+      {
+       "clip_id": "01-librispeech-5683-32879-0017",
+       "group": "librispeech_test_clean",
+       "S": 1,
+       "D": 0,
+       "I": 0,
+       "N": 39,
+       "wer": 0.02564102564102564
+      },
+      {
+       "clip_id": "02-librispeech-8555-284447-0006",
+       "group": "librispeech_test_clean",
+       "S": 1,
+       "D": 0,
+       "I": 1,
+       "N": 37,
+       "wer": 0.05405405405405406
+      },
+      {
+       "clip_id": "03-librispeech-908-31957-0015",
+       "group": "librispeech_test_clean",
+       "S": 1,
+       "D": 0,
+       "I": 0,
+       "N": 41,
+       "wer": 0.024390243902439025
+      },
+      {
+       "clip_id": "04-librispeech-672-122797-0006",
+       "group": "librispeech_test_clean",
+       "S": 0,
+       "D": 0,
+       "I": 0,
+       "N": 24,
+       "wer": 0.0
+      },
+      {
+       "clip_id": "05-librispeech-7021-79730-0009",
+       "group": "librispeech_test_clean",
+       "S": 1,
+       "D": 1,
+       "I": 0,
+       "N": 30,
+       "wer": 0.06666666666666667
+      },
+      {
+       "clip_id": "06-librispeech-1998-29455-0026",
+       "group": "librispeech_test_other",
+       "S": 2,
+       "D": 0,
+       "I": 0,
+       "N": 41,
+       "wer": 0.04878048780487805
+      },
+      {
+       "clip_id": "07-librispeech-7975-280085-0015",
+       "group": "librispeech_test_other",
+       "S": 0,
+       "D": 0,
+       "I": 0,
+       "N": 52,
+       "wer": 0.0
+      },
+      {
+       "clip_id": "08-librispeech-4350-9170-0057",
+       "group": "librispeech_test_other",
+       "S": 0,
+       "D": 0,
+       "I": 1,
+       "N": 54,
+       "wer": 0.018518518518518517
+      },
+      {
+       "clip_id": "09-librispeech-6432-63722-0004",
+       "group": "librispeech_test_other",
+       "S": 0,
+       "D": 0,
+       "I": 2,
+       "N": 42,
+       "wer": 0.047619047619047616
+      },
+      {
+       "clip_id": "10-librispeech-4852-28319-0003",
+       "group": "librispeech_test_other",
+       "S": 0,
+       "D": 0,
+       "I": 1,
+       "N": 42,
+       "wer": 0.023809523809523808
+      },
+      {
+       "clip_id": "11-ami-ami-corpus-is1009b-01080",
+       "group": "ami_corpus",
+       "S": 3,
+       "D": 6,
+       "I": 4,
+       "N": 138,
+       "wer": 0.09420289855072464
+      },
+      {
+       "clip_id": "12-ami-ami-corpus-is1000b-00900",
+       "group": "ami_corpus",
+       "S": 1,
+       "D": 8,
+       "I": 1,
+       "N": 114,
+       "wer": 0.08771929824561403
+      },
+      {
+       "clip_id": "13-ami-ami-corpus-es2011b-01260",
+       "group": "ami_corpus",
+       "S": 10,
+       "D": 6,
+       "I": 8,
+       "N": 225,
+       "wer": 0.10666666666666667
+      },
+      {
+       "clip_id": "14-ami-ami-corpus-ts3012a-00720",
+       "group": "ami_corpus",
+       "S": 12,
+       "D": 6,
+       "I": 16,
+       "N": 188,
+       "wer": 0.18085106382978725
+      },
+      {
+       "clip_id": "15-ami-ami-corpus-es2016c-01620",
+       "group": "ami_corpus",
+       "S": 2,
+       "D": 4,
+       "I": 12,
+       "N": 139,
+       "wer": 0.12949640287769784
+      },
+      {
+       "clip_id": "16-ami-ami-corpus-es2003b-01800",
+       "group": "ami_corpus",
+       "S": 10,
+       "D": 7,
+       "I": 13,
+       "N": 179,
+       "wer": 0.16759776536312848
+      },
+      {
+       "clip_id": "17-ami-ami-corpus-es2014c-01980",
+       "group": "ami_corpus",
+       "S": 16,
+       "D": 20,
+       "I": 5,
+       "N": 200,
+       "wer": 0.205
+      },
+      {
+       "clip_id": "18-ami-ami-corpus-es2006d-01620",
+       "group": "ami_corpus",
+       "S": 15,
+       "D": 17,
+       "I": 13,
+       "N": 215,
+       "wer": 0.20930232558139536
+      },
+      {
+       "clip_id": "19-ami-ami-corpus-in1014-03240",
+       "group": "ami_corpus",
+       "S": 1,
+       "D": 25,
+       "I": 25,
+       "N": 196,
+       "wer": 0.2602040816326531
+      },
+      {
+       "clip_id": "20-ami-ami-corpus-ib4010-01620",
+       "group": "ami_corpus",
+       "S": 0,
+       "D": 0,
+       "I": 1,
+       "N": 146,
+       "wer": 0.00684931506849315
+      },
+      {
+       "clip_id": "21-icsi-icsi-meeting-corpus-bmr008-01620",
+       "group": "icsi_meeting_corpus",
+       "S": 37,
+       "D": 9,
+       "I": 24,
+       "N": 239,
+       "wer": 0.2928870292887029
+      },
+      {
+       "clip_id": "22-icsi-icsi-meeting-corpus-bmr016-01440",
+       "group": "icsi_meeting_corpus",
+       "S": 16,
+       "D": 17,
+       "I": 31,
+       "N": 210,
+       "wer": 0.3047619047619048
+      },
+      {
+       "clip_id": "23-icsi-icsi-meeting-corpus-bro013-00900",
+       "group": "icsi_meeting_corpus",
+       "S": 7,
+       "D": 3,
+       "I": 10,
+       "N": 134,
+       "wer": 0.14925373134328357
+      },
+      {
+       "clip_id": "24-icsi-icsi-meeting-corpus-bmr018-01620",
+       "group": "icsi_meeting_corpus",
+       "S": 2,
+       "D": 5,
+       "I": 22,
+       "N": 175,
+       "wer": 0.1657142857142857
+      },
+      {
+       "clip_id": "25-icsi-icsi-meeting-corpus-bmr015-02160",
+       "group": "icsi_meeting_corpus",
+       "S": 16,
+       "D": 2,
+       "I": 24,
+       "N": 200,
+       "wer": 0.21
+      },
+      {
+       "clip_id": "26-icsi-icsi-meeting-corpus-bmr020-02880",
+       "group": "icsi_meeting_corpus",
+       "S": 16,
+       "D": 15,
+       "I": 30,
+       "N": 214,
+       "wer": 0.2850467289719626
+      },
+      {
+       "clip_id": "27-icsi-icsi-meeting-corpus-bns001-05040",
+       "group": "icsi_meeting_corpus",
+       "S": 12,
+       "D": 4,
+       "I": 21,
+       "N": 120,
+       "wer": 0.30833333333333335
+      },
+      {
+       "clip_id": "28-icsi-icsi-meeting-corpus-bro004-02520",
+       "group": "icsi_meeting_corpus",
+       "S": 6,
+       "D": 9,
+       "I": 13,
+       "N": 166,
+       "wer": 0.1686746987951807
+      },
+      {
+       "clip_id": "29-icsi-icsi-meeting-corpus-bmr029-01260",
+       "group": "icsi_meeting_corpus",
+       "S": 8,
+       "D": 3,
+       "I": 18,
+       "N": 167,
+       "wer": 0.17365269461077845
+      },
+      {
+       "clip_id": "30-icsi-icsi-meeting-corpus-bed010-00180",
+       "group": "icsi_meeting_corpus",
+       "S": 8,
+       "D": 11,
+       "I": 10,
+       "N": 179,
+       "wer": 0.16201117318435754
+      }
+     ],
+     "macro_wer_clips": 0.13259016552787012,
+     "per_group": {
+      "librispeech_test_clean": {
+       "wer": 0.03508771929824561,
+       "N": 171,
+       "S": 4,
+       "D": 1,
+       "I": 1,
+       "clips": 5,
+       "clusters": 5
+      },
+      "librispeech_test_other": {
+       "wer": 0.025974025974025976,
+       "N": 231,
+       "S": 2,
+       "D": 0,
+       "I": 4,
+       "clips": 5,
+       "clusters": 5
+      },
+      "ami_corpus": {
+       "wer": 0.15344827586206897,
+       "N": 1740,
+       "S": 70,
+       "D": 99,
+       "I": 98,
+       "clips": 10,
+       "clusters": 9
+      },
+      "icsi_meeting_corpus": {
+       "wer": 0.22671840354767184,
+       "N": 1804,
+       "S": 128,
+       "D": 78,
+       "I": 203,
+       "clips": 10,
+       "clusters": 3
+      }
+     },
+     "macro_wer_groups": 0.1103071061705031,
+     "ci95_cluster": [
+      0.11114920891683297,
+      0.20447645257483915
+     ],
+     "ci95_cluster_stratified": [
+      0.12429136906825694,
+      0.1979114098701357
+     ],
+     "ci95_clip_aligned": [
+      0.1385910138824156,
+      0.20516320744754307
+     ]
+    },
+    "N2": {
+     "N": 4016,
+     "S": 232,
+     "D": 238,
+     "I": 244,
+     "errors": 714,
+     "wer": 0.17778884462151395,
+     "deletion_share": 0.05926294820717132,
+     "insertion_share": 0.060756972111553786,
+     "word_count_ratio": 1.0014940239043826,
+     "longest_insert_run": 7
+    },
+    "N3": {
+     "N": 3946,
+     "S": 204,
+     "D": 178,
+     "I": 306,
+     "errors": 688,
+     "wer": 0.17435377597567156,
+     "deletion_share": 0.0451089711099848,
+     "insertion_share": 0.07754688291941206,
+     "word_count_ratio": 1.0324379118094273,
+     "longest_insert_run": 9
+    }
+   }
+  },
+  {
+   "run": "longscribe-standard",
+   "product": "LongScribe",
+   "configuration": "LongScribe Standard",
+   "outcome": "completed",
+   "access_class": "admin_diagnostic",
+   "first_run_comparison_set": true,
+   "export_sha256": "26a3a2b4a7ec9d83f9f70a29fb9f82064fd92b6121e9fc54f7327bf7b5ba363f",
+   "normalizations": {
+    "N1": {
+     "N": 3946,
+     "S": 192,
+     "D": 506,
+     "I": 156,
+     "errors": 854,
+     "wer": 0.21642169285352256,
+     "deletion_share": 0.12823112012164217,
+     "insertion_share": 0.039533705017739486,
+     "word_count_ratio": 0.9113025848960973,
+     "longest_insert_run": 7,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "per_clip": [
+      {
+       "clip_id": "01-librispeech-5683-32879-0017",
+       "group": "librispeech_test_clean",
+       "S": 1,
+       "D": 0,
+       "I": 0,
+       "N": 39,
+       "wer": 0.02564102564102564
+      },
+      {
+       "clip_id": "02-librispeech-8555-284447-0006",
+       "group": "librispeech_test_clean",
+       "S": 1,
+       "D": 0,
+       "I": 1,
+       "N": 37,
+       "wer": 0.05405405405405406
+      },
+      {
+       "clip_id": "03-librispeech-908-31957-0015",
+       "group": "librispeech_test_clean",
+       "S": 1,
+       "D": 0,
+       "I": 0,
+       "N": 41,
+       "wer": 0.024390243902439025
+      },
+      {
+       "clip_id": "04-librispeech-672-122797-0006",
+       "group": "librispeech_test_clean",
+       "S": 0,
+       "D": 0,
+       "I": 0,
+       "N": 24,
+       "wer": 0.0
+      },
+      {
+       "clip_id": "05-librispeech-7021-79730-0009",
+       "group": "librispeech_test_clean",
+       "S": 1,
+       "D": 1,
+       "I": 0,
+       "N": 30,
+       "wer": 0.06666666666666667
+      },
+      {
+       "clip_id": "06-librispeech-1998-29455-0026",
+       "group": "librispeech_test_other",
+       "S": 2,
+       "D": 0,
+       "I": 0,
+       "N": 41,
+       "wer": 0.04878048780487805
+      },
+      {
+       "clip_id": "07-librispeech-7975-280085-0015",
+       "group": "librispeech_test_other",
+       "S": 0,
+       "D": 0,
+       "I": 0,
+       "N": 52,
+       "wer": 0.0
+      },
+      {
+       "clip_id": "08-librispeech-4350-9170-0057",
+       "group": "librispeech_test_other",
+       "S": 0,
+       "D": 0,
+       "I": 1,
+       "N": 54,
+       "wer": 0.018518518518518517
+      },
+      {
+       "clip_id": "09-librispeech-6432-63722-0004",
+       "group": "librispeech_test_other",
+       "S": 0,
+       "D": 0,
+       "I": 2,
+       "N": 42,
+       "wer": 0.047619047619047616
+      },
+      {
+       "clip_id": "10-librispeech-4852-28319-0003",
+       "group": "librispeech_test_other",
+       "S": 2,
+       "D": 1,
+       "I": 1,
+       "N": 42,
+       "wer": 0.09523809523809523
+      },
+      {
+       "clip_id": "11-ami-ami-corpus-is1009b-01080",
+       "group": "ami_corpus",
+       "S": 5,
+       "D": 23,
+       "I": 4,
+       "N": 138,
+       "wer": 0.2318840579710145
+      },
+      {
+       "clip_id": "12-ami-ami-corpus-is1000b-00900",
+       "group": "ami_corpus",
+       "S": 2,
+       "D": 12,
+       "I": 4,
+       "N": 114,
+       "wer": 0.15789473684210525
+      },
+      {
+       "clip_id": "13-ami-ami-corpus-es2011b-01260",
+       "group": "ami_corpus",
+       "S": 9,
+       "D": 34,
+       "I": 1,
+       "N": 225,
+       "wer": 0.19555555555555557
+      },
+      {
+       "clip_id": "14-ami-ami-corpus-ts3012a-00720",
+       "group": "ami_corpus",
+       "S": 3,
+       "D": 25,
+       "I": 4,
+       "N": 188,
+       "wer": 0.1702127659574468
+      },
+      {
+       "clip_id": "15-ami-ami-corpus-es2016c-01620",
+       "group": "ami_corpus",
+       "S": 2,
+       "D": 18,
+       "I": 0,
+       "N": 139,
+       "wer": 0.14388489208633093
+      },
+      {
+       "clip_id": "16-ami-ami-corpus-es2003b-01800",
+       "group": "ami_corpus",
+       "S": 10,
+       "D": 20,
+       "I": 5,
+       "N": 179,
+       "wer": 0.19553072625698323
+      },
+      {
+       "clip_id": "17-ami-ami-corpus-es2014c-01980",
+       "group": "ami_corpus",
+       "S": 13,
+       "D": 41,
+       "I": 1,
+       "N": 200,
+       "wer": 0.275
+      },
+      {
+       "clip_id": "18-ami-ami-corpus-es2006d-01620",
+       "group": "ami_corpus",
+       "S": 3,
+       "D": 47,
+       "I": 6,
+       "N": 215,
+       "wer": 0.26046511627906976
+      },
+      {
+       "clip_id": "19-ami-ami-corpus-in1014-03240",
+       "group": "ami_corpus",
+       "S": 8,
+       "D": 31,
+       "I": 6,
+       "N": 196,
+       "wer": 0.22959183673469388
+      },
+      {
+       "clip_id": "20-ami-ami-corpus-ib4010-01620",
+       "group": "ami_corpus",
+       "S": 1,
+       "D": 9,
+       "I": 1,
+       "N": 146,
+       "wer": 0.07534246575342465
+      },
+      {
+       "clip_id": "21-icsi-icsi-meeting-corpus-bmr008-01620",
+       "group": "icsi_meeting_corpus",
+       "S": 29,
+       "D": 34,
+       "I": 11,
+       "N": 239,
+       "wer": 0.30962343096234307
+      },
+      {
+       "clip_id": "22-icsi-icsi-meeting-corpus-bmr016-01440",
+       "group": "icsi_meeting_corpus",
+       "S": 17,
+       "D": 35,
+       "I": 18,
+       "N": 210,
+       "wer": 0.3333333333333333
+      },
+      {
+       "clip_id": "23-icsi-icsi-meeting-corpus-bro013-00900",
+       "group": "icsi_meeting_corpus",
+       "S": 7,
+       "D": 20,
+       "I": 2,
+       "N": 134,
+       "wer": 0.21641791044776118
+      },
+      {
+       "clip_id": "24-icsi-icsi-meeting-corpus-bmr018-01620",
+       "group": "icsi_meeting_corpus",
+       "S": 4,
+       "D": 15,
+       "I": 18,
+       "N": 175,
+       "wer": 0.21142857142857144
+      },
+      {
+       "clip_id": "25-icsi-icsi-meeting-corpus-bmr015-02160",
+       "group": "icsi_meeting_corpus",
+       "S": 6,
+       "D": 33,
+       "I": 11,
+       "N": 200,
+       "wer": 0.25
+      },
+      {
+       "clip_id": "26-icsi-icsi-meeting-corpus-bmr020-02880",
+       "group": "icsi_meeting_corpus",
+       "S": 20,
+       "D": 40,
+       "I": 13,
+       "N": 214,
+       "wer": 0.3411214953271028
+      },
+      {
+       "clip_id": "27-icsi-icsi-meeting-corpus-bns001-05040",
+       "group": "icsi_meeting_corpus",
+       "S": 15,
+       "D": 9,
+       "I": 18,
+       "N": 120,
+       "wer": 0.35
+      },
+      {
+       "clip_id": "28-icsi-icsi-meeting-corpus-bro004-02520",
+       "group": "icsi_meeting_corpus",
+       "S": 18,
+       "D": 17,
+       "I": 7,
+       "N": 166,
+       "wer": 0.25301204819277107
+      },
+      {
+       "clip_id": "29-icsi-icsi-meeting-corpus-bmr029-01260",
+       "group": "icsi_meeting_corpus",
+       "S": 8,
+       "D": 11,
+       "I": 12,
+       "N": 167,
+       "wer": 0.18562874251497005
+      },
+      {
+       "clip_id": "30-icsi-icsi-meeting-corpus-bed010-00180",
+       "group": "icsi_meeting_corpus",
+       "S": 4,
+       "D": 30,
+       "I": 9,
+       "N": 179,
+       "wer": 0.24022346368715083
+      }
+     ],
+     "macro_wer_clips": 0.16690197629251177,
+     "per_group": {
+      "librispeech_test_clean": {
+       "wer": 0.03508771929824561,
+       "N": 171,
+       "S": 4,
+       "D": 1,
+       "I": 1,
+       "clips": 5,
+       "clusters": 5
+      },
+      "librispeech_test_other": {
+       "wer": 0.03896103896103896,
+       "N": 231,
+       "S": 4,
+       "D": 1,
+       "I": 4,
+       "clips": 5,
+       "clusters": 5
+      },
+      "ami_corpus": {
+       "wer": 0.2,
+       "N": 1740,
+       "S": 56,
+       "D": 260,
+       "I": 32,
+       "clips": 10,
+       "clusters": 9
+      },
+      "icsi_meeting_corpus": {
+       "wer": 0.2721729490022173,
+       "N": 1804,
+       "S": 128,
+       "D": 244,
+       "I": 119,
+       "clips": 10,
+       "clusters": 3
+      }
+     },
+     "macro_wer_groups": 0.13655542681537547,
+     "ci95_cluster": [
+      0.15359732815364305,
+      0.246420994994547
+     ],
+     "ci95_cluster_stratified": [
+      0.17174034871842012,
+      0.23903190342381261
+     ],
+     "ci95_clip_aligned": [
+      0.1826865468409586,
+      0.2446753277285788
+     ]
+    },
+    "N2": {
+     "N": 4016,
+     "S": 190,
+     "D": 653,
+     "I": 121,
+     "errors": 964,
+     "wer": 0.2400398406374502,
+     "deletion_share": 0.1625996015936255,
+     "insertion_share": 0.03012948207171315,
+     "word_count_ratio": 0.8675298804780877,
+     "longest_insert_run": 6
+    },
+    "N3": {
+     "N": 3946,
+     "S": 192,
+     "D": 506,
+     "I": 156,
+     "errors": 854,
+     "wer": 0.21642169285352256,
+     "deletion_share": 0.12823112012164217,
+     "insertion_share": 0.039533705017739486,
+     "word_count_ratio": 0.9113025848960973,
+     "longest_insert_run": 7
+    }
+   }
+  },
+  {
+   "run": "notta",
+   "product": "Notta",
+   "configuration": "Notta Free plan, English, auto speaker identification (default on)",
+   "outcome": "limit",
+   "access_class": "free",
+   "first_run_comparison_set": false
+  },
+  {
+   "run": "otter",
+   "product": "Otter.ai",
+   "configuration": "Otter Basic (free) plan, existing account",
+   "outcome": "limit",
+   "access_class": "free",
+   "first_run_comparison_set": false
+  },
+  {
+   "run": "otter-pro-trial-new-account",
+   "product": "Otter.ai (new account, Pro trial)",
+   "configuration": "Otter free Pro trial on a NEW account created 2026-11-28 by Google sign-in (not a free plan), English (US)",
+   "outcome": "completed",
+   "access_class": "existing_trial",
+   "first_run_comparison_set": false,
+   "export_sha256": "1d442072352bcec5181742a58f7eef4af9ee3d9072f11ae7f44174537b9dfee6",
+   "normalizations": {
+    "N1": {
+     "N": 3946,
+     "S": 178,
+     "D": 356,
+     "I": 191,
+     "errors": 725,
+     "wer": 0.18373035985808414,
+     "deletion_share": 0.0902179422199696,
+     "insertion_share": 0.04840344652812975,
+     "word_count_ratio": 0.9581855043081602,
+     "longest_insert_run": 10,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "per_clip": [
+      {
+       "clip_id": "01-librispeech-5683-32879-0017",
+       "group": "librispeech_test_clean",
+       "S": 1,
+       "D": 0,
+       "I": 1,
+       "N": 39,
+       "wer": 0.05128205128205128
+      },
+      {
+       "clip_id": "02-librispeech-8555-284447-0006",
+       "group": "librispeech_test_clean",
+       "S": 1,
+       "D": 0,
+       "I": 1,
+       "N": 37,
+       "wer": 0.05405405405405406
+      },
+      {
+       "clip_id": "03-librispeech-908-31957-0015",
+       "group": "librispeech_test_clean",
+       "S": 1,
+       "D": 0,
+       "I": 0,
+       "N": 41,
+       "wer": 0.024390243902439025
+      },
+      {
+       "clip_id": "04-librispeech-672-122797-0006",
+       "group": "librispeech_test_clean",
+       "S": 0,
+       "D": 0,
+       "I": 0,
+       "N": 24,
+       "wer": 0.0
+      },
+      {
+       "clip_id": "05-librispeech-7021-79730-0009",
+       "group": "librispeech_test_clean",
+       "S": 1,
+       "D": 1,
+       "I": 0,
+       "N": 30,
+       "wer": 0.06666666666666667
+      },
+      {
+       "clip_id": "06-librispeech-1998-29455-0026",
+       "group": "librispeech_test_other",
+       "S": 1,
+       "D": 0,
+       "I": 0,
+       "N": 41,
+       "wer": 0.024390243902439025
+      },
+      {
+       "clip_id": "07-librispeech-7975-280085-0015",
+       "group": "librispeech_test_other",
+       "S": 0,
+       "D": 0,
+       "I": 0,
+       "N": 52,
+       "wer": 0.0
+      },
+      {
+       "clip_id": "08-librispeech-4350-9170-0057",
+       "group": "librispeech_test_other",
+       "S": 1,
+       "D": 0,
+       "I": 1,
+       "N": 54,
+       "wer": 0.037037037037037035
+      },
+      {
+       "clip_id": "09-librispeech-6432-63722-0004",
+       "group": "librispeech_test_other",
+       "S": 0,
+       "D": 0,
+       "I": 2,
+       "N": 42,
+       "wer": 0.047619047619047616
+      },
+      {
+       "clip_id": "10-librispeech-4852-28319-0003",
+       "group": "librispeech_test_other",
+       "S": 1,
+       "D": 1,
+       "I": 1,
+       "N": 42,
+       "wer": 0.07142857142857142
+      },
+      {
+       "clip_id": "11-ami-ami-corpus-is1009b-01080",
+       "group": "ami_corpus",
+       "S": 2,
+       "D": 10,
+       "I": 4,
+       "N": 138,
+       "wer": 0.11594202898550725
+      },
+      {
+       "clip_id": "12-ami-ami-corpus-is1000b-00900",
+       "group": "ami_corpus",
+       "S": 1,
+       "D": 2,
+       "I": 1,
+       "N": 114,
+       "wer": 0.03508771929824561
+      },
+      {
+       "clip_id": "13-ami-ami-corpus-es2011b-01260",
+       "group": "ami_corpus",
+       "S": 5,
+       "D": 27,
+       "I": 3,
+       "N": 225,
+       "wer": 0.15555555555555556
+      },
+      {
+       "clip_id": "14-ami-ami-corpus-ts3012a-00720",
+       "group": "ami_corpus",
+       "S": 7,
+       "D": 16,
+       "I": 7,
+       "N": 188,
+       "wer": 0.1595744680851064
+      },
+      {
+       "clip_id": "15-ami-ami-corpus-es2016c-01620",
+       "group": "ami_corpus",
+       "S": 2,
+       "D": 11,
+       "I": 5,
+       "N": 139,
+       "wer": 0.12949640287769784
+      },
+      {
+       "clip_id": "16-ami-ami-corpus-es2003b-01800",
+       "group": "ami_corpus",
+       "S": 6,
+       "D": 16,
+       "I": 4,
+       "N": 179,
+       "wer": 0.1452513966480447
+      },
+      {
+       "clip_id": "17-ami-ami-corpus-es2014c-01980",
+       "group": "ami_corpus",
+       "S": 8,
+       "D": 38,
+       "I": 1,
+       "N": 200,
+       "wer": 0.235
+      },
+      {
+       "clip_id": "18-ami-ami-corpus-es2006d-01620",
+       "group": "ami_corpus",
+       "S": 12,
+       "D": 45,
+       "I": 2,
+       "N": 215,
+       "wer": 0.2744186046511628
+      },
+      {
+       "clip_id": "19-ami-ami-corpus-in1014-03240",
+       "group": "ami_corpus",
+       "S": 8,
+       "D": 32,
+       "I": 9,
+       "N": 196,
+       "wer": 0.25
+      },
+      {
+       "clip_id": "20-ami-ami-corpus-ib4010-01620",
+       "group": "ami_corpus",
+       "S": 1,
+       "D": 0,
+       "I": 1,
+       "N": 146,
+       "wer": 0.0136986301369863
+      },
+      {
+       "clip_id": "21-icsi-icsi-meeting-corpus-bmr008-01620",
+       "group": "icsi_meeting_corpus",
+       "S": 35,
+       "D": 27,
+       "I": 10,
+       "N": 239,
+       "wer": 0.301255230125523
+      },
+      {
+       "clip_id": "22-icsi-icsi-meeting-corpus-bmr016-01440",
+       "group": "icsi_meeting_corpus",
+       "S": 19,
+       "D": 26,
+       "I": 24,
+       "N": 210,
+       "wer": 0.32857142857142857
+      },
+      {
+       "clip_id": "23-icsi-icsi-meeting-corpus-bro013-00900",
+       "group": "icsi_meeting_corpus",
+       "S": 4,
+       "D": 13,
+       "I": 8,
+       "N": 134,
+       "wer": 0.1865671641791045
+      },
+      {
+       "clip_id": "24-icsi-icsi-meeting-corpus-bmr018-01620",
+       "group": "icsi_meeting_corpus",
+       "S": 1,
+       "D": 12,
+       "I": 19,
+       "N": 175,
+       "wer": 0.18285714285714286
+      },
+      {
+       "clip_id": "25-icsi-icsi-meeting-corpus-bmr015-02160",
+       "group": "icsi_meeting_corpus",
+       "S": 13,
+       "D": 6,
+       "I": 18,
+       "N": 200,
+       "wer": 0.185
+      },
+      {
+       "clip_id": "26-icsi-icsi-meeting-corpus-bmr020-02880",
+       "group": "icsi_meeting_corpus",
+       "S": 8,
+       "D": 32,
+       "I": 23,
+       "N": 214,
+       "wer": 0.29439252336448596
+      },
+      {
+       "clip_id": "27-icsi-icsi-meeting-corpus-bns001-05040",
+       "group": "icsi_meeting_corpus",
+       "S": 12,
+       "D": 6,
+       "I": 16,
+       "N": 120,
+       "wer": 0.2833333333333333
+      },
+      {
+       "clip_id": "28-icsi-icsi-meeting-corpus-bro004-02520",
+       "group": "icsi_meeting_corpus",
+       "S": 11,
+       "D": 13,
+       "I": 6,
+       "N": 166,
+       "wer": 0.18072289156626506
+      },
+      {
+       "clip_id": "29-icsi-icsi-meeting-corpus-bmr029-01260",
+       "group": "icsi_meeting_corpus",
+       "S": 8,
+       "D": 8,
+       "I": 16,
+       "N": 167,
+       "wer": 0.19161676646706588
+      },
+      {
+       "clip_id": "30-icsi-icsi-meeting-corpus-bed010-00180",
+       "group": "icsi_meeting_corpus",
+       "S": 8,
+       "D": 14,
+       "I": 8,
+       "N": 179,
+       "wer": 0.16759776536312848
+      }
+     ],
+     "macro_wer_clips": 0.13976023226526965,
+     "per_group": {
+      "librispeech_test_clean": {
+       "wer": 0.04093567251461988,
+       "N": 171,
+       "S": 4,
+       "D": 1,
+       "I": 2,
+       "clips": 5,
+       "clusters": 5
+      },
+      "librispeech_test_other": {
+       "wer": 0.03463203463203463,
+       "N": 231,
+       "S": 3,
+       "D": 1,
+       "I": 4,
+       "clips": 5,
+       "clusters": 5
+      },
+      "ami_corpus": {
+       "wer": 0.16436781609195403,
+       "N": 1740,
+       "S": 52,
+       "D": 197,
+       "I": 37,
+       "clips": 10,
+       "clusters": 9
+      },
+      "icsi_meeting_corpus": {
+       "wer": 0.23503325942350334,
+       "N": 1804,
+       "S": 119,
+       "D": 157,
+       "I": 148,
+       "clips": 10,
+       "clusters": 3
+      }
+     },
+     "macro_wer_groups": 0.11874219566552796,
+     "ci95_cluster": [
+      0.11962783679441148,
+      0.2151339505549677
+     ],
+     "ci95_cluster_stratified": [
+      0.1313243841026266,
+      0.2096230998252005
+     ],
+     "ci95_clip_aligned": [
+      0.14630049848439106,
+      0.2150118165285097
+     ],
+     "without_promo": {
+      "N": 3946,
+      "S": 178,
+      "D": 356,
+      "I": 190,
+      "errors": 724,
+      "wer": 0.183476938672073,
+      "deletion_share": 0.0902179422199696,
+      "insertion_share": 0.0481500253421186,
+      "word_count_ratio": 0.9579320831221491
+     }
+    },
+    "N2": {
+     "N": 4016,
+     "S": 202,
+     "D": 490,
+     "I": 125,
+     "errors": 817,
+     "wer": 0.2034362549800797,
+     "deletion_share": 0.12201195219123506,
+     "insertion_share": 0.031125498007968128,
+     "word_count_ratio": 0.9091135458167331,
+     "longest_insert_run": 8
+    },
+    "N3": {
+     "N": 3946,
+     "S": 178,
+     "D": 356,
+     "I": 190,
+     "errors": 724,
+     "wer": 0.183476938672073,
+     "deletion_share": 0.0902179422199696,
+     "insertion_share": 0.0481500253421186,
+     "word_count_ratio": 0.9579320831221491,
+     "longest_insert_run": 10
+    }
+   }
+  },
+  {
+   "run": "rev",
+   "product": "Rev",
+   "configuration": "Rev Free plan, AI transcription (45 AI min/month)",
+   "outcome": "completed",
+   "access_class": "free",
+   "first_run_comparison_set": true,
+   "export_sha256": "407c698b51621106ddbd216a453218f71d7a7289dea977b3423e8e87616d1089",
+   "normalizations": {
+    "N1": {
+     "N": 3946,
+     "S": 181,
+     "D": 570,
+     "I": 127,
+     "errors": 878,
+     "wer": 0.22250380131779016,
+     "deletion_share": 0.14445007602635582,
+     "insertion_share": 0.03218449062341612,
+     "word_count_ratio": 0.8877344145970603,
+     "longest_insert_run": 7,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "per_clip": [
+      {
+       "clip_id": "01-librispeech-5683-32879-0017",
+       "group": "librispeech_test_clean",
+       "S": 1,
+       "D": 0,
+       "I": 0,
+       "N": 39,
+       "wer": 0.02564102564102564
+      },
+      {
+       "clip_id": "02-librispeech-8555-284447-0006",
+       "group": "librispeech_test_clean",
+       "S": 1,
+       "D": 0,
+       "I": 1,
+       "N": 37,
+       "wer": 0.05405405405405406
+      },
+      {
+       "clip_id": "03-librispeech-908-31957-0015",
+       "group": "librispeech_test_clean",
+       "S": 2,
+       "D": 1,
+       "I": 0,
+       "N": 41,
+       "wer": 0.07317073170731707
+      },
+      {
+       "clip_id": "04-librispeech-672-122797-0006",
+       "group": "librispeech_test_clean",
+       "S": 1,
+       "D": 0,
+       "I": 0,
+       "N": 24,
+       "wer": 0.041666666666666664
+      },
+      {
+       "clip_id": "05-librispeech-7021-79730-0009",
+       "group": "librispeech_test_clean",
+       "S": 1,
+       "D": 1,
+       "I": 0,
+       "N": 30,
+       "wer": 0.06666666666666667
+      },
+      {
+       "clip_id": "06-librispeech-1998-29455-0026",
+       "group": "librispeech_test_other",
+       "S": 4,
+       "D": 0,
+       "I": 0,
+       "N": 41,
+       "wer": 0.0975609756097561
+      },
+      {
+       "clip_id": "07-librispeech-7975-280085-0015",
+       "group": "librispeech_test_other",
+       "S": 0,
+       "D": 0,
+       "I": 0,
+       "N": 52,
+       "wer": 0.0
+      },
+      {
+       "clip_id": "08-librispeech-4350-9170-0057",
+       "group": "librispeech_test_other",
+       "S": 1,
+       "D": 0,
+       "I": 1,
+       "N": 54,
+       "wer": 0.037037037037037035
+      },
+      {
+       "clip_id": "09-librispeech-6432-63722-0004",
+       "group": "librispeech_test_other",
+       "S": 0,
+       "D": 0,
+       "I": 2,
+       "N": 42,
+       "wer": 0.047619047619047616
+      },
+      {
+       "clip_id": "10-librispeech-4852-28319-0003",
+       "group": "librispeech_test_other",
+       "S": 1,
+       "D": 1,
+       "I": 1,
+       "N": 42,
+       "wer": 0.07142857142857142
+      },
+      {
+       "clip_id": "11-ami-ami-corpus-is1009b-01080",
+       "group": "ami_corpus",
+       "S": 3,
+       "D": 20,
+       "I": 1,
+       "N": 138,
+       "wer": 0.17391304347826086
+      },
+      {
+       "clip_id": "12-ami-ami-corpus-is1000b-00900",
+       "group": "ami_corpus",
+       "S": 1,
+       "D": 12,
+       "I": 1,
+       "N": 114,
+       "wer": 0.12280701754385964
+      },
+      {
+       "clip_id": "13-ami-ami-corpus-es2011b-01260",
+       "group": "ami_corpus",
+       "S": 4,
+       "D": 61,
+       "I": 0,
+       "N": 225,
+       "wer": 0.28888888888888886
+      },
+      {
+       "clip_id": "14-ami-ami-corpus-ts3012a-00720",
+       "group": "ami_corpus",
+       "S": 3,
+       "D": 30,
+       "I": 7,
+       "N": 188,
+       "wer": 0.2127659574468085
+      },
+      {
+       "clip_id": "15-ami-ami-corpus-es2016c-01620",
+       "group": "ami_corpus",
+       "S": 2,
+       "D": 17,
+       "I": 1,
+       "N": 139,
+       "wer": 0.14388489208633093
+      },
+      {
+       "clip_id": "16-ami-ami-corpus-es2003b-01800",
+       "group": "ami_corpus",
+       "S": 7,
+       "D": 21,
+       "I": 4,
+       "N": 179,
+       "wer": 0.1787709497206704
+      },
+      {
+       "clip_id": "17-ami-ami-corpus-es2014c-01980",
+       "group": "ami_corpus",
+       "S": 6,
+       "D": 44,
+       "I": 1,
+       "N": 200,
+       "wer": 0.255
+      },
+      {
+       "clip_id": "18-ami-ami-corpus-es2006d-01620",
+       "group": "ami_corpus",
+       "S": 2,
+       "D": 57,
+       "I": 0,
+       "N": 215,
+       "wer": 0.2744186046511628
+      },
+      {
+       "clip_id": "19-ami-ami-corpus-in1014-03240",
+       "group": "ami_corpus",
+       "S": 8,
+       "D": 37,
+       "I": 3,
+       "N": 196,
+       "wer": 0.24489795918367346
+      },
+      {
+       "clip_id": "20-ami-ami-corpus-ib4010-01620",
+       "group": "ami_corpus",
+       "S": 2,
+       "D": 10,
+       "I": 1,
+       "N": 146,
+       "wer": 0.08904109589041095
+      },
+      {
+       "clip_id": "21-icsi-icsi-meeting-corpus-bmr008-01620",
+       "group": "icsi_meeting_corpus",
+       "S": 33,
+       "D": 26,
+       "I": 11,
+       "N": 239,
+       "wer": 0.2928870292887029
+      },
+      {
+       "clip_id": "22-icsi-icsi-meeting-corpus-bmr016-01440",
+       "group": "icsi_meeting_corpus",
+       "S": 18,
+       "D": 33,
+       "I": 18,
+       "N": 210,
+       "wer": 0.32857142857142857
+      },
+      {
+       "clip_id": "23-icsi-icsi-meeting-corpus-bro013-00900",
+       "group": "icsi_meeting_corpus",
+       "S": 9,
+       "D": 20,
+       "I": 5,
+       "N": 134,
+       "wer": 0.2537313432835821
+      },
+      {
+       "clip_id": "24-icsi-icsi-meeting-corpus-bmr018-01620",
+       "group": "icsi_meeting_corpus",
+       "S": 8,
+       "D": 21,
+       "I": 13,
+       "N": 175,
+       "wer": 0.24
+      },
+      {
+       "clip_id": "25-icsi-icsi-meeting-corpus-bmr015-02160",
+       "group": "icsi_meeting_corpus",
+       "S": 15,
+       "D": 18,
+       "I": 9,
+       "N": 200,
+       "wer": 0.21
+      },
+      {
+       "clip_id": "26-icsi-icsi-meeting-corpus-bmr020-02880",
+       "group": "icsi_meeting_corpus",
+       "S": 14,
+       "D": 49,
+       "I": 13,
+       "N": 214,
+       "wer": 0.35514018691588783
+      },
+      {
+       "clip_id": "27-icsi-icsi-meeting-corpus-bns001-05040",
+       "group": "icsi_meeting_corpus",
+       "S": 12,
+       "D": 10,
+       "I": 12,
+       "N": 120,
+       "wer": 0.2833333333333333
+      },
+      {
+       "clip_id": "28-icsi-icsi-meeting-corpus-bro004-02520",
+       "group": "icsi_meeting_corpus",
+       "S": 9,
+       "D": 24,
+       "I": 7,
+       "N": 166,
+       "wer": 0.24096385542168675
+      },
+      {
+       "clip_id": "29-icsi-icsi-meeting-corpus-bmr029-01260",
+       "group": "icsi_meeting_corpus",
+       "S": 9,
+       "D": 22,
+       "I": 8,
+       "N": 167,
+       "wer": 0.23353293413173654
+      },
+      {
+       "clip_id": "30-icsi-icsi-meeting-corpus-bed010-00180",
+       "group": "icsi_meeting_corpus",
+       "S": 4,
+       "D": 35,
+       "I": 7,
+       "N": 179,
+       "wer": 0.2569832402234637
+      }
+     ],
+     "macro_wer_clips": 0.17314588454966767,
+     "per_group": {
+      "librispeech_test_clean": {
+       "wer": 0.05263157894736842,
+       "N": 171,
+       "S": 6,
+       "D": 2,
+       "I": 1,
+       "clips": 5,
+       "clusters": 5
+      },
+      "librispeech_test_other": {
+       "wer": 0.047619047619047616,
+       "N": 231,
+       "S": 6,
+       "D": 1,
+       "I": 4,
+       "clips": 5,
+       "clusters": 5
+      },
+      "ami_corpus": {
+       "wer": 0.2103448275862069,
+       "N": 1740,
+       "S": 38,
+       "D": 309,
+       "I": 19,
+       "clips": 10,
+       "clusters": 9
+      },
+      "icsi_meeting_corpus": {
+       "wer": 0.2727272727272727,
+       "N": 1804,
+       "S": 131,
+       "D": 258,
+       "I": 103,
+       "clips": 10,
+       "clusters": 3
+      }
+     },
+     "macro_wer_groups": 0.1458306817199739,
+     "ci95_cluster": [
+      0.16090060406370127,
+      0.2509994733004228
+     ],
+     "ci95_cluster_stratified": [
+      0.17601029768085844,
+      0.24561141792961727
+     ],
+     "ci95_clip_aligned": [
+      0.18946951240288948,
+      0.24859080016134516
+     ]
+    },
+    "N2": {
+     "N": 4016,
+     "S": 181,
+     "D": 719,
+     "I": 87,
+     "errors": 987,
+     "wer": 0.24576693227091634,
+     "deletion_share": 0.17903386454183268,
+     "insertion_share": 0.02166334661354582,
+     "word_count_ratio": 0.8426294820717132,
+     "longest_insert_run": 6
+    },
+    "N3": {
+     "N": 3946,
+     "S": 181,
+     "D": 570,
+     "I": 127,
+     "errors": 878,
+     "wer": 0.22250380131779016,
+     "deletion_share": 0.14445007602635582,
+     "insertion_share": 0.03218449062341612,
+     "word_count_ratio": 0.8877344145970603,
+     "longest_insert_run": 7
+    }
+   }
+  },
+  {
+   "run": "sonix",
+   "product": "Sonix",
+   "configuration": "Sonix free trial (30 min), English",
+   "outcome": "completed",
+   "access_class": "existing_trial",
+   "first_run_comparison_set": true,
+   "export_sha256": "d14efe12691e5a4f5ff01c0e8dd2d9915dc03ddfcee6b1f19e3a12f3921670b1",
+   "normalizations": {
+    "N1": {
+     "N": 3946,
+     "S": 181,
+     "D": 274,
+     "I": 228,
+     "errors": 683,
+     "wer": 0.17308667004561581,
+     "deletion_share": 0.06943740496705525,
+     "insertion_share": 0.05778003041054232,
+     "word_count_ratio": 0.988342625443487,
+     "longest_insert_run": 9,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "per_clip": [
+      {
+       "clip_id": "01-librispeech-5683-32879-0017",
+       "group": "librispeech_test_clean",
+       "S": 1,
+       "D": 0,
+       "I": 0,
+       "N": 39,
+       "wer": 0.02564102564102564
+      },
+      {
+       "clip_id": "02-librispeech-8555-284447-0006",
+       "group": "librispeech_test_clean",
+       "S": 0,
+       "D": 0,
+       "I": 0,
+       "N": 37,
+       "wer": 0.0
+      },
+      {
+       "clip_id": "03-librispeech-908-31957-0015",
+       "group": "librispeech_test_clean",
+       "S": 1,
+       "D": 0,
+       "I": 0,
+       "N": 41,
+       "wer": 0.024390243902439025
+      },
+      {
+       "clip_id": "04-librispeech-672-122797-0006",
+       "group": "librispeech_test_clean",
+       "S": 0,
+       "D": 0,
+       "I": 0,
+       "N": 24,
+       "wer": 0.0
+      },
+      {
+       "clip_id": "05-librispeech-7021-79730-0009",
+       "group": "librispeech_test_clean",
+       "S": 1,
+       "D": 1,
+       "I": 0,
+       "N": 30,
+       "wer": 0.06666666666666667
+      },
+      {
+       "clip_id": "06-librispeech-1998-29455-0026",
+       "group": "librispeech_test_other",
+       "S": 1,
+       "D": 0,
+       "I": 0,
+       "N": 41,
+       "wer": 0.024390243902439025
+      },
+      {
+       "clip_id": "07-librispeech-7975-280085-0015",
+       "group": "librispeech_test_other",
+       "S": 0,
+       "D": 0,
+       "I": 0,
+       "N": 52,
+       "wer": 0.0
+      },
+      {
+       "clip_id": "08-librispeech-4350-9170-0057",
+       "group": "librispeech_test_other",
+       "S": 1,
+       "D": 0,
+       "I": 1,
+       "N": 54,
+       "wer": 0.037037037037037035
+      },
+      {
+       "clip_id": "09-librispeech-6432-63722-0004",
+       "group": "librispeech_test_other",
+       "S": 0,
+       "D": 0,
+       "I": 1,
+       "N": 42,
+       "wer": 0.023809523809523808
+      },
+      {
+       "clip_id": "10-librispeech-4852-28319-0003",
+       "group": "librispeech_test_other",
+       "S": 1,
+       "D": 0,
+       "I": 1,
+       "N": 42,
+       "wer": 0.047619047619047616
+      },
+      {
+       "clip_id": "11-ami-ami-corpus-is1009b-01080",
+       "group": "ami_corpus",
+       "S": 5,
+       "D": 11,
+       "I": 7,
+       "N": 138,
+       "wer": 0.16666666666666666
+      },
+      {
+       "clip_id": "12-ami-ami-corpus-is1000b-00900",
+       "group": "ami_corpus",
+       "S": 1,
+       "D": 1,
+       "I": 2,
+       "N": 114,
+       "wer": 0.03508771929824561
+      },
+      {
+       "clip_id": "13-ami-ami-corpus-es2011b-01260",
+       "group": "ami_corpus",
+       "S": 4,
+       "D": 21,
+       "I": 4,
+       "N": 225,
+       "wer": 0.1288888888888889
+      },
+      {
+       "clip_id": "14-ami-ami-corpus-ts3012a-00720",
+       "group": "ami_corpus",
+       "S": 6,
+       "D": 12,
+       "I": 5,
+       "N": 188,
+       "wer": 0.12234042553191489
+      },
+      {
+       "clip_id": "15-ami-ami-corpus-es2016c-01620",
+       "group": "ami_corpus",
+       "S": 6,
+       "D": 7,
+       "I": 2,
+       "N": 139,
+       "wer": 0.1079136690647482
+      },
+      {
+       "clip_id": "16-ami-ami-corpus-es2003b-01800",
+       "group": "ami_corpus",
+       "S": 9,
+       "D": 13,
+       "I": 15,
+       "N": 179,
+       "wer": 0.20670391061452514
+      },
+      {
+       "clip_id": "17-ami-ami-corpus-es2014c-01980",
+       "group": "ami_corpus",
+       "S": 9,
+       "D": 28,
+       "I": 2,
+       "N": 200,
+       "wer": 0.195
+      },
+      {
+       "clip_id": "18-ami-ami-corpus-es2006d-01620",
+       "group": "ami_corpus",
+       "S": 5,
+       "D": 35,
+       "I": 7,
+       "N": 215,
+       "wer": 0.2186046511627907
+      },
+      {
+       "clip_id": "19-ami-ami-corpus-in1014-03240",
+       "group": "ami_corpus",
+       "S": 9,
+       "D": 26,
+       "I": 11,
+       "N": 196,
+       "wer": 0.23469387755102042
+      },
+      {
+       "clip_id": "20-ami-ami-corpus-ib4010-01620",
+       "group": "ami_corpus",
+       "S": 0,
+       "D": 0,
+       "I": 1,
+       "N": 146,
+       "wer": 0.00684931506849315
+      },
+      {
+       "clip_id": "21-icsi-icsi-meeting-corpus-bmr008-01620",
+       "group": "icsi_meeting_corpus",
+       "S": 36,
+       "D": 27,
+       "I": 12,
+       "N": 239,
+       "wer": 0.3138075313807531
+      },
+      {
+       "clip_id": "22-icsi-icsi-meeting-corpus-bmr016-01440",
+       "group": "icsi_meeting_corpus",
+       "S": 11,
+       "D": 25,
+       "I": 24,
+       "N": 210,
+       "wer": 0.2857142857142857
+      },
+      {
+       "clip_id": "23-icsi-icsi-meeting-corpus-bro013-00900",
+       "group": "icsi_meeting_corpus",
+       "S": 5,
+       "D": 4,
+       "I": 8,
+       "N": 134,
+       "wer": 0.12686567164179105
+      },
+      {
+       "clip_id": "24-icsi-icsi-meeting-corpus-bmr018-01620",
+       "group": "icsi_meeting_corpus",
+       "S": 1,
+       "D": 11,
+       "I": 20,
+       "N": 175,
+       "wer": 0.18285714285714286
+      },
+      {
+       "clip_id": "25-icsi-icsi-meeting-corpus-bmr015-02160",
+       "group": "icsi_meeting_corpus",
+       "S": 14,
+       "D": 2,
+       "I": 22,
+       "N": 200,
+       "wer": 0.19
+      },
+      {
+       "clip_id": "26-icsi-icsi-meeting-corpus-bmr020-02880",
+       "group": "icsi_meeting_corpus",
+       "S": 9,
+       "D": 23,
+       "I": 25,
+       "N": 214,
+       "wer": 0.26635514018691586
+      },
+      {
+       "clip_id": "27-icsi-icsi-meeting-corpus-bns001-05040",
+       "group": "icsi_meeting_corpus",
+       "S": 15,
+       "D": 5,
+       "I": 21,
+       "N": 120,
+       "wer": 0.3416666666666667
+      },
+      {
+       "clip_id": "28-icsi-icsi-meeting-corpus-bro004-02520",
+       "group": "icsi_meeting_corpus",
+       "S": 11,
+       "D": 8,
+       "I": 9,
+       "N": 166,
+       "wer": 0.1686746987951807
+      },
+      {
+       "clip_id": "29-icsi-icsi-meeting-corpus-bmr029-01260",
+       "group": "icsi_meeting_corpus",
+       "S": 8,
+       "D": 2,
+       "I": 19,
+       "N": 167,
+       "wer": 0.17365269461077845
+      },
+      {
+       "clip_id": "30-icsi-icsi-meeting-corpus-bed010-00180",
+       "group": "icsi_meeting_corpus",
+       "S": 11,
+       "D": 12,
+       "I": 9,
+       "N": 179,
+       "wer": 0.1787709497206704
+      }
+     ],
+     "macro_wer_clips": 0.13002225646665522,
+     "per_group": {
+      "librispeech_test_clean": {
+       "wer": 0.023391812865497075,
+       "N": 171,
+       "S": 3,
+       "D": 1,
+       "I": 0,
+       "clips": 5,
+       "clusters": 5
+      },
+      "librispeech_test_other": {
+       "wer": 0.025974025974025976,
+       "N": 231,
+       "S": 3,
+       "D": 0,
+       "I": 3,
+       "clips": 5,
+       "clusters": 5
+      },
+      "ami_corpus": {
+       "wer": 0.15172413793103448,
+       "N": 1740,
+       "S": 54,
+       "D": 154,
+       "I": 56,
+       "clips": 10,
+       "clusters": 9
+      },
+      "icsi_meeting_corpus": {
+       "wer": 0.22671840354767184,
+       "N": 1804,
+       "S": 121,
+       "D": 119,
+       "I": 169,
+       "clips": 10,
+       "clusters": 3
+      }
+     },
+     "macro_wer_groups": 0.10695209507955734,
+     "ci95_cluster": [
+      0.1136079339532365,
+      0.20244734053280442
+     ],
+     "ci95_cluster_stratified": [
+      0.12844009338464626,
+      0.19466360144043587
+     ],
+     "ci95_clip_aligned": [
+      0.13766615683041278,
+      0.20485655519993623
+     ],
+     "without_promo": {
+      "N": 3946,
+      "S": 181,
+      "D": 274,
+      "I": 228,
+      "errors": 683,
+      "wer": 0.17308667004561581,
+      "deletion_share": 0.06943740496705525,
+      "insertion_share": 0.05778003041054232,
+      "word_count_ratio": 0.988342625443487
+     }
+    },
+    "N2": {
+     "N": 4016,
+     "S": 198,
+     "D": 423,
+     "I": 182,
+     "errors": 803,
+     "wer": 0.19995019920318724,
+     "deletion_share": 0.10532868525896415,
+     "insertion_share": 0.045318725099601595,
+     "word_count_ratio": 0.9399900398406374,
+     "longest_insert_run": 12
+    },
+    "N3": {
+     "N": 3946,
+     "S": 181,
+     "D": 274,
+     "I": 228,
+     "errors": 683,
+     "wer": 0.17308667004561581,
+     "deletion_share": 0.06943740496705525,
+     "insertion_share": 0.05778003041054232,
+     "word_count_ratio": 0.988342625443487,
+     "longest_insert_run": 9
+    }
+   }
+  },
+  {
+   "run": "transkriptor",
+   "product": "Transkriptor",
+   "configuration": "Transkriptor free trial (shown as 'Trial, remaining: 90'), English (United States), 'free partial transcription' (default in the setup wizard)",
+   "outcome": "limit",
+   "access_class": "free",
+   "first_run_comparison_set": false
+  },
+  {
+   "run": "turboscribe",
+   "product": "TurboScribe",
+   "configuration": "TurboScribe Free, Whale mode",
+   "outcome": "completed",
+   "access_class": "free",
+   "first_run_comparison_set": true,
+   "export_sha256": "c16fd4d1fdfe992c57cd0faf1c40e9f31741ba9ce3364ef02aaffc92ab85b0a0",
+   "normalizations": {
+    "N1": {
+     "N": 3946,
+     "S": 202,
+     "D": 535,
+     "I": 158,
+     "errors": 895,
+     "wer": 0.22681196147997973,
+     "deletion_share": 0.13558033451596554,
+     "insertion_share": 0.04004054738976178,
+     "word_count_ratio": 0.9044602128737963,
+     "longest_insert_run": 7,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "per_clip": [
+      {
+       "clip_id": "01-librispeech-5683-32879-0017",
+       "group": "librispeech_test_clean",
+       "S": 1,
+       "D": 0,
+       "I": 0,
+       "N": 39,
+       "wer": 0.02564102564102564
+      },
+      {
+       "clip_id": "02-librispeech-8555-284447-0006",
+       "group": "librispeech_test_clean",
+       "S": 1,
+       "D": 0,
+       "I": 1,
+       "N": 37,
+       "wer": 0.05405405405405406
+      },
+      {
+       "clip_id": "03-librispeech-908-31957-0015",
+       "group": "librispeech_test_clean",
+       "S": 0,
+       "D": 0,
+       "I": 0,
+       "N": 41,
+       "wer": 0.0
+      },
+      {
+       "clip_id": "04-librispeech-672-122797-0006",
+       "group": "librispeech_test_clean",
+       "S": 0,
+       "D": 0,
+       "I": 0,
+       "N": 24,
+       "wer": 0.0
+      },
+      {
+       "clip_id": "05-librispeech-7021-79730-0009",
+       "group": "librispeech_test_clean",
+       "S": 1,
+       "D": 1,
+       "I": 0,
+       "N": 30,
+       "wer": 0.06666666666666667
+      },
+      {
+       "clip_id": "06-librispeech-1998-29455-0026",
+       "group": "librispeech_test_other",
+       "S": 3,
+       "D": 0,
+       "I": 0,
+       "N": 41,
+       "wer": 0.07317073170731707
+      },
+      {
+       "clip_id": "07-librispeech-7975-280085-0015",
+       "group": "librispeech_test_other",
+       "S": 0,
+       "D": 0,
+       "I": 0,
+       "N": 52,
+       "wer": 0.0
+      },
+      {
+       "clip_id": "08-librispeech-4350-9170-0057",
+       "group": "librispeech_test_other",
+       "S": 0,
+       "D": 0,
+       "I": 1,
+       "N": 54,
+       "wer": 0.018518518518518517
+      },
+      {
+       "clip_id": "09-librispeech-6432-63722-0004",
+       "group": "librispeech_test_other",
+       "S": 0,
+       "D": 0,
+       "I": 2,
+       "N": 42,
+       "wer": 0.047619047619047616
+      },
+      {
+       "clip_id": "10-librispeech-4852-28319-0003",
+       "group": "librispeech_test_other",
+       "S": 1,
+       "D": 1,
+       "I": 1,
+       "N": 42,
+       "wer": 0.07142857142857142
+      },
+      {
+       "clip_id": "11-ami-ami-corpus-is1009b-01080",
+       "group": "ami_corpus",
+       "S": 5,
+       "D": 11,
+       "I": 4,
+       "N": 138,
+       "wer": 0.14492753623188406
+      },
+      {
+       "clip_id": "12-ami-ami-corpus-is1000b-00900",
+       "group": "ami_corpus",
+       "S": 1,
+       "D": 6,
+       "I": 2,
+       "N": 114,
+       "wer": 0.07894736842105263
+      },
+      {
+       "clip_id": "13-ami-ami-corpus-es2011b-01260",
+       "group": "ami_corpus",
+       "S": 10,
+       "D": 42,
+       "I": 1,
+       "N": 225,
+       "wer": 0.23555555555555555
+      },
+      {
+       "clip_id": "14-ami-ami-corpus-ts3012a-00720",
+       "group": "ami_corpus",
+       "S": 9,
+       "D": 21,
+       "I": 9,
+       "N": 188,
+       "wer": 0.2074468085106383
+      },
+      {
+       "clip_id": "15-ami-ami-corpus-es2016c-01620",
+       "group": "ami_corpus",
+       "S": 3,
+       "D": 12,
+       "I": 3,
+       "N": 139,
+       "wer": 0.12949640287769784
+      },
+      {
+       "clip_id": "16-ami-ami-corpus-es2003b-01800",
+       "group": "ami_corpus",
+       "S": 11,
+       "D": 29,
+       "I": 4,
+       "N": 179,
+       "wer": 0.24581005586592178
+      },
+      {
+       "clip_id": "17-ami-ami-corpus-es2014c-01980",
+       "group": "ami_corpus",
+       "S": 8,
+       "D": 58,
+       "I": 1,
+       "N": 200,
+       "wer": 0.335
+      },
+      {
+       "clip_id": "18-ami-ami-corpus-es2006d-01620",
+       "group": "ami_corpus",
+       "S": 7,
+       "D": 59,
+       "I": 3,
+       "N": 215,
+       "wer": 0.3209302325581395
+      },
+      {
+       "clip_id": "19-ami-ami-corpus-in1014-03240",
+       "group": "ami_corpus",
+       "S": 6,
+       "D": 40,
+       "I": 8,
+       "N": 196,
+       "wer": 0.2755102040816326
+      },
+      {
+       "clip_id": "20-ami-ami-corpus-ib4010-01620",
+       "group": "ami_corpus",
+       "S": 0,
+       "D": 11,
+       "I": 3,
+       "N": 146,
+       "wer": 0.0958904109589041
+      },
+      {
+       "clip_id": "21-icsi-icsi-meeting-corpus-bmr008-01620",
+       "group": "icsi_meeting_corpus",
+       "S": 34,
+       "D": 30,
+       "I": 10,
+       "N": 239,
+       "wer": 0.30962343096234307
+      },
+      {
+       "clip_id": "22-icsi-icsi-meeting-corpus-bmr016-01440",
+       "group": "icsi_meeting_corpus",
+       "S": 24,
+       "D": 28,
+       "I": 17,
+       "N": 210,
+       "wer": 0.32857142857142857
+      },
+      {
+       "clip_id": "23-icsi-icsi-meeting-corpus-bro013-00900",
+       "group": "icsi_meeting_corpus",
+       "S": 9,
+       "D": 16,
+       "I": 4,
+       "N": 134,
+       "wer": 0.21641791044776118
+      },
+      {
+       "clip_id": "24-icsi-icsi-meeting-corpus-bmr018-01620",
+       "group": "icsi_meeting_corpus",
+       "S": 4,
+       "D": 16,
+       "I": 16,
+       "N": 175,
+       "wer": 0.2057142857142857
+      },
+      {
+       "clip_id": "25-icsi-icsi-meeting-corpus-bmr015-02160",
+       "group": "icsi_meeting_corpus",
+       "S": 14,
+       "D": 23,
+       "I": 14,
+       "N": 200,
+       "wer": 0.255
+      },
+      {
+       "clip_id": "26-icsi-icsi-meeting-corpus-bmr020-02880",
+       "group": "icsi_meeting_corpus",
+       "S": 14,
+       "D": 55,
+       "I": 13,
+       "N": 214,
+       "wer": 0.38317757009345793
+      },
+      {
+       "clip_id": "27-icsi-icsi-meeting-corpus-bns001-05040",
+       "group": "icsi_meeting_corpus",
+       "S": 12,
+       "D": 11,
+       "I": 16,
+       "N": 120,
+       "wer": 0.325
+      },
+      {
+       "clip_id": "28-icsi-icsi-meeting-corpus-bro004-02520",
+       "group": "icsi_meeting_corpus",
+       "S": 10,
+       "D": 23,
+       "I": 4,
+       "N": 166,
+       "wer": 0.22289156626506024
+      },
+      {
+       "clip_id": "29-icsi-icsi-meeting-corpus-bmr029-01260",
+       "group": "icsi_meeting_corpus",
+       "S": 6,
+       "D": 13,
+       "I": 14,
+       "N": 167,
+       "wer": 0.19760479041916168
+      },
+      {
+       "clip_id": "30-icsi-icsi-meeting-corpus-bed010-00180",
+       "group": "icsi_meeting_corpus",
+       "S": 8,
+       "D": 29,
+       "I": 7,
+       "N": 179,
+       "wer": 0.24581005586592178
+      }
+     ],
+     "macro_wer_clips": 0.1705474743012016,
+     "per_group": {
+      "librispeech_test_clean": {
+       "wer": 0.029239766081871343,
+       "N": 171,
+       "S": 3,
+       "D": 1,
+       "I": 1,
+       "clips": 5,
+       "clusters": 5
+      },
+      "librispeech_test_other": {
+       "wer": 0.03896103896103896,
+       "N": 231,
+       "S": 4,
+       "D": 1,
+       "I": 4,
+       "clips": 5,
+       "clusters": 5
+      },
+      "ami_corpus": {
+       "wer": 0.22241379310344828,
+       "N": 1740,
+       "S": 60,
+       "D": 289,
+       "I": 38,
+       "clips": 10,
+       "clusters": 9
+      },
+      "icsi_meeting_corpus": {
+       "wer": 0.2738359201773836,
+       "N": 1804,
+       "S": 135,
+       "D": 244,
+       "I": 115,
+       "clips": 10,
+       "clusters": 3
+      }
+     },
+     "macro_wer_groups": 0.14111262958093557,
+     "ci95_cluster": [
+      0.16314925538076946,
+      0.25526956811295726
+     ],
+     "ci95_cluster_stratified": [
+      0.17942619096097576,
+      0.2509576887022793
+     ],
+     "ci95_clip_aligned": [
+      0.18890176882148585,
+      0.2578552923791848
+     ],
+     "without_promo": {
+      "N": 3946,
+      "S": 202,
+      "D": 535,
+      "I": 158,
+      "errors": 895,
+      "wer": 0.22681196147997973,
+      "deletion_share": 0.13558033451596554,
+      "insertion_share": 0.04004054738976178,
+      "word_count_ratio": 0.9044602128737963
+     }
+    },
+    "N2": {
+     "N": 4016,
+     "S": 200,
+     "D": 683,
+     "I": 121,
+     "errors": 1004,
+     "wer": 0.25,
+     "deletion_share": 0.17006972111553784,
+     "insertion_share": 0.03012948207171315,
+     "word_count_ratio": 0.8600597609561753,
+     "longest_insert_run": 10
+    },
+    "N3": {
+     "N": 3946,
+     "S": 202,
+     "D": 535,
+     "I": 158,
+     "errors": 895,
+     "wer": 0.22681196147997973,
+     "deletion_share": 0.13558033451596554,
+     "insertion_share": 0.04004054738976178,
+     "word_count_ratio": 0.9044602128737963,
+     "longest_insert_run": 7
+    }
+   }
+  }
+ ],
+ "paired_differences": [
+  {
+   "a": "descript",
+   "b": "longscribe-standard",
+   "wer_diff_point": -0.026355803345159662,
+   "ci95_cluster": [
+    -0.042187131529392914,
+    -0.01223356422337455
+   ],
+   "ci95_strat": [
+    -0.04208598826696983,
+    -0.014157519524504714
+   ],
+   "ci95_clip": [
+    -0.042666945606694553,
+    -0.007968335577590087
+   ],
+   "ci_bonferroni_cluster": [
+    -0.05362829668740158,
+    -0.0019141811289378155
+   ],
+   "point_diff_N2": -0.05851593625498008,
+   "point_diff_N3": -0.026355803345159662,
+   "distinguishable_rule_1_6": true,
+   "excludes_zero_primary_only": true
+  },
+  {
+   "a": "descript",
+   "b": "longscribe-accurate",
+   "wer_diff_point": -0.024581855043081607,
+   "ci95_cluster": [
+    -0.05197496618902967,
+    -0.008733158865972954
+   ],
+   "ci95_strat": [
+    -0.05159431268290724,
+    -0.009287482978242686
+   ],
+   "ci95_clip": [
+    -0.04528980537145378,
+    -0.003154232596837347
+   ],
+   "ci_bonferroni_cluster": [
+    -0.0705612759335003,
+    0.001197363431111605
+   ],
+   "point_diff_N2": -0.057519920318725104,
+   "point_diff_N3": -0.024581855043081607,
+   "distinguishable_rule_1_6": false,
+   "excludes_zero_primary_only": true
+  },
+  {
+   "a": "descript",
+   "b": "longscribe-high-accuracy",
+   "wer_diff_point": -0.11378611251900661,
+   "ci95_cluster": [
+    -0.5503844536883089,
+    0.01695568867137847
+   ],
+   "ci95_strat": [
+    -0.44130202013751385,
+    0.016983680355894298
+   ],
+   "ci95_clip": [
+    -0.4058532353423638,
+    0.019367763159779585
+   ],
+   "ci_bonferroni_cluster": [
+    -0.9226809607435124,
+    0.02327050307879492
+   ],
+   "point_diff_N2": -0.11927290836653387,
+   "point_diff_N3": -0.11378611251900661,
+   "distinguishable_rule_1_6": false,
+   "excludes_zero_primary_only": false
+  },
+  {
+   "a": "descript",
+   "b": "rev",
+   "wer_diff_point": -0.03243791180942726,
+   "ci95_cluster": [
+    -0.05457220915414837,
+    -0.015220280307370177
+   ],
+   "ci95_strat": [
+    -0.05443549342175464,
+    -0.01610083119944723
+   ],
+   "ci95_clip": [
+    -0.05232894468055875,
+    -0.011194820870769022
+   ],
+   "ci_bonferroni_cluster": [
+    -0.07003584412465164,
+    -0.0039792256284630085
+   ],
+   "point_diff_N2": -0.06424302788844621,
+   "point_diff_N3": -0.03243791180942726,
+   "distinguishable_rule_1_6": true,
+   "excludes_zero_primary_only": true
+  },
+  {
+   "a": "descript",
+   "b": "sonix",
+   "wer_diff_point": 0.01697921946274708,
+   "ci95_cluster": [
+    -0.0013383272369441117,
+    0.02983570969876026
+   ],
+   "ci95_strat": [
+    -0.0011504285560734499,
+    0.028450551225751988
+   ],
+   "ci95_clip": [
+    0.0017340513477816088,
+    0.03262538247638624
+   ],
+   "ci_bonferroni_cluster": [
+    -0.014108495037861065,
+    0.03774573495780294
+   ],
+   "point_diff_N2": -0.018426294820717115,
+   "point_diff_N3": 0.01697921946274708,
+   "distinguishable_rule_1_6": false,
+   "excludes_zero_primary_only": false
+  },
+  {
+   "a": "descript",
+   "b": "turboscribe",
+   "wer_diff_point": -0.036746071971616834,
+   "ci95_cluster": [
+    -0.05975954255974801,
+    -0.019862571798436625
+   ],
+   "ci95_strat": [
+    -0.05926924246670918,
+    -0.020630473721510736
+   ],
+   "ci95_clip": [
+    -0.05536964723560677,
+    -0.01719475770367482
+   ],
+   "ci_bonferroni_cluster": [
+    -0.07257994157607404,
+    -0.0061267399601444275
+   ],
+   "point_diff_N2": -0.06847609561752988,
+   "point_diff_N3": -0.036746071971616834,
+   "distinguishable_rule_1_6": true,
+   "excludes_zero_primary_only": true
+  },
+  {
+   "a": "longscribe-standard",
+   "b": "longscribe-accurate",
+   "wer_diff_point": 0.0017739483020780544,
+   "ci95_cluster": [
+    -0.015170353836092994,
+    0.010282966596921414
+   ],
+   "ci95_strat": [
+    -0.013602774312495894,
+    0.00986388034120689
+   ],
+   "ci95_clip": [
+    -0.010329082004397057,
+    0.013671332944223525
+   ],
+   "ci_bonferroni_cluster": [
+    -0.026438155716114298,
+    0.013123289961176633
+   ],
+   "point_diff_N2": 0.0009960159362549792,
+   "point_diff_N3": 0.0017739483020780544,
+   "distinguishable_rule_1_6": false,
+   "excludes_zero_primary_only": false
+  },
+  {
+   "a": "longscribe-standard",
+   "b": "longscribe-high-accuracy",
+   "wer_diff_point": -0.08743030917384695,
+   "ci95_cluster": [
+    -0.5141919041967705,
+    0.045161492694378115
+   ],
+   "ci95_strat": [
+    -0.416421574354594,
+    0.045302233907367734
+   ],
+   "ci95_clip": [
+    -0.37167485260710886,
+    0.046901726495032346
+   ],
+   "ci_bonferroni_cluster": [
+    -0.8772217297530843,
+    0.054847381768579895
+   ],
+   "point_diff_N2": -0.060756972111553786,
+   "point_diff_N3": -0.08743030917384695,
+   "distinguishable_rule_1_6": false,
+   "excludes_zero_primary_only": false
+  },
+  {
+   "a": "longscribe-standard",
+   "b": "rev",
+   "wer_diff_point": -0.006082108464267599,
+   "ci95_cluster": [
+    -0.02356697445940705,
+    0.008196801326326173
+   ],
+   "ci95_strat": [
+    -0.02148144717656983,
+    0.008014589329662541
+   ],
+   "ci95_clip": [
+    -0.021890135029086166,
+    0.007900998886832322
+   ],
+   "ci_bonferroni_cluster": [
+    -0.037308842943085355,
+    0.01782995920298394
+   ],
+   "point_diff_N2": -0.00572709163346613,
+   "point_diff_N3": -0.006082108464267599,
+   "distinguishable_rule_1_6": false,
+   "excludes_zero_primary_only": false
+  },
+  {
+   "a": "longscribe-standard",
+   "b": "sonix",
+   "wer_diff_point": 0.04333502280790674,
+   "ci95_cluster": [
+    0.03085934910009567,
+    0.051207516924291485
+   ],
+   "ci95_strat": [
+    0.03214451200052502,
+    0.050628063468882996
+   ],
+   "ci95_clip": [
+    0.029297954399885768,
+    0.05682348328384807
+   ],
+   "ci_bonferroni_cluster": [
+    0.022527150566004486,
+    0.056452684851523785
+   ],
+   "point_diff_N2": 0.04008964143426297,
+   "point_diff_N3": 0.04333502280790674,
+   "distinguishable_rule_1_6": true,
+   "excludes_zero_primary_only": true
+  },
+  {
+   "a": "longscribe-standard",
+   "b": "turboscribe",
+   "wer_diff_point": -0.010390268626457172,
+   "ci95_cluster": [
+    -0.027527248329499376,
+    0.003125081465067767
+   ],
+   "ci95_strat": [
+    -0.024834032180033046,
+    0.0025955228747271907
+   ],
+   "ci95_clip": [
+    -0.02358639742370779,
+    0.004197002813899487
+   ],
+   "ci_bonferroni_cluster": [
+    -0.03615694493286137,
+    0.014184380378657897
+   ],
+   "point_diff_N2": -0.009960159362549792,
+   "point_diff_N3": -0.010390268626457172,
+   "distinguishable_rule_1_6": false,
+   "excludes_zero_primary_only": false
+  },
+  {
+   "a": "longscribe-accurate",
+   "b": "longscribe-high-accuracy",
+   "wer_diff_point": -0.089204257475925,
+   "ci95_cluster": [
+    -0.5137220822446186,
+    0.05054895988083238
+   ],
+   "ci95_strat": [
+    -0.41456964494376447,
+    0.050796520802662753
+   ],
+   "ci95_clip": [
+    -0.3735654206408712,
+    0.04901868877311457
+   ],
+   "ci_bonferroni_cluster": [
+    -0.8665482000660006,
+    0.06624630712914874
+   ],
+   "point_diff_N2": -0.061752988047808766,
+   "point_diff_N3": -0.089204257475925,
+   "distinguishable_rule_1_6": false,
+   "excludes_zero_primary_only": false
+  },
+  {
+   "a": "longscribe-accurate",
+   "b": "rev",
+   "wer_diff_point": -0.007856056766345654,
+   "ci95_cluster": [
+    -0.023406556164213162,
+    0.013141696044590676
+   ],
+   "ci95_strat": [
+    -0.02276908658548556,
+    0.012186159273836083
+   ],
+   "ci95_clip": [
+    -0.02414036203784216,
+    0.005938725891458334
+   ],
+   "ci_bonferroni_cluster": [
+    -0.03832207294778736,
+    0.025033198308859406
+   ],
+   "point_diff_N2": -0.00672310756972111,
+   "point_diff_N3": -0.007856056766345654,
+   "distinguishable_rule_1_6": false,
+   "excludes_zero_primary_only": false
+  },
+  {
+   "a": "longscribe-accurate",
+   "b": "sonix",
+   "wer_diff_point": 0.04156107450582869,
+   "ci95_cluster": [
+    0.025818223123438597,
+    0.06069638357472345
+   ],
+   "ci95_strat": [
+    0.027177939862359234,
+    0.05863589911568072
+   ],
+   "ci95_clip": [
+    0.02209106857654832,
+    0.05924272288489087
+   ],
+   "ci_bonferroni_cluster": [
+    0.01312639028143851,
+    0.07275538363358602
+   ],
+   "point_diff_N2": 0.03909362549800799,
+   "point_diff_N3": 0.04156107450582869,
+   "distinguishable_rule_1_6": true,
+   "excludes_zero_primary_only": true
+  },
+  {
+   "a": "longscribe-accurate",
+   "b": "turboscribe",
+   "wer_diff_point": -0.012164216928535226,
+   "ci95_cluster": [
+    -0.025685736875251778,
+    0.0047767763422613095
+   ],
+   "ci95_strat": [
+    -0.0245147349731818,
+    0.003616419419017064
+   ],
+   "ci95_clip": [
+    -0.02576600759873284,
+    0.0014689306666733303
+   ],
+   "ci_bonferroni_cluster": [
+    -0.03683371995307236,
+    0.01819304740974049
+   ],
+   "point_diff_N2": -0.010956175298804771,
+   "point_diff_N3": -0.012164216928535226,
+   "distinguishable_rule_1_6": false,
+   "excludes_zero_primary_only": false
+  },
+  {
+   "a": "longscribe-high-accuracy",
+   "b": "rev",
+   "wer_diff_point": 0.08134820070957935,
+   "ci95_cluster": [
+    -0.06245655164686846,
+    0.5160238785137192
+   ],
+   "ci95_strat": [
+    -0.06243309493763214,
+    0.4225474854029186
+   ],
+   "ci95_clip": [
+    -0.062395853171117455,
+    0.3744277105524591
+   ],
+   "ci_bonferroni_cluster": [
+    -0.08708002476924699,
+    0.8744977296734899
+   ],
+   "point_diff_N2": 0.055029880478087656,
+   "point_diff_N3": 0.08134820070957935,
+   "distinguishable_rule_1_6": false,
+   "excludes_zero_primary_only": false
+  },
+  {
+   "a": "longscribe-high-accuracy",
+   "b": "sonix",
+   "wer_diff_point": 0.1307653319817537,
+   "ci95_cluster": [
+    -0.0019263655302383606,
+    0.5582300699471131
+   ],
+   "ci95_strat": [
+    -0.0027470999329130366,
+    0.45133871383356156
+   ],
+   "ci95_clip": [
+    -0.0014564793573909375,
+    0.417126315182547
+   ],
+   "ci_bonferroni_cluster": [
+    -0.012293419445646925,
+    0.9133036057542044
+   ],
+   "point_diff_N2": 0.10084661354581675,
+   "point_diff_N3": 0.1307653319817537,
+   "distinguishable_rule_1_6": false,
+   "excludes_zero_primary_only": false
+  },
+  {
+   "a": "longscribe-high-accuracy",
+   "b": "turboscribe",
+   "wer_diff_point": 0.07704004054738978,
+   "ci95_cluster": [
+    -0.06708766219129718,
+    0.5134640568999289
+   ],
+   "ci95_strat": [
+    -0.06700703948080149,
+    0.4143216543252629
+   ],
+   "ci95_clip": [
+    -0.06317267168886931,
+    0.3708453955951733
+   ],
+   "ci_bonferroni_cluster": [
+    -0.08236533008038349,
+    0.883905219702306
+   ],
+   "point_diff_N2": 0.050796812749003994,
+   "point_diff_N3": 0.07704004054738978,
+   "distinguishable_rule_1_6": false,
+   "excludes_zero_primary_only": false
+  },
+  {
+   "a": "rev",
+   "b": "sonix",
+   "wer_diff_point": 0.04941713127217434,
+   "ci95_cluster": [
+    0.027620708734287836,
+    0.0701925382001626
+   ],
+   "ci95_strat": [
+    0.028213653209525305,
+    0.06799169959719234
+   ],
+   "ci95_clip": [
+    0.028243289191040893,
+    0.07158522634122694
+   ],
+   "ci_bonferroni_cluster": [
+    0.013056048669451812,
+    0.08520824589475916
+   ],
+   "point_diff_N2": 0.0458167330677291,
+   "point_diff_N3": 0.04941713127217434,
+   "distinguishable_rule_1_6": true,
+   "excludes_zero_primary_only": true
+  },
+  {
+   "a": "rev",
+   "b": "turboscribe",
+   "wer_diff_point": -0.004308160162189573,
+   "ci95_cluster": [
+    -0.022571386576786628,
+    0.00967877958239565
+   ],
+   "ci95_strat": [
+    -0.021523565586521715,
+    0.008653489513615694
+   ],
+   "ci95_clip": [
+    -0.019643362700497536,
+    0.010823900976607235
+   ],
+   "ci_bonferroni_cluster": [
+    -0.03501729839952067,
+    0.020027633312797465
+   ],
+   "point_diff_N2": -0.004233067729083662,
+   "point_diff_N3": -0.004308160162189573,
+   "distinguishable_rule_1_6": false,
+   "excludes_zero_primary_only": false
+  },
+  {
+   "a": "sonix",
+   "b": "turboscribe",
+   "wer_diff_point": -0.053725291434363914,
+   "ci95_cluster": [
+    -0.07329936125281676,
+    -0.036061820263308536
+   ],
+   "ci95_strat": [
+    -0.06970848037039057,
+    -0.03783160219813575
+   ],
+   "ci95_clip": [
+    -0.07134911944005416,
+    -0.03495133648762618
+   ],
+   "ci_bonferroni_cluster": [
+    -0.08438463372758494,
+    -0.021254070528953138
+   ],
+   "point_diff_N2": -0.05004980079681276,
+   "point_diff_N3": -0.053725291434363914,
+   "distinguishable_rule_1_6": true,
+   "excludes_zero_primary_only": true
+  }
+ ]
+}

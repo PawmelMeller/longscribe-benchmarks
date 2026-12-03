@@ -1,0 +1,106 @@
+{
+ "method": "Added after the 2026-12 re-analysis as a review of the percentile cluster bootstrap, which is known to be too narrow\nwhen the number of independent units is small. Both products in a pair are scored against the same references, so\nthe WER difference is sum_c (e_a,c - e_b,c) / N. Under H0 (no systematic difference) the sign of each cluster's\ndifference is exchangeable. Exact enumeration up to 20 clusters, otherwise 200,000 Monte Carlo sign vectors.",
+ "seed": 20261204,
+ "monte_carlo": 200000,
+ "pairs": [
+  {
+   "set": "youtube core3_c01_c03",
+   "a": "longscribe",
+   "b": "recall",
+   "clusters": 3,
+   "p_perm": 0.25,
+   "min_attainable_p": 0.25,
+   "bonferroni_alpha": 0.008333333333333333,
+   "distinguishable_rule_1_6": false,
+   "survives_permutation": false
+  },
+  {
+   "set": "youtube core3_c01_c03",
+   "a": "longscribe",
+   "b": "turboscribe",
+   "clusters": 3,
+   "p_perm": 1.0,
+   "min_attainable_p": 0.25,
+   "bonferroni_alpha": 0.008333333333333333,
+   "distinguishable_rule_1_6": false,
+   "survives_permutation": false
+  },
+  {
+   "set": "youtube core3_c01_c03",
+   "a": "longscribe",
+   "b": "whispercpp",
+   "clusters": 3,
+   "p_perm": 0.25,
+   "min_attainable_p": 0.25,
+   "bonferroni_alpha": 0.008333333333333333,
+   "distinguishable_rule_1_6": false,
+   "survives_permutation": false
+  },
+  {
+   "set": "youtube core3_c01_c03",
+   "a": "recall",
+   "b": "turboscribe",
+   "clusters": 3,
+   "p_perm": 0.25,
+   "min_attainable_p": 0.25,
+   "bonferroni_alpha": 0.008333333333333333,
+   "distinguishable_rule_1_6": false,
+   "survives_permutation": false
+  },
+  {
+   "set": "youtube core3_c01_c03",
+   "a": "recall",
+   "b": "whispercpp",
+   "clusters": 3,
+   "p_perm": 1.0,
+   "min_attainable_p": 0.25,
+   "bonferroni_alpha": 0.008333333333333333,
+   "distinguishable_rule_1_6": false,
+   "survives_permutation": false
+  },
+  {
+   "set": "youtube core3_c01_c03",
+   "a": "turboscribe",
+   "b": "whispercpp",
+   "clusters": 3,
+   "p_perm": 0.25,
+   "min_attainable_p": 0.25,
+   "bonferroni_alpha": 0.008333333333333333,
+   "distinguishable_rule_1_6": false,
+   "survives_permutation": false
+  },
+  {
+   "set": "youtube six_c01_c04_c08_c09",
+   "a": "recall",
+   "b": "turboscribe",
+   "clusters": 6,
+   "p_perm": 0.09375,
+   "min_attainable_p": 0.03125,
+   "bonferroni_alpha": 0.016666666666666666,
+   "distinguishable_rule_1_6": true,
+   "survives_permutation": false
+  },
+  {
+   "set": "youtube six_c01_c04_c08_c09",
+   "a": "recall",
+   "b": "whispercpp",
+   "clusters": 6,
+   "p_perm": 0.78125,
+   "min_attainable_p": 0.03125,
+   "bonferroni_alpha": 0.016666666666666666,
+   "distinguishable_rule_1_6": false,
+   "survives_permutation": false
+  },
+  {
+   "set": "youtube six_c01_c04_c08_c09",
+   "a": "turboscribe",
+   "b": "whispercpp",
+   "clusters": 6,
+   "p_perm": 0.03125,
+   "min_attainable_p": 0.03125,
+   "bonferroni_alpha": 0.016666666666666666,
+   "distinguishable_rule_1_6": true,
+   "survives_permutation": false
+  }
+ ]
+}

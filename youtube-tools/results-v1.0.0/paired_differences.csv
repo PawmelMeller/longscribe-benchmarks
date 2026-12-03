@@ -1,0 +1,10 @@
+set,a,b,diff_N1,ci95_low,ci95_high,ci_bonferroni_low,ci_bonferroni_high,interval_interpretable,distinguishable_rule_1_6
+core3_c01_c03,longscribe,recall,-0.012354,-0.015853,-0.009488,-0.015853,-0.009488,False,False
+core3_c01_c03,longscribe,turboscribe,0.001103,-0.005693,0.006545,-0.005693,0.006545,False,False
+core3_c01_c03,longscribe,whispercpp,-0.011692,-0.021818,-0.006325,-0.021818,-0.006325,False,False
+core3_c01_c03,recall,turboscribe,0.013457,0.003795,0.019023,0.003795,0.019023,False,False
+core3_c01_c03,recall,whispercpp,0.000662,-0.010182,0.007609,-0.010182,0.007609,False,False
+core3_c01_c03,turboscribe,whispercpp,-0.012795,-0.028364,-0.000633,-0.028364,-0.000633,False,False
+six_c01_c04_c08_c09,recall,turboscribe,0.011631,0.00324,0.017995,0.001284,0.018269,True,True
+six_c01_c04_c08_c09,recall,whispercpp,-0.003756,-0.019824,0.006537,-0.024024,0.007501,True,False
+six_c01_c04_c08_c09,turboscribe,whispercpp,-0.015386,-0.025847,-0.006694,-0.028104,-0.005192,True,True

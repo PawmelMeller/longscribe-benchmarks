@@ -1,0 +1,8 @@
+click==8.5.1
+indic_numtowords==1.1.0
+jiwer==3.1.0
+more-itertools==11.2.1
+numpy==1.26.4
+RapidFuzz==3.14.7
+regex==2026.12.2
+whisper_normalizer==0.1.12

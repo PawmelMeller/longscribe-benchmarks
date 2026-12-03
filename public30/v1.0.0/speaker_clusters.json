@@ -1,0 +1,225 @@
+{
+ "clip_speakers": {
+  "01-librispeech-5683-32879-0017": [
+   "LS-5683"
+  ],
+  "02-librispeech-8555-284447-0006": [
+   "LS-8555"
+  ],
+  "03-librispeech-908-31957-0015": [
+   "LS-908"
+  ],
+  "04-librispeech-672-122797-0006": [
+   "LS-672"
+  ],
+  "05-librispeech-7021-79730-0009": [
+   "LS-7021"
+  ],
+  "06-librispeech-1998-29455-0026": [
+   "LS-1998"
+  ],
+  "07-librispeech-7975-280085-0015": [
+   "LS-7975"
+  ],
+  "08-librispeech-4350-9170-0057": [
+   "LS-4350"
+  ],
+  "09-librispeech-6432-63722-0004": [
+   "LS-6432"
+  ],
+  "10-librispeech-4852-28319-0003": [
+   "LS-4852"
+  ],
+  "11-ami-ami-corpus-is1009b-01080": [
+   "AMI-FIE088",
+   "AMI-FIO084",
+   "AMI-FIO087",
+   "AMI-FIO089"
+  ],
+  "12-ami-ami-corpus-is1000b-00900": [
+   "AMI-FIE081",
+   "AMI-MIO016",
+   "AMI-MIO082"
+  ],
+  "13-ami-ami-corpus-es2011b-01260": [
+   "AMI-FEE041",
+   "AMI-FEE042",
+   "AMI-FEE043",
+   "AMI-FEE044"
+  ],
+  "14-ami-ami-corpus-ts3012a-00720": [
+   "AMI-MTD045PM",
+   "AMI-MTD046ID",
+   "AMI-MTD047UID",
+   "AMI-MTD048ME"
+  ],
+  "15-ami-ami-corpus-es2016c-01620": [
+   "AMI-FEE064",
+   "AMI-MEE061",
+   "AMI-MEE063",
+   "AMI-MEO062"
+  ],
+  "16-ami-ami-corpus-es2003b-01800": [
+   "AMI-MEE009",
+   "AMI-MEE010",
+   "AMI-MEE011",
+   "AMI-MEE012"
+  ],
+  "17-ami-ami-corpus-es2014c-01980": [
+   "AMI-FEE055",
+   "AMI-MEE053",
+   "AMI-MEE054",
+   "AMI-MEE056"
+  ],
+  "18-ami-ami-corpus-es2006d-01620": [
+   "AMI-FEE021",
+   "AMI-FEE024",
+   "AMI-FEO023",
+   "AMI-MEO022"
+  ],
+  "19-ami-ami-corpus-in1014-03240": [
+   "AMI-MIO016",
+   "AMI-MIO020",
+   "AMI-MIO024",
+   "AMI-MIO031"
+  ],
+  "20-ami-ami-corpus-ib4010-01620": [
+   "AMI-FIE038",
+   "AMI-MIO036",
+   "AMI-MIO095"
+  ],
+  "21-icsi-icsi-meeting-corpus-bmr008-01620": [
+   "ICSI-fe008",
+   "ICSI-fe016",
+   "ICSI-me011",
+   "ICSI-me013",
+   "ICSI-me018",
+   "ICSI-mn005"
+  ],
+  "22-icsi-icsi-meeting-corpus-bmr016-01440": [
+   "ICSI-fe016",
+   "ICSI-me001",
+   "ICSI-me011",
+   "ICSI-me013"
+  ],
+  "23-icsi-icsi-meeting-corpus-bro013-00900": [
+   "ICSI-fn002",
+   "ICSI-me006",
+   "ICSI-me013",
+   "ICSI-mn007"
+  ],
+  "24-icsi-icsi-meeting-corpus-bmr018-01620": [
+   "ICSI-fe016",
+   "ICSI-me011",
+   "ICSI-me018"
+  ],
+  "25-icsi-icsi-meeting-corpus-bmr015-02160": [
+   "ICSI-fe008",
+   "ICSI-me001",
+   "ICSI-me013",
+   "ICSI-me018",
+   "ICSI-mn005"
+  ],
+  "26-icsi-icsi-meeting-corpus-bmr020-02880": [
+   "ICSI-fe008",
+   "ICSI-me013",
+   "ICSI-mn014"
+  ],
+  "27-icsi-icsi-meeting-corpus-bns001-05040": [
+   "ICSI-mn021",
+   "ICSI-mn082"
+  ],
+  "28-icsi-icsi-meeting-corpus-bro004-02520": [
+   "ICSI-fn002",
+   "ICSI-me006",
+   "ICSI-me013",
+   "ICSI-mn007"
+  ],
+  "29-icsi-icsi-meeting-corpus-bmr029-01260": [
+   "ICSI-me013",
+   "ICSI-mn017"
+  ],
+  "30-icsi-icsi-meeting-corpus-bed010-00180": [
+   "ICSI-me003",
+   "ICSI-me012",
+   "ICSI-me045",
+   "ICSI-mn015"
+  ]
+ },
+ "clusters": [
+  [
+   "01-librispeech-5683-32879-0017"
+  ],
+  [
+   "02-librispeech-8555-284447-0006"
+  ],
+  [
+   "03-librispeech-908-31957-0015"
+  ],
+  [
+   "04-librispeech-672-122797-0006"
+  ],
+  [
+   "05-librispeech-7021-79730-0009"
+  ],
+  [
+   "06-librispeech-1998-29455-0026"
+  ],
+  [
+   "07-librispeech-7975-280085-0015"
+  ],
+  [
+   "08-librispeech-4350-9170-0057"
+  ],
+  [
+   "09-librispeech-6432-63722-0004"
+  ],
+  [
+   "10-librispeech-4852-28319-0003"
+  ],
+  [
+   "11-ami-ami-corpus-is1009b-01080"
+  ],
+  [
+   "12-ami-ami-corpus-is1000b-00900",
+   "19-ami-ami-corpus-in1014-03240"
+  ],
+  [
+   "13-ami-ami-corpus-es2011b-01260"
+  ],
+  [
+   "14-ami-ami-corpus-ts3012a-00720"
+  ],
+  [
+   "15-ami-ami-corpus-es2016c-01620"
+  ],
+  [
+   "16-ami-ami-corpus-es2003b-01800"
+  ],
+  [
+   "17-ami-ami-corpus-es2014c-01980"
+  ],
+  [
+   "18-ami-ami-corpus-es2006d-01620"
+  ],
+  [
+   "20-ami-ami-corpus-ib4010-01620"
+  ],
+  [
+   "21-icsi-icsi-meeting-corpus-bmr008-01620",
+   "22-icsi-icsi-meeting-corpus-bmr016-01440",
+   "23-icsi-icsi-meeting-corpus-bro013-00900",
+   "24-icsi-icsi-meeting-corpus-bmr018-01620",
+   "25-icsi-icsi-meeting-corpus-bmr015-02160",
+   "26-icsi-icsi-meeting-corpus-bmr020-02880",
+   "28-icsi-icsi-meeting-corpus-bro004-02520",
+   "29-icsi-icsi-meeting-corpus-bmr029-01260"
+  ],
+  [
+   "27-icsi-icsi-meeting-corpus-bns001-05040"
+  ],
+  [
+   "30-icsi-icsi-meeting-corpus-bed010-00180"
+  ]
+ ]
+}
