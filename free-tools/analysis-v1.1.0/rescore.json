@@ -1,0 +1,5432 @@
+{
+ "benchmark": "free-ai-transcription-benchmark-2026",
+ "analysis": "extension_2026_12",
+ "bootstrap": {
+  "draws": 10000,
+  "seed": 20261203
+ },
+ "rows": [
+  {
+   "test": "A",
+   "lang": "en",
+   "run": "runs/buzz/controlled/A-en/attempt-01/run.json",
+   "status": "completed",
+   "export_sha256": "1d04eaa3627a9b8bbf1aed95fad396505f77b12b0e6e041495f9751d72070177",
+   "scores": {
+    "N0": {
+     "N": 263,
+     "S": 10,
+     "D": 73,
+     "I": 1,
+     "errors": 84,
+     "wer": 0.319392,
+     "deletion_share": 0.277567,
+     "insertion_share": 0.003802,
+     "word_count_ratio": 0.726236,
+     "longest_insert_run": 1
+    },
+    "N1": {
+     "N": 258,
+     "S": 9,
+     "D": 66,
+     "I": 1,
+     "errors": 76,
+     "wer": 0.294574,
+     "deletion_share": 0.255814,
+     "insertion_share": 0.003876,
+     "word_count_ratio": 0.748062,
+     "longest_insert_run": 1,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "ci95": [
+      0.07562838468720823,
+      0.5732260757744424
+     ],
+     "bootstrap_units": 11,
+     "macro_wer_units": 0.31289
+    },
+    "N2": {
+     "N": 263,
+     "S": 10,
+     "D": 73,
+     "I": 1,
+     "errors": 84,
+     "wer": 0.319392,
+     "deletion_share": 0.277567,
+     "insertion_share": 0.003802,
+     "word_count_ratio": 0.726236,
+     "longest_insert_run": 1
+    },
+    "N3": {
+     "N": 258,
+     "S": 9,
+     "D": 66,
+     "I": 1,
+     "errors": 76,
+     "wer": 0.294574,
+     "deletion_share": 0.255814,
+     "insertion_share": 0.003876,
+     "word_count_ratio": 0.748062,
+     "longest_insert_run": 1
+    }
+   },
+   "published_wer": 0.3194
+  },
+  {
+   "test": "A",
+   "lang": "es",
+   "run": "runs/buzz/controlled/A-es/attempt-01/run.json",
+   "status": "completed",
+   "export_sha256": "58dcb1e7da5da7477cb388f7e30b6b706c8f2a24237773e4b839c22358b9698d",
+   "scores": {
+    "N0": {
+     "N": 251,
+     "S": 24,
+     "D": 2,
+     "I": 4,
+     "errors": 30,
+     "wer": 0.119522,
+     "deletion_share": 0.007968,
+     "insertion_share": 0.015936,
+     "word_count_ratio": 1.007968,
+     "longest_insert_run": 3
+    },
+    "N1": {
+     "N": 239,
+     "S": 21,
+     "D": 1,
+     "I": 17,
+     "errors": 39,
+     "wer": 0.16318,
+     "deletion_share": 0.004184,
+     "insertion_share": 0.07113,
+     "word_count_ratio": 1.066946,
+     "longest_insert_run": 14,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "ci95": [
+      0.05504587155963303,
+      0.3567567567567568
+     ],
+     "bootstrap_units": 8,
+     "macro_wer_units": 0.188725
+    },
+    "N2": {
+     "N": 251,
+     "S": 25,
+     "D": 1,
+     "I": 5,
+     "errors": 31,
+     "wer": 0.123506,
+     "deletion_share": 0.003984,
+     "insertion_share": 0.01992,
+     "word_count_ratio": 1.015936,
+     "longest_insert_run": 3
+    },
+    "N3": {
+     "N": 239,
+     "S": 21,
+     "D": 1,
+     "I": 17,
+     "errors": 39,
+     "wer": 0.16318,
+     "deletion_share": 0.004184,
+     "insertion_share": 0.07113,
+     "word_count_ratio": 1.066946,
+     "longest_insert_run": 14
+    }
+   },
+   "published_wer": 0.1195
+  },
+  {
+   "test": "A",
+   "lang": "pl",
+   "run": "runs/buzz/controlled/A-pl/attempt-01/run.json",
+   "status": "completed",
+   "export_sha256": "32f18aa56feb9145c1c11ec856fddb6a25eb2c75b139d927b3abecf43f5a97e9",
+   "scores": {
+    "N0": {
+     "N": 255,
+     "S": 26,
+     "D": 1,
+     "I": 5,
+     "errors": 32,
+     "wer": 0.12549,
+     "deletion_share": 0.003922,
+     "insertion_share": 0.019608,
+     "word_count_ratio": 1.015686,
+     "longest_insert_run": 2
+    },
+    "N1": {
+     "N": 252,
+     "S": 25,
+     "D": 1,
+     "I": 8,
+     "errors": 34,
+     "wer": 0.134921,
+     "deletion_share": 0.003968,
+     "insertion_share": 0.031746,
+     "word_count_ratio": 1.027778,
+     "longest_insert_run": 3,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "ci95": [
+      0.09349593495934959,
+      0.17857142857142858
+     ],
+     "bootstrap_units": 13,
+     "macro_wer_units": 0.140456
+    },
+    "N2": {
+     "N": 255,
+     "S": 26,
+     "D": 1,
+     "I": 5,
+     "errors": 32,
+     "wer": 0.12549,
+     "deletion_share": 0.003922,
+     "insertion_share": 0.019608,
+     "word_count_ratio": 1.015686,
+     "longest_insert_run": 2
+    },
+    "N3": {
+     "N": 252,
+     "S": 25,
+     "D": 1,
+     "I": 8,
+     "errors": 34,
+     "wer": 0.134921,
+     "deletion_share": 0.003968,
+     "insertion_share": 0.031746,
+     "word_count_ratio": 1.027778,
+     "longest_insert_run": 3
+    }
+   },
+   "published_wer": 0.1255
+  },
+  {
+   "test": "A",
+   "lang": "en",
+   "run": "runs/buzz/primary/A-en/attempt-01/run.json",
+   "status": "completed",
+   "export_sha256": "0d1ffaf2b932cf2480ee368fa3fefe6573eb029790bffe65fd5d5f9d4eb6fbdf",
+   "scores": {
+    "N0": {
+     "N": 263,
+     "S": 46,
+     "D": 41,
+     "I": 6,
+     "errors": 93,
+     "wer": 0.353612,
+     "deletion_share": 0.155894,
+     "insertion_share": 0.022814,
+     "word_count_ratio": 0.86692,
+     "longest_insert_run": 1
+    },
+    "N1": {
+     "N": 258,
+     "S": 44,
+     "D": 41,
+     "I": 14,
+     "errors": 99,
+     "wer": 0.383721,
+     "deletion_share": 0.158915,
+     "insertion_share": 0.054264,
+     "word_count_ratio": 0.895349,
+     "longest_insert_run": 8,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "ci95": [
+      0.15789473684210525,
+      0.6250101791530943
+     ],
+     "bootstrap_units": 11,
+     "macro_wer_units": 0.355075
+    },
+    "N2": {
+     "N": 263,
+     "S": 46,
+     "D": 41,
+     "I": 6,
+     "errors": 93,
+     "wer": 0.353612,
+     "deletion_share": 0.155894,
+     "insertion_share": 0.022814,
+     "word_count_ratio": 0.86692,
+     "longest_insert_run": 1
+    },
+    "N3": {
+     "N": 258,
+     "S": 44,
+     "D": 41,
+     "I": 14,
+     "errors": 99,
+     "wer": 0.383721,
+     "deletion_share": 0.158915,
+     "insertion_share": 0.054264,
+     "word_count_ratio": 0.895349,
+     "longest_insert_run": 8
+    }
+   },
+   "published_wer": 0.3536
+  },
+  {
+   "test": "A",
+   "lang": "es",
+   "run": "runs/buzz/primary/A-es/attempt-01/run.json",
+   "status": "completed",
+   "export_sha256": "2bf1fe2ff7932f5e322979e19e87785208e95f252f44594355d8b7c6d2bab441",
+   "scores": {
+    "N0": {
+     "N": 251,
+     "S": 44,
+     "D": 3,
+     "I": 11,
+     "errors": 58,
+     "wer": 0.231076,
+     "deletion_share": 0.011952,
+     "insertion_share": 0.043825,
+     "word_count_ratio": 1.031873,
+     "longest_insert_run": 2
+    },
+    "N1": {
+     "N": 239,
+     "S": 42,
+     "D": 1,
+     "I": 21,
+     "errors": 64,
+     "wer": 0.267782,
+     "deletion_share": 0.004184,
+     "insertion_share": 0.087866,
+     "word_count_ratio": 1.083682,
+     "longest_insert_run": 6,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "ci95": [
+      0.15194964349376122,
+      0.41827546296296286
+     ],
+     "bootstrap_units": 8,
+     "macro_wer_units": 0.275814
+    },
+    "N2": {
+     "N": 251,
+     "S": 44,
+     "D": 3,
+     "I": 11,
+     "errors": 58,
+     "wer": 0.231076,
+     "deletion_share": 0.011952,
+     "insertion_share": 0.043825,
+     "word_count_ratio": 1.031873,
+     "longest_insert_run": 2
+    },
+    "N3": {
+     "N": 239,
+     "S": 42,
+     "D": 1,
+     "I": 21,
+     "errors": 64,
+     "wer": 0.267782,
+     "deletion_share": 0.004184,
+     "insertion_share": 0.087866,
+     "word_count_ratio": 1.083682,
+     "longest_insert_run": 6
+    }
+   },
+   "published_wer": 0.2311
+  },
+  {
+   "test": "A",
+   "lang": "pl",
+   "run": "runs/buzz/primary/A-pl/attempt-01/run.json",
+   "status": "completed",
+   "export_sha256": "fc14a20b4b72b2f13664c54b21bcb396dc86dd7cdca2834f29c4e7e8b0bef023",
+   "scores": {
+    "N0": {
+     "N": 255,
+     "S": 91,
+     "D": 9,
+     "I": 19,
+     "errors": 119,
+     "wer": 0.466667,
+     "deletion_share": 0.035294,
+     "insertion_share": 0.07451,
+     "word_count_ratio": 1.039216,
+     "longest_insert_run": 3
+    },
+    "N1": {
+     "N": 252,
+     "S": 90,
+     "D": 8,
+     "I": 21,
+     "errors": 119,
+     "wer": 0.472222,
+     "deletion_share": 0.031746,
+     "insertion_share": 0.083333,
+     "word_count_ratio": 1.051587,
+     "longest_insert_run": 3,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "ci95": [
+      0.4035698621553885,
+      0.537386098130841
+     ],
+     "bootstrap_units": 13,
+     "macro_wer_units": 0.475537
+    },
+    "N2": {
+     "N": 255,
+     "S": 91,
+     "D": 9,
+     "I": 19,
+     "errors": 119,
+     "wer": 0.466667,
+     "deletion_share": 0.035294,
+     "insertion_share": 0.07451,
+     "word_count_ratio": 1.039216,
+     "longest_insert_run": 3
+    },
+    "N3": {
+     "N": 252,
+     "S": 90,
+     "D": 8,
+     "I": 21,
+     "errors": 119,
+     "wer": 0.472222,
+     "deletion_share": 0.031746,
+     "insertion_share": 0.083333,
+     "word_count_ratio": 1.051587,
+     "longest_insert_run": 3
+    }
+   },
+   "published_wer": 0.4667
+  },
+  {
+   "test": "A",
+   "lang": "en",
+   "run": "runs/clipchamp/primary/A-en/attempt-01/run.json",
+   "status": "completed",
+   "export_sha256": "1993d5ec3bf869317c82dcbe4758ef34cce1f06774ed033861501251780e95a1",
+   "scores": {
+    "N0": {
+     "N": 263,
+     "S": 4,
+     "D": 25,
+     "I": 0,
+     "errors": 29,
+     "wer": 0.110266,
+     "deletion_share": 0.095057,
+     "insertion_share": 0.0,
+     "word_count_ratio": 0.904943,
+     "longest_insert_run": 0
+    },
+    "N1": {
+     "N": 258,
+     "S": 3,
+     "D": 18,
+     "I": 0,
+     "errors": 21,
+     "wer": 0.081395,
+     "deletion_share": 0.069767,
+     "insertion_share": 0.0,
+     "word_count_ratio": 0.930233,
+     "longest_insert_run": 0,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "ci95": [
+      0.0,
+      0.229442925495557
+     ],
+     "bootstrap_units": 11,
+     "macro_wer_units": 0.103335
+    },
+    "N2": {
+     "N": 263,
+     "S": 4,
+     "D": 25,
+     "I": 0,
+     "errors": 29,
+     "wer": 0.110266,
+     "deletion_share": 0.095057,
+     "insertion_share": 0.0,
+     "word_count_ratio": 0.904943,
+     "longest_insert_run": 0
+    },
+    "N3": {
+     "N": 258,
+     "S": 3,
+     "D": 18,
+     "I": 0,
+     "errors": 21,
+     "wer": 0.081395,
+     "deletion_share": 0.069767,
+     "insertion_share": 0.0,
+     "word_count_ratio": 0.930233,
+     "longest_insert_run": 0
+    }
+   },
+   "published_wer": 0.1103
+  },
+  {
+   "test": "A",
+   "lang": "es",
+   "run": "runs/clipchamp/primary/A-es/attempt-01/run.json",
+   "status": "completed",
+   "export_sha256": "7d7cc669aacbbbe049862d8937d0f2d9819220572f1071789677c81e8c025b4f",
+   "scores": {
+    "N0": {
+     "N": 251,
+     "S": 9,
+     "D": 9,
+     "I": 0,
+     "errors": 18,
+     "wer": 0.071713,
+     "deletion_share": 0.035857,
+     "insertion_share": 0.0,
+     "word_count_ratio": 0.964143,
+     "longest_insert_run": 0
+    },
+    "N1": {
+     "N": 239,
+     "S": 10,
+     "D": 3,
+     "I": 6,
+     "errors": 19,
+     "wer": 0.079498,
+     "deletion_share": 0.012552,
+     "insertion_share": 0.025105,
+     "word_count_ratio": 1.012552,
+     "longest_insert_run": 5,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "ci95": [
+      0.027906513480959884,
+      0.1875
+     ],
+     "bootstrap_units": 8,
+     "macro_wer_units": 0.095427
+    },
+    "N2": {
+     "N": 251,
+     "S": 9,
+     "D": 9,
+     "I": 0,
+     "errors": 18,
+     "wer": 0.071713,
+     "deletion_share": 0.035857,
+     "insertion_share": 0.0,
+     "word_count_ratio": 0.964143,
+     "longest_insert_run": 0
+    },
+    "N3": {
+     "N": 239,
+     "S": 10,
+     "D": 3,
+     "I": 6,
+     "errors": 19,
+     "wer": 0.079498,
+     "deletion_share": 0.012552,
+     "insertion_share": 0.025105,
+     "word_count_ratio": 1.012552,
+     "longest_insert_run": 5
+    }
+   },
+   "published_wer": 0.0717
+  },
+  {
+   "test": "A",
+   "lang": "pl",
+   "run": "runs/clipchamp/primary/A-pl/attempt-01/run.json",
+   "status": "completed",
+   "export_sha256": "62af93ae9af04b46aec96916f4f2d6ca241892a553f4fda595dd1f769e738353",
+   "scores": {
+    "N0": {
+     "N": 255,
+     "S": 6,
+     "D": 1,
+     "I": 1,
+     "errors": 8,
+     "wer": 0.031373,
+     "deletion_share": 0.003922,
+     "insertion_share": 0.003922,
+     "word_count_ratio": 1.0,
+     "longest_insert_run": 1
+    },
+    "N1": {
+     "N": 252,
+     "S": 6,
+     "D": 1,
+     "I": 4,
+     "errors": 11,
+     "wer": 0.043651,
+     "deletion_share": 0.003968,
+     "insertion_share": 0.015873,
+     "word_count_ratio": 1.011905,
+     "longest_insert_run": 3,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "ci95": [
+      0.00784313725490196,
+      0.09311998215878677
+     ],
+     "bootstrap_units": 13,
+     "macro_wer_units": 0.048
+    },
+    "N2": {
+     "N": 255,
+     "S": 6,
+     "D": 1,
+     "I": 1,
+     "errors": 8,
+     "wer": 0.031373,
+     "deletion_share": 0.003922,
+     "insertion_share": 0.003922,
+     "word_count_ratio": 1.0,
+     "longest_insert_run": 1
+    },
+    "N3": {
+     "N": 252,
+     "S": 6,
+     "D": 1,
+     "I": 4,
+     "errors": 11,
+     "wer": 0.043651,
+     "deletion_share": 0.003968,
+     "insertion_share": 0.015873,
+     "word_count_ratio": 1.011905,
+     "longest_insert_run": 3
+    }
+   },
+   "published_wer": 0.0314
+  },
+  {
+   "test": "A",
+   "lang": "en",
+   "run": "runs/elevenlabs-demo/primary/A-en/attempt-01/run.json",
+   "status": "completed",
+   "export_sha256": "5c2e417ff6119f4794104e82865ff04bf49d09bf1a561cc61eaf858049e21b66",
+   "scores": {
+    "N0": {
+     "N": 263,
+     "S": 4,
+     "D": 2,
+     "I": 3,
+     "errors": 9,
+     "wer": 0.034221,
+     "deletion_share": 0.007605,
+     "insertion_share": 0.011407,
+     "word_count_ratio": 1.003802,
+     "longest_insert_run": 1
+    },
+    "N1": {
+     "N": 258,
+     "S": 3,
+     "D": 1,
+     "I": 8,
+     "errors": 12,
+     "wer": 0.046512,
+     "deletion_share": 0.003876,
+     "insertion_share": 0.031008,
+     "word_count_ratio": 1.027132,
+     "longest_insert_run": 7,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "ci95": [
+      0.0,
+      0.13953750261889794
+     ],
+     "bootstrap_units": 11,
+     "macro_wer_units": 0.061873
+    },
+    "N2": {
+     "N": 263,
+     "S": 4,
+     "D": 2,
+     "I": 3,
+     "errors": 9,
+     "wer": 0.034221,
+     "deletion_share": 0.007605,
+     "insertion_share": 0.011407,
+     "word_count_ratio": 1.003802,
+     "longest_insert_run": 1
+    },
+    "N3": {
+     "N": 258,
+     "S": 3,
+     "D": 1,
+     "I": 8,
+     "errors": 12,
+     "wer": 0.046512,
+     "deletion_share": 0.003876,
+     "insertion_share": 0.031008,
+     "word_count_ratio": 1.027132,
+     "longest_insert_run": 7
+    }
+   },
+   "published_wer": 0.0342
+  },
+  {
+   "test": "A",
+   "lang": "es",
+   "run": "runs/elevenlabs-demo/primary/A-es/attempt-01/run.json",
+   "status": "technical_error"
+  },
+  {
+   "test": "A",
+   "lang": "pl",
+   "run": "runs/elevenlabs-demo/primary/A-pl/attempt-01/run.json",
+   "status": "pending"
+  },
+  {
+   "test": "A",
+   "lang": "en",
+   "run": "runs/fasterwhisper-xxl/controlled/A-en/attempt-01/run.json",
+   "status": "completed",
+   "export_sha256": "0dee8542bdfb8027a870fc4aa003f5ea879e7b58320c1471d2867e85102e387a",
+   "scores": {
+    "N0": {
+     "N": 263,
+     "S": 14,
+     "D": 28,
+     "I": 37,
+     "errors": 79,
+     "wer": 0.30038,
+     "deletion_share": 0.106464,
+     "insertion_share": 0.140684,
+     "word_count_ratio": 1.034221,
+     "longest_insert_run": 4
+    },
+    "N1": {
+     "N": 258,
+     "S": 11,
+     "D": 29,
+     "I": 26,
+     "errors": 66,
+     "wer": 0.255814,
+     "deletion_share": 0.112403,
+     "insertion_share": 0.100775,
+     "word_count_ratio": 0.988372,
+     "longest_insert_run": 7,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "ci95": [
+      0.09019527483124398,
+      0.485109525092019
+     ],
+     "bootstrap_units": 11,
+     "macro_wer_units": 0.260287
+    },
+    "N2": {
+     "N": 263,
+     "S": 16,
+     "D": 26,
+     "I": 55,
+     "errors": 97,
+     "wer": 0.368821,
+     "deletion_share": 0.098859,
+     "insertion_share": 0.209125,
+     "word_count_ratio": 1.110266,
+     "longest_insert_run": 6
+    },
+    "N3": {
+     "N": 258,
+     "S": 9,
+     "D": 31,
+     "I": 8,
+     "errors": 48,
+     "wer": 0.186047,
+     "deletion_share": 0.120155,
+     "insertion_share": 0.031008,
+     "word_count_ratio": 0.910853,
+     "longest_insert_run": 7
+    }
+   },
+   "published_wer": 0.3004
+  },
+  {
+   "test": "A",
+   "lang": "es",
+   "run": "runs/fasterwhisper-xxl/controlled/A-es/attempt-01/run.json",
+   "status": "completed",
+   "export_sha256": "8f36a0ecfd72b4d2d671e3b8d985aa3a7a8292689b9c3bd4c91d9b3466f50ab6",
+   "scores": {
+    "N0": {
+     "N": 251,
+     "S": 19,
+     "D": 3,
+     "I": 49,
+     "errors": 71,
+     "wer": 0.282869,
+     "deletion_share": 0.011952,
+     "insertion_share": 0.195219,
+     "word_count_ratio": 1.183267,
+     "longest_insert_run": 5
+    },
+    "N1": {
+     "N": 239,
+     "S": 18,
+     "D": 2,
+     "I": 49,
+     "errors": 69,
+     "wer": 0.288703,
+     "deletion_share": 0.008368,
+     "insertion_share": 0.205021,
+     "word_count_ratio": 1.196653,
+     "longest_insert_run": 13,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "ci95": [
+      0.20522334138555778,
+      0.4356469706603687
+     ],
+     "bootstrap_units": 8,
+     "macro_wer_units": 0.329767
+    },
+    "N2": {
+     "N": 251,
+     "S": 19,
+     "D": 3,
+     "I": 71,
+     "errors": 93,
+     "wer": 0.370518,
+     "deletion_share": 0.011952,
+     "insertion_share": 0.282869,
+     "word_count_ratio": 1.270916,
+     "longest_insert_run": 7
+    },
+    "N3": {
+     "N": 239,
+     "S": 18,
+     "D": 2,
+     "I": 16,
+     "errors": 36,
+     "wer": 0.150628,
+     "deletion_share": 0.008368,
+     "insertion_share": 0.066946,
+     "word_count_ratio": 1.058577,
+     "longest_insert_run": 13
+    }
+   },
+   "published_wer": 0.2829
+  },
+  {
+   "test": "A",
+   "lang": "pl",
+   "run": "runs/fasterwhisper-xxl/controlled/A-pl/attempt-01/run.json",
+   "status": "completed",
+   "export_sha256": "8374278aea7ec5f78483802ef764289931526d6da575eb1a0cf6f8edd54553a9",
+   "scores": {
+    "N0": {
+     "N": 255,
+     "S": 37,
+     "D": 0,
+     "I": 129,
+     "errors": 166,
+     "wer": 0.65098,
+     "deletion_share": 0.0,
+     "insertion_share": 0.505882,
+     "word_count_ratio": 1.505882,
+     "longest_insert_run": 5
+    },
+    "N1": {
+     "N": 252,
+     "S": 36,
+     "D": 0,
+     "I": 100,
+     "errors": 136,
+     "wer": 0.539683,
+     "deletion_share": 0.0,
+     "insertion_share": 0.396825,
+     "word_count_ratio": 1.396825,
+     "longest_insert_run": 6,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "ci95": [
+      0.4880952380952381,
+      0.592436974789916
+     ],
+     "bootstrap_units": 13,
+     "macro_wer_units": 0.536134
+    },
+    "N2": {
+     "N": 255,
+     "S": 37,
+     "D": 0,
+     "I": 193,
+     "errors": 230,
+     "wer": 0.901961,
+     "deletion_share": 0.0,
+     "insertion_share": 0.756863,
+     "word_count_ratio": 1.756863,
+     "longest_insert_run": 7
+    },
+    "N3": {
+     "N": 252,
+     "S": 31,
+     "D": 4,
+     "I": 8,
+     "errors": 43,
+     "wer": 0.170635,
+     "deletion_share": 0.015873,
+     "insertion_share": 0.031746,
+     "word_count_ratio": 1.015873,
+     "longest_insert_run": 3
+    }
+   },
+   "published_wer": 0.651
+  },
+  {
+   "test": "A",
+   "lang": "en",
+   "run": "runs/longscribe-admin/primary/A-en/attempt-01/run.json",
+   "status": "completed",
+   "export_sha256": "1297f0b1f77c08949bd3fee4765e285cd15611d3540fb1f6af848d92d4cc0401",
+   "scores": {
+    "N0": {
+     "N": 263,
+     "S": 1,
+     "D": 169,
+     "I": 1,
+     "errors": 171,
+     "wer": 0.65019,
+     "deletion_share": 0.642586,
+     "insertion_share": 0.003802,
+     "word_count_ratio": 0.361217,
+     "longest_insert_run": 1
+    },
+    "N1": {
+     "N": 258,
+     "S": 1,
+     "D": 168,
+     "I": 8,
+     "errors": 177,
+     "wer": 0.686047,
+     "deletion_share": 0.651163,
+     "insertion_share": 0.031008,
+     "word_count_ratio": 0.379845,
+     "longest_insert_run": 7,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "ci95": [
+      0.39819004524886875,
+      0.9315081514662221
+     ],
+     "bootstrap_units": 11,
+     "macro_wer_units": 0.693182
+    },
+    "N2": {
+     "N": 263,
+     "S": 1,
+     "D": 169,
+     "I": 1,
+     "errors": 171,
+     "wer": 0.65019,
+     "deletion_share": 0.642586,
+     "insertion_share": 0.003802,
+     "word_count_ratio": 0.361217,
+     "longest_insert_run": 1
+    },
+    "N3": {
+     "N": 258,
+     "S": 1,
+     "D": 168,
+     "I": 8,
+     "errors": 177,
+     "wer": 0.686047,
+     "deletion_share": 0.651163,
+     "insertion_share": 0.031008,
+     "word_count_ratio": 0.379845,
+     "longest_insert_run": 7
+    }
+   },
+   "published_wer": 0.6502
+  },
+  {
+   "test": "A",
+   "lang": "es",
+   "run": "runs/longscribe-admin/primary/A-es/attempt-01/run.json",
+   "status": "completed",
+   "export_sha256": "b347141a0af5f4256833d5f5655b20c36d0c77e4fcad442e4d8538b932dad070",
+   "scores": {
+    "N0": {
+     "N": 251,
+     "S": 12,
+     "D": 3,
+     "I": 0,
+     "errors": 15,
+     "wer": 0.059761,
+     "deletion_share": 0.011952,
+     "insertion_share": 0.0,
+     "word_count_ratio": 0.988048,
+     "longest_insert_run": 0
+    },
+    "N1": {
+     "N": 239,
+     "S": 14,
+     "D": 2,
+     "I": 11,
+     "errors": 27,
+     "wer": 0.112971,
+     "deletion_share": 0.008368,
+     "insertion_share": 0.046025,
+     "word_count_ratio": 1.037657,
+     "longest_insert_run": 7,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "ci95": [
+      0.04430321360175628,
+      0.2376237623762376
+     ],
+     "bootstrap_units": 8,
+     "macro_wer_units": 0.126428
+    },
+    "N2": {
+     "N": 251,
+     "S": 12,
+     "D": 3,
+     "I": 0,
+     "errors": 15,
+     "wer": 0.059761,
+     "deletion_share": 0.011952,
+     "insertion_share": 0.0,
+     "word_count_ratio": 0.988048,
+     "longest_insert_run": 0
+    },
+    "N3": {
+     "N": 239,
+     "S": 14,
+     "D": 2,
+     "I": 11,
+     "errors": 27,
+     "wer": 0.112971,
+     "deletion_share": 0.008368,
+     "insertion_share": 0.046025,
+     "word_count_ratio": 1.037657,
+     "longest_insert_run": 7
+    }
+   },
+   "published_wer": 0.0598
+  },
+  {
+   "test": "A",
+   "lang": "pl",
+   "run": "runs/longscribe-admin/primary/A-pl/attempt-01/run.json",
+   "status": "completed",
+   "export_sha256": "629482da18112f4e6358a226712640805b6fce6dc725da48a3b33699dadf497e",
+   "scores": {
+    "N0": {
+     "N": 255,
+     "S": 14,
+     "D": 1,
+     "I": 0,
+     "errors": 15,
+     "wer": 0.058824,
+     "deletion_share": 0.003922,
+     "insertion_share": 0.0,
+     "word_count_ratio": 0.996078,
+     "longest_insert_run": 0
+    },
+    "N1": {
+     "N": 252,
+     "S": 14,
+     "D": 1,
+     "I": 3,
+     "errors": 18,
+     "wer": 0.071429,
+     "deletion_share": 0.003968,
+     "insertion_share": 0.011905,
+     "word_count_ratio": 1.007937,
+     "longest_insert_run": 3,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "ci95": [
+      0.017181761868943858,
+      0.13991769547325103
+     ],
+     "bootstrap_units": 13,
+     "macro_wer_units": 0.076879
+    },
+    "N2": {
+     "N": 255,
+     "S": 14,
+     "D": 1,
+     "I": 0,
+     "errors": 15,
+     "wer": 0.058824,
+     "deletion_share": 0.003922,
+     "insertion_share": 0.0,
+     "word_count_ratio": 0.996078,
+     "longest_insert_run": 0
+    },
+    "N3": {
+     "N": 252,
+     "S": 14,
+     "D": 1,
+     "I": 3,
+     "errors": 18,
+     "wer": 0.071429,
+     "deletion_share": 0.003968,
+     "insertion_share": 0.011905,
+     "word_count_ratio": 1.007937,
+     "longest_insert_run": 3
+    }
+   },
+   "published_wer": 0.0588
+  },
+  {
+   "test": "A",
+   "lang": "en",
+   "run": "runs/longscribe-free/primary/A-en/attempt-01/run.json",
+   "status": "None",
+   "export_sha256": "9304c1773aec09bae10059bcbcc0f36395224577f8fba9f14d2a9e968f3924ac",
+   "scores": {
+    "N0": {
+     "N": 263,
+     "S": 1,
+     "D": 169,
+     "I": 1,
+     "errors": 171,
+     "wer": 0.65019,
+     "deletion_share": 0.642586,
+     "insertion_share": 0.003802,
+     "word_count_ratio": 0.361217,
+     "longest_insert_run": 1
+    },
+    "N1": {
+     "N": 258,
+     "S": 1,
+     "D": 168,
+     "I": 8,
+     "errors": 177,
+     "wer": 0.686047,
+     "deletion_share": 0.651163,
+     "insertion_share": 0.031008,
+     "word_count_ratio": 0.379845,
+     "longest_insert_run": 7,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "ci95": [
+      0.39819004524886875,
+      0.9315081514662221
+     ],
+     "bootstrap_units": 11,
+     "macro_wer_units": 0.693182
+    },
+    "N2": {
+     "N": 263,
+     "S": 1,
+     "D": 169,
+     "I": 1,
+     "errors": 171,
+     "wer": 0.65019,
+     "deletion_share": 0.642586,
+     "insertion_share": 0.003802,
+     "word_count_ratio": 0.361217,
+     "longest_insert_run": 1
+    },
+    "N3": {
+     "N": 258,
+     "S": 1,
+     "D": 168,
+     "I": 8,
+     "errors": 177,
+     "wer": 0.686047,
+     "deletion_share": 0.651163,
+     "insertion_share": 0.031008,
+     "word_count_ratio": 0.379845,
+     "longest_insert_run": 7
+    }
+   },
+   "published_wer": 0.6502
+  },
+  {
+   "test": "A",
+   "lang": "es",
+   "run": "runs/longscribe-free/primary/A-es/attempt-01/run.json",
+   "status": "None",
+   "export_sha256": "a4beb621e10c6458dd4e4201908b9761c8316a3fbce3d77ea84eb3803dd68137",
+   "scores": {
+    "N0": {
+     "N": 251,
+     "S": 12,
+     "D": 3,
+     "I": 0,
+     "errors": 15,
+     "wer": 0.059761,
+     "deletion_share": 0.011952,
+     "insertion_share": 0.0,
+     "word_count_ratio": 0.988048,
+     "longest_insert_run": 0
+    },
+    "N1": {
+     "N": 239,
+     "S": 14,
+     "D": 2,
+     "I": 11,
+     "errors": 27,
+     "wer": 0.112971,
+     "deletion_share": 0.008368,
+     "insertion_share": 0.046025,
+     "word_count_ratio": 1.037657,
+     "longest_insert_run": 7,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "ci95": [
+      0.04430321360175628,
+      0.2376237623762376
+     ],
+     "bootstrap_units": 8,
+     "macro_wer_units": 0.126428
+    },
+    "N2": {
+     "N": 251,
+     "S": 12,
+     "D": 3,
+     "I": 0,
+     "errors": 15,
+     "wer": 0.059761,
+     "deletion_share": 0.011952,
+     "insertion_share": 0.0,
+     "word_count_ratio": 0.988048,
+     "longest_insert_run": 0
+    },
+    "N3": {
+     "N": 239,
+     "S": 14,
+     "D": 2,
+     "I": 11,
+     "errors": 27,
+     "wer": 0.112971,
+     "deletion_share": 0.008368,
+     "insertion_share": 0.046025,
+     "word_count_ratio": 1.037657,
+     "longest_insert_run": 7
+    }
+   },
+   "published_wer": 0.0598
+  },
+  {
+   "test": "A",
+   "lang": "pl",
+   "run": "runs/longscribe-free/primary/A-pl/attempt-01/run.json",
+   "status": "None",
+   "export_sha256": "7201f7552623d430719f686f9ec306fdd373e45ac33d5a718e07dfeebbb061ee",
+   "scores": {
+    "N0": {
+     "N": 255,
+     "S": 15,
+     "D": 1,
+     "I": 0,
+     "errors": 16,
+     "wer": 0.062745,
+     "deletion_share": 0.003922,
+     "insertion_share": 0.0,
+     "word_count_ratio": 0.996078,
+     "longest_insert_run": 0
+    },
+    "N1": {
+     "N": 252,
+     "S": 15,
+     "D": 1,
+     "I": 3,
+     "errors": 19,
+     "wer": 0.075397,
+     "deletion_share": 0.003968,
+     "insertion_share": 0.011905,
+     "word_count_ratio": 1.007937,
+     "longest_insert_run": 3,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "ci95": [
+      0.019137994087709144,
+      0.14592512058946405
+     ],
+     "bootstrap_units": 13,
+     "macro_wer_units": 0.081153
+    },
+    "N2": {
+     "N": 255,
+     "S": 15,
+     "D": 1,
+     "I": 0,
+     "errors": 16,
+     "wer": 0.062745,
+     "deletion_share": 0.003922,
+     "insertion_share": 0.0,
+     "word_count_ratio": 0.996078,
+     "longest_insert_run": 0
+    },
+    "N3": {
+     "N": 252,
+     "S": 15,
+     "D": 1,
+     "I": 3,
+     "errors": 19,
+     "wer": 0.075397,
+     "deletion_share": 0.003968,
+     "insertion_share": 0.011905,
+     "word_count_ratio": 1.007937,
+     "longest_insert_run": 3
+    }
+   },
+   "published_wer": 0.0627
+  },
+  {
+   "test": "A",
+   "lang": "en",
+   "run": "runs/longscribe-free-postfix/primary/A-en/attempt-01/run.json",
+   "status": "None",
+   "export_sha256": "3829e5dbab8084a5dc23110ec6106dc0dea7266640bacbe901876f49370ab9cd",
+   "scores": {
+    "N0": {
+     "N": 263,
+     "S": 5,
+     "D": 51,
+     "I": 1,
+     "errors": 57,
+     "wer": 0.21673,
+     "deletion_share": 0.193916,
+     "insertion_share": 0.003802,
+     "word_count_ratio": 0.809886,
+     "longest_insert_run": 1
+    },
+    "N1": {
+     "N": 258,
+     "S": 4,
+     "D": 50,
+     "I": 8,
+     "errors": 62,
+     "wer": 0.24031,
+     "deletion_share": 0.193798,
+     "insertion_share": 0.031008,
+     "word_count_ratio": 0.837209,
+     "longest_insert_run": 7,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "ci95": [
+      0.02520260773348492,
+      0.5146537791585107
+     ],
+     "bootstrap_units": 11,
+     "macro_wer_units": 0.246288
+    },
+    "N2": {
+     "N": 263,
+     "S": 5,
+     "D": 51,
+     "I": 1,
+     "errors": 57,
+     "wer": 0.21673,
+     "deletion_share": 0.193916,
+     "insertion_share": 0.003802,
+     "word_count_ratio": 0.809886,
+     "longest_insert_run": 1
+    },
+    "N3": {
+     "N": 258,
+     "S": 4,
+     "D": 50,
+     "I": 8,
+     "errors": 62,
+     "wer": 0.24031,
+     "deletion_share": 0.193798,
+     "insertion_share": 0.031008,
+     "word_count_ratio": 0.837209,
+     "longest_insert_run": 7
+    }
+   },
+   "published_wer": 0.2167
+  },
+  {
+   "test": "A",
+   "lang": "es",
+   "run": "runs/longscribe-free-postfix/primary/A-es/attempt-01/run.json",
+   "status": "None",
+   "export_sha256": "b347141a0af5f4256833d5f5655b20c36d0c77e4fcad442e4d8538b932dad070",
+   "scores": {
+    "N0": {
+     "N": 251,
+     "S": 12,
+     "D": 3,
+     "I": 0,
+     "errors": 15,
+     "wer": 0.059761,
+     "deletion_share": 0.011952,
+     "insertion_share": 0.0,
+     "word_count_ratio": 0.988048,
+     "longest_insert_run": 0
+    },
+    "N1": {
+     "N": 239,
+     "S": 14,
+     "D": 2,
+     "I": 11,
+     "errors": 27,
+     "wer": 0.112971,
+     "deletion_share": 0.008368,
+     "insertion_share": 0.046025,
+     "word_count_ratio": 1.037657,
+     "longest_insert_run": 7,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "ci95": [
+      0.04430321360175628,
+      0.2376237623762376
+     ],
+     "bootstrap_units": 8,
+     "macro_wer_units": 0.126428
+    },
+    "N2": {
+     "N": 251,
+     "S": 12,
+     "D": 3,
+     "I": 0,
+     "errors": 15,
+     "wer": 0.059761,
+     "deletion_share": 0.011952,
+     "insertion_share": 0.0,
+     "word_count_ratio": 0.988048,
+     "longest_insert_run": 0
+    },
+    "N3": {
+     "N": 239,
+     "S": 14,
+     "D": 2,
+     "I": 11,
+     "errors": 27,
+     "wer": 0.112971,
+     "deletion_share": 0.008368,
+     "insertion_share": 0.046025,
+     "word_count_ratio": 1.037657,
+     "longest_insert_run": 7
+    }
+   },
+   "published_wer": 0.0598
+  },
+  {
+   "test": "A",
+   "lang": "pl",
+   "run": "runs/longscribe-free-postfix/primary/A-pl/attempt-01/run.json",
+   "status": "None",
+   "export_sha256": "a5b00de4a8237c9a071ff4d781fee8e9d00cb50d0a244664c342f85d2c5d1a77",
+   "scores": {
+    "N0": {
+     "N": 255,
+     "S": 14,
+     "D": 1,
+     "I": 0,
+     "errors": 15,
+     "wer": 0.058824,
+     "deletion_share": 0.003922,
+     "insertion_share": 0.0,
+     "word_count_ratio": 0.996078,
+     "longest_insert_run": 0
+    },
+    "N1": {
+     "N": 252,
+     "S": 14,
+     "D": 1,
+     "I": 3,
+     "errors": 18,
+     "wer": 0.071429,
+     "deletion_share": 0.003968,
+     "insertion_share": 0.011905,
+     "word_count_ratio": 1.007937,
+     "longest_insert_run": 3,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "ci95": [
+      0.017181761868943858,
+      0.13991769547325103
+     ],
+     "bootstrap_units": 13,
+     "macro_wer_units": 0.076879
+    },
+    "N2": {
+     "N": 255,
+     "S": 14,
+     "D": 1,
+     "I": 0,
+     "errors": 15,
+     "wer": 0.058824,
+     "deletion_share": 0.003922,
+     "insertion_share": 0.0,
+     "word_count_ratio": 0.996078,
+     "longest_insert_run": 0
+    },
+    "N3": {
+     "N": 252,
+     "S": 14,
+     "D": 1,
+     "I": 3,
+     "errors": 18,
+     "wer": 0.071429,
+     "deletion_share": 0.003968,
+     "insertion_share": 0.011905,
+     "word_count_ratio": 1.007937,
+     "longest_insert_run": 3
+    }
+   },
+   "published_wer": 0.0588
+  },
+  {
+   "test": "A",
+   "lang": "en",
+   "run": "runs/riverside/primary/A-en/attempt-01/run.json",
+   "status": "completed",
+   "export_sha256": "69c71b9b6ddf5e71c86e54b7ed8412d5efb75c8e1e1d3bf9038c45784d0b34d7",
+   "scores": {
+    "N0": {
+     "N": 263,
+     "S": 4,
+     "D": 57,
+     "I": 0,
+     "errors": 61,
+     "wer": 0.231939,
+     "deletion_share": 0.21673,
+     "insertion_share": 0.0,
+     "word_count_ratio": 0.78327,
+     "longest_insert_run": 0
+    },
+    "N1": {
+     "N": 258,
+     "S": 2,
+     "D": 50,
+     "I": 0,
+     "errors": 52,
+     "wer": 0.20155,
+     "deletion_share": 0.193798,
+     "insertion_share": 0.0,
+     "word_count_ratio": 0.806202,
+     "longest_insert_run": 0,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "ci95": [
+      0.023148148148148147,
+      0.4537911414565825
+     ],
+     "bootstrap_units": 11,
+     "macro_wer_units": 0.199995
+    },
+    "N2": {
+     "N": 263,
+     "S": 4,
+     "D": 57,
+     "I": 0,
+     "errors": 61,
+     "wer": 0.231939,
+     "deletion_share": 0.21673,
+     "insertion_share": 0.0,
+     "word_count_ratio": 0.78327,
+     "longest_insert_run": 0
+    },
+    "N3": {
+     "N": 258,
+     "S": 2,
+     "D": 50,
+     "I": 0,
+     "errors": 52,
+     "wer": 0.20155,
+     "deletion_share": 0.193798,
+     "insertion_share": 0.0,
+     "word_count_ratio": 0.806202,
+     "longest_insert_run": 0
+    }
+   },
+   "published_wer": 0.2319
+  },
+  {
+   "test": "A",
+   "lang": "es",
+   "run": "runs/riverside/primary/A-es/attempt-01/run.json",
+   "status": "completed",
+   "export_sha256": "2b827d4c7186545114edba05788ff5785507eb2da928279178f1043d80a5de8a",
+   "scores": {
+    "N0": {
+     "N": 251,
+     "S": 10,
+     "D": 6,
+     "I": 1,
+     "errors": 17,
+     "wer": 0.067729,
+     "deletion_share": 0.023904,
+     "insertion_share": 0.003984,
+     "word_count_ratio": 0.98008,
+     "longest_insert_run": 1
+    },
+    "N1": {
+     "N": 239,
+     "S": 9,
+     "D": 4,
+     "I": 11,
+     "errors": 24,
+     "wer": 0.100418,
+     "deletion_share": 0.016736,
+     "insertion_share": 0.046025,
+     "word_count_ratio": 1.029289,
+     "longest_insert_run": 6,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "ci95": [
+      0.055335547893364735,
+      0.17751617541337164
+     ],
+     "bootstrap_units": 8,
+     "macro_wer_units": 0.110417
+    },
+    "N2": {
+     "N": 251,
+     "S": 10,
+     "D": 6,
+     "I": 1,
+     "errors": 17,
+     "wer": 0.067729,
+     "deletion_share": 0.023904,
+     "insertion_share": 0.003984,
+     "word_count_ratio": 0.98008,
+     "longest_insert_run": 1
+    },
+    "N3": {
+     "N": 239,
+     "S": 9,
+     "D": 4,
+     "I": 11,
+     "errors": 24,
+     "wer": 0.100418,
+     "deletion_share": 0.016736,
+     "insertion_share": 0.046025,
+     "word_count_ratio": 1.029289,
+     "longest_insert_run": 6
+    }
+   },
+   "published_wer": 0.0677
+  },
+  {
+   "test": "A",
+   "lang": "pl",
+   "run": "runs/riverside/primary/A-pl/attempt-01/run.json",
+   "status": "completed",
+   "export_sha256": "20659c70561c5346f7daa4a2cb380391e1b1b86bff32175f84f564cb78bedd6b",
+   "scores": {
+    "N0": {
+     "N": 255,
+     "S": 15,
+     "D": 9,
+     "I": 1,
+     "errors": 25,
+     "wer": 0.098039,
+     "deletion_share": 0.035294,
+     "insertion_share": 0.003922,
+     "word_count_ratio": 0.968627,
+     "longest_insert_run": 1
+    },
+    "N1": {
+     "N": 252,
+     "S": 15,
+     "D": 6,
+     "I": 1,
+     "errors": 22,
+     "wer": 0.087302,
+     "deletion_share": 0.02381,
+     "insertion_share": 0.003968,
+     "word_count_ratio": 0.980159,
+     "longest_insert_run": 1,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "ci95": [
+      0.031746031746031744,
+      0.1666836734693875
+     ],
+     "bootstrap_units": 13,
+     "macro_wer_units": 0.097287
+    },
+    "N2": {
+     "N": 255,
+     "S": 15,
+     "D": 9,
+     "I": 1,
+     "errors": 25,
+     "wer": 0.098039,
+     "deletion_share": 0.035294,
+     "insertion_share": 0.003922,
+     "word_count_ratio": 0.968627,
+     "longest_insert_run": 1
+    },
+    "N3": {
+     "N": 252,
+     "S": 15,
+     "D": 6,
+     "I": 1,
+     "errors": 22,
+     "wer": 0.087302,
+     "deletion_share": 0.02381,
+     "insertion_share": 0.003968,
+     "word_count_ratio": 0.980159,
+     "longest_insert_run": 1
+    }
+   },
+   "published_wer": 0.098
+  },
+  {
+   "test": "A",
+   "lang": "en",
+   "run": "runs/turboscribe/primary/A-en/attempt-01/run.json",
+   "status": "completed",
+   "export_sha256": "7b74eabee9817a6bce51f6f4dff00bb7b8c5b5429a904ca4188042f3797e12aa",
+   "scores": {
+    "N0": {
+     "N": 263,
+     "S": 6,
+     "D": 32,
+     "I": 21,
+     "errors": 59,
+     "wer": 0.224335,
+     "deletion_share": 0.121673,
+     "insertion_share": 0.079848,
+     "word_count_ratio": 0.958175,
+     "longest_insert_run": 10
+    },
+    "N1": {
+     "N": 258,
+     "S": 5,
+     "D": 31,
+     "I": 8,
+     "errors": 44,
+     "wer": 0.170543,
+     "deletion_share": 0.120155,
+     "insertion_share": 0.031008,
+     "word_count_ratio": 0.910853,
+     "longest_insert_run": 7,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "ci95": [
+      0.013156458285451632,
+      0.4100746349028561
+     ],
+     "bootstrap_units": 11,
+     "macro_wer_units": 0.157497
+    },
+    "N2": {
+     "N": 263,
+     "S": 6,
+     "D": 32,
+     "I": 21,
+     "errors": 59,
+     "wer": 0.224335,
+     "deletion_share": 0.121673,
+     "insertion_share": 0.079848,
+     "word_count_ratio": 0.958175,
+     "longest_insert_run": 10
+    },
+    "N3": {
+     "N": 258,
+     "S": 5,
+     "D": 31,
+     "I": 8,
+     "errors": 44,
+     "wer": 0.170543,
+     "deletion_share": 0.120155,
+     "insertion_share": 0.031008,
+     "word_count_ratio": 0.910853,
+     "longest_insert_run": 7
+    }
+   },
+   "published_wer": 0.2243
+  },
+  {
+   "test": "A",
+   "lang": "es",
+   "run": "runs/turboscribe/primary/A-es/attempt-01/run.json",
+   "status": "completed",
+   "export_sha256": "2f0a7493398b54eaea83615e52768c021f20cc374f80a198a7e1b3c01aa93144",
+   "scores": {
+    "N0": {
+     "N": 251,
+     "S": 7,
+     "D": 3,
+     "I": 21,
+     "errors": 31,
+     "wer": 0.123506,
+     "deletion_share": 0.011952,
+     "insertion_share": 0.083665,
+     "word_count_ratio": 1.071713,
+     "longest_insert_run": 10
+    },
+    "N1": {
+     "N": 239,
+     "S": 7,
+     "D": 3,
+     "I": 13,
+     "errors": 23,
+     "wer": 0.096234,
+     "deletion_share": 0.012552,
+     "insertion_share": 0.054393,
+     "word_count_ratio": 1.041841,
+     "longest_insert_run": 10,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "ci95": [
+      0.038135593220338986,
+      0.2119815668202765
+     ],
+     "bootstrap_units": 8,
+     "macro_wer_units": 0.112972
+    },
+    "N2": {
+     "N": 251,
+     "S": 7,
+     "D": 3,
+     "I": 21,
+     "errors": 31,
+     "wer": 0.123506,
+     "deletion_share": 0.011952,
+     "insertion_share": 0.083665,
+     "word_count_ratio": 1.071713,
+     "longest_insert_run": 10
+    },
+    "N3": {
+     "N": 239,
+     "S": 7,
+     "D": 3,
+     "I": 13,
+     "errors": 23,
+     "wer": 0.096234,
+     "deletion_share": 0.012552,
+     "insertion_share": 0.054393,
+     "word_count_ratio": 1.041841,
+     "longest_insert_run": 10
+    }
+   },
+   "published_wer": 0.1235
+  },
+  {
+   "test": "A",
+   "lang": "pl",
+   "run": "runs/turboscribe/primary/A-pl/attempt-01/run.json",
+   "status": "completed",
+   "export_sha256": "d72716ef5f09cff5af25ede29cf1797e5cc1791144e9fca43762c62dc80c2ece",
+   "scores": {
+    "N0": {
+     "N": 255,
+     "S": 6,
+     "D": 0,
+     "I": 20,
+     "errors": 26,
+     "wer": 0.101961,
+     "deletion_share": 0.0,
+     "insertion_share": 0.078431,
+     "word_count_ratio": 1.078431,
+     "longest_insert_run": 10
+    },
+    "N1": {
+     "N": 252,
+     "S": 5,
+     "D": 0,
+     "I": 3,
+     "errors": 8,
+     "wer": 0.031746,
+     "deletion_share": 0.0,
+     "insertion_share": 0.011905,
+     "word_count_ratio": 1.011905,
+     "longest_insert_run": 3,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "ci95": [
+      0.010714285714285714,
+      0.060085836909871244
+     ],
+     "bootstrap_units": 13,
+     "macro_wer_units": 0.037217
+    },
+    "N2": {
+     "N": 255,
+     "S": 6,
+     "D": 0,
+     "I": 20,
+     "errors": 26,
+     "wer": 0.101961,
+     "deletion_share": 0.0,
+     "insertion_share": 0.078431,
+     "word_count_ratio": 1.078431,
+     "longest_insert_run": 10
+    },
+    "N3": {
+     "N": 252,
+     "S": 5,
+     "D": 0,
+     "I": 3,
+     "errors": 8,
+     "wer": 0.031746,
+     "deletion_share": 0.0,
+     "insertion_share": 0.011905,
+     "word_count_ratio": 1.011905,
+     "longest_insert_run": 3
+    }
+   },
+   "published_wer": 0.102
+  },
+  {
+   "test": "A",
+   "lang": "en",
+   "run": "runs/veed/primary/A-en/attempt-01/run.json",
+   "status": "export_blocked"
+  },
+  {
+   "test": "A",
+   "lang": "en",
+   "run": "runs/whispercpp/controlled/A-en/attempt-01/run.json",
+   "status": "completed",
+   "export_sha256": "7dcbf8bc2fdbdb52fa1ed0e62fde464d19cd96352abcfb877bb0bc043a540595",
+   "scores": {
+    "N0": {
+     "N": 263,
+     "S": 6,
+     "D": 117,
+     "I": 1,
+     "errors": 124,
+     "wer": 0.471483,
+     "deletion_share": 0.444867,
+     "insertion_share": 0.003802,
+     "word_count_ratio": 0.558935,
+     "longest_insert_run": 1
+    },
+    "N1": {
+     "N": 258,
+     "S": 6,
+     "D": 110,
+     "I": 1,
+     "errors": 117,
+     "wer": 0.453488,
+     "deletion_share": 0.426357,
+     "insertion_share": 0.003876,
+     "word_count_ratio": 0.577519,
+     "longest_insert_run": 1,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "ci95": [
+      0.1614313612035296,
+      0.7117939870972378
+     ],
+     "bootstrap_units": 11,
+     "macro_wer_units": 0.373755
+    },
+    "N2": {
+     "N": 263,
+     "S": 6,
+     "D": 117,
+     "I": 1,
+     "errors": 124,
+     "wer": 0.471483,
+     "deletion_share": 0.444867,
+     "insertion_share": 0.003802,
+     "word_count_ratio": 0.558935,
+     "longest_insert_run": 1
+    },
+    "N3": {
+     "N": 258,
+     "S": 6,
+     "D": 110,
+     "I": 1,
+     "errors": 117,
+     "wer": 0.453488,
+     "deletion_share": 0.426357,
+     "insertion_share": 0.003876,
+     "word_count_ratio": 0.577519,
+     "longest_insert_run": 1
+    }
+   },
+   "published_wer": 0.4715
+  },
+  {
+   "test": "A",
+   "lang": "es",
+   "run": "runs/whispercpp/controlled/A-es/attempt-01/run.json",
+   "status": "completed",
+   "export_sha256": "e1ea8f42b3e7da1535bf85f957f745b9b8e1f7a19ee7876734a09bfdc2a4f07e",
+   "scores": {
+    "N0": {
+     "N": 251,
+     "S": 22,
+     "D": 2,
+     "I": 5,
+     "errors": 29,
+     "wer": 0.115538,
+     "deletion_share": 0.007968,
+     "insertion_share": 0.01992,
+     "word_count_ratio": 1.011952,
+     "longest_insert_run": 3
+    },
+    "N1": {
+     "N": 239,
+     "S": 20,
+     "D": 1,
+     "I": 16,
+     "errors": 37,
+     "wer": 0.154812,
+     "deletion_share": 0.004184,
+     "insertion_share": 0.066946,
+     "word_count_ratio": 1.062762,
+     "longest_insert_run": 11,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "ci95": [
+      0.0673076923076923,
+      0.3121042411061053
+     ],
+     "bootstrap_units": 8,
+     "macro_wer_units": 0.173234
+    },
+    "N2": {
+     "N": 251,
+     "S": 22,
+     "D": 2,
+     "I": 5,
+     "errors": 29,
+     "wer": 0.115538,
+     "deletion_share": 0.007968,
+     "insertion_share": 0.01992,
+     "word_count_ratio": 1.011952,
+     "longest_insert_run": 3
+    },
+    "N3": {
+     "N": 239,
+     "S": 20,
+     "D": 1,
+     "I": 16,
+     "errors": 37,
+     "wer": 0.154812,
+     "deletion_share": 0.004184,
+     "insertion_share": 0.066946,
+     "word_count_ratio": 1.062762,
+     "longest_insert_run": 11
+    }
+   },
+   "published_wer": 0.1155
+  },
+  {
+   "test": "A",
+   "lang": "pl",
+   "run": "runs/whispercpp/controlled/A-pl/attempt-01/run.json",
+   "status": "completed",
+   "export_sha256": "ba9042a94d26f8a4606a414d30beade80d6c43f59600854e3c1e1cc204c23b9d",
+   "scores": {
+    "N0": {
+     "N": 255,
+     "S": 32,
+     "D": 1,
+     "I": 7,
+     "errors": 40,
+     "wer": 0.156863,
+     "deletion_share": 0.003922,
+     "insertion_share": 0.027451,
+     "word_count_ratio": 1.023529,
+     "longest_insert_run": 2
+    },
+    "N1": {
+     "N": 252,
+     "S": 31,
+     "D": 1,
+     "I": 10,
+     "errors": 42,
+     "wer": 0.166667,
+     "deletion_share": 0.003968,
+     "insertion_share": 0.039683,
+     "word_count_ratio": 1.035714,
+     "longest_insert_run": 3,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "ci95": [
+      0.116,
+      0.21757669564143337
+     ],
+     "bootstrap_units": 13,
+     "macro_wer_units": 0.166809
+    },
+    "N2": {
+     "N": 255,
+     "S": 32,
+     "D": 1,
+     "I": 7,
+     "errors": 40,
+     "wer": 0.156863,
+     "deletion_share": 0.003922,
+     "insertion_share": 0.027451,
+     "word_count_ratio": 1.023529,
+     "longest_insert_run": 2
+    },
+    "N3": {
+     "N": 252,
+     "S": 31,
+     "D": 1,
+     "I": 10,
+     "errors": 42,
+     "wer": 0.166667,
+     "deletion_share": 0.003968,
+     "insertion_share": 0.039683,
+     "word_count_ratio": 1.035714,
+     "longest_insert_run": 3
+    }
+   },
+   "published_wer": 0.1569
+  },
+  {
+   "test": "A",
+   "lang": "en",
+   "run": "runs/whisperweb/primary/A-en/attempt-01/run.json",
+   "status": "completed",
+   "export_sha256": "54c41f92209a22fbba432c2e2c6225ff17521a2fb10c06ab080c3821abcb811b",
+   "scores": {
+    "N0": {
+     "N": 263,
+     "S": 16,
+     "D": 51,
+     "I": 19,
+     "errors": 86,
+     "wer": 0.326996,
+     "deletion_share": 0.193916,
+     "insertion_share": 0.072243,
+     "word_count_ratio": 0.878327,
+     "longest_insert_run": 16
+    },
+    "N1": {
+     "N": 258,
+     "S": 29,
+     "D": 43,
+     "I": 18,
+     "errors": 90,
+     "wer": 0.348837,
+     "deletion_share": 0.166667,
+     "insertion_share": 0.069767,
+     "word_count_ratio": 0.903101,
+     "longest_insert_run": 16,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": true,
+     "ci95": [
+      0.132294111972216,
+      0.5947218480358246
+     ],
+     "bootstrap_units": 11,
+     "macro_wer_units": 0.3526
+    },
+    "N2": {
+     "N": 263,
+     "S": 16,
+     "D": 51,
+     "I": 19,
+     "errors": 86,
+     "wer": 0.326996,
+     "deletion_share": 0.193916,
+     "insertion_share": 0.072243,
+     "word_count_ratio": 0.878327,
+     "longest_insert_run": 16
+    },
+    "N3": {
+     "N": 258,
+     "S": 29,
+     "D": 43,
+     "I": 18,
+     "errors": 90,
+     "wer": 0.348837,
+     "deletion_share": 0.166667,
+     "insertion_share": 0.069767,
+     "word_count_ratio": 0.903101,
+     "longest_insert_run": 16
+    }
+   },
+   "published_wer": 0.327
+  },
+  {
+   "test": "A",
+   "lang": "es",
+   "run": "runs/whisperweb/primary/A-es/attempt-01/run.json",
+   "status": "completed",
+   "export_sha256": "314146726afe4046b6eeefebe41ce8d0cff7374a55473545cd0fde93f20e615d",
+   "scores": {
+    "N0": {
+     "N": 251,
+     "S": 37,
+     "D": 10,
+     "I": 240,
+     "errors": 287,
+     "wer": 1.143426,
+     "deletion_share": 0.039841,
+     "insertion_share": 0.956175,
+     "word_count_ratio": 1.916335,
+     "longest_insert_run": 223
+    },
+    "N1": {
+     "N": 239,
+     "S": 34,
+     "D": 10,
+     "I": 252,
+     "errors": 296,
+     "wer": 1.238494,
+     "deletion_share": 0.041841,
+     "insertion_share": 1.054393,
+     "word_count_ratio": 2.012552,
+     "longest_insert_run": 238,
+     "repeated_novel_6grams": 3,
+     "repetition_flag": true,
+     "ci95": [
+      0.16049382716049382,
+      3.7709873251748243
+     ],
+     "bootstrap_units": 8,
+     "macro_wer_units": 1.426761
+    },
+    "N2": {
+     "N": 251,
+     "S": 37,
+     "D": 10,
+     "I": 240,
+     "errors": 287,
+     "wer": 1.143426,
+     "deletion_share": 0.039841,
+     "insertion_share": 0.956175,
+     "word_count_ratio": 1.916335,
+     "longest_insert_run": 223
+    },
+    "N3": {
+     "N": 239,
+     "S": 34,
+     "D": 10,
+     "I": 252,
+     "errors": 296,
+     "wer": 1.238494,
+     "deletion_share": 0.041841,
+     "insertion_share": 1.054393,
+     "word_count_ratio": 2.012552,
+     "longest_insert_run": 238
+    }
+   },
+   "published_wer": 1.1434
+  },
+  {
+   "test": "A",
+   "lang": "pl",
+   "run": "runs/whisperweb/primary/A-pl/attempt-01/run.json",
+   "status": "completed",
+   "export_sha256": "03d2ba81eb1a78ce0bf883a7b3fd678a7e5c87e0bbedb89a43c0a679c9206e98",
+   "scores": {
+    "N0": {
+     "N": 255,
+     "S": 83,
+     "D": 15,
+     "I": 50,
+     "errors": 148,
+     "wer": 0.580392,
+     "deletion_share": 0.058824,
+     "insertion_share": 0.196078,
+     "word_count_ratio": 1.137255,
+     "longest_insert_run": 10
+    },
+    "N1": {
+     "N": 252,
+     "S": 82,
+     "D": 15,
+     "I": 53,
+     "errors": 150,
+     "wer": 0.595238,
+     "deletion_share": 0.059524,
+     "insertion_share": 0.210317,
+     "word_count_ratio": 1.150794,
+     "longest_insert_run": 10,
+     "repeated_novel_6grams": 3,
+     "repetition_flag": true,
+     "ci95": [
+      0.48412698412698413,
+      0.7231449874236435
+     ],
+     "bootstrap_units": 13,
+     "macro_wer_units": 0.6147
+    },
+    "N2": {
+     "N": 255,
+     "S": 83,
+     "D": 15,
+     "I": 50,
+     "errors": 148,
+     "wer": 0.580392,
+     "deletion_share": 0.058824,
+     "insertion_share": 0.196078,
+     "word_count_ratio": 1.137255,
+     "longest_insert_run": 10
+    },
+    "N3": {
+     "N": 252,
+     "S": 82,
+     "D": 15,
+     "I": 53,
+     "errors": 150,
+     "wer": 0.595238,
+     "deletion_share": 0.059524,
+     "insertion_share": 0.210317,
+     "word_count_ratio": 1.150794,
+     "longest_insert_run": 10
+    }
+   },
+   "published_wer": 0.5804
+  },
+  {
+   "test": "B",
+   "lang": "en",
+   "run": "runs-testb/buzz-controlled/run.json",
+   "status": "completed",
+   "export_sha256": "97c233e199f5c48ae8e4fc1c4e6e16c1f34ca1b7efb158200914369605655cd9",
+   "scores": {
+    "N0": {
+     "N": 3946,
+     "S": 256,
+     "D": 635,
+     "I": 149,
+     "errors": 1040,
+     "wer": 0.263558,
+     "deletion_share": 0.160922,
+     "insertion_share": 0.03776,
+     "word_count_ratio": 0.876837,
+     "longest_insert_run": 5
+    },
+    "N1": {
+     "N": 3946,
+     "S": 256,
+     "D": 635,
+     "I": 149,
+     "errors": 1040,
+     "wer": 0.263558,
+     "deletion_share": 0.160922,
+     "insertion_share": 0.03776,
+     "word_count_ratio": 0.876837,
+     "longest_insert_run": 5,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "ci95": [
+      0.19346845031246485,
+      0.3071936627767587
+     ],
+     "bootstrap_units": 22,
+     "macro_wer_units": 0.202475
+    },
+    "N2": {
+     "N": 4016,
+     "S": 243,
+     "D": 788,
+     "I": 115,
+     "errors": 1146,
+     "wer": 0.285359,
+     "deletion_share": 0.196215,
+     "insertion_share": 0.028635,
+     "word_count_ratio": 0.83242,
+     "longest_insert_run": 6
+    },
+    "N3": {
+     "N": 3946,
+     "S": 256,
+     "D": 635,
+     "I": 149,
+     "errors": 1040,
+     "wer": 0.263558,
+     "deletion_share": 0.160922,
+     "insertion_share": 0.03776,
+     "word_count_ratio": 0.876837,
+     "longest_insert_run": 5
+    }
+   },
+   "published_wer": 0.2636
+  },
+  {
+   "test": "B",
+   "lang": "en",
+   "run": "runs-testb/buzz-primary/run.json",
+   "status": "completed",
+   "export_sha256": "bb8ea25a17d6481edfafa907cc2e4761868c6f62cfafbab9f5fc3e2fa83ace2d",
+   "scores": {
+    "N0": {
+     "N": 3946,
+     "S": 521,
+     "D": 556,
+     "I": 175,
+     "errors": 1252,
+     "wer": 0.317283,
+     "deletion_share": 0.140902,
+     "insertion_share": 0.044349,
+     "word_count_ratio": 0.903447,
+     "longest_insert_run": 5
+    },
+    "N1": {
+     "N": 3946,
+     "S": 521,
+     "D": 556,
+     "I": 175,
+     "errors": 1252,
+     "wer": 0.317283,
+     "deletion_share": 0.140902,
+     "insertion_share": 0.044349,
+     "word_count_ratio": 0.903447,
+     "longest_insert_run": 5,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "ci95": [
+      0.25106474487049446,
+      0.3660478195161948
+     ],
+     "bootstrap_units": 22,
+     "macro_wer_units": 0.257531
+    },
+    "N2": {
+     "N": 4016,
+     "S": 539,
+     "D": 681,
+     "I": 118,
+     "errors": 1338,
+     "wer": 0.333167,
+     "deletion_share": 0.169572,
+     "insertion_share": 0.029382,
+     "word_count_ratio": 0.859811,
+     "longest_insert_run": 5
+    },
+    "N3": {
+     "N": 3946,
+     "S": 521,
+     "D": 556,
+     "I": 175,
+     "errors": 1252,
+     "wer": 0.317283,
+     "deletion_share": 0.140902,
+     "insertion_share": 0.044349,
+     "word_count_ratio": 0.903447,
+     "longest_insert_run": 5
+    }
+   },
+   "published_wer": 0.3173
+  },
+  {
+   "test": "B",
+   "lang": "en",
+   "run": "runs-testb/clipchamp/run.json",
+   "status": "completed",
+   "export_sha256": "94171ef4c2d7c809312bfbb1e5d701b05de2a1249f8e2762514d2c602cb0c5d6",
+   "scores": {
+    "N0": {
+     "N": 3946,
+     "S": 183,
+     "D": 553,
+     "I": 135,
+     "errors": 871,
+     "wer": 0.22073,
+     "deletion_share": 0.140142,
+     "insertion_share": 0.034212,
+     "word_count_ratio": 0.89407,
+     "longest_insert_run": 7
+    },
+    "N1": {
+     "N": 3946,
+     "S": 183,
+     "D": 553,
+     "I": 135,
+     "errors": 871,
+     "wer": 0.22073,
+     "deletion_share": 0.140142,
+     "insertion_share": 0.034212,
+     "word_count_ratio": 0.89407,
+     "longest_insert_run": 7,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "ci95": [
+      0.1568288473628695,
+      0.24857891173418567
+     ],
+     "bootstrap_units": 22,
+     "macro_wer_units": 0.167098
+    },
+    "N2": {
+     "N": 4016,
+     "S": 170,
+     "D": 701,
+     "I": 95,
+     "errors": 966,
+     "wer": 0.240538,
+     "deletion_share": 0.174552,
+     "insertion_share": 0.023655,
+     "word_count_ratio": 0.849104,
+     "longest_insert_run": 8
+    },
+    "N3": {
+     "N": 3946,
+     "S": 183,
+     "D": 553,
+     "I": 135,
+     "errors": 871,
+     "wer": 0.22073,
+     "deletion_share": 0.140142,
+     "insertion_share": 0.034212,
+     "word_count_ratio": 0.89407,
+     "longest_insert_run": 7
+    }
+   },
+   "published_wer": 0.2207
+  },
+  {
+   "test": "B",
+   "lang": "en",
+   "run": "runs-testb/elevenlabs-demo/run.json",
+   "status": "completed",
+   "export_sha256": "f2128b781713a8a071ba7a4ef40aa6dfa4a0011c76d00d23419bb5e15d2f9d9c",
+   "scores": {
+    "N0": {
+     "N": 3946,
+     "S": 177,
+     "D": 264,
+     "I": 243,
+     "errors": 684,
+     "wer": 0.17334,
+     "deletion_share": 0.066903,
+     "insertion_share": 0.061581,
+     "word_count_ratio": 0.994678,
+     "longest_insert_run": 9
+    },
+    "N1": {
+     "N": 3946,
+     "S": 177,
+     "D": 264,
+     "I": 243,
+     "errors": 684,
+     "wer": 0.17334,
+     "deletion_share": 0.066903,
+     "insertion_share": 0.061581,
+     "word_count_ratio": 0.994678,
+     "longest_insert_run": 9,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "ci95": [
+      0.11084717768488564,
+      0.20585097383763448
+     ],
+     "bootstrap_units": 22,
+     "macro_wer_units": 0.130415
+    },
+    "N2": {
+     "N": 4016,
+     "S": 215,
+     "D": 298,
+     "I": 196,
+     "errors": 709,
+     "wer": 0.176544,
+     "deletion_share": 0.074203,
+     "insertion_share": 0.048805,
+     "word_count_ratio": 0.974602,
+     "longest_insert_run": 7
+    },
+    "N3": {
+     "N": 3946,
+     "S": 177,
+     "D": 264,
+     "I": 243,
+     "errors": 684,
+     "wer": 0.17334,
+     "deletion_share": 0.066903,
+     "insertion_share": 0.061581,
+     "word_count_ratio": 0.994678,
+     "longest_insert_run": 9
+    }
+   },
+   "published_wer": 0.1733
+  },
+  {
+   "test": "B",
+   "lang": "en",
+   "run": "runs-testb/fasterwhisper-xxl/run.json",
+   "status": "completed",
+   "export_sha256": "08f862570310bf67206e94b89b69af4354cd6898953856ceafe18b92667aacd8",
+   "scores": {
+    "N0": {
+     "N": 3946,
+     "S": 225,
+     "D": 548,
+     "I": 147,
+     "errors": 920,
+     "wer": 0.233147,
+     "deletion_share": 0.138875,
+     "insertion_share": 0.037253,
+     "word_count_ratio": 0.898378,
+     "longest_insert_run": 7
+    },
+    "N1": {
+     "N": 3946,
+     "S": 225,
+     "D": 548,
+     "I": 147,
+     "errors": 920,
+     "wer": 0.233147,
+     "deletion_share": 0.138875,
+     "insertion_share": 0.037253,
+     "word_count_ratio": 0.898378,
+     "longest_insert_run": 7,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "ci95": [
+      0.16650484715517494,
+      0.2649560525957275
+     ],
+     "bootstrap_units": 22,
+     "macro_wer_units": 0.179774
+    },
+    "N2": {
+     "N": 4016,
+     "S": 222,
+     "D": 697,
+     "I": 110,
+     "errors": 1029,
+     "wer": 0.256225,
+     "deletion_share": 0.173556,
+     "insertion_share": 0.02739,
+     "word_count_ratio": 0.853835,
+     "longest_insert_run": 6
+    },
+    "N3": {
+     "N": 3946,
+     "S": 225,
+     "D": 548,
+     "I": 147,
+     "errors": 920,
+     "wer": 0.233147,
+     "deletion_share": 0.138875,
+     "insertion_share": 0.037253,
+     "word_count_ratio": 0.898378,
+     "longest_insert_run": 7
+    }
+   },
+   "published_wer": 0.2331
+  },
+  {
+   "test": "B",
+   "lang": "en",
+   "run": "runs-testb/longscribe-admin-fast/run.json",
+   "status": "completed",
+   "export_sha256": "0853d41078e06ef5c08698faeb825abe300f92a17f5b00a3d2167972180be797",
+   "scores": {
+    "N0": {
+     "N": 3946,
+     "S": 193,
+     "D": 506,
+     "I": 151,
+     "errors": 850,
+     "wer": 0.215408,
+     "deletion_share": 0.128231,
+     "insertion_share": 0.038267,
+     "word_count_ratio": 0.910035,
+     "longest_insert_run": 7
+    },
+    "N1": {
+     "N": 3946,
+     "S": 193,
+     "D": 506,
+     "I": 151,
+     "errors": 850,
+     "wer": 0.215408,
+     "deletion_share": 0.128231,
+     "insertion_share": 0.038267,
+     "word_count_ratio": 0.910035,
+     "longest_insert_run": 7,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "ci95": [
+      0.1536767245605728,
+      0.24341845462684658
+     ],
+     "bootstrap_units": 22,
+     "macro_wer_units": 0.165903
+    },
+    "N2": {
+     "N": 4016,
+     "S": 184,
+     "D": 656,
+     "I": 117,
+     "errors": 957,
+     "wer": 0.238297,
+     "deletion_share": 0.163347,
+     "insertion_share": 0.029133,
+     "word_count_ratio": 0.865787,
+     "longest_insert_run": 6
+    },
+    "N3": {
+     "N": 3946,
+     "S": 193,
+     "D": 506,
+     "I": 151,
+     "errors": 850,
+     "wer": 0.215408,
+     "deletion_share": 0.128231,
+     "insertion_share": 0.038267,
+     "word_count_ratio": 0.910035,
+     "longest_insert_run": 7
+    }
+   },
+   "published_wer": 0.2154
+  },
+  {
+   "test": "B",
+   "lang": "en",
+   "run": "runs-testb/longscribe-admin-high-accuracy/run.json",
+   "status": "completed",
+   "export_sha256": "01495d29bd5f0eec1b323a918fac7151c1a61706d24820fb321dde824a848091",
+   "scores": {
+    "N0": {
+     "N": 3946,
+     "S": 193,
+     "D": 203,
+     "I": 321,
+     "errors": 717,
+     "wer": 0.181703,
+     "deletion_share": 0.051445,
+     "insertion_share": 0.081348,
+     "word_count_ratio": 1.029904,
+     "longest_insert_run": 9
+    },
+    "N1": {
+     "N": 3946,
+     "S": 193,
+     "D": 203,
+     "I": 321,
+     "errors": 717,
+     "wer": 0.181703,
+     "deletion_share": 0.051445,
+     "insertion_share": 0.081348,
+     "word_count_ratio": 1.029904,
+     "longest_insert_run": 9,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "ci95": [
+      0.12173731884057973,
+      0.21012069107525527
+     ],
+     "bootstrap_units": 22,
+     "macro_wer_units": 0.138442
+    },
+    "N2": {
+     "N": 4016,
+     "S": 229,
+     "D": 259,
+     "I": 254,
+     "errors": 742,
+     "wer": 0.184761,
+     "deletion_share": 0.064492,
+     "insertion_share": 0.063247,
+     "word_count_ratio": 0.998755,
+     "longest_insert_run": 7
+    },
+    "N3": {
+     "N": 3946,
+     "S": 193,
+     "D": 203,
+     "I": 321,
+     "errors": 717,
+     "wer": 0.181703,
+     "deletion_share": 0.051445,
+     "insertion_share": 0.081348,
+     "word_count_ratio": 1.029904,
+     "longest_insert_run": 9
+    }
+   },
+   "published_wer": 0.1817
+  },
+  {
+   "test": "B",
+   "lang": "en",
+   "run": "runs-testb/riverside/run.json",
+   "status": "completed",
+   "export_sha256": "8c837ac57b8ec4cbd607a3a6e0075ab8a43d226317422917fcfa1b3e7275533d",
+   "scores": {
+    "N0": {
+     "N": 3946,
+     "S": 151,
+     "D": 831,
+     "I": 120,
+     "errors": 1102,
+     "wer": 0.27927,
+     "deletion_share": 0.210593,
+     "insertion_share": 0.030411,
+     "word_count_ratio": 0.819818,
+     "longest_insert_run": 9
+    },
+    "N1": {
+     "N": 3946,
+     "S": 151,
+     "D": 831,
+     "I": 120,
+     "errors": 1102,
+     "wer": 0.27927,
+     "deletion_share": 0.210593,
+     "insertion_share": 0.030411,
+     "word_count_ratio": 0.819818,
+     "longest_insert_run": 9,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "ci95": [
+      0.18944234992679357,
+      0.3208147701478878
+     ],
+     "bootstrap_units": 22,
+     "macro_wer_units": 0.208081
+    },
+    "N2": {
+     "N": 4016,
+     "S": 161,
+     "D": 968,
+     "I": 80,
+     "errors": 1209,
+     "wer": 0.301046,
+     "deletion_share": 0.241036,
+     "insertion_share": 0.01992,
+     "word_count_ratio": 0.778884,
+     "longest_insert_run": 7
+    },
+    "N3": {
+     "N": 3946,
+     "S": 151,
+     "D": 831,
+     "I": 120,
+     "errors": 1102,
+     "wer": 0.27927,
+     "deletion_share": 0.210593,
+     "insertion_share": 0.030411,
+     "word_count_ratio": 0.819818,
+     "longest_insert_run": 9
+    }
+   },
+   "published_wer": 0.2793
+  },
+  {
+   "test": "B",
+   "lang": "en",
+   "run": "runs-testb/turboscribe/run.json",
+   "status": "completed",
+   "export_sha256": "c16fd4d1fdfe992c57cd0faf1c40e9f31741ba9ce3364ef02aaffc92ab85b0a0",
+   "scores": {
+    "N0": {
+     "N": 3946,
+     "S": 202,
+     "D": 535,
+     "I": 158,
+     "errors": 895,
+     "wer": 0.226812,
+     "deletion_share": 0.13558,
+     "insertion_share": 0.040041,
+     "word_count_ratio": 0.90446,
+     "longest_insert_run": 7
+    },
+    "N1": {
+     "N": 3946,
+     "S": 202,
+     "D": 535,
+     "I": 158,
+     "errors": 895,
+     "wer": 0.226812,
+     "deletion_share": 0.13558,
+     "insertion_share": 0.040041,
+     "word_count_ratio": 0.90446,
+     "longest_insert_run": 7,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "ci95": [
+      0.16314925538076946,
+      0.25526956811295726
+     ],
+     "bootstrap_units": 22,
+     "macro_wer_units": 0.170547
+    },
+    "N2": {
+     "N": 4016,
+     "S": 200,
+     "D": 683,
+     "I": 121,
+     "errors": 1004,
+     "wer": 0.25,
+     "deletion_share": 0.17007,
+     "insertion_share": 0.030129,
+     "word_count_ratio": 0.86006,
+     "longest_insert_run": 10
+    },
+    "N3": {
+     "N": 3946,
+     "S": 202,
+     "D": 535,
+     "I": 158,
+     "errors": 895,
+     "wer": 0.226812,
+     "deletion_share": 0.13558,
+     "insertion_share": 0.040041,
+     "word_count_ratio": 0.90446,
+     "longest_insert_run": 7
+    }
+   },
+   "published_wer": 0.2268
+  },
+  {
+   "test": "B",
+   "lang": "en",
+   "run": "runs-testb/whispercpp/run.json",
+   "status": "completed",
+   "export_sha256": "a4b8649d799bde6cd5cc1b8ea66411cb52047e0b0bf8c0867061cf1ae389a725",
+   "scores": {
+    "N0": {
+     "N": 3946,
+     "S": 1166,
+     "D": 536,
+     "I": 1224,
+     "errors": 2926,
+     "wer": 0.74151,
+     "deletion_share": 0.135834,
+     "insertion_share": 0.310188,
+     "word_count_ratio": 1.174354,
+     "longest_insert_run": 631
+    },
+    "N1": {
+     "N": 3946,
+     "S": 1166,
+     "D": 536,
+     "I": 1224,
+     "errors": 2926,
+     "wer": 0.74151,
+     "deletion_share": 0.135834,
+     "insertion_share": 0.310188,
+     "word_count_ratio": 1.174354,
+     "longest_insert_run": 631,
+     "repeated_novel_6grams": 28,
+     "repetition_flag": true,
+     "ci95": [
+      0.42789136099730496,
+      1.333886351794347
+     ],
+     "bootstrap_units": 22,
+     "macro_wer_units": 0.517113
+    },
+    "N2": {
+     "N": 4016,
+     "S": 1215,
+     "D": 640,
+     "I": 935,
+     "errors": 2790,
+     "wer": 0.694721,
+     "deletion_share": 0.159363,
+     "insertion_share": 0.232819,
+     "word_count_ratio": 1.073456,
+     "longest_insert_run": 534
+    },
+    "N3": {
+     "N": 3946,
+     "S": 1166,
+     "D": 536,
+     "I": 1224,
+     "errors": 2926,
+     "wer": 0.74151,
+     "deletion_share": 0.135834,
+     "insertion_share": 0.310188,
+     "word_count_ratio": 1.174354,
+     "longest_insert_run": 631
+    }
+   },
+   "published_wer": 0.7415
+  },
+  {
+   "test": "B",
+   "lang": "en",
+   "run": "runs-testb/whisperweb/run.json",
+   "status": "completed",
+   "export_sha256": "15778fc953ed576e54291619a379357c11799dbdb2bb37277289e79d3e37f370",
+   "scores": {
+    "N0": {
+     "N": 3946,
+     "S": 459,
+     "D": 464,
+     "I": 257,
+     "errors": 1180,
+     "wer": 0.299037,
+     "deletion_share": 0.117587,
+     "insertion_share": 0.065129,
+     "word_count_ratio": 0.947542,
+     "longest_insert_run": 16
+    },
+    "N1": {
+     "N": 3946,
+     "S": 459,
+     "D": 464,
+     "I": 257,
+     "errors": 1180,
+     "wer": 0.299037,
+     "deletion_share": 0.117587,
+     "insertion_share": 0.065129,
+     "word_count_ratio": 0.947542,
+     "longest_insert_run": 16,
+     "repeated_novel_6grams": 20,
+     "repetition_flag": true,
+     "ci95": [
+      0.24223623131013963,
+      0.341087237002308
+     ],
+     "bootstrap_units": 22,
+     "macro_wer_units": 0.236034
+    },
+    "N2": {
+     "N": 4016,
+     "S": 459,
+     "D": 601,
+     "I": 190,
+     "errors": 1250,
+     "wer": 0.311255,
+     "deletion_share": 0.149651,
+     "insertion_share": 0.047311,
+     "word_count_ratio": 0.897659,
+     "longest_insert_run": 11
+    },
+    "N3": {
+     "N": 3946,
+     "S": 459,
+     "D": 464,
+     "I": 257,
+     "errors": 1180,
+     "wer": 0.299037,
+     "deletion_share": 0.117587,
+     "insertion_share": 0.065129,
+     "word_count_ratio": 0.947542,
+     "longest_insert_run": 16
+    }
+   },
+   "published_wer": 0.299
+  },
+  {
+   "test": "C",
+   "lang": "en",
+   "length": "60m",
+   "run": "runs-testc/buzz-controlled/60m/run.json",
+   "status": "completed",
+   "export_sha256": "6e9e8e20b99a13ccb230394ab197a73d23e80c50f3f9e1e04703b41f1dc4e10a",
+   "scores": {
+    "N0": {
+     "N": 7342,
+     "S": 549,
+     "D": 2648,
+     "I": 104,
+     "errors": 3301,
+     "wer": 0.449605,
+     "deletion_share": 0.360665,
+     "insertion_share": 0.014165,
+     "word_count_ratio": 0.6535,
+     "longest_insert_run": 3
+    },
+    "N1": {
+     "N": 7256,
+     "S": 565,
+     "D": 2578,
+     "I": 159,
+     "errors": 3302,
+     "wer": 0.455072,
+     "deletion_share": 0.355292,
+     "insertion_share": 0.021913,
+     "word_count_ratio": 0.666621,
+     "longest_insert_run": 10,
+     "repeated_novel_6grams": 2,
+     "repetition_flag": false,
+     "ci95": [
+      0.40760362414457146,
+      0.5010843153375354
+     ],
+     "bootstrap_units": 328,
+     "macro_wer_units": 0.453259
+    },
+    "N2": {
+     "N": 7353,
+     "S": 551,
+     "D": 2647,
+     "I": 104,
+     "errors": 3302,
+     "wer": 0.449068,
+     "deletion_share": 0.359989,
+     "insertion_share": 0.014144,
+     "word_count_ratio": 0.654155,
+     "longest_insert_run": 3
+    },
+    "N3": {
+     "N": 7249,
+     "S": 566,
+     "D": 2571,
+     "I": 159,
+     "errors": 3296,
+     "wer": 0.454683,
+     "deletion_share": 0.35467,
+     "insertion_share": 0.021934,
+     "word_count_ratio": 0.667264,
+     "longest_insert_run": 10
+    }
+   },
+   "published_wer": 0.4496
+  },
+  {
+   "test": "C",
+   "lang": "en",
+   "length": "60m",
+   "run": "runs-testc/buzz-primary/60m/run.json",
+   "status": "completed",
+   "export_sha256": "c3a9d9a85eb74f80d8e5138e8e614523aa41dfca6cd23b1c81293c30699e3150",
+   "scores": {
+    "N0": {
+     "N": 7342,
+     "S": 1669,
+     "D": 2417,
+     "I": 247,
+     "errors": 4333,
+     "wer": 0.590166,
+     "deletion_share": 0.329202,
+     "insertion_share": 0.033642,
+     "word_count_ratio": 0.70444,
+     "longest_insert_run": 8
+    },
+    "N1": {
+     "N": 7256,
+     "S": 1645,
+     "D": 2360,
+     "I": 333,
+     "errors": 4338,
+     "wer": 0.59785,
+     "deletion_share": 0.325248,
+     "insertion_share": 0.045893,
+     "word_count_ratio": 0.720645,
+     "longest_insert_run": 11,
+     "repeated_novel_6grams": 12,
+     "repetition_flag": true,
+     "ci95": [
+      0.5588378771624493,
+      0.636923705187583
+     ],
+     "bootstrap_units": 328,
+     "macro_wer_units": 0.603018
+    },
+    "N2": {
+     "N": 7353,
+     "S": 1673,
+     "D": 2417,
+     "I": 246,
+     "errors": 4336,
+     "wer": 0.589691,
+     "deletion_share": 0.328709,
+     "insertion_share": 0.033456,
+     "word_count_ratio": 0.704746,
+     "longest_insert_run": 8
+    },
+    "N3": {
+     "N": 7249,
+     "S": 1664,
+     "D": 2345,
+     "I": 325,
+     "errors": 4334,
+     "wer": 0.597876,
+     "deletion_share": 0.323493,
+     "insertion_share": 0.044834,
+     "word_count_ratio": 0.721341,
+     "longest_insert_run": 11
+    }
+   },
+   "published_wer": 0.5902
+  },
+  {
+   "test": "C",
+   "lang": "en",
+   "length": "60m",
+   "run": "runs-testc/clipchamp/60m/run.json",
+   "status": "completed",
+   "export_sha256": "0b01a6e6434025f05518a6a616e61ee79468084cc5438c1804612c04a249cc4f",
+   "scores": {
+    "N0": {
+     "N": 7342,
+     "S": 302,
+     "D": 162,
+     "I": 50,
+     "errors": 514,
+     "wer": 0.070008,
+     "deletion_share": 0.022065,
+     "insertion_share": 0.00681,
+     "word_count_ratio": 0.984745,
+     "longest_insert_run": 3
+    },
+    "N1": {
+     "N": 7256,
+     "S": 268,
+     "D": 149,
+     "I": 172,
+     "errors": 589,
+     "wer": 0.081174,
+     "deletion_share": 0.020535,
+     "insertion_share": 0.023705,
+     "word_count_ratio": 1.00317,
+     "longest_insert_run": 11,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "ci95": [
+      0.06923575904794604,
+      0.09459700885282445
+     ],
+     "bootstrap_units": 328,
+     "macro_wer_units": 0.086749
+    },
+    "N2": {
+     "N": 7353,
+     "S": 303,
+     "D": 162,
+     "I": 50,
+     "errors": 515,
+     "wer": 0.070039,
+     "deletion_share": 0.022032,
+     "insertion_share": 0.0068,
+     "word_count_ratio": 0.984768,
+     "longest_insert_run": 3
+    },
+    "N3": {
+     "N": 7249,
+     "S": 265,
+     "D": 148,
+     "I": 176,
+     "errors": 589,
+     "wer": 0.081253,
+     "deletion_share": 0.020417,
+     "insertion_share": 0.024279,
+     "word_count_ratio": 1.003863,
+     "longest_insert_run": 11
+    }
+   },
+   "published_wer": 0.07
+  },
+  {
+   "test": "C",
+   "lang": "en",
+   "length": "60m",
+   "run": "runs-testc/fasterwhisper-xxl/60m/run.json",
+   "status": "completed",
+   "export_sha256": "0fad21af19fd196495732ef36be92cba36a4bfd4e6b8741471b1b1309ae110a5",
+   "scores": {
+    "N0": {
+     "N": 7342,
+     "S": 827,
+     "D": 1151,
+     "I": 150,
+     "errors": 2128,
+     "wer": 0.289839,
+     "deletion_share": 0.156769,
+     "insertion_share": 0.02043,
+     "word_count_ratio": 0.863661,
+     "longest_insert_run": 5
+    },
+    "N1": {
+     "N": 7256,
+     "S": 806,
+     "D": 1098,
+     "I": 234,
+     "errors": 2138,
+     "wer": 0.294653,
+     "deletion_share": 0.151323,
+     "insertion_share": 0.032249,
+     "word_count_ratio": 0.880926,
+     "longest_insert_run": 11,
+     "repeated_novel_6grams": 1,
+     "repetition_flag": false,
+     "ci95": [
+      0.25934610941721253,
+      0.3313387655104111
+     ],
+     "bootstrap_units": 328,
+     "macro_wer_units": 0.304241
+    },
+    "N2": {
+     "N": 7353,
+     "S": 825,
+     "D": 1152,
+     "I": 152,
+     "errors": 2129,
+     "wer": 0.289542,
+     "deletion_share": 0.156671,
+     "insertion_share": 0.020672,
+     "word_count_ratio": 0.864001,
+     "longest_insert_run": 5
+    },
+    "N3": {
+     "N": 7249,
+     "S": 803,
+     "D": 1097,
+     "I": 240,
+     "errors": 2140,
+     "wer": 0.295213,
+     "deletion_share": 0.151331,
+     "insertion_share": 0.033108,
+     "word_count_ratio": 0.881777,
+     "longest_insert_run": 11
+    }
+   },
+   "published_wer": 0.2898
+  },
+  {
+   "test": "C",
+   "lang": "en",
+   "length": "60m",
+   "run": "runs-testc/longscribe-admin-fast/60m/run.json",
+   "status": "completed_incomplete",
+   "export_sha256": "d0e12eac59c86054c4ac82828b1202d8d1e5108c10eab233030c8ce27e985338",
+   "scores": {
+    "N0": {
+     "N": 7342,
+     "S": 131,
+     "D": 4387,
+     "I": 26,
+     "errors": 4544,
+     "wer": 0.618905,
+     "deletion_share": 0.597521,
+     "insertion_share": 0.003541,
+     "word_count_ratio": 0.40602,
+     "longest_insert_run": 3
+    },
+    "N1": {
+     "N": 7256,
+     "S": 143,
+     "D": 4325,
+     "I": 66,
+     "errors": 4534,
+     "wer": 0.624862,
+     "deletion_share": 0.596058,
+     "insertion_share": 0.009096,
+     "word_count_ratio": 0.413037,
+     "longest_insert_run": 10,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "ci95": [
+      0.572949926393654,
+      0.6759390679741554
+     ],
+     "bootstrap_units": 328,
+     "macro_wer_units": 0.626318
+    },
+    "N2": {
+     "N": 7353,
+     "S": 126,
+     "D": 4394,
+     "I": 26,
+     "errors": 4546,
+     "wer": 0.618251,
+     "deletion_share": 0.597579,
+     "insertion_share": 0.003536,
+     "word_count_ratio": 0.405957,
+     "longest_insert_run": 3
+    },
+    "N3": {
+     "N": 7249,
+     "S": 141,
+     "D": 4323,
+     "I": 71,
+     "errors": 4535,
+     "wer": 0.625604,
+     "deletion_share": 0.596358,
+     "insertion_share": 0.009794,
+     "word_count_ratio": 0.413436,
+     "longest_insert_run": 10
+    }
+   },
+   "published_wer": 0.6189
+  },
+  {
+   "test": "C",
+   "lang": "en",
+   "length": "60m-postfix",
+   "run": "runs-testc/longscribe-admin-fast/60m-postfix/run.json",
+   "status": "completed_incomplete",
+   "export_sha256": "ba992b6b1d488fa54d6fd0b19cd361de415d3cda99a7429ae5e769e43e4f6f52",
+   "scores": {
+    "N0": {
+     "N": 7342,
+     "S": 246,
+     "D": 2442,
+     "I": 55,
+     "errors": 2743,
+     "wer": 0.373604,
+     "deletion_share": 0.332607,
+     "insertion_share": 0.007491,
+     "word_count_ratio": 0.674884,
+     "longest_insert_run": 8
+    },
+    "N1": {
+     "N": 7256,
+     "S": 243,
+     "D": 2425,
+     "I": 158,
+     "errors": 2826,
+     "wer": 0.389471,
+     "deletion_share": 0.334206,
+     "insertion_share": 0.021775,
+     "word_count_ratio": 0.687569,
+     "longest_insert_run": 10,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "ci95": [
+      0.339972254329598,
+      0.4392969640323857
+     ],
+     "bootstrap_units": 328,
+     "macro_wer_units": 0.393646
+    },
+    "N2": {
+     "N": 7353,
+     "S": 247,
+     "D": 2443,
+     "I": 56,
+     "errors": 2746,
+     "wer": 0.373453,
+     "deletion_share": 0.332245,
+     "insertion_share": 0.007616,
+     "word_count_ratio": 0.675371,
+     "longest_insert_run": 8
+    },
+    "N3": {
+     "N": 7249,
+     "S": 239,
+     "D": 2425,
+     "I": 165,
+     "errors": 2829,
+     "wer": 0.390261,
+     "deletion_share": 0.334529,
+     "insertion_share": 0.022762,
+     "word_count_ratio": 0.688233,
+     "longest_insert_run": 10
+    }
+   },
+   "published_wer": 0.3736
+  },
+  {
+   "test": "C",
+   "lang": "en",
+   "length": "60m-vadfix",
+   "run": "runs-testc/longscribe-admin-fast/60m-vadfix/run.json",
+   "status": "completed",
+   "export_sha256": "835841aeb2774d699f93102acb1d617171a4afaedeae990ead739828ff079a4a",
+   "scores": {
+    "N0": {
+     "N": 7342,
+     "S": 446,
+     "D": 380,
+     "I": 91,
+     "errors": 917,
+     "wer": 0.124898,
+     "deletion_share": 0.051757,
+     "insertion_share": 0.012394,
+     "word_count_ratio": 0.960637,
+     "longest_insert_run": 6
+    },
+    "N1": {
+     "N": 7256,
+     "S": 406,
+     "D": 375,
+     "I": 222,
+     "errors": 1003,
+     "wer": 0.13823,
+     "deletion_share": 0.051681,
+     "insertion_share": 0.030595,
+     "word_count_ratio": 0.978914,
+     "longest_insert_run": 14,
+     "repeated_novel_6grams": 1,
+     "repetition_flag": false,
+     "ci95": [
+      0.1150191315365562,
+      0.16322437540399834
+     ],
+     "bootstrap_units": 328,
+     "macro_wer_units": 0.144867
+    },
+    "N2": {
+     "N": 7353,
+     "S": 442,
+     "D": 380,
+     "I": 94,
+     "errors": 916,
+     "wer": 0.124575,
+     "deletion_share": 0.05168,
+     "insertion_share": 0.012784,
+     "word_count_ratio": 0.961104,
+     "longest_insert_run": 6
+    },
+    "N3": {
+     "N": 7249,
+     "S": 402,
+     "D": 375,
+     "I": 229,
+     "errors": 1006,
+     "wer": 0.138778,
+     "deletion_share": 0.051731,
+     "insertion_share": 0.031591,
+     "word_count_ratio": 0.979859,
+     "longest_insert_run": 14
+    }
+   },
+   "published_wer": 0.1249
+  },
+  {
+   "test": "C",
+   "lang": "en",
+   "length": "60m",
+   "run": "runs-testc/longscribe-admin-high-accuracy/60m/run.json",
+   "status": "technical_error"
+  },
+  {
+   "test": "C",
+   "lang": "en",
+   "length": "60m",
+   "run": "runs-testc/riverside/60m/run.json",
+   "status": "completed",
+   "export_sha256": "aff35acd686f2523c7935d8926eac82da4759f4f4baf47752ce14303d8829ec8",
+   "scores": {
+    "N0": {
+     "N": 7342,
+     "S": 164,
+     "D": 3847,
+     "I": 29,
+     "errors": 4040,
+     "wer": 0.550259,
+     "deletion_share": 0.523972,
+     "insertion_share": 0.00395,
+     "word_count_ratio": 0.479978,
+     "longest_insert_run": 2
+    },
+    "N1": {
+     "N": 7256,
+     "S": 165,
+     "D": 3795,
+     "I": 94,
+     "errors": 4054,
+     "wer": 0.55871,
+     "deletion_share": 0.523015,
+     "insertion_share": 0.012955,
+     "word_count_ratio": 0.489939,
+     "longest_insert_run": 11,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "ci95": [
+      0.5065498082789069,
+      0.6097494625785794
+     ],
+     "bootstrap_units": 328,
+     "macro_wer_units": 0.551767
+    },
+    "N2": {
+     "N": 7353,
+     "S": 163,
+     "D": 3848,
+     "I": 29,
+     "errors": 4040,
+     "wer": 0.549436,
+     "deletion_share": 0.523324,
+     "insertion_share": 0.003944,
+     "word_count_ratio": 0.48062,
+     "longest_insert_run": 2
+    },
+    "N3": {
+     "N": 7249,
+     "S": 164,
+     "D": 3792,
+     "I": 98,
+     "errors": 4054,
+     "wer": 0.55925,
+     "deletion_share": 0.523107,
+     "insertion_share": 0.013519,
+     "word_count_ratio": 0.490412,
+     "longest_insert_run": 11
+    }
+   },
+   "published_wer": 0.5503
+  },
+  {
+   "test": "C",
+   "lang": "en",
+   "length": "29m59s",
+   "run": "runs-testc/turboscribe/29m59s/run.json",
+   "status": "completed",
+   "export_sha256": "c97899cd6b2dbe93f1d608a58978e6e1d5d8a9f5fc508eaf9ad30aafa5f4a2e5",
+   "scores": {
+    "N0": {
+     "N": 3674,
+     "S": 121,
+     "D": 635,
+     "I": 37,
+     "errors": 793,
+     "wer": 0.215841,
+     "deletion_share": 0.172836,
+     "insertion_share": 0.010071,
+     "word_count_ratio": 0.837235,
+     "longest_insert_run": 10
+    },
+    "N1": {
+     "N": 3613,
+     "S": 104,
+     "D": 618,
+     "I": 89,
+     "errors": 811,
+     "wer": 0.224467,
+     "deletion_share": 0.171049,
+     "insertion_share": 0.024633,
+     "word_count_ratio": 0.853584,
+     "longest_insert_run": 10,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "ci95": [
+      0.16787850108993058,
+      0.284763574520071
+     ],
+     "bootstrap_units": 168,
+     "macro_wer_units": 0.212864
+    },
+    "N2": {
+     "N": 3676,
+     "S": 122,
+     "D": 635,
+     "I": 37,
+     "errors": 794,
+     "wer": 0.215996,
+     "deletion_share": 0.172742,
+     "insertion_share": 0.010065,
+     "word_count_ratio": 0.837323,
+     "longest_insert_run": 10
+    },
+    "N3": {
+     "N": 3612,
+     "S": 104,
+     "D": 618,
+     "I": 90,
+     "errors": 812,
+     "wer": 0.224806,
+     "deletion_share": 0.171096,
+     "insertion_share": 0.024917,
+     "word_count_ratio": 0.853821,
+     "longest_insert_run": 10
+    }
+   },
+   "published_wer": 0.2158
+  },
+  {
+   "test": "C",
+   "lang": "en",
+   "length": "30m01s",
+   "run": "runs-testc/turboscribe/30m01s/run.json",
+   "status": "completed_with_truncation",
+   "export_sha256": "c97899cd6b2dbe93f1d608a58978e6e1d5d8a9f5fc508eaf9ad30aafa5f4a2e5",
+   "scores": {
+    "N0": {
+     "N": 3674,
+     "S": 121,
+     "D": 635,
+     "I": 37,
+     "errors": 793,
+     "wer": 0.215841,
+     "deletion_share": 0.172836,
+     "insertion_share": 0.010071,
+     "word_count_ratio": 0.837235,
+     "longest_insert_run": 10
+    },
+    "N1": {
+     "N": 3613,
+     "S": 104,
+     "D": 618,
+     "I": 89,
+     "errors": 811,
+     "wer": 0.224467,
+     "deletion_share": 0.171049,
+     "insertion_share": 0.024633,
+     "word_count_ratio": 0.853584,
+     "longest_insert_run": 10,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "ci95": [
+      0.16787850108993058,
+      0.284763574520071
+     ],
+     "bootstrap_units": 168,
+     "macro_wer_units": 0.212864
+    },
+    "N2": {
+     "N": 3676,
+     "S": 122,
+     "D": 635,
+     "I": 37,
+     "errors": 794,
+     "wer": 0.215996,
+     "deletion_share": 0.172742,
+     "insertion_share": 0.010065,
+     "word_count_ratio": 0.837323,
+     "longest_insert_run": 10
+    },
+    "N3": {
+     "N": 3612,
+     "S": 104,
+     "D": 618,
+     "I": 90,
+     "errors": 812,
+     "wer": 0.224806,
+     "deletion_share": 0.171096,
+     "insertion_share": 0.024917,
+     "word_count_ratio": 0.853821,
+     "longest_insert_run": 10
+    }
+   },
+   "published_wer": 0.2158
+  },
+  {
+   "test": "C",
+   "lang": "en",
+   "length": "60m",
+   "run": "runs-testc/whispercpp/60m/run.json",
+   "status": "completed",
+   "export_sha256": "6f09cb50cd5bf43c8c0a2ce9609dae1254a48e893937e4d84bc3a42e1407b6c5",
+   "scores": {
+    "N0": {
+     "N": 7342,
+     "S": 774,
+     "D": 1717,
+     "I": 116,
+     "errors": 2607,
+     "wer": 0.35508,
+     "deletion_share": 0.23386,
+     "insertion_share": 0.0158,
+     "word_count_ratio": 0.78194,
+     "longest_insert_run": 6
+    },
+    "N1": {
+     "N": 7256,
+     "S": 745,
+     "D": 1667,
+     "I": 188,
+     "errors": 2600,
+     "wer": 0.358324,
+     "deletion_share": 0.229741,
+     "insertion_share": 0.02591,
+     "word_count_ratio": 0.796169,
+     "longest_insert_run": 10,
+     "repeated_novel_6grams": 43,
+     "repetition_flag": true,
+     "ci95": [
+      0.3162475272707497,
+      0.4004660573655983
+     ],
+     "bootstrap_units": 328,
+     "macro_wer_units": 0.367411
+    },
+    "N2": {
+     "N": 7353,
+     "S": 778,
+     "D": 1717,
+     "I": 117,
+     "errors": 2612,
+     "wer": 0.355229,
+     "deletion_share": 0.23351,
+     "insertion_share": 0.015912,
+     "word_count_ratio": 0.782402,
+     "longest_insert_run": 6
+    },
+    "N3": {
+     "N": 7249,
+     "S": 745,
+     "D": 1661,
+     "I": 189,
+     "errors": 2595,
+     "wer": 0.35798,
+     "deletion_share": 0.229135,
+     "insertion_share": 0.026073,
+     "word_count_ratio": 0.796938,
+     "longest_insert_run": 10
+    }
+   },
+   "published_wer": 0.3551
+  },
+  {
+   "test": "C",
+   "lang": "en",
+   "length": "29m59s",
+   "run": "runs-testc/whisperweb/29m59s/run.json",
+   "status": "completed",
+   "export_sha256": "2ae705bc7612357d565e8f9a21073426399c517cca1a1c39252631dbf6961c4d",
+   "scores": {
+    "N0": {
+     "N": 3674,
+     "S": 328,
+     "D": 338,
+     "I": 116,
+     "errors": 782,
+     "wer": 0.212847,
+     "deletion_share": 0.091998,
+     "insertion_share": 0.031573,
+     "word_count_ratio": 0.939575,
+     "longest_insert_run": 23
+    },
+    "N1": {
+     "N": 3613,
+     "S": 304,
+     "D": 337,
+     "I": 205,
+     "errors": 846,
+     "wer": 0.234154,
+     "deletion_share": 0.093274,
+     "insertion_share": 0.05674,
+     "word_count_ratio": 0.963465,
+     "longest_insert_run": 23,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": true,
+     "ci95": [
+      0.19122871978238862,
+      0.2804586382944778
+     ],
+     "bootstrap_units": 168,
+     "macro_wer_units": 0.238423
+    },
+    "N2": {
+     "N": 3676,
+     "S": 328,
+     "D": 338,
+     "I": 116,
+     "errors": 782,
+     "wer": 0.212731,
+     "deletion_share": 0.091948,
+     "insertion_share": 0.031556,
+     "word_count_ratio": 0.939608,
+     "longest_insert_run": 23
+    },
+    "N3": {
+     "N": 3612,
+     "S": 305,
+     "D": 336,
+     "I": 205,
+     "errors": 846,
+     "wer": 0.234219,
+     "deletion_share": 0.093023,
+     "insertion_share": 0.056755,
+     "word_count_ratio": 0.963732,
+     "longest_insert_run": 23
+    }
+   },
+   "published_wer": 0.2128
+  },
+  {
+   "test": "C",
+   "lang": "en",
+   "length": "30m01s",
+   "run": "runs-testc/whisperweb/30m01s/run.json",
+   "status": "limit_reached"
+  },
+  {
+   "test": "C",
+   "lang": "en",
+   "length": "60m",
+   "run": "runs-testc/longscribe-admin-high-accuracy/60m/postfix/run.json",
+   "status": "completed",
+   "export_sha256": "f5fc1e835b381979ba991d7ed6911c75986881dd06329688781655710b042aec",
+   "scores": {
+    "N0": {
+     "N": 7342,
+     "S": 221,
+     "D": 56,
+     "I": 65,
+     "errors": 342,
+     "wer": 0.046581,
+     "deletion_share": 0.007627,
+     "insertion_share": 0.008853,
+     "word_count_ratio": 1.001226,
+     "longest_insert_run": 6
+    },
+    "N1": {
+     "N": 7256,
+     "S": 154,
+     "D": 51,
+     "I": 179,
+     "errors": 384,
+     "wer": 0.052922,
+     "deletion_share": 0.007029,
+     "insertion_share": 0.024669,
+     "word_count_ratio": 1.017641,
+     "longest_insert_run": 12,
+     "repeated_novel_6grams": 0,
+     "repetition_flag": false,
+     "ci95": [
+      0.04355066779965482,
+      0.06304551374882782
+     ],
+     "bootstrap_units": 328,
+     "macro_wer_units": 0.057459
+    },
+    "N2": {
+     "N": 7353,
+     "S": 222,
+     "D": 56,
+     "I": 63,
+     "errors": 341,
+     "wer": 0.046376,
+     "deletion_share": 0.007616,
+     "insertion_share": 0.008568,
+     "word_count_ratio": 1.000952,
+     "longest_insert_run": 6
+    },
+    "N3": {
+     "N": 7249,
+     "S": 150,
+     "D": 51,
+     "I": 186,
+     "errors": 387,
+     "wer": 0.053387,
+     "deletion_share": 0.007035,
+     "insertion_share": 0.025659,
+     "word_count_ratio": 1.018623,
+     "longest_insert_run": 12
+    }
+   },
+   "published_wer": 0.0466
+  }
+ ],
+ "paired_differences": [
+  {
+   "test": "A",
+   "lang": "en",
+   "a": "clipchamp/primary",
+   "b": "turboscribe/primary",
+   "diff_N1": -0.089148,
+   "ci95": [
+    -0.33461575875486377,
+    0.07659617364447494
+   ],
+   "ci_bonferroni": [
+    -0.4983922216573463,
+    0.12083774856096285
+   ],
+   "units": 11,
+   "distinguishable_rule_1_6": false
+  },
+  {
+   "test": "A",
+   "lang": "en",
+   "a": "clipchamp/primary",
+   "b": "fasterwhisper-xxl/controlled",
+   "diff_N1": -0.174419,
+   "ci95": [
+    -0.40185423948378257,
+    -0.0273972602739726
+   ],
+   "ci_bonferroni": [
+    -0.5616590939077086,
+    0.0
+   ],
+   "units": 11,
+   "distinguishable_rule_1_6": false
+  },
+  {
+   "test": "A",
+   "lang": "en",
+   "a": "clipchamp/primary",
+   "b": "whisperweb/primary",
+   "diff_N1": -0.267442,
+   "ci95": [
+    -0.5296407685881369,
+    -0.027237354085603127
+   ],
+   "ci_bonferroni": [
+    -0.6886456294846707,
+    0.04054739882499495
+   ],
+   "units": 11,
+   "distinguishable_rule_1_6": false
+  },
+  {
+   "test": "A",
+   "lang": "en",
+   "a": "clipchamp/primary",
+   "b": "buzz/primary",
+   "diff_N1": -0.302326,
+   "ci95": [
+    -0.5180742773072488,
+    -0.1008762715612561
+   ],
+   "ci_bonferroni": [
+    -0.6319950733331607,
+    -0.06553940535586994
+   ],
+   "units": 11,
+   "distinguishable_rule_1_6": true
+  },
+  {
+   "test": "A",
+   "lang": "en",
+   "a": "clipchamp/primary",
+   "b": "whispercpp/controlled",
+   "diff_N1": -0.372093,
+   "ci95": [
+    -0.6120436176142698,
+    -0.0657259211836677
+   ],
+   "ci_bonferroni": [
+    -0.7082345440439075,
+    -0.02470612872660341
+   ],
+   "units": 11,
+   "distinguishable_rule_1_6": true
+  },
+  {
+   "test": "A",
+   "lang": "en",
+   "a": "clipchamp/primary",
+   "b": "riverside/primary",
+   "diff_N1": -0.12015500000000001,
+   "ci95": [
+    -0.35986390063424933,
+    0.011627906976744179
+   ],
+   "ci_bonferroni": [
+    -0.5153248587570622,
+    0.025314412739686005
+   ],
+   "units": 11,
+   "distinguishable_rule_1_6": false
+  },
+  {
+   "test": "A",
+   "lang": "en",
+   "a": "turboscribe/primary",
+   "b": "fasterwhisper-xxl/controlled",
+   "diff_N1": -0.08527099999999999,
+   "ci95": [
+    -0.13333333333333336,
+    -0.04626187707738749
+   ],
+   "ci_bonferroni": [
+    -0.16316649899396382,
+    -0.02958791951492662
+   ],
+   "units": 11,
+   "distinguishable_rule_1_6": true
+  },
+  {
+   "test": "A",
+   "lang": "en",
+   "a": "turboscribe/primary",
+   "b": "whisperweb/primary",
+   "diff_N1": -0.178294,
+   "ci95": [
+    -0.383469336849232,
+    -0.027667984189723327
+   ],
+   "ci_bonferroni": [
+    -0.5246028295376122,
+    -0.007281736239187388
+   ],
+   "units": 11,
+   "distinguishable_rule_1_6": true
+  },
+  {
+   "test": "A",
+   "lang": "en",
+   "a": "turboscribe/primary",
+   "b": "buzz/primary",
+   "diff_N1": -0.21317799999999998,
+   "ci95": [
+    -0.4687525614754099,
+    -0.017792016859746115
+   ],
+   "ci_bonferroni": [
+    -0.616426808468767,
+    0.04693400808448023
+   ],
+   "units": 11,
+   "distinguishable_rule_1_6": false
+  },
+  {
+   "test": "A",
+   "lang": "en",
+   "a": "turboscribe/primary",
+   "b": "whispercpp/controlled",
+   "diff_N1": -0.282945,
+   "ci95": [
+    -0.5274349507735583,
+    -0.04366812227074236
+   ],
+   "ci_bonferroni": [
+    -0.6540698486836017,
+    -0.015969747899159545
+   ],
+   "units": 11,
+   "distinguishable_rule_1_6": true
+  },
+  {
+   "test": "A",
+   "lang": "en",
+   "a": "turboscribe/primary",
+   "b": "riverside/primary",
+   "diff_N1": -0.031007000000000007,
+   "ci95": [
+    -0.09090909090909091,
+    0.0033222591362126186
+   ],
+   "ci_bonferroni": [
+    -0.1314470021815994,
+    0.010873376623376644
+   ],
+   "units": 11,
+   "distinguishable_rule_1_6": false
+  },
+  {
+   "test": "A",
+   "lang": "en",
+   "a": "fasterwhisper-xxl/controlled",
+   "b": "whisperweb/primary",
+   "diff_N1": -0.09302300000000002,
+   "ci95": [
+    -0.312,
+    0.06640625
+   ],
+   "ci_bonferroni": [
+    -0.4543419675562533,
+    0.0945593577874145
+   ],
+   "units": 11,
+   "distinguishable_rule_1_6": false
+  },
+  {
+   "test": "A",
+   "lang": "en",
+   "a": "fasterwhisper-xxl/controlled",
+   "b": "buzz/primary",
+   "diff_N1": -0.127907,
+   "ci95": [
+    -0.37857683982683976,
+    0.051851851851851816
+   ],
+   "ci_bonferroni": [
+    -0.519853987267563,
+    0.09870474002149524
+   ],
+   "units": 11,
+   "distinguishable_rule_1_6": false
+  },
+  {
+   "test": "A",
+   "lang": "en",
+   "a": "fasterwhisper-xxl/controlled",
+   "b": "whispercpp/controlled",
+   "diff_N1": -0.19767400000000002,
+   "ci95": [
+    -0.439395250078641,
+    0.03906419836956519
+   ],
+   "ci_bonferroni": [
+    -0.564690190276838,
+    0.0749203014055947
+   ],
+   "units": 11,
+   "distinguishable_rule_1_6": false
+  },
+  {
+   "test": "A",
+   "lang": "en",
+   "a": "fasterwhisper-xxl/controlled",
+   "b": "riverside/primary",
+   "diff_N1": 0.05426399999999998,
+   "ci95": [
+    0.008264462809917328,
+    0.1026615969581749
+   ],
+   "ci_bonferroni": [
+    -0.013520224698729663,
+    0.1283517076555393
+   ],
+   "units": 11,
+   "distinguishable_rule_1_6": false
+  },
+  {
+   "test": "A",
+   "lang": "en",
+   "a": "whisperweb/primary",
+   "b": "buzz/primary",
+   "diff_N1": -0.03488399999999997,
+   "ci95": [
+    -0.3426014957264957,
+    0.2444464720194647
+   ],
+   "ci_bonferroni": [
+    -0.5114690926426189,
+    0.39025421786172754
+   ],
+   "units": 11,
+   "distinguishable_rule_1_6": false
+  },
+  {
+   "test": "A",
+   "lang": "en",
+   "a": "whisperweb/primary",
+   "b": "whispercpp/controlled",
+   "diff_N1": -0.104651,
+   "ci95": [
+    -0.4296875,
+    0.25999999999999995
+   ],
+   "ci_bonferroni": [
+    -0.5796480785535875,
+    0.45572968843919087
+   ],
+   "units": 11,
+   "distinguishable_rule_1_6": false
+  },
+  {
+   "test": "A",
+   "lang": "en",
+   "a": "whisperweb/primary",
+   "b": "riverside/primary",
+   "diff_N1": 0.147287,
+   "ci95": [
+    -0.016899147859199336,
+    0.35916365964381314
+   ],
+   "ci_bonferroni": [
+    -0.0665280318541891,
+    0.5091378200860965
+   ],
+   "units": 11,
+   "distinguishable_rule_1_6": false
+  },
+  {
+   "test": "A",
+   "lang": "en",
+   "a": "buzz/primary",
+   "b": "whispercpp/controlled",
+   "diff_N1": -0.06976700000000002,
+   "ci95": [
+    -0.2586917084257509,
+    0.08955223880597014
+   ],
+   "ci_bonferroni": [
+    -0.36218586437807887,
+    0.1340495259888856
+   ],
+   "units": 11,
+   "distinguishable_rule_1_6": false
+  },
+  {
+   "test": "A",
+   "lang": "en",
+   "a": "buzz/primary",
+   "b": "riverside/primary",
+   "diff_N1": 0.18217099999999997,
+   "ci95": [
+    -0.007939708141320988,
+    0.4333433734939758
+   ],
+   "ci_bonferroni": [
+    -0.07281581228850291,
+    0.5812982625482636
+   ],
+   "units": 11,
+   "distinguishable_rule_1_6": false
+  },
+  {
+   "test": "A",
+   "lang": "en",
+   "a": "whispercpp/controlled",
+   "b": "riverside/primary",
+   "diff_N1": 0.251938,
+   "ci95": [
+    0.011903585544889862,
+    0.5047946737987948
+   ],
+   "ci_bonferroni": [
+    -0.004789146779993488,
+    0.625
+   ],
+   "units": 11,
+   "distinguishable_rule_1_6": false
+  },
+  {
+   "test": "A",
+   "lang": "es",
+   "a": "clipchamp/primary",
+   "b": "turboscribe/primary",
+   "diff_N1": -0.016736,
+   "ci95": [
+    -0.038277511961722493,
+    0.004082050853128124
+   ],
+   "ci_bonferroni": [
+    -0.051346272774844236,
+    0.015897703167288526
+   ],
+   "units": 8,
+   "distinguishable_rule_1_6": false
+  },
+  {
+   "test": "A",
+   "lang": "es",
+   "a": "clipchamp/primary",
+   "b": "fasterwhisper-xxl/controlled",
+   "diff_N1": -0.20920499999999997,
+   "ci95": [
+    -0.26865671641791045,
+    -0.1651337534365058
+   ],
+   "ci_bonferroni": [
+    -0.2914173368022705,
+    -0.14603174603174604
+   ],
+   "units": 8,
+   "distinguishable_rule_1_6": true
+  },
+  {
+   "test": "A",
+   "lang": "es",
+   "a": "clipchamp/primary",
+   "b": "whisperweb/primary",
+   "diff_N1": -1.158996,
+   "ci95": [
+    -3.580660075775513,
+    -0.12037037037037038
+   ],
+   "ci_bonferroni": [
+    -5.38337437155436,
+    -0.06370298119247689
+   ],
+   "units": 8,
+   "distinguishable_rule_1_6": true
+  },
+  {
+   "test": "A",
+   "lang": "es",
+   "a": "clipchamp/primary",
+   "b": "buzz/primary",
+   "diff_N1": -0.188284,
+   "ci95": [
+    -0.25101389838231947,
+    -0.1142824527071103
+   ],
+   "ci_bonferroni": [
+    -0.2807017543859649,
+    -0.07339449541284404
+   ],
+   "units": 8,
+   "distinguishable_rule_1_6": true
+  },
+  {
+   "test": "A",
+   "lang": "es",
+   "a": "clipchamp/primary",
+   "b": "whispercpp/controlled",
+   "diff_N1": -0.075314,
+   "ci95": [
+    -0.13009013785790022,
+    -0.03212805349839727
+   ],
+   "ci_bonferroni": [
+    -0.15995630500721011,
+    -0.012824443081953588
+   ],
+   "units": 8,
+   "distinguishable_rule_1_6": true
+  },
+  {
+   "test": "A",
+   "lang": "es",
+   "a": "clipchamp/primary",
+   "b": "riverside/primary",
+   "diff_N1": -0.020919999999999994,
+   "ci95": [
+    -0.04526748971193415,
+    0.014219702098849001
+   ],
+   "ci_bonferroni": [
+    -0.05454545454545455,
+    0.03859070034443222
+   ],
+   "units": 8,
+   "distinguishable_rule_1_6": false
+  },
+  {
+   "test": "A",
+   "lang": "es",
+   "a": "turboscribe/primary",
+   "b": "fasterwhisper-xxl/controlled",
+   "diff_N1": -0.192469,
+   "ci95": [
+    -0.2384162402167369,
+    -0.1575752703887752
+   ],
+   "ci_bonferroni": [
+    -0.25925925925925924,
+    -0.14281709776934012
+   ],
+   "units": 8,
+   "distinguishable_rule_1_6": true
+  },
+  {
+   "test": "A",
+   "lang": "es",
+   "a": "turboscribe/primary",
+   "b": "whisperweb/primary",
+   "diff_N1": -1.14226,
+   "ci95": [
+    -3.562196828358209,
+    -0.11304347826086955
+   ],
+   "ci_bonferroni": [
+    -5.350420833318016,
+    -0.05882352941176471
+   ],
+   "units": 8,
+   "distinguishable_rule_1_6": true
+  },
+  {
+   "test": "A",
+   "lang": "es",
+   "a": "turboscribe/primary",
+   "b": "buzz/primary",
+   "diff_N1": -0.17154800000000003,
+   "ci95": [
+    -0.23810080106809073,
+    -0.09251101321585903
+   ],
+   "ci_bonferroni": [
+    -0.2723004694835681,
+    -0.04653858633381625
+   ],
+   "units": 8,
+   "distinguishable_rule_1_6": true
+  },
+  {
+   "test": "A",
+   "lang": "es",
+   "a": "turboscribe/primary",
+   "b": "whispercpp/controlled",
+   "diff_N1": -0.058578000000000005,
+   "ci95": [
+    -0.10606060606060605,
+    -0.023473261443661984
+   ],
+   "ci_bonferroni": [
+    -0.13834204709064737,
+    -0.008931492687915866
+   ],
+   "units": 8,
+   "distinguishable_rule_1_6": false
+  },
+  {
+   "test": "A",
+   "lang": "es",
+   "a": "turboscribe/primary",
+   "b": "riverside/primary",
+   "diff_N1": -0.004183999999999993,
+   "ci95": [
+    -0.026666666666666665,
+    0.0352956030897207
+   ],
+   "ci_bonferroni": [
+    -0.03169014084507042,
+    0.061511957508875524
+   ],
+   "units": 8,
+   "distinguishable_rule_1_6": false
+  },
+  {
+   "test": "A",
+   "lang": "es",
+   "a": "fasterwhisper-xxl/controlled",
+   "b": "whisperweb/primary",
+   "diff_N1": -0.949791,
+   "ci95": [
+    -3.3365853658536584,
+    0.09302325581395349
+   ],
+   "ci_bonferroni": [
+    -5.106555197757947,
+    0.163574611364246
+   ],
+   "units": 8,
+   "distinguishable_rule_1_6": false
+  },
+  {
+   "test": "A",
+   "lang": "es",
+   "a": "fasterwhisper-xxl/controlled",
+   "b": "buzz/primary",
+   "diff_N1": 0.020920999999999967,
+   "ci95": [
+    -0.05571847507331376,
+    0.12631881427707192
+   ],
+   "ci_bonferroni": [
+    -0.07857032464605396,
+    0.17431192660550457
+   ],
+   "units": 8,
+   "distinguishable_rule_1_6": false
+  },
+  {
+   "test": "A",
+   "lang": "es",
+   "a": "fasterwhisper-xxl/controlled",
+   "b": "whispercpp/controlled",
+   "diff_N1": 0.13389099999999998,
+   "ci95": [
+    0.09420289855072464,
+    0.18750733568075106
+   ],
+   "ci_bonferroni": [
+    0.07850458365164249,
+    0.21964205553536748
+   ],
+   "units": 8,
+   "distinguishable_rule_1_6": false
+  },
+  {
+   "test": "A",
+   "lang": "es",
+   "a": "fasterwhisper-xxl/controlled",
+   "b": "riverside/primary",
+   "diff_N1": 0.18828499999999998,
+   "ci95": [
+    0.13496810789755576,
+    0.2644254032258065
+   ],
+   "ci_bonferroni": [
+    0.11424744897959183,
+    0.30101155165946625
+   ],
+   "units": 8,
+   "distinguishable_rule_1_6": true
+  },
+  {
+   "test": "A",
+   "lang": "es",
+   "a": "whisperweb/primary",
+   "b": "buzz/primary",
+   "diff_N1": 0.970712,
+   "ci95": [
+    -0.03636363636363635,
+    3.36231884057971
+   ],
+   "ci_bonferroni": [
+    -0.08829831932773112,
+    5.118857323069872
+   ],
+   "units": 8,
+   "distinguishable_rule_1_6": false
+  },
+  {
+   "test": "A",
+   "lang": "es",
+   "a": "whisperweb/primary",
+   "b": "whispercpp/controlled",
+   "diff_N1": 1.083682,
+   "ci95": [
+    0.07391304347826087,
+    3.463768115942029
+   ],
+   "ci_bonferroni": [
+    0.01496128779979143,
+    5.202574282551449
+   ],
+   "units": 8,
+   "distinguishable_rule_1_6": true
+  },
+  {
+   "test": "A",
+   "lang": "es",
+   "a": "whisperweb/primary",
+   "b": "riverside/primary",
+   "diff_N1": 1.138076,
+   "ci95": [
+    0.10052910052910052,
+    3.5924030298766447
+   ],
+   "ci_bonferroni": [
+    0.05006019095060183,
+    5.412168767308756
+   ],
+   "units": 8,
+   "distinguishable_rule_1_6": true
+  },
+  {
+   "test": "A",
+   "lang": "es",
+   "a": "buzz/primary",
+   "b": "whispercpp/controlled",
+   "diff_N1": 0.11297000000000001,
+   "ci95": [
+    0.05445152546928904,
+    0.161656899601946
+   ],
+   "ci_bonferroni": [
+    0.02774108501848225,
+    0.1812744638462446
+   ],
+   "units": 8,
+   "distinguishable_rule_1_6": true
+  },
+  {
+   "test": "A",
+   "lang": "es",
+   "a": "buzz/primary",
+   "b": "riverside/primary",
+   "diff_N1": 0.167364,
+   "ci95": [
+    0.09047559224694905,
+    0.24999999999999997
+   ],
+   "ci_bonferroni": [
+    0.04653858633381661,
+    0.30075285983799355
+   ],
+   "units": 8,
+   "distinguishable_rule_1_6": true
+  },
+  {
+   "test": "A",
+   "lang": "es",
+   "a": "whispercpp/controlled",
+   "b": "riverside/primary",
+   "diff_N1": 0.05439400000000001,
+   "ci95": [
+    0.009615384615384616,
+    0.13526570048309178
+   ],
+   "ci_bonferroni": [
+    0.0,
+    0.1971830985915493
+   ],
+   "units": 8,
+   "distinguishable_rule_1_6": false
+  },
+  {
+   "test": "A",
+   "lang": "pl",
+   "a": "clipchamp/primary",
+   "b": "turboscribe/primary",
+   "diff_N1": 0.011904999999999999,
+   "ci95": [
+    -0.015270111567821465,
+    0.04132231404958678
+   ],
+   "ci_bonferroni": [
+    -0.02795799152902649,
+    0.059393589781036246
+   ],
+   "units": 13,
+   "distinguishable_rule_1_6": false
+  },
+  {
+   "test": "A",
+   "lang": "pl",
+   "a": "clipchamp/primary",
+   "b": "fasterwhisper-xxl/controlled",
+   "diff_N1": -0.49603200000000003,
+   "ci95": [
+    -0.5614049659031298,
+    -0.43349700839341215
+   ],
+   "ci_bonferroni": [
+    -0.5970768101761253,
+    -0.4021230901356596
+   ],
+   "units": 13,
+   "distinguishable_rule_1_6": true
+  },
+  {
+   "test": "A",
+   "lang": "pl",
+   "a": "clipchamp/primary",
+   "b": "whisperweb/primary",
+   "diff_N1": -0.551587,
+   "ci95": [
+    -0.6730867346938775,
+    -0.43589285714285714
+   ],
+   "ci_bonferroni": [
+    -0.7396343164295117,
+    -0.36589784307800977
+   ],
+   "units": 13,
+   "distinguishable_rule_1_6": true
+  },
+  {
+   "test": "A",
+   "lang": "pl",
+   "a": "clipchamp/primary",
+   "b": "buzz/primary",
+   "diff_N1": -0.428571,
+   "ci95": [
+    -0.4979761149862609,
+    -0.35365853658536583
+   ],
+   "ci_bonferroni": [
+    -0.5359874439794067,
+    -0.3097027972027963
+   ],
+   "units": 13,
+   "distinguishable_rule_1_6": true
+  },
+  {
+   "test": "A",
+   "lang": "pl",
+   "a": "clipchamp/primary",
+   "b": "whispercpp/controlled",
+   "diff_N1": -0.12301600000000001,
+   "ci95": [
+    -0.17372881355932202,
+    -0.07407407407407408
+   ],
+   "ci_bonferroni": [
+    -0.20097695550800096,
+    -0.05198263111658145
+   ],
+   "units": 13,
+   "distinguishable_rule_1_6": true
+  },
+  {
+   "test": "A",
+   "lang": "pl",
+   "a": "clipchamp/primary",
+   "b": "riverside/primary",
+   "diff_N1": -0.043651,
+   "ci95": [
+    -0.09053538446583066,
+    0.0
+   ],
+   "ci_bonferroni": [
+    -0.1202354767014102,
+    0.022718265667116235
+   ],
+   "units": 13,
+   "distinguishable_rule_1_6": false
+  },
+  {
+   "test": "A",
+   "lang": "pl",
+   "a": "turboscribe/primary",
+   "b": "fasterwhisper-xxl/controlled",
+   "diff_N1": -0.507937,
+   "ci95": [
+    -0.5643939393939394,
+    -0.4588235294117647
+   ],
+   "ci_bonferroni": [
+    -0.5931645172260445,
+    -0.4416086139779103
+   ],
+   "units": 13,
+   "distinguishable_rule_1_6": true
+  },
+  {
+   "test": "A",
+   "lang": "pl",
+   "a": "turboscribe/primary",
+   "b": "whisperweb/primary",
+   "diff_N1": -0.563492,
+   "ci95": [
+    -0.6882604237867396,
+    -0.44841269841269843
+   ],
+   "ci_bonferroni": [
+    -0.7566371681415929,
+    -0.38109026096314114
+   ],
+   "units": 13,
+   "distinguishable_rule_1_6": true
+  },
+  {
+   "test": "A",
+   "lang": "pl",
+   "a": "turboscribe/primary",
+   "b": "buzz/primary",
+   "diff_N1": -0.440476,
+   "ci95": [
+    -0.5019774847578051,
+    -0.37307377049180335
+   ],
+   "ci_bonferroni": [
+    -0.5334213959556425,
+    -0.32593984962405953
+   ],
+   "units": 13,
+   "distinguishable_rule_1_6": true
+  },
+  {
+   "test": "A",
+   "lang": "pl",
+   "a": "turboscribe/primary",
+   "b": "whispercpp/controlled",
+   "diff_N1": -0.134921,
+   "ci95": [
+    -0.1814516129032258,
+    -0.08950587260412163
+   ],
+   "ci_bonferroni": [
+    -0.20614263197630014,
+    -0.06393716871363903
+   ],
+   "units": 13,
+   "distinguishable_rule_1_6": true
+  },
+  {
+   "test": "A",
+   "lang": "pl",
+   "a": "turboscribe/primary",
+   "b": "riverside/primary",
+   "diff_N1": -0.055556,
+   "ci95": [
+    -0.11417867623558121,
+    -0.011538461538461539
+   ],
+   "ci_bonferroni": [
+    -0.15328101143663758,
+    0.00437621145619824
+   ],
+   "units": 13,
+   "distinguishable_rule_1_6": false
+  },
+  {
+   "test": "A",
+   "lang": "pl",
+   "a": "fasterwhisper-xxl/controlled",
+   "b": "whisperweb/primary",
+   "diff_N1": -0.05555500000000002,
+   "ci95": [
+    -0.20155195048762192,
+    0.07556060606060597
+   ],
+   "ci_bonferroni": [
+    -0.29077491234516395,
+    0.14902069601448073
+   ],
+   "units": 13,
+   "distinguishable_rule_1_6": false
+  },
+  {
+   "test": "A",
+   "lang": "pl",
+   "a": "fasterwhisper-xxl/controlled",
+   "b": "buzz/primary",
+   "diff_N1": 0.06746100000000005,
+   "ci95": [
+    0.0,
+    0.13537837243153578
+   ],
+   "ci_bonferroni": [
+    -0.03692746050032926,
+    0.1745287571109248
+   ],
+   "units": 13,
+   "distinguishable_rule_1_6": false
+  },
+  {
+   "test": "A",
+   "lang": "pl",
+   "a": "fasterwhisper-xxl/controlled",
+   "b": "whispercpp/controlled",
+   "diff_N1": 0.373016,
+   "ci95": [
+    0.3347634938532043,
+    0.4121870639415579
+   ],
+   "ci_bonferroni": [
+    0.31715975624831433,
+    0.4319102641056427
+   ],
+   "units": 13,
+   "distinguishable_rule_1_6": true
+  },
+  {
+   "test": "A",
+   "lang": "pl",
+   "a": "fasterwhisper-xxl/controlled",
+   "b": "riverside/primary",
+   "diff_N1": 0.45238100000000003,
+   "ci95": [
+    0.37353843421541244,
+    0.5217391304347826
+   ],
+   "ci_bonferroni": [
+    0.3333333333333333,
+    0.5516517716060169
+   ],
+   "units": 13,
+   "distinguishable_rule_1_6": true
+  },
+  {
+   "test": "A",
+   "lang": "pl",
+   "a": "whisperweb/primary",
+   "b": "buzz/primary",
+   "diff_N1": 0.12301600000000007,
+   "ci95": [
+    0.03138935329135481,
+    0.2339449541284404
+   ],
+   "ci_bonferroni": [
+    -0.011425000000000018,
+    0.3072068335208104
+   ],
+   "units": 13,
+   "distinguishable_rule_1_6": false
+  },
+  {
+   "test": "A",
+   "lang": "pl",
+   "a": "whisperweb/primary",
+   "b": "whispercpp/controlled",
+   "diff_N1": 0.42857100000000004,
+   "ci95": [
+    0.30000000000000004,
+    0.5696215501141316
+   ],
+   "ci_bonferroni": [
+    0.23629140838645835,
+    0.6671258503401382
+   ],
+   "units": 13,
+   "distinguishable_rule_1_6": true
+  },
+  {
+   "test": "A",
+   "lang": "pl",
+   "a": "whisperweb/primary",
+   "b": "riverside/primary",
+   "diff_N1": 0.507936,
+   "ci95": [
+    0.3644051373012745,
+    0.6547645385587864
+   ],
+   "ci_bonferroni": [
+    0.2806791819291819,
+    0.7294977251079188
+   ],
+   "units": 13,
+   "distinguishable_rule_1_6": true
+  },
+  {
+   "test": "A",
+   "lang": "pl",
+   "a": "buzz/primary",
+   "b": "whispercpp/controlled",
+   "diff_N1": 0.30555499999999997,
+   "ci95": [
+    0.248943741209564,
+    0.3647058823529411
+   ],
+   "ci_bonferroni": [
+    0.21454701313723867,
+    0.3983645765998715
+   ],
+   "units": 13,
+   "distinguishable_rule_1_6": true
+  },
+  {
+   "test": "A",
+   "lang": "pl",
+   "a": "buzz/primary",
+   "b": "riverside/primary",
+   "diff_N1": 0.38492,
+   "ci95": [
+    0.2862759216589863,
+    0.47234042553191485
+   ],
+   "ci_bonferroni": [
+    0.22265483379561882,
+    0.5124512712595313
+   ],
+   "units": 13,
+   "distinguishable_rule_1_6": true
+  },
+  {
+   "test": "A",
+   "lang": "pl",
+   "a": "whispercpp/controlled",
+   "b": "riverside/primary",
+   "diff_N1": 0.079365,
+   "ci95": [
+    0.013887288786482354,
+    0.13617021276595745
+   ],
+   "ci_bonferroni": [
+    -0.02710863095238115,
+    0.1581192189105859
+   ],
+   "units": 13,
+   "distinguishable_rule_1_6": false
+  },
+  {
+   "test": "B",
+   "lang": "en",
+   "a": "clipchamp",
+   "b": "turboscribe",
+   "diff_N1": -0.006082000000000004,
+   "ci95": [
+    -0.01539040076220594,
+    0.002058993690582102
+   ],
+   "ci_bonferroni": [
+    -0.023432974917020184,
+    0.0072957466513572326
+   ],
+   "units": 22,
+   "distinguishable_rule_1_6": false
+  },
+  {
+   "test": "B",
+   "lang": "en",
+   "a": "clipchamp",
+   "b": "fasterwhisper-xxl",
+   "diff_N1": -0.012416999999999984,
+   "ci95": [
+    -0.03037099044776177,
+    0.0024826823508551734
+   ],
+   "ci_bonferroni": [
+    -0.04260619795756563,
+    0.014498235099857648
+   ],
+   "units": 22,
+   "distinguishable_rule_1_6": false
+  },
+  {
+   "test": "B",
+   "lang": "en",
+   "a": "clipchamp",
+   "b": "buzz-primary",
+   "diff_N1": -0.09655299999999997,
+   "ci95": [
+    -0.15470598726003146,
+    -0.06518369210248691
+   ],
+   "ci_bonferroni": [
+    -0.18745038009564866,
+    -0.04483530666153942
+   ],
+   "units": 22,
+   "distinguishable_rule_1_6": true
+  },
+  {
+   "test": "B",
+   "lang": "en",
+   "a": "clipchamp",
+   "b": "buzz-controlled",
+   "diff_N1": -0.042828000000000005,
+   "ci95": [
+    -0.08393697395087187,
+    -0.021010307334868642
+   ],
+   "ci_bonferroni": [
+    -0.11400593118479065,
+    -0.007446364248402686
+   ],
+   "units": 22,
+   "distinguishable_rule_1_6": true
+  },
+  {
+   "test": "B",
+   "lang": "en",
+   "a": "clipchamp",
+   "b": "whisperweb",
+   "diff_N1": -0.07830699999999999,
+   "ci95": [
+    -0.13754242765003163,
+    -0.048647142808761305
+   ],
+   "ci_bonferroni": [
+    -0.17634185459548596,
+    -0.03521358098330298
+   ],
+   "units": 22,
+   "distinguishable_rule_1_6": true
+  },
+  {
+   "test": "B",
+   "lang": "en",
+   "a": "clipchamp",
+   "b": "whispercpp",
+   "diff_N1": -0.52078,
+   "ci95": [
+    -1.1299505169886983,
+    -0.222798432266365
+   ],
+   "ci_bonferroni": [
+    -1.6907737881277602,
+    -0.1077863799183921
+   ],
+   "units": 22,
+   "distinguishable_rule_1_6": true
+  },
+  {
+   "test": "B",
+   "lang": "en",
+   "a": "clipchamp",
+   "b": "riverside",
+   "diff_N1": -0.05854000000000001,
+   "ci95": [
+    -0.08385654457976421,
+    -0.0213862482498434
+   ],
+   "ci_bonferroni": [
+    -0.10607467088798841,
+    -0.009526915577146468
+   ],
+   "units": 22,
+   "distinguishable_rule_1_6": true
+  },
+  {
+   "test": "B",
+   "lang": "en",
+   "a": "turboscribe",
+   "b": "fasterwhisper-xxl",
+   "diff_N1": -0.0063349999999999795,
+   "ci95": [
+    -0.021778325677175307,
+    0.005284346297417925
+   ],
+   "ci_bonferroni": [
+    -0.032548088078236746,
+    0.013981529586223222
+   ],
+   "units": 22,
+   "distinguishable_rule_1_6": false
+  },
+  {
+   "test": "B",
+   "lang": "en",
+   "a": "turboscribe",
+   "b": "buzz-primary",
+   "diff_N1": -0.09047099999999997,
+   "ci95": [
+    -0.14662637272715126,
+    -0.06078853793772028
+   ],
+   "ci_bonferroni": [
+    -0.17931200585450108,
+    -0.04413638643009343
+   ],
+   "units": 22,
+   "distinguishable_rule_1_6": true
+  },
+  {
+   "test": "B",
+   "lang": "en",
+   "a": "turboscribe",
+   "b": "buzz-controlled",
+   "diff_N1": -0.036746,
+   "ci95": [
+    -0.07728602429173431,
+    -0.015439343220989813
+   ],
+   "ci_bonferroni": [
+    -0.10795134360876532,
+    -0.0044700219721427676
+   ],
+   "units": 22,
+   "distinguishable_rule_1_6": true
+  },
+  {
+   "test": "B",
+   "lang": "en",
+   "a": "turboscribe",
+   "b": "whisperweb",
+   "diff_N1": -0.07222499999999998,
+   "ci95": [
+    -0.129210471555122,
+    -0.04464261583011584
+   ],
+   "ci_bonferroni": [
+    -0.16910663478369195,
+    -0.03454912786311805
+   ],
+   "units": 22,
+   "distinguishable_rule_1_6": true
+  },
+  {
+   "test": "B",
+   "lang": "en",
+   "a": "turboscribe",
+   "b": "whispercpp",
+   "diff_N1": -0.514698,
+   "ci95": [
+    -1.1228514620202779,
+    -0.21461687185017755
+   ],
+   "ci_bonferroni": [
+    -1.682952702962925,
+    -0.10398651649832862
+   ],
+   "units": 22,
+   "distinguishable_rule_1_6": true
+  },
+  {
+   "test": "B",
+   "lang": "en",
+   "a": "turboscribe",
+   "b": "riverside",
+   "diff_N1": -0.052458000000000005,
+   "ci95": [
+    -0.0793889190417008,
+    -0.014811366924368718
+   ],
+   "ci_bonferroni": [
+    -0.10068915216536968,
+    -0.004736507886897831
+   ],
+   "units": 22,
+   "distinguishable_rule_1_6": true
+  },
+  {
+   "test": "B",
+   "lang": "en",
+   "a": "fasterwhisper-xxl",
+   "b": "buzz-primary",
+   "diff_N1": -0.08413599999999999,
+   "ci95": [
+    -0.1280280607001951,
+    -0.06061703947492082
+   ],
+   "ci_bonferroni": [
+    -0.15137283349065467,
+    -0.04852585299296624
+   ],
+   "units": 22,
+   "distinguishable_rule_1_6": true
+  },
+  {
+   "test": "B",
+   "lang": "en",
+   "a": "fasterwhisper-xxl",
+   "b": "buzz-controlled",
+   "diff_N1": -0.03041100000000002,
+   "ci95": [
+    -0.06297688241165769,
+    -0.0109420519840566
+   ],
+   "ci_bonferroni": [
+    -0.08333591939633991,
+    0.0025429032365672294
+   ],
+   "units": 22,
+   "distinguishable_rule_1_6": false
+  },
+  {
+   "test": "B",
+   "lang": "en",
+   "a": "fasterwhisper-xxl",
+   "b": "whisperweb",
+   "diff_N1": -0.06589,
+   "ci95": [
+    -0.11647958543632887,
+    -0.041213243402057155
+   ],
+   "ci_bonferroni": [
+    -0.1490603517613066,
+    -0.03163604503843062
+   ],
+   "units": 22,
+   "distinguishable_rule_1_6": true
+  },
+  {
+   "test": "B",
+   "lang": "en",
+   "a": "fasterwhisper-xxl",
+   "b": "whispercpp",
+   "diff_N1": -0.508363,
+   "ci95": [
+    -1.1032514471852777,
+    -0.2126237737801228
+   ],
+   "ci_bonferroni": [
+    -1.6509505003924652,
+    -0.10358770065168581
+   ],
+   "units": 22,
+   "distinguishable_rule_1_6": true
+  },
+  {
+   "test": "B",
+   "lang": "en",
+   "a": "fasterwhisper-xxl",
+   "b": "riverside",
+   "diff_N1": -0.046123000000000025,
+   "ci95": [
+    -0.0760015964782129,
+    -0.0016347299905188305
+   ],
+   "ci_bonferroni": [
+    -0.10166294307730393,
+    0.01834943596991198
+   ],
+   "units": 22,
+   "distinguishable_rule_1_6": false
+  },
+  {
+   "test": "B",
+   "lang": "en",
+   "a": "buzz-primary",
+   "b": "buzz-controlled",
+   "diff_N1": 0.05372499999999997,
+   "ci95": [
+    0.031123008254752855,
+    0.0920438919038576
+   ],
+   "ci_bonferroni": [
+    0.016759206891765233,
+    0.1232647446076108
+   ],
+   "units": 22,
+   "distinguishable_rule_1_6": true
+  },
+  {
+   "test": "B",
+   "lang": "en",
+   "a": "buzz-primary",
+   "b": "whisperweb",
+   "diff_N1": 0.018245999999999984,
+   "ci95": [
+    -0.0054063415221257795,
+    0.03743564535445288
+   ],
+   "ci_bonferroni": [
+    -0.023219491556020978,
+    0.053959140894279535
+   ],
+   "units": 22,
+   "distinguishable_rule_1_6": false
+  },
+  {
+   "test": "B",
+   "lang": "en",
+   "a": "buzz-primary",
+   "b": "whispercpp",
+   "diff_N1": -0.424227,
+   "ci95": [
+    -1.000010931351115,
+    -0.12521600609689015
+   ],
+   "ci_bonferroni": [
+    -1.5183580673200314,
+    0.0038600320983188633
+   ],
+   "units": 22,
+   "distinguishable_rule_1_6": false
+  },
+  {
+   "test": "B",
+   "lang": "en",
+   "a": "buzz-primary",
+   "b": "riverside",
+   "diff_N1": 0.038012999999999963,
+   "ci95": [
+    -0.011007125608978914,
+    0.12181501524926995
+   ],
+   "ci_bonferroni": [
+    -0.043474850092675384,
+    0.16045069298046546
+   ],
+   "units": 22,
+   "distinguishable_rule_1_6": false
+  },
+  {
+   "test": "B",
+   "lang": "en",
+   "a": "buzz-controlled",
+   "b": "whisperweb",
+   "diff_N1": -0.03547899999999998,
+   "ci95": [
+    -0.08480044451019625,
+    -0.007609540992346393
+   ],
+   "ci_bonferroni": [
+    -0.12546871873155638,
+    0.013526780656751404
+   ],
+   "units": 22,
+   "distinguishable_rule_1_6": false
+  },
+  {
+   "test": "B",
+   "lang": "en",
+   "a": "buzz-controlled",
+   "b": "whispercpp",
+   "diff_N1": -0.477952,
+   "ci95": [
+    -1.050643412793938,
+    -0.1923326705230176
+   ],
+   "ci_bonferroni": [
+    -1.5724552066063666,
+    -0.08162648041569795
+   ],
+   "units": 22,
+   "distinguishable_rule_1_6": true
+  },
+  {
+   "test": "B",
+   "lang": "en",
+   "a": "buzz-controlled",
+   "b": "riverside",
+   "diff_N1": -0.015712000000000004,
+   "ci95": [
+    -0.05805077015646373,
+    0.05372503840245772
+   ],
+   "ci_bonferroni": [
+    -0.08799164103941583,
+    0.0912084330864818
+   ],
+   "units": 22,
+   "distinguishable_rule_1_6": false
+  },
+  {
+   "test": "B",
+   "lang": "en",
+   "a": "whisperweb",
+   "b": "whispercpp",
+   "diff_N1": -0.442473,
+   "ci95": [
+    -1.02921122715546,
+    -0.13276575757265047
+   ],
+   "ci_bonferroni": [
+    -1.5631129437724243,
+    0.0011791482939696538
+   ],
+   "units": 22,
+   "distinguishable_rule_1_6": false
+  },
+  {
+   "test": "B",
+   "lang": "en",
+   "a": "whisperweb",
+   "b": "riverside",
+   "diff_N1": 0.01976699999999998,
+   "ci95": [
+    -0.02668107171014311,
+    0.10308057370497298
+   ],
+   "ci_bonferroni": [
+    -0.05400532129995046,
+    0.14784468212646978
+   ],
+   "units": 22,
+   "distinguishable_rule_1_6": false
+  },
+  {
+   "test": "B",
+   "lang": "en",
+   "a": "whispercpp",
+   "b": "riverside",
+   "diff_N1": 0.46224,
+   "ci95": [
+    0.15856370987300472,
+    1.0880074324029494
+   ],
+   "ci_bonferroni": [
+    0.050725872805936774,
+    1.6628856301686767
+   ],
+   "units": 22,
+   "distinguishable_rule_1_6": true
+  }
+ ]
+}

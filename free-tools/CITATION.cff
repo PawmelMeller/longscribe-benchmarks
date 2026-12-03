@@ -4,15 +4,15 @@ title: "Free AI Transcription Tools Benchmark 2026: Accuracy, Verified Free Limi
 type: dataset
 authors:
   - name: LongScribe
-version: "1.0.0"
-date-released: "2026-11-30"
+version: "1.1.0"
+date-released: "2026-12-03"
 url: "https://longscribe.com/research/free-ai-transcription-benchmark/"
 repository-code: "https://github.com/PawmelMeller/longscribe-benchmarks"
 license: CC-BY-4.0
 abstract: >-
   Word error rates, completeness, free-plan limits and export behaviour of free AI transcription tools on
   English, Spanish and Polish recordings (FLEURS, public30) including 23 and 60 minute files. Protocol v1.0.0,
-  results frozen 30 November 2026. LongScribe is the publisher and a participant; its results are never ranked.
+  results frozen 30 November 2026. Analysis release 1.1.0 re-scores the stored exports with harmonized normalization, intervals for every test and paired differences. LongScribe is the publisher and a participant; its results are never ranked.
 keywords:
   - automatic speech recognition
   - word error rate

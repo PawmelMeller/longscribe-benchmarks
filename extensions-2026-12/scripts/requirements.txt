@@ -1,0 +1,11 @@
+# Pinned versions used for the 2026-12 analyses and the clean-environment test (Python 3.12).
+jiwer==3.1.0
+numpy==1.26.4
+whisper-normalizer==0.1.12
+# Transitive pins observed in the clean environment
+click==8.5.1
+indic_numtowords==1.1.0
+more-itertools==11.2.1
+RapidFuzz==3.14.7
+regex==2026.12.2
+# External: ffmpeg 9.0.1 (FLAC decoding; MP3 byte-identity was verified with this version only)

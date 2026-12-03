@@ -1,0 +1,445 @@
+{
+ "manifest_sha256": "c6590494d5f4296e15336347d1b4f6009cf240d71d0069d7e2a32ab9a39613ef",
+ "checks": [
+  {
+   "kind": "flac",
+   "name": "01-librispeech-5683-32879-0017",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "clip_wav",
+   "name": "01-librispeech-5683-32879-0017",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "reference",
+   "name": "01-librispeech-5683-32879-0017",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "flac",
+   "name": "02-librispeech-8555-284447-0006",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "clip_wav",
+   "name": "02-librispeech-8555-284447-0006",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "reference",
+   "name": "02-librispeech-8555-284447-0006",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "flac",
+   "name": "03-librispeech-908-31957-0015",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "clip_wav",
+   "name": "03-librispeech-908-31957-0015",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "reference",
+   "name": "03-librispeech-908-31957-0015",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "flac",
+   "name": "04-librispeech-672-122797-0006",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "clip_wav",
+   "name": "04-librispeech-672-122797-0006",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "reference",
+   "name": "04-librispeech-672-122797-0006",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "flac",
+   "name": "05-librispeech-7021-79730-0009",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "clip_wav",
+   "name": "05-librispeech-7021-79730-0009",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "reference",
+   "name": "05-librispeech-7021-79730-0009",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "flac",
+   "name": "06-librispeech-1998-29455-0026",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "clip_wav",
+   "name": "06-librispeech-1998-29455-0026",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "reference",
+   "name": "06-librispeech-1998-29455-0026",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "flac",
+   "name": "07-librispeech-7975-280085-0015",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "clip_wav",
+   "name": "07-librispeech-7975-280085-0015",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "reference",
+   "name": "07-librispeech-7975-280085-0015",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "flac",
+   "name": "08-librispeech-4350-9170-0057",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "clip_wav",
+   "name": "08-librispeech-4350-9170-0057",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "reference",
+   "name": "08-librispeech-4350-9170-0057",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "flac",
+   "name": "09-librispeech-6432-63722-0004",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "clip_wav",
+   "name": "09-librispeech-6432-63722-0004",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "reference",
+   "name": "09-librispeech-6432-63722-0004",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "flac",
+   "name": "10-librispeech-4852-28319-0003",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "clip_wav",
+   "name": "10-librispeech-4852-28319-0003",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "reference",
+   "name": "10-librispeech-4852-28319-0003",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "clip_wav",
+   "name": "11-ami-ami-corpus-is1009b-01080",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "reference",
+   "name": "11-ami-ami-corpus-is1009b-01080",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "clip_wav",
+   "name": "12-ami-ami-corpus-is1000b-00900",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "reference",
+   "name": "12-ami-ami-corpus-is1000b-00900",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "clip_wav",
+   "name": "13-ami-ami-corpus-es2011b-01260",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "reference",
+   "name": "13-ami-ami-corpus-es2011b-01260",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "clip_wav",
+   "name": "14-ami-ami-corpus-ts3012a-00720",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "reference",
+   "name": "14-ami-ami-corpus-ts3012a-00720",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "clip_wav",
+   "name": "15-ami-ami-corpus-es2016c-01620",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "reference",
+   "name": "15-ami-ami-corpus-es2016c-01620",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "clip_wav",
+   "name": "16-ami-ami-corpus-es2003b-01800",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "reference",
+   "name": "16-ami-ami-corpus-es2003b-01800",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "clip_wav",
+   "name": "17-ami-ami-corpus-es2014c-01980",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "reference",
+   "name": "17-ami-ami-corpus-es2014c-01980",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "clip_wav",
+   "name": "18-ami-ami-corpus-es2006d-01620",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "reference",
+   "name": "18-ami-ami-corpus-es2006d-01620",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "clip_wav",
+   "name": "19-ami-ami-corpus-in1014-03240",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "reference",
+   "name": "19-ami-ami-corpus-in1014-03240",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "clip_wav",
+   "name": "20-ami-ami-corpus-ib4010-01620",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "reference",
+   "name": "20-ami-ami-corpus-ib4010-01620",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "clip_wav",
+   "name": "21-icsi-icsi-meeting-corpus-bmr008-01620",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "reference",
+   "name": "21-icsi-icsi-meeting-corpus-bmr008-01620",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "clip_wav",
+   "name": "22-icsi-icsi-meeting-corpus-bmr016-01440",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "reference",
+   "name": "22-icsi-icsi-meeting-corpus-bmr016-01440",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "clip_wav",
+   "name": "23-icsi-icsi-meeting-corpus-bro013-00900",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "reference",
+   "name": "23-icsi-icsi-meeting-corpus-bro013-00900",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "clip_wav",
+   "name": "24-icsi-icsi-meeting-corpus-bmr018-01620",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "reference",
+   "name": "24-icsi-icsi-meeting-corpus-bmr018-01620",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "clip_wav",
+   "name": "25-icsi-icsi-meeting-corpus-bmr015-02160",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "reference",
+   "name": "25-icsi-icsi-meeting-corpus-bmr015-02160",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "clip_wav",
+   "name": "26-icsi-icsi-meeting-corpus-bmr020-02880",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "reference",
+   "name": "26-icsi-icsi-meeting-corpus-bmr020-02880",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "clip_wav",
+   "name": "27-icsi-icsi-meeting-corpus-bns001-05040",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "reference",
+   "name": "27-icsi-icsi-meeting-corpus-bns001-05040",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "clip_wav",
+   "name": "28-icsi-icsi-meeting-corpus-bro004-02520",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "reference",
+   "name": "28-icsi-icsi-meeting-corpus-bro004-02520",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "clip_wav",
+   "name": "29-icsi-icsi-meeting-corpus-bmr029-01260",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "reference",
+   "name": "29-icsi-icsi-meeting-corpus-bmr029-01260",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "clip_wav",
+   "name": "30-icsi-icsi-meeting-corpus-bed010-00180",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "reference",
+   "name": "30-icsi-icsi-meeting-corpus-bed010-00180",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "combined",
+   "name": "longscribe-public30-combined.wav",
+   "ok": true,
+   "required": true
+  },
+  {
+   "kind": "mp3",
+   "name": "longscribe-public30-combined.mp3 (ffmpeg version 9.0.1-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers)",
+   "ok": true,
+   "required": false
+  }
+ ],
+ "required_ok": true,
+ "summary": {
+  "reference": 30,
+  "mp3": 1,
+  "flac": 10,
+  "clip_wav": 30,
+  "combined": 1
+ }
+}

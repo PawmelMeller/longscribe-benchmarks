@@ -1,14 +1,15 @@
 cff-version: 1.2.0
 message: "If you use this benchmark, please cite it."
-title: "YouTube Transcription Tools Benchmark 2026 (protocol)"
+title: "YouTube Transcription Tools Benchmark 2026"
 type: dataset
 authors:
   - name: LongScribe
-version: "1.0.0"
-date-released: "2026-11-30"
+version: "results-1.0.0"
+date-released: "2026-12-03"
 url: "https://github.com/PawmelMeller/longscribe-benchmarks/tree/main/youtube-tools"
 abstract: >-
   Pre-registered protocol and controlled dataset for comparing tools that turn a YouTube link into a transcript:
   which work on videos without captions, accuracy (WER) on identical videos with fixed caption states, free
-  limits, long-video handling and exports. LongScribe is the publisher and a participant. No product results are
-  included in this release.
+  limits, long-video handling and exports. LongScribe is the publisher and a participant. Results release 1.0.0
+  adds the run matrix (598 records), re-scored runs and identical-video comparisons; data collection ended early
+  on 2026-12-02.

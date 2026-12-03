@@ -1,4 +1,22 @@
-# LongScribe public30 English transcription benchmark
+# LongScribe transcription benchmarks
+
+Protocols, run records, aggregate results and scripts for three benchmarks published by LongScribe, which is also a
+participant in each of them. None of them is an independent evaluation.
+
+| Benchmark | Report | Current release | Folder |
+| --- | --- | --- | --- |
+| public30 English WER benchmark | https://longscribe.com/research/transcription-benchmark-2026-11-28/ | 1.0.0 (re-analysis; 0.9.0 files at the root) | `public30/v1.0.0/`, root files |
+| Free AI Transcription Tools Benchmark 2026 | https://longscribe.com/research/free-ai-transcription-benchmark/ | 1.1.0 analysis (1.0.0 DOI 10.5281/zenodo.24712359) | `free-tools/` |
+| YouTube Transcription Tools Benchmark 2026 | https://longscribe.com/research/youtube-transcription-tools-benchmark/ | results 1.0.0 (protocol 1.2.0) | `youtube-tools/` |
+
+The 2026-12 upgrade (`extensions-2026-12/`) adds a frozen extension protocol, a re-analysis of all three benchmarks
+on their stored data (no product was re-run), a byte-exact public reconstruction of the public30 test set, pinned
+requirements and integrity tests (`python -m pytest -q tests`). Historical files, tags and the DOI are unchanged.
+Zero-cost capacity for new product runs is recorded in `extensions-2026-12/CREDIT_INVENTORY.csv`.
+
+---
+
+## public30 release 0.9.0 (historical description)
 
 Results, protocol and run records for a word-error-rate (WER) benchmark of speech-to-text products on one
 23.3-minute English audio file built from 30 clips of public corpora (LibriSpeech test-clean and test-other,
@@ -39,8 +57,10 @@ python scripts/score_public30.py benchmarks/transcription/v3/public30/runs
 ```
 
 The script resolves paths as `<repo root>/benchmarks/transcription/v3/public30/` (the LongScribe-internal layout)
-and needs `references/` and `runs/*/export.srt` next to the manifest. Those inputs are not in this repository,
-so place your own rebuilt inputs in that layout to run it.
+and needs `references/` and `runs/*/export.srt` next to the manifest. Those inputs are not in this repository.
+Since release 1.0.0, `extensions-2026-12/scripts/reconstruct_public30.py` rebuilds the clips and references from
+the publishers' sources and `reanalyze_public30.py` scores runs without the internal layout; see
+`public30/v1.0.0/README.md`.
 
 ## Licence
 

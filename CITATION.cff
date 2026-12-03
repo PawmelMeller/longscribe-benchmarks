@@ -4,12 +4,14 @@ title: "LongScribe public30 English Transcription Benchmark Results"
 type: dataset
 authors:
   - name: LongScribe
-version: "0.9.0"
-date-released: "2026-11-28"
+version: "1.0.0"
+date-released: "2026-12-03"
 abstract: >-
   Word error rates and outcome codes for product runs on a single English
   audio file compiled from 30 public-corpus clips, scored under protocol v3.1.
-  LongScribe is the publisher and a participant.
+  Release 1.0.0 adds a re-analysis with aligned attribution, speaker-cluster
+  bootstrap intervals and a byte-exact reconstruction of the test set from the
+  publishers' sources. LongScribe is the publisher and a participant.
 repository-code: "https://github.com/PawmelMeller/longscribe-benchmarks"
 url: "https://longscribe.com/research/transcription-benchmark-2026-11-28/"
 license: CC-BY-4.0
