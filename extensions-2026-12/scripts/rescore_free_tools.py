@@ -208,8 +208,10 @@ def main() -> int:
     pairs = pairs_for(rows, cache)
     for r in rows:
         for v in (r.get("scores") or {}).values():
-            v.pop("_cluster_e", None)
-            v.pop("_cluster_n", None)
+            # Kept (renamed) so that permutation checks can be rerun from the published JSON.
+            if "_cluster_e" in v:
+                v["unit_errors"] = [int(x) for x in v.pop("_cluster_e")]
+                v["unit_words"] = [int(x) for x in v.pop("_cluster_n")]
     a.out.write_text(json.dumps({"benchmark": "free-ai-transcription-benchmark-2026",
                                  "analysis": "extension_2026_12", "bootstrap": {"draws": DRAWS, "seed": SEED},
                                  "rows": rows, "paired_differences": pairs}, indent=1) + "\n",

@@ -12,7 +12,8 @@ numbers stay where they were. What changed is how the numbers are attributed and
 | Per-corpus WER | timestamp attribution, aligned attribution added in Addendum F | aligned attribution for every run |
 | Resampling unit | 30 clips, treated as independent | 22 speaker-linked clusters (`speaker_clusters.json`) |
 | Interval on | timestamp clip sum | global-alignment errors |
-| "Distinguishable" | 95 % interval excludes 0 (78 pairs, no multiplicity control) | rule 1.6: cluster, stratified, clip and Bonferroni intervals all exclude 0, and N1/N2/N3 agree in sign |
+| "Distinguishable" | 95 % interval excludes 0 (78 pairs, no multiplicity control) | rule 1.6: cluster, stratified, clip and Bonferroni intervals all exclude 0, and N1/N2/N3 agree in sign (7 of 21 pairs) |
+| Robustness | none | paired sign-flip permutation test over the 22 clusters, Bonferroni over 21 pairs (post-hoc, C-3): 2 of the 7 pairs robust, Sonix lower than LongScribe Standard and than TurboScribe |
 | Normalization | Whisper English (N1) | N1 primary, N2 minimal and N3 format-cleaned as sensitivity |
 | Reproduction | scoring needed private inputs | test set rebuilt byte-exactly from publisher sources |
 
@@ -35,6 +36,7 @@ and clips, not run-to-run variation of a product.
 | `per_corpus.csv` | Aligned per-corpus S/D/I/N and WER, with clip and cluster counts |
 | `paired_differences.csv` | 21 pairs among the 7 complete first-run configurations, four intervals each, the rule-1.6 verdict |
 | `reanalysis.json` | Everything above plus per-clip attribution |
+| `permutation_check.json` | Permutation p-values and robustness labels for the 21 pairs |
 | `speaker_clusters.json` | Global speaker IDs per clip and the 22 clusters (frozen before scoring) |
 | `clean-env-reproduction/` | `verification.json` of the byte-exact rebuild, pinned `requirements.lock.txt`, log |
 | `SHA256SUMS` | Hashes of the files in this folder |

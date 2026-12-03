@@ -25,11 +25,16 @@ Main consequences for the report (see `../CHANGELOG.md`):
    Polish; the English interval for Clipchamp alone spans 0-23 % (263 reference words).
 2. Faster-Whisper's Test A English, Spanish and Polish WER of 30.0/28.3/65.1 % (N0, as delivered) is mostly its TXT
    export's time ranges being scored as words; under N3 it is 18.6/15.1/17.1 %.
-3. Test B: Clipchamp, TurboScribe and Faster-Whisper small are not distinguishable from one another. Clipchamp and
-   TurboScribe are each distinguishable from both Buzz configurations, Whisper Web, whisper.cpp and Riverside;
-   Faster-Whisper small from Buzz (default model), Whisper Web and whisper.cpp only.
+3. Test B: Clipchamp, TurboScribe and Faster-Whisper small are not distinguishable from one another (which does not
+   make them equivalent). Under rule 1.6, 16 of 28 pairs are distinguishable; 10 of them are also robust in the
+   permutation check (`permutation_check.json`): Clipchamp lower than Buzz tiny, Whisper Web, whisper.cpp and
+   Riverside; TurboScribe lower than Buzz tiny, Whisper Web and whisper.cpp; Faster-Whisper small lower than Buzz tiny
+   and Whisper Web; Buzz small lower than Buzz tiny.
 4. The TurboScribe Test B export is byte-identical to the public30 TurboScribe export from two days earlier (see
-   DEVIATIONS D-026).
+   DEVIATIONS D-026). The two exports count as one observation, not two.
+5. Robustness review (clarification C-3, D-028, post-hoc): paired sign-flip permutation tests with Bonferroni within
+   each test and language. Test A robust pairs: English 1 of 5 rule-1.6 pairs, Spanish 0 of 12 (8 sentences cannot
+   reach the threshold), Polish 14 of 14. Only robust pairs should be read as findings.
 
 ## Files
 
@@ -37,7 +42,8 @@ Main consequences for the report (see `../CHANGELOG.md`):
 | --- | --- |
 | `rescored_runs.csv` | One row per run record of tests A, B and C: status, published WER, N0-N3 WER, S/D/I, intervals, deletion share, word-count ratio, repetition screen |
 | `paired_differences.csv` | Pairs among ranked-eligible products for Test A (per language) and Test B |
-| `rescore.json` | The same with all normalizers in full |
+| `rescore.json` | The same with all normalizers in full, including per-unit error and word counts |
+| `permutation_check.json` | Paired sign-flip permutation p-values, smallest attainable p, Bonferroni level, robustness label |
 | `SHA256SUMS` | Hashes |
 
 Reproduce: `python extensions-2026-12/scripts/rescore_free_tools.py --free-root <folder with runs and exports>

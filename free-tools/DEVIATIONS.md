@@ -184,7 +184,9 @@ Recorded with date, run ids and effect on metrics. The registered protocol is no
   MP3 can produce identical output, and the TurboScribe dashboard showed the 2026-11-30 job, but the stored files
   cannot prove that the second export came from a second run.
 - Handling: the value stays; the cell is marked `provenance_unverifiable_duplicate_export` in the 1.1.0 analysis and
-  the limitation is shown on the page. No ranking statement depends on this cell alone.
+  the limitation is shown on the page. The two identical exports are **not two independent observations** of
+  TurboScribe: they count as one observation, they are never pooled or averaged as two runs, and they say nothing
+  about run-to-run variation. No ranking statement depends on this cell alone.
 - The same check found two other identical pairs, both expected and disclosed: TurboScribe 29:59 and 30:01 (speech
   ends at 29:57, so the 30:01 output is the same file) and LongScribe Test A Spanish on the administrator account
   and on the post-fix Free account (same ASR configuration).
@@ -192,3 +194,9 @@ Recorded with date, run ids and effect on metrics. The registered protocol is no
 ## D-027 (2026-12-03) Analysis release 1.1.0
 - Re-scoring under the 2026-12 extension protocol (section 3.1). Normalizer naming corrected before execution
   (clarification C-1). Interval rule: at least 5 units (clarification C-2). Results in `analysis-v1.1.0/`.
+
+## D-028 (2026-12-03) Permutation robustness check (clarification C-3, post-hoc)
+- Added after a review of the 1.1.0 analysis: paired sign-flip permutation tests with Bonferroni within each
+  comparison set (`analysis-v1.1.0/permutation_check.json`). Pairs that pass rule 1.6 keep that label; only pairs
+  that also pass the permutation check are described as robust. Test B: 10 of 16 rule-1.6 pairs robust; Test A:
+  English 1 of 5, Spanish 0 of 12 (8 units cannot reach the threshold), Polish 14 of 14.

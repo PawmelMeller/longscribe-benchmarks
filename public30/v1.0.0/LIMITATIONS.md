@@ -22,4 +22,7 @@
 10. **Timeline.** Protocol commit `a617f8ec` and dataset freeze `6a304cd2` are in LongScribe's private repository.
 11. **Lossy upload.** Every product received the same 48 kbit/s MP3, not the WAV.
 12. **Distinguishability is descriptive.** Rule 1.6 is conservative, but with 21 comparisons and correlated clusters it
-    is not a formal test; no overall winner is declared.
+    is not a formal test; no overall winner is declared. A permutation check added in review (C-3) confirms only 2 of
+    the 7 rule-1.6 pairs; percentile bootstraps over 22 clusters are too narrow.
+13. **Not distinguishable is not equivalent.** No equivalence margin was set, so no pair is called equivalent.
+    Multiplicity is controlled within the 21 first-run pairs, not across the three benchmarks.

@@ -1,0 +1,238 @@
+{
+ "method": "Added after the 2026-12 re-analysis as a review of the percentile cluster bootstrap, which is known to be too narrow\nwhen the number of independent units is small. Both products in a pair are scored against the same references, so\nthe WER difference is sum_c (e_a,c - e_b,c) / N. Under H0 (no systematic difference) the sign of each cluster's\ndifference is exchangeable. Exact enumeration up to 20 clusters, otherwise 200,000 Monte Carlo sign vectors.",
+ "seed": 20261204,
+ "monte_carlo": 200000,
+ "pairs": [
+  {
+   "set": "public30 first runs",
+   "a": "descript",
+   "b": "longscribe-standard",
+   "clusters": 22,
+   "p_perm": 0.01063,
+   "min_attainable_p": 4.76837158203125e-07,
+   "bonferroni_alpha": 0.002380952380952381,
+   "distinguishable_rule_1_6": true,
+   "survives_permutation": false
+  },
+  {
+   "set": "public30 first runs",
+   "a": "descript",
+   "b": "longscribe-accurate",
+   "clusters": 22,
+   "p_perm": 0.02188,
+   "min_attainable_p": 4.76837158203125e-07,
+   "bonferroni_alpha": 0.002380952380952381,
+   "distinguishable_rule_1_6": false,
+   "survives_permutation": false
+  },
+  {
+   "set": "public30 first runs",
+   "a": "descript",
+   "b": "longscribe-high-accuracy",
+   "clusters": 22,
+   "p_perm": 0.995715,
+   "min_attainable_p": 4.76837158203125e-07,
+   "bonferroni_alpha": 0.002380952380952381,
+   "distinguishable_rule_1_6": false,
+   "survives_permutation": false
+  },
+  {
+   "set": "public30 first runs",
+   "a": "descript",
+   "b": "rev",
+   "clusters": 22,
+   "p_perm": 0.00808,
+   "min_attainable_p": 4.76837158203125e-07,
+   "bonferroni_alpha": 0.002380952380952381,
+   "distinguishable_rule_1_6": true,
+   "survives_permutation": false
+  },
+  {
+   "set": "public30 first runs",
+   "a": "descript",
+   "b": "sonix",
+   "clusters": 22,
+   "p_perm": 0.116985,
+   "min_attainable_p": 4.76837158203125e-07,
+   "bonferroni_alpha": 0.002380952380952381,
+   "distinguishable_rule_1_6": false,
+   "survives_permutation": false
+  },
+  {
+   "set": "public30 first runs",
+   "a": "descript",
+   "b": "turboscribe",
+   "clusters": 22,
+   "p_perm": 0.007495,
+   "min_attainable_p": 4.76837158203125e-07,
+   "bonferroni_alpha": 0.002380952380952381,
+   "distinguishable_rule_1_6": true,
+   "survives_permutation": false
+  },
+  {
+   "set": "public30 first runs",
+   "a": "longscribe-standard",
+   "b": "longscribe-accurate",
+   "clusters": 22,
+   "p_perm": 0.80573,
+   "min_attainable_p": 4.76837158203125e-07,
+   "bonferroni_alpha": 0.002380952380952381,
+   "distinguishable_rule_1_6": false,
+   "survives_permutation": false
+  },
+  {
+   "set": "public30 first runs",
+   "a": "longscribe-standard",
+   "b": "longscribe-high-accuracy",
+   "clusters": 22,
+   "p_perm": 0.998215,
+   "min_attainable_p": 4.76837158203125e-07,
+   "bonferroni_alpha": 0.002380952380952381,
+   "distinguishable_rule_1_6": false,
+   "survives_permutation": false
+  },
+  {
+   "set": "public30 first runs",
+   "a": "longscribe-standard",
+   "b": "rev",
+   "clusters": 22,
+   "p_perm": 0.45682,
+   "min_attainable_p": 4.76837158203125e-07,
+   "bonferroni_alpha": 0.002380952380952381,
+   "distinguishable_rule_1_6": false,
+   "survives_permutation": false
+  },
+  {
+   "set": "public30 first runs",
+   "a": "longscribe-standard",
+   "b": "sonix",
+   "clusters": 22,
+   "p_perm": 0.00051,
+   "min_attainable_p": 4.76837158203125e-07,
+   "bonferroni_alpha": 0.002380952380952381,
+   "distinguishable_rule_1_6": true,
+   "survives_permutation": true
+  },
+  {
+   "set": "public30 first runs",
+   "a": "longscribe-standard",
+   "b": "turboscribe",
+   "clusters": 22,
+   "p_perm": 0.14222,
+   "min_attainable_p": 4.76837158203125e-07,
+   "bonferroni_alpha": 0.002380952380952381,
+   "distinguishable_rule_1_6": false,
+   "survives_permutation": false
+  },
+  {
+   "set": "public30 first runs",
+   "a": "longscribe-accurate",
+   "b": "longscribe-high-accuracy",
+   "clusters": 22,
+   "p_perm": 0.99265,
+   "min_attainable_p": 4.76837158203125e-07,
+   "bonferroni_alpha": 0.002380952380952381,
+   "distinguishable_rule_1_6": false,
+   "survives_permutation": false
+  },
+  {
+   "set": "public30 first runs",
+   "a": "longscribe-accurate",
+   "b": "rev",
+   "clusters": 22,
+   "p_perm": 0.43915,
+   "min_attainable_p": 4.76837158203125e-07,
+   "bonferroni_alpha": 0.002380952380952381,
+   "distinguishable_rule_1_6": false,
+   "survives_permutation": false
+  },
+  {
+   "set": "public30 first runs",
+   "a": "longscribe-accurate",
+   "b": "sonix",
+   "clusters": 22,
+   "p_perm": 0.00304,
+   "min_attainable_p": 4.76837158203125e-07,
+   "bonferroni_alpha": 0.002380952380952381,
+   "distinguishable_rule_1_6": true,
+   "survives_permutation": false
+  },
+  {
+   "set": "public30 first runs",
+   "a": "longscribe-accurate",
+   "b": "turboscribe",
+   "clusters": 22,
+   "p_perm": 0.186175,
+   "min_attainable_p": 4.76837158203125e-07,
+   "bonferroni_alpha": 0.002380952380952381,
+   "distinguishable_rule_1_6": false,
+   "survives_permutation": false
+  },
+  {
+   "set": "public30 first runs",
+   "a": "longscribe-high-accuracy",
+   "b": "rev",
+   "clusters": 22,
+   "p_perm": 0.998525,
+   "min_attainable_p": 4.76837158203125e-07,
+   "bonferroni_alpha": 0.002380952380952381,
+   "distinguishable_rule_1_6": false,
+   "survives_permutation": false
+  },
+  {
+   "set": "public30 first runs",
+   "a": "longscribe-high-accuracy",
+   "b": "sonix",
+   "clusters": 22,
+   "p_perm": 0.16289,
+   "min_attainable_p": 4.76837158203125e-07,
+   "bonferroni_alpha": 0.002380952380952381,
+   "distinguishable_rule_1_6": false,
+   "survives_permutation": false
+  },
+  {
+   "set": "public30 first runs",
+   "a": "longscribe-high-accuracy",
+   "b": "turboscribe",
+   "clusters": 22,
+   "p_perm": 0.998805,
+   "min_attainable_p": 4.76837158203125e-07,
+   "bonferroni_alpha": 0.002380952380952381,
+   "distinguishable_rule_1_6": false,
+   "survives_permutation": false
+  },
+  {
+   "set": "public30 first runs",
+   "a": "rev",
+   "b": "sonix",
+   "clusters": 22,
+   "p_perm": 0.00316,
+   "min_attainable_p": 4.76837158203125e-07,
+   "bonferroni_alpha": 0.002380952380952381,
+   "distinguishable_rule_1_6": true,
+   "survives_permutation": false
+  },
+  {
+   "set": "public30 first runs",
+   "a": "rev",
+   "b": "turboscribe",
+   "clusters": 22,
+   "p_perm": 0.574075,
+   "min_attainable_p": 4.76837158203125e-07,
+   "bonferroni_alpha": 0.002380952380952381,
+   "distinguishable_rule_1_6": false,
+   "survives_permutation": false
+  },
+  {
+   "set": "public30 first runs",
+   "a": "sonix",
+   "b": "turboscribe",
+   "clusters": 22,
+   "p_perm": 0.0016,
+   "min_attainable_p": 4.76837158203125e-07,
+   "bonferroni_alpha": 0.002380952380952381,
+   "distinguishable_rule_1_6": true,
+   "survives_permutation": true
+  }
+ ]
+}

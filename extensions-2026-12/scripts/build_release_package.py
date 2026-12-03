@@ -151,7 +151,7 @@ def main() -> int:
     sdir = ext / "scripts"
     sdir.mkdir(exist_ok=True)
     for f in ("wer_tools.py", "reanalyze_public30.py", "reconstruct_public30.py", "rescore_free_tools.py",
-              "rescore_youtube.py", "check_page_numbers.py", "build_release_package.py"):
+              "rescore_youtube.py", "check_page_numbers.py", "build_release_package.py", "permutation_check.py"):
         shutil.copy2(up / "scripts" / f, sdir / f)
 
     p30 = pub / "public30" / "v1.0.0"
@@ -186,6 +186,10 @@ def main() -> int:
     shutil.copy2(res / "youtube_matrix_2026-12.csv", yt / "run_matrix.csv")
     shutil.copy2(res / "youtube_rescore_2026-12.json", yt / "rescore.json")
     shutil.copy2(up.parent / "youtube-tools" / "study_cutoff_2026-12-02.csv", yt / "study_cutoff_2026-12-02.csv")
+    perm = json.loads((res / "permutation_check_2026-12.json").read_text(encoding="utf-8"))
+    for folder, prefix in ((p30, "public30"), (ft, "free-tools"), (yt, "youtube")):
+        sub = dict(perm, pairs=[r for r in perm["pairs"] if r["set"].startswith(prefix)])
+        (folder / "permutation_check.json").write_text(json.dumps(sub, indent=1) + chr(10), encoding="utf-8", newline=chr(10))
     for folder in (p30, ft, yt, ext):
         sha256sums(folder)
     print("written:", p30, ft, yt, ext)

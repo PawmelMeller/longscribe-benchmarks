@@ -271,13 +271,20 @@ Each entry: date, affected runs, what changed, effect on metrics. The registered
 
 ## Results release 1.0.0 (2026-12-03, written after the study cutoff of 2026-12-02)
 
-- **N-027 Matrix rebuilt from run records.** `results-v1.0.0/run_matrix.csv` is generated from the 598 run
+- **N-028 Matrix rebuilt from run records.** `results-v1.0.0/run_matrix.csv` is generated from the 598 run
   records, with product family (`caption_extractor`, `url_asr_or_hybrid`, `hybrid_caption_then_asr`,
   `local_or_file_asr`) and an audio-provenance class (`audio_no_caption_track`, `ambiguous_source`,
   `captions_available`, `source_unknown`, `functional_only_no_reference`). Seven records are `ambiguous_source`
   (caption state changed during the run); they stay in the matrix and are excluded from WER comparisons.
-- **N-028 Re-scoring and intervals.** Every run with stored text was re-scored with N0 (historical), N1, N2 and N3.
+- **N-029 Re-scoring and intervals.** Every run with stored text was re-scored with N0 (historical), N1, N2 and N3.
   N0 reproduces every published aggregate. Intervals use speaker-linked video clusters computed within each
   comparison set; no interval is interpreted below 5 clusters (clarification C-2, disclosed as post-hoc in
   `../extensions-2026-12/PROTOCOL_EXTENSIONS_2026-12.md`). Consequence: no statement is made about c01-c03 (3
   clusters), where LongScribe Free, TurboScribe, Recall and whisper.cpp were all tested.
+- **N-030 Permutation robustness check (2026-12-03, post-hoc, clarification C-3).** A review found the percentile
+  cluster bootstrap too narrow with few units. Every paired comparison was re-checked with an exact paired
+  sign-flip permutation test, Bonferroni within the set (`results-v1.0.0/permutation_check.json`). On the six
+  videos c01-c04, c08, c09 the smallest attainable two-sided p-value is 2/2^6 = 0.031, above the Bonferroni level
+  0.05/3 = 0.017, so no pair can pass: the rule-1.6 labels "TurboScribe lower than Recall" and "TurboScribe lower
+  than whisper.cpp" are kept in the data but are not robust, and the report no longer states an order among
+  these tools. A non-distinguishable difference is not evidence that tools are equivalent.

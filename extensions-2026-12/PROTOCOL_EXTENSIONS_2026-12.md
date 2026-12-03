@@ -224,3 +224,19 @@ labelled `exploratory` and shown in a separate section.
   labelled LongScribe Free as distinguishable from Recall and whisper.cpp on c01-c03; under (b) no pair on c01-c03
   is interpretable. The rule removes a statement favourable to the publisher; it is applied to every comparison set
   in every benchmark (public30 has 22 clusters, free-tools Test B 22, Test A/C 11-328 sentence units).
+- **C-3 (2026-12-03, written after all results were known; post-hoc robustness review, disclosed).** An external-style
+  review of the analysis found that the percentile cluster bootstrap is too narrow when the number of independent
+  units is small (6 YouTube videos, 8-13 Test A sentences) and only moderately reliable at 22 clusters.
+  `scripts/permutation_check.py` therefore adds, for every paired comparison, an exact (up to 20 clusters) or
+  Monte Carlo (200,000 draws, seed 20261204) paired sign-flip permutation test on cluster-level error differences,
+  with Bonferroni within each comparison set. Rule 1.6 stays the pre-registered decision rule and its results are
+  not changed. Reports add a second label: a rule-1.6 pair is called **robust** only if its permutation p-value is
+  below 0.05/m. Only statements about robust pairs may be phrased as findings; other rule-1.6 pairs are reported as
+  "distinguishable under the pre-registered rule, not robust in the permutation check". The review can only weaken
+  claims, and it weakens statements in favour of and against the publisher alike. Further limits stated with it:
+  (a) a non-distinguishable difference is not evidence of equivalence; no equivalence margin was pre-registered,
+  so no equivalence claim is made; (b) Bonferroni is applied within each comparison set, not across tests,
+  languages and benchmarks; (c) FLEURS metadata used here carries no speaker identity, so Test A and Test C
+  sentence units may share speakers and their intervals may be too narrow; (d) the Bonferroni-adjusted bootstrap
+  intervals rest on few draws in each tail (about 9 to 25 of 10,000 for 7 to 28 pairs), which the exact or Monte
+  Carlo permutation p-values do not.

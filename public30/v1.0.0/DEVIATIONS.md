@@ -15,3 +15,6 @@ Added in the 2026-12 extension (all applied to every run):
 - **X-3 Rule 1.6** for any "lower/higher" statement (four intervals plus sign agreement across normalizers).
 - **X-4 Clarifications C-1 and C-2** of the extension protocol (normalizer naming; minimum of 5 clusters for an
   interpretable interval). Both are logged in the protocol with timing.
+- **X-5 Permutation robustness check (C-3, 2026-12-03, post-hoc).** Paired sign-flip permutation test on cluster
+  error differences (Monte Carlo, 200,000 sign vectors, seed 20261204), Bonferroni over 21 pairs. Rule-1.6 labels
+  are unchanged; only the 2 pairs that also pass are described as robust findings.

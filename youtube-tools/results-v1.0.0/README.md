@@ -18,8 +18,9 @@ deviations N-001 to N-028 (`../DEVIATIONS.md`), re-analysis rules in
   after the run, complete outputs, free or no-account access.
   - c01-c03 (LongScribe Free, TurboScribe, Recall, whisper.cpp; 4,533 reference words; 3 independent clusters):
     point estimates only; with 3 units no interval is interpretable and no pair is declared different.
-  - c01-c04, c08, c09 (TurboScribe, Recall, whisper.cpp; 6 clusters): under rule 1.6 TurboScribe had fewer errors than
-    Recall and whisper.cpp on this set; Recall vs whisper.cpp is not distinguishable. LongScribe Free ran only 3
+  - c01-c04, c08, c09 (TurboScribe, Recall, whisper.cpp; 6 clusters): rule 1.6 labels TurboScribe lower than Recall
+    and whisper.cpp, but the permutation check (N-030, post-hoc) cannot confirm any pair: with 6 units the smallest
+    attainable p-value (0.031) is above the Bonferroni level (0.017). No order among the three is stated. LongScribe Free ran only 3
     videos (its Free plan allows 3 jobs a month) and is not in this set.
 - **Not established:** an overall winner, behaviour on other videos or languages, speed rankings (several timings are
   marked non-comparable), LongScribe's length limit on the Free plan.
@@ -28,6 +29,7 @@ deviations N-001 to N-028 (`../DEVIATIONS.md`), re-analysis rules in
 
 | File | Content |
 | --- | --- |
+| `permutation_check.json` | Paired sign-flip permutation p-values per comparison set (N-030) |
 | `run_matrix.csv` | 598 rows: product, video, attempt folder, retry flag, family, account class, outcome, video caption state and purpose, provenance class, timing fields, whether text was stored |
 | `scored_runs.csv` | 151 runs with stored text: N0-N3 WER, S/D/I, deletion share, word-count ratio, time coverage, completeness, repetition screen |
 | `comparisons.csv` | Micro/macro WER on the two identical-video sets with cluster intervals |

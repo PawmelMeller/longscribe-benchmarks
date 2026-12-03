@@ -12,3 +12,7 @@
 - No 120-minute test: about 58 minutes of unique English FLEURS sentences exist and looping is excluded.
 - Product exports are not published; third parties cannot re-score our runs.
 - D-026: one Test B export cannot be shown to come from a separate run.
+- Not distinguishable is not equivalent: no equivalence margin was pre-registered, so no equivalence claim is made.
+- Multiplicity is corrected within each test and language, not across the whole benchmark.
+- Percentile bootstrap intervals with 8-22 units are too narrow; the permutation check (D-028) is the robustness
+  reference. It was added after the results were known.
