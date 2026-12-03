@@ -39,10 +39,10 @@ publication decision; **blocked** = needs an owner action or zero-cost capacity 
 | --- | --- | --- | --- | --- |
 | P0-1 | public30 | 95 % intervals resample 30 clips as independent units and use timestamp attribution (Addendum F shows it is unreliable). 8 of 10 ICSI clips share participants (`me013` in 7), 2 AMI clips share `MIO016`: 22 speaker-linked clusters, not 30 clips. | Global-alignment attribution for every run; cluster bootstrap over 22 clusters (10,000 draws); clip and stratified bootstraps and Bonferroni as sensitivity (`reanalyze_public30.py`). | done |
 | P0-2 | public30 | "Reproducing the scoring" is impossible from the public repo: references and exports are absent, `build_public30_benchmark.py` imports private modules, the selection intake list is private. | Standalone `reconstruct_public30.py` (stdlib + ffmpeg) rebuilds clips, references and combined WAV from publisher sources and checks every SHA-256; tested in a clean venv. Publisher references for LibriSpeech, AMI and ICSI are derivable, so they no longer need to be shipped. | done (see section 4) |
-| P0-3 | free-tools | Test A main table shows Faster-Whisper at 30.0/28.3/65.1 % although most of it is the TXT export's time ranges being scored as words (16.4/10.8/16.1 % without them). | Format-cleaned N3 column for every product, not only for one; primary stays as delivered. | done (data); page change ready |
-| P0-4 | free-tools | TL;DR says Clipchamp had the lowest WER "on the English and Polish clips". English rests on 263 words (sentence-bootstrap 95 % CI 0-23 %); Polish depends on counting TurboScribe's promotional line (without it TurboScribe is lower: 2.4 vs 3.1 %). | Reword to "lowest observed, not distinguishable" with N and intervals; never a Test A winner. | ready |
+| P0-3 | free-tools | Test A main table shows Faster-Whisper at 30.0/28.3/65.1 % although most of it is the TXT export's time ranges being scored as words (16.4/10.8/16.1 % without them). | Format-cleaned N3 column for every product, not only for one; primary stays as delivered. | done (data and page, not deployed) |
+| P0-4 | free-tools | TL;DR says Clipchamp had the lowest WER "on the English and Polish clips". English rests on 263 words (sentence-bootstrap 95 % CI 0-23 %); Polish depends on counting TurboScribe's promotional line (without it TurboScribe is lower: 2.4 vs 3.1 %). | Reword to "lowest observed, not distinguishable" with N and intervals; never a Test A winner. | done on branch (TL;DR, FAQ, JSON-LD), not deployed |
 | P0-5 | free-tools | The TurboScribe Test B export (recorded as uploaded 2026-11-30) is byte-identical to the public30 TurboScribe export of 2026-11-28 (SHA-256 `c16fd4d1...`). Deterministic decoding can explain it, but the stored data cannot prove a second run. | Disclose in DEVIATIONS/LIMITATIONS; mark the Test B TurboScribe cell `provenance_unverifiable_duplicate_export`; keep the value. Same check found LongScribe ES Test A identical across the admin and post-fix Free runs (deterministic ASR, disclosed). | done (disclosure text) |
-| P0-6 | YouTube | No versioned data release, no results in the public repo, no DOI, no Article/Dataset structured data on the page; aggregates are in a file named `wyniki.json`. | Release v1.0.0 package: matrix CSV (598 records), scored runs, comparisons, data dictionary, checksums, CITATION, CHANGELOG; English file names (`wyniki.json` kept as an alias); JSON-LD. | ready |
+| P0-6 | YouTube | No versioned data release, no results in the public repo, no DOI, no Article/Dataset structured data on the page; aggregates are in a file named `wyniki.json`. | Release v1.0.0 package: matrix CSV (598 records), scored runs, comparisons, data dictionary, checksums, CITATION, CHANGELOG; English file names (`wyniki.json` kept as an alias); JSON-LD. | done on branch (page JSON-LD, release folder); repo push and deploy pending |
 | P0-7 | all | Page numbers for public30 and YouTube are not tested against the data (only free-tools has `check_report_numbers.py`). | `check_page_numbers.py` cross-checks HTML vs JSON/CSV for all three pages; pytest wrapper. | done |
 
 ### P1 (methodological weaknesses)
@@ -68,8 +68,8 @@ publication decision; **blocked** = needs an owner action or zero-cost capacity 
 | P2-1 | No per-benchmark README/CHANGELOG/LIMITATIONS/data dictionary in the public repo for public30 and YouTube. | Added under `public30/` and `youtube-tools/` in the public repo package. | ready |
 | P2-2 | Hugging Face cards do not cite versions/DOI consistently. | Card text prepared; upload needs owner sign-in (no token on this machine). | blocked |
 | P2-3 | public30 and YouTube have no Zenodo DOI; the free-tools record needs a new version for v1.1.0. | Release ZIPs prepared; Zenodo versioning needs the owner's Zenodo session. | blocked |
-| P2-4 | Research Hub lacks versions, dates and a methods-quality summary. | Hub block with version, test dates, N and limitations per benchmark. | ready |
-| P2-5 | No "vendor responses and corrections" section. | Section added, filled from the tracker (right-of-reply e-mails 2026-11-30, no replies recorded). | ready |
+| P2-4 | Research Hub lacks versions, dates and a methods-quality summary. | Hub block with version, test dates, N and limitations per benchmark. | done on branch, not deployed |
+| P2-5 | No "vendor responses and corrections" section. | free-tools and public30 already had one; kept. No vendor reply is recorded, so nothing was added. | done (no change needed) |
 
 ## 3. Zero-cost capacity (see `CREDIT_INVENTORY.csv`)
 
@@ -89,3 +89,27 @@ Faster-Whisper, Whisper Web) are unlimited but already cover every planned file.
 5. Release packages (public repo folders, CHANGELOG, DEVIATIONS, LIMITATIONS, data dictionaries, CITATION).
 6. Page updates (TL;DR with N, quick answers, limitations, conflict of interest, versions, JSON-LD, corrections log).
 7. Owner actions: sign-ins for the conditional test waves, Zenodo/HF versioning, deployment approval.
+
+## 5. Ratings after the upgrade (same auditor, same scale; not an external assessment)
+
+| Dimension | Free AI tools | public30 WER | YouTube tools |
+| --- | --- | --- | --- |
+| Methodology | 7 | 7 | 6.5 |
+| Statistics | 7.5 | 8 | 6 |
+| Representativeness | 4.5 | 4 | 3 |
+| Reproducibility | 7 | 8 | 5.5 |
+| Transparency | 9 | 8.5 | 8.5 |
+| Data quality | 7 | 7.5 | 7 |
+| GEO potential | 8 | 7 | 6.5 |
+| **Overall** | **7.1** | **7.1** | **6.1** |
+
+Why not 9.5-10: representativeness cannot rise without new samples, and every new hosted test needs free capacity
+that does not exist today (section 3) or the owner's sign-in. Run-to-run variation is unmeasured (one upload per
+product). No external review has been received. These are the gaps that remain, in order of value:
+
+1. Conditional test waves of `PROTOCOL_EXTENSIONS_2026-12.md` when quotas renew (LongScribe Free and
+   YouTubeTranscript.dev on 2027-01-01, Notta exports after 2026-12-28, TurboScribe daily with sign-in).
+2. Repeat runs of the cheapest products on the same files to measure run-to-run variation.
+3. public30 extension clips (frozen module, not started) and spontaneous speech in Test A languages.
+4. An external reviewer (package: `EXTERNAL_REVIEW_PACKAGE.md`).
+5. Zenodo versions for all three releases and Hugging Face card updates (owner sessions).
