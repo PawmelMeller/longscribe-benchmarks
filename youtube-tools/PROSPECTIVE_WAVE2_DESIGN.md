@@ -1,6 +1,7 @@
 # YouTube Transcription Tools Benchmark: prospective wave 2 design
 
-Status: **registered design, not started.** Registered 2026-12-05 by this commit in the public repository, before
+Status: **registered design, not started.** Registered by the commit that adds this file to the public repository (its commit date is the
+registration date), before
 any wave 2 video is selected, uploaded or run. It extends the existing benchmark
 (https://longscribe.com/research/youtube-transcription-tools-benchmark/); it is not a new benchmark and gets no new
 page. LongScribe designs, funds and publishes the study and is one of the products tested: it is not independent.
@@ -65,7 +66,7 @@ before scoring (`youtube-tools/tests/test_score.py`).
 - A check showing no captions at one moment is never taken as proof that a product ran its own speech recognition;
   the page states only "returned a transcript for a video with no caption track".
 
-## 5. Products and free allowance (state on 2026-12-05; re-read on the start day)
+## 5. Products and free allowance (state at registration; re-read on the start day)
 
 | Product | Access | Allowance used for planning | Cells planned |
 | --- | --- | --- | --- |
