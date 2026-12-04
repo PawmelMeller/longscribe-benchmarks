@@ -82,7 +82,7 @@ for name, price, quota, jobs in [("Premium", 9.99, 5000, 500), ("Premium Pro", 1
         "Accurate mode (Premium and Premium Pro only) consumes 3 plan minutes per audio minute; "
         "reported as a separate tier, not compared with standard-mode plans.",
         files_month=jobs, max_file_mb=2 * GIB, block_minutes=10000, block_usd=10,
-        overage_terms="$10 per 10,000 minutes; Accurate consumes 3x",
+        overage_terms="$10 per 10,000 minutes, one-time, does not expire; Accurate consumes 3x",
         evidence="own_code_and_production", source_2=ls_api)
 add("LongScribe", "High Accuracy", "monthly", 24.99, 24.99, 2000, "month", ls,
     "Separate accuracy-first pipeline with its own balance; High Accuracy top-up $12.99 per 1,000 minutes. "

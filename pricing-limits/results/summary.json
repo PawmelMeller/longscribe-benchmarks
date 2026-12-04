@@ -1,5 +1,5 @@
 {
- "version": "1.1.0",
+ "version": "1.2.0",
  "observed_date": "2026-12-04",
  "providers_in_model": 22,
  "providers_with_numeric_estimate": 21,
@@ -7,8 +7,8 @@
  "scenarios": 42,
  "evaluations": 4368,
  "status_counts": {
-  "estimate": 418,
-  "estimate_open_limits": 2070,
+  "estimate": 309,
+  "estimate_open_limits": 2179,
   "unknown": 880,
   "excluded": 883,
   "separate_tier": 117

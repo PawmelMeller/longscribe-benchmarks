@@ -1,4 +1,4 @@
-# Methodology — version 1.1.0
+# Methodology — version 1.2.0
 
 ## Question
 
@@ -22,6 +22,14 @@ market.
   entitlement code at production commit 011dac5e (`data/longscribe_audit.csv`).
 - No purchase, no new account, no checkout and no transcription run. Promotions are recorded but
   not used in the baseline.
+- **Evidence archive (added in 1.2.0).** All 28 public source URLs were captured once on
+  2026-12-04 at 18:52 UTC (HTTP GET, no login or cookies, egress Poland). The manifest stores
+  status, final URL and SHA-256 of raw response and extracted text; the copies are kept locally
+  and not redistributed. Each of the 159 price fields was checked against its capture
+  (`evidence/price_checks.csv`): printed in the HTML, printed only in the browser-rendered page
+  (`evidence/browser_checks.csv`), or derived from a printed price (invoice ÷ 12, or 12 × a printed
+  monthly equivalent). The captures were taken on the observation date and are not evidence of
+  earlier page contents.
 
 ## Workloads
 
@@ -54,7 +62,22 @@ assumed because language support differs.
    priced but reported as `separate_tier` and never enter the summaries.
 7. **Summaries** take each product's lowest numeric result, preferring `estimate` over † on ties,
    once among free/monthly/usage plans and once with annual plans allowed. They are per-product
-   minimums under this model, not a ranking.
+   minimums under this model, not a ranking. Since 1.2.0 each summary exists twice: fully
+   documented (`estimate` only; 309 of 4,368 results, 7.1%) and including conditional estimates
+   (†). A conditional estimate is the cost if the unpublished limit does not bind, not a certain cost.
+8. **Pack split (1.2.0).** For plans sold in whole packs, `results/pack_cost_split.csv` reports the
+   purchase in the month (the cost used everywhere else) next to the value of the minutes actually
+   used at the pack's per-minute rate, the unused minutes and the vendor's stated validity. Later
+   use of carried-over minutes is not modeled.
+
+## Supplementary analysis (post-hoc, 1.2.0)
+
+`results/pricing_transparency.csv` was added after the 1.1.0 results were known. For each provider
+it counts the plan rows that meet six criteria: price in the page HTML, minute allowance published,
+per-file duration published, per-file size published, overage price published (paid plans with an
+allowance), annual invoice printed. Only what the vendor's own pages state counts, for LongScribe
+too (its paid-plan 2 GiB upload limit is known from code but not printed). It forms no score or
+ranking and does not feed the cost model.
 
 ## Verification
 

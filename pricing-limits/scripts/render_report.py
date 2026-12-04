@@ -20,8 +20,11 @@ DESCRIPTION = ("What 22 AI transcription tools cost for 42 monthly workloads, fr
                "free-plan limits, file caps and annual vs monthly billing, with open data and an interactive calculator.")
 PUBLISHED = "2026-12-04"
 REPO = "https://github.com/PawmelMeller/longscribe-benchmarks"
-RELEASE_TAG = "ai-transcription-pricing-benchmark-2026-v1.1.0"
-DOI = "10.5281/zenodo.24837336"  # Zenodo version DOI of release 1.1.0
+RELEASE_TAG = "ai-transcription-pricing-benchmark-2026-v1.2.0"
+MODIFIED = "2026-12-04"
+DOI = ""  # Zenodo version DOI of release 1.2.0, filled in after the deposit
+CONCEPT_DOI = "10.5281/zenodo.24837335"  # resolves to the latest version
+PREVIOUS_DOI = "10.5281/zenodo.24837336"  # release 1.1.0
 
 SUMMARY_COLS = [("1h_30min", "1 h<br><span class=muted>2 × 30 min</span>"),
                 ("5h_60min", "5 h<br><span class=muted>5 × 60 min</span>"),
@@ -51,6 +54,12 @@ scenarios = read("data/scenarios.csv")
 results = read("results/scenario_results.csv")
 no_commit = read("results/summary_no_commitment.csv")
 any_billing = read("results/summary_any_billing.csv")
+doc_no_commit = read("results/summary_documented_no_commitment.csv")
+doc_any_billing = read("results/summary_documented_any_billing.csv")
+pack_split = read("results/pack_cost_split.csv")
+transparency = read("results/pricing_transparency.csv")
+price_checks = read("evidence/price_checks.csv")
+captures = read("evidence/capture_manifest.csv")
 intro = {r["scenario"]: r for r in read("results/longscribe_intro_offer.csv")}
 mode_capacity = read("results/longscribe_mode_capacity.csv")
 promos = read("data/competitor_promotions.csv")
@@ -79,6 +88,7 @@ def cell(row: dict, col: str) -> str:
 
 
 def summary_table(rows: list[dict], caption: str, table_id: str) -> str:
+    """Rows are alphabetical; the table is a per-product minimum, not a ranking."""
     head = "".join(f'<th class="n" scope="col">{label}</th>' for _, label in SUMMARY_COLS)
     body = "".join(f'<tr><th scope="row">{e(r["provider"])}</th>{"".join(cell(r, c) for c, _ in SUMMARY_COLS)}</tr>'
                    for r in rows)
@@ -122,6 +132,13 @@ free_1h = free_ok("1h_30min")
 free_5h = free_ok("5h_30min")
 free_20h = free_ok("20h_30min")
 open_share = round(100 * counts["estimate_open_limits"] / numeric_total)
+documented_pct = f'{100 * counts["estimate"] / meta["evaluations"]:.1f}'
+r20_doc_annual = ranked("20h_60min", doc_any_billing)
+ls_pack_100 = next(r for r in pack_split if (r["scenario"], r["provider"], r["plan"]) ==
+                   ("100h_60min", "LongScribe", "Free + one-time top-up"))
+check_counts = {k: sum(c["result"] == k for c in price_checks) for k in
+                ("found", "found_in_rendered_page", "derived_upfront_div_12", "derived_12x_printed_monthly_equivalent")}
+captured_at = min(c["captured_at_utc"] for c in captures)
 no_number = counts["unknown"] + counts["excluded"]
 ls_free_topup_100 = res("LongScribe", "Free + one-time top-up", "usage", "100h_60min")
 ls_premium_100 = res("LongScribe", "Premium", "monthly", "100h_60min")
@@ -129,6 +146,13 @@ ls_pro_100 = res("LongScribe", "Premium Pro", "monthly", "100h_60min")
 ls_intro = intro["20h_60min"]
 
 FINDINGS = [
+    ("finding-unknowns",
+     "Fewer than one result in ten rests on fully published limits",
+     f"Of {meta['evaluations']:,} plan × workload combinations, {counts['estimate']:,} ({documented_pct}%) are fully documented: "
+     f"every limit that matters for the workload is published. {counts['estimate_open_limits']:,} more have a price but depend on at "
+     f"least one unpublished limit (conditional estimates, †), {counts['unknown']:,} cannot be costed from public information, "
+     f"{counts['excluded']:,} break a published limit and {counts['separate_tier']:,} are separate accuracy tiers. The tables below "
+     "show fully documented costs first and conditional ones separately; conditional figures are not certain costs."),
     ("finding-no-commitment-20h",
      "Month-to-month, 20 one-hour files",
      f"Without an annual commitment, the lowest modeled costs for 20 one-hour files a month among plans whose relevant limits "
@@ -137,7 +161,8 @@ FINDINGS = [
      "free-tools benchmark it accepted a 60-minute file but 52% of the reference words were missing from its transcript."),
     ("finding-annual-commitment",
      "Annual prepayment changes the order",
-     f"Allowing annual billing, the lowest monthly costs or equivalents for the same 20 hours are {fmt_list(r20_annual, 6)}. "
+     f"Allowing annual billing, the lowest fully documented monthly equivalents for the same 20 hours are {fmt_list(r20_doc_annual, 4)}; "
+     f"including conditional estimates: {fmt_list(r20_annual, 6)}. "
      "The annual figures are the invoice divided by 12 and require paying the whole year upfront; LongScribe has no annual plan."),
     ("finding-per-minute-scaling",
      "Per-minute pricing scales linearly",
@@ -153,19 +178,18 @@ FINDINGS = [
      "Long files are the binding limit",
      f"For three 400-minute recordings a month, {len(long_none)} of {len(no_commit)} products have no plan whose published "
      f"per-file limit fits without a commitment ({', '.join(long_none)}). Per-file limits, not monthly minutes, decide these cases."),
-    ("finding-unknowns",
-     "Much of the market is not fully published",
-     f"{no_number:,} of {meta['evaluations']:,} plan × workload combinations get no number ({counts['unknown']:,} unknown, "
-     f"{counts['excluded']:,} excluded by a published limit). Of the {numeric_total:,} numeric estimates, {open_share}% depend on "
-     "at least one limit the vendor does not publish, most often the per-file duration."),
     ("finding-longscribe",
      "LongScribe's own position",
      f"LongScribe Premium is $9.99 a month for 5,000 minutes and 500 recordings; eligible new subscribers pay "
      f"{usd(ls_intro['first_month_usd'])} for the first month ({usd(ls_intro['first_year_usd'])} for the first year). "
      f"At 100 one-hour files the model picks the Free plan plus a one-time $10 pack ({usd(ls_free_topup_100['modeled_monthly_usd'])} "
      f"in the month of purchase) over Premium Pro ({usd(ls_pro_100['modeled_monthly_usd'])}) or Premium with a pack "
-     f"({usd(ls_premium_100['modeled_monthly_usd'])}). This follows from a rule deployed on {PUBLISHED}: a positive top-up "
-     "balance lifts the free 3-recording cap. It is a consequence of our own pricing rules, verified in code, not an advertised plan."),
+     f"({usd(ls_premium_100['modeled_monthly_usd'])}). Of that $10 purchase, the 100 hours use {int(ls_pack_100['pack_minutes_used']):,} pack "
+     f"minutes worth {usd(ls_pack_100['consumed_value_usd'])}; the other {int(ls_pack_100['unused_pack_minutes']):,} minutes do not expire. "
+     f"This follows from a rule deployed on {PUBLISHED}: a positive top-up "
+     "balance lifts the free 3-recording cap. It is a consequence of our own pricing rules, verified in code, not an advertised plan. "
+     "LongScribe's pages do not state that there is no per-file duration cap, so under the rule applied to every product its "
+     "results are conditional (†) too."),
 ]
 
 
@@ -176,6 +200,10 @@ def findings_html() -> str:
 
 
 QA = [
+    ("How many of the benchmark's cost results are certain?",
+     f"{counts['estimate']:,} of {meta['evaluations']:,} plan × workload results ({documented_pct}%) rest on fully published limits. "
+     f"{counts['estimate_open_limits']:,} are conditional on a limit the vendor does not publish, and {counts['unknown']:,} cannot be costed. "
+     "All are list-price models; nothing was bought."),
     ("What is the cheapest AI transcription plan for 20 hours a month?",
      f"With monthly billing and only published limits: {fmt_list(r20_verified, 2)}. With annual prepayment: {fmt_list(r20_annual, 2)}. "
      "No plan is cheapest for every workload."),
@@ -302,6 +330,40 @@ def quality_table() -> str:
             f'<th scope="col">Role</th><th class="n" scope="col">WER</th></tr></thead><tbody>{rows}</tbody></table></div>')
 
 
+def pack_table() -> str:
+    wanted = {c for c, _ in SUMMARY_COLS}
+    rows = [r for r in pack_split if r["provider"] == "LongScribe" and r["plan"] == "Free + one-time top-up"
+            and r["scenario"] in wanted]
+    body = "".join(
+        f'<tr><td>{e(r["scenario"].replace("_", " · "))}</td><td class="n">{usd(r["purchase_this_month_usd"])}</td>'
+        f'<td class="n">{usd(r["consumed_value_usd"])}</td><td class="n">{int(r["pack_minutes_used"]):,}</td>'
+        f'<td class="n">{int(r["unused_pack_minutes"]):,}</td><td>{e(r["unused_minutes_validity"])}</td></tr>' for r in rows)
+    return ('<div class="scroll"><table id="table-pack-split"><thead><tr><th scope="col">Workload</th>'
+            '<th class="n" scope="col">Bought this month</th><th class="n" scope="col">Value of minutes used</th>'
+            '<th class="n" scope="col">Pack minutes used</th><th class="n" scope="col">Minutes left</th>'
+            f'<th scope="col">Unused minutes</th></tr></thead><tbody>{body}</tbody></table></div>')
+
+
+TRANSPARENCY_COLS = [
+    ("prices_in_static_html", "Price in page HTML"),
+    ("minute_allowance_published", "Minute allowance published"),
+    ("per_file_duration_published", "Per-file duration published"),
+    ("per_file_size_published", "Per-file size published"),
+    ("overage_price_published", "Overage price published"),
+    ("annual_invoice_printed", "Annual invoice printed"),
+]
+
+
+def transparency_table() -> str:
+    head = "".join(f'<th class="n" scope="col">{e(label)}</th>' for _, label in TRANSPARENCY_COLS)
+    body = "".join(f'<tr><th scope="row">{e(r["provider"])}</th>'
+                   + "".join(f'<td class="n">{e(r[c])}</td>' for c, _ in TRANSPARENCY_COLS) + "</tr>"
+                   for r in transparency)
+    return (f'<div class="scroll"><table id="table-transparency"><caption class="small muted">Plan rows meeting each criterion. '
+            f'Source: results/pricing_transparency.csv</caption><thead><tr><th scope="col">Product</th>{head}</tr></thead>'
+            f'<tbody>{body}</tbody></table></div>')
+
+
 def calculator_data() -> dict:
     reasons: list[str] = []
     index: dict[str, int] = {}
@@ -332,6 +394,12 @@ def json_ld() -> str:
         ("All plan x workload results (JSON)", "scenario_results.json", "application/json"),
         ("Cheapest plan per product, no commitment (CSV)", "summary_no_commitment.csv", "text/csv"),
         ("Cheapest plan per product, any billing (CSV)", "summary_any_billing.csv", "text/csv"),
+        ("Cheapest fully documented plan per product, no commitment (CSV)", "summary_documented_no_commitment.csv", "text/csv"),
+        ("Cheapest fully documented plan per product, any billing (CSV)", "summary_documented_any_billing.csv", "text/csv"),
+        ("Pack purchase versus minutes used (CSV)", "pack_cost_split.csv", "text/csv"),
+        ("Pricing transparency by provider, supplementary (CSV)", "pricing_transparency.csv", "text/csv"),
+        ("Source capture manifest (CSV)", "capture_manifest.csv", "text/csv"),
+        ("Price checks against captured sources (CSV)", "price_checks.csv", "text/csv"),
         ("Source verification log (CSV)", "sources.csv", "text/csv"),
     ]
     dataset = {
@@ -341,7 +409,7 @@ def json_ld() -> str:
                         f"evaluated on {meta['scenarios']} monthly workloads ({meta['evaluations']:,} combinations): modeled monthly cost, "
                         "status and reason, with source URLs observed on 2026-12-04."),
         "creator": {"@type": "Organization", "name": "LongScribe", "url": "https://longscribe.com/"},
-        "version": meta["version"], "datePublished": PUBLISHED, "dateModified": PUBLISHED,
+        "version": meta["version"], "datePublished": PUBLISHED, "dateModified": MODIFIED,
         "temporalCoverage": meta["observed_date"], "isAccessibleForFree": True,
         "license": "https://creativecommons.org/licenses/by/4.0/", "url": URL,
         "keywords": ["transcription pricing", "speech to text pricing", "free transcription limits", "benchmark", "open data"],
@@ -352,12 +420,12 @@ def json_ld() -> str:
     }
     if DOI:
         dataset["identifier"] = {"@type": "PropertyValue", "propertyID": "DOI", "value": DOI}
-        dataset["sameAs"] = "https://doi.org/" + DOI
+        dataset["sameAs"] = ["https://doi.org/" + DOI, "https://doi.org/" + CONCEPT_DOI]
     graph = {"@context": "https://schema.org", "@graph": [
         {"@type": "TechArticle", "@id": URL + "#article", "headline": SEO_TITLE, "description": DESCRIPTION,
          "author": {"@type": "Organization", "name": "LongScribe", "url": "https://longscribe.com/"},
          "publisher": {"@type": "Organization", "name": "LongScribe", "url": "https://longscribe.com/"},
-         "datePublished": PUBLISHED, "dateModified": PUBLISHED, "inLanguage": "en", "url": URL, "mainEntityOfPage": URL,
+         "datePublished": PUBLISHED, "dateModified": MODIFIED, "inLanguage": "en", "url": URL, "mainEntityOfPage": URL,
          "about": {"@id": URL + "#dataset"}, "license": "https://creativecommons.org/licenses/by/4.0/",
          "isPartOf": {"@type": "CollectionPage", "@id": "https://longscribe.com/research/", "name": "LongScribe research"}},
         dataset,
@@ -406,12 +474,12 @@ def page() -> str:
 <nav aria-label="On this page"><ul>
   <li><a href="#key-findings">Findings</a></li><li><a href="#cost-no-commitment">Monthly billing</a></li><li><a href="#cost-annual">Annual billing</a></li>
   <li><a href="#calculator">Calculator</a></li><li><a href="#free-plans">Free plans</a></li><li><a href="#longscribe-pricing">LongScribe</a></li>
-  <li><a href="#plans">All plans</a></li><li><a href="#method">Method</a></li><li><a href="#limitations">Limitations</a></li><li><a href="#downloads">Data</a></li>
+  <li><a href="#evidence">Evidence</a></li><li><a href="#transparency">Transparency</a></li><li><a href="#plans">All plans</a></li><li><a href="#method">Method</a></li><li><a href="#limitations">Limitations</a></li><li><a href="#downloads">Data</a></li>
 </ul></nav>
 
 <section id="disclosure" class="box disc">
   <h3>Disclosure</h3>
-  <p class="small">LongScribe publishes this benchmark and is one of the products in it. It is not an independent evaluation. LongScribe's prices and limits were checked against its own source code and production configuration; competitors could only be checked against their public pages, so the evidence is not symmetric. We applied the same model and the same rules to every product, published every input, and list the places where the model's choices affect LongScribe's position (see <a href="#finding-longscribe">finding 7</a> and <a href="#limitations">limitations</a>).</p>
+  <p class="small">LongScribe publishes this benchmark and is one of the products in it. It is not an independent evaluation. LongScribe's prices and limits were checked against its own source code and production configuration; competitors could only be checked against their public pages, so the evidence is not symmetric. We applied the same model and the same rules to every product, published every input, and list the places where the model's choices affect LongScribe's position (see the <a href="#finding-longscribe">LongScribe finding</a> and <a href="#limitations">limitations</a>).</p>
 </section>
 
 <section id="key-findings">
@@ -427,14 +495,22 @@ def page() -> str:
 
 <section id="cost-no-commitment">
   <h2>Lowest modeled monthly cost, no annual commitment</h2>
-  <p>Cheapest numeric result per product among free, monthly and pay-as-you-go plans. Hover or read the line under each price for the plan. "No eligible plan" means every plan breaks a published limit or has no published price for that volume; "annual billing only" means a number exists only with a 12-month prepayment.</p>
-  {summary_table(no_commit, "Monthly cost in USD before tax, cheapest eligible plan per product. Source: results/summary_no_commitment.csv", "table-no-commitment")}
+  <p>Cheapest numeric result per product among free, monthly and pay-as-you-go plans. Hover or read the line under each price for the plan. "No eligible plan" means every plan breaks a published limit or has no published price for that volume; "annual billing only" means a number exists only with a 12-month prepayment; "conditional only" means the only numbers depend on an unpublished limit.</p>
+  <h3 id="documented-no-commitment">Fully documented estimates</h3>
+  <p class="small">Only plans whose every relevant limit is published.</p>
+  {summary_table(doc_no_commit, "Monthly cost in USD before tax, cheapest fully documented plan per product. Source: results/summary_documented_no_commitment.csv", "table-no-commitment-documented")}
+  <h3 id="conditional-no-commitment">Including conditional estimates (†)</h3>
+  <p class="small">Adds plans with a price but at least one unpublished relevant limit. A † figure is what the plan would cost if the unpublished limit does not bind; it is not a certain cost.</p>
+  {summary_table(no_commit, "Monthly cost in USD before tax, cheapest eligible plan per product including conditional estimates. Source: results/summary_no_commitment.csv", "table-no-commitment")}
 </section>
 
 <section id="cost-annual">
   <h2>Lowest modeled monthly cost, annual billing allowed</h2>
   <p>The same selection when annual plans are allowed. Annual prices are the invoice divided by 12 and require paying the full year upfront; they are not monthly invoices.</p>
-  {summary_table(any_billing, "Monthly equivalent in USD before tax. Source: results/summary_any_billing.csv", "table-any-billing")}
+  <h3 id="documented-annual">Fully documented estimates</h3>
+  {summary_table(doc_any_billing, "Monthly equivalent in USD before tax, fully documented plans only. Source: results/summary_documented_any_billing.csv", "table-any-billing-documented")}
+  <h3 id="conditional-annual">Including conditional estimates (†)</h3>
+  {summary_table(any_billing, "Monthly equivalent in USD before tax, including conditional estimates. Source: results/summary_any_billing.csv", "table-any-billing")}
 </section>
 
 <section id="calculator">
@@ -444,6 +520,7 @@ def page() -> str:
     <label>Hours per month <select id="calc-hours">{''.join(f'<option value="{h}"{" selected" if h == 20 else ""}>{h} h</option>' for h in scen_opts_hours)}</select></label>
     <label>File length <select id="calc-length"></select></label>
     <label class="check"><input type="checkbox" id="calc-annual" checked> Include annual billing</label>
+    <label class="check"><input type="checkbox" id="calc-documented"> Fully documented only</label>
     <label class="check"><input type="checkbox" id="calc-all"> Show excluded and unknown plans</label>
   </form>
   <p id="calc-summary" class="small" aria-live="polite"></p>
@@ -465,6 +542,10 @@ def page() -> str:
   <h3 id="intro-offer">First-month offer</h3>
   <p>New Premium subscribers who have never paid for Premium get $5 off the first invoice ($4.99, then $9.99/month). The baseline tables use the regular $9.99; the offer is shown separately because not every customer is eligible.</p>
   {intro_table()}
+  <h3 id="pack-cost-split">One-time packs: purchase versus minutes used</h3>
+  <p>The cost tables count a pack in the month it is bought (cash outlay). A non-expiring pack keeps its unused minutes, so the same purchase can also be read as the value of the minutes actually used. Both views for LongScribe's Free plan plus a $10 pack:</p>
+  {pack_table()}
+  <p class="small">The same split for every pack-based plan (LongScribe top-ups, UniScribe 90-day packs, Maestra pay-as-you-go) is in <a href="pack_cost_split.csv">pack_cost_split.csv</a>. Later use of carried-over minutes is not modeled, because it depends on future months.</p>
   <h3 id="accurate-mode">Accurate mode capacity</h3>
   {simple_table(mode_capacity, [("plan", "Plan"), ("mode", "Mode"), ("price_usd", "Price, USD"), ("plan_minutes_per_audio_minute", "Plan minutes per audio minute"), ("included_audio_minutes", "Audio minutes included")])}
   <p class="small">Accurate and High Accuracy are listed as separate tiers in the results and never enter the comparison tables. Compare current plans on the <a href="/pricing">LongScribe pricing page</a>; for a buyer's guide to pricing models see <a href="/transcription-software-pricing">transcription software pricing</a>.</p>
@@ -490,16 +571,28 @@ def page() -> str:
   <p class="small">Read them with the <a href="{REPO}/blob/main/STATISTICAL_REVIEW_CORRECTION_2026-12-03.md">statistical interpretation note</a>: differences of a few points on one file are not significant. LongScribe ran on an admin account; its High Accuracy result after fix #1595 is shown as non-primary repeats.</p>
 </section>
 
+<section id="evidence">
+  <h2>Source evidence archive</h2>
+  <p>On {captured_at[:10]} (from {e(captured_at[11:16])} UTC) we fetched each of the {len(captures)} public source URLs once, without login or cookies, and recorded the HTTP status, the final URL and SHA-256 hashes of the raw response and of its extracted text (<a href="capture_manifest.csv">capture_manifest.csv</a>). The copies themselves are third-party pages and are kept locally, not redistributed; the hashes let anyone holding a copy check it. The captures are not proof of what a page said on any earlier date.</p>
+  <p>Each price in the model was then checked against those captures (<a href="price_checks.csv">price_checks.csv</a>): {check_counts['found']} price fields occur in the page HTML, {check_counts['found_in_rendered_page']} occur only in the page as rendered in a browser after a billing toggle or behind a block of automated requests (<a href="browser_checks.csv">browser_checks.csv</a>), and {check_counts['derived_upfront_div_12'] + check_counts['derived_12x_printed_monthly_equivalent']} are derived from a printed price (an annual invoice divided by 12, or 12 × a printed monthly equivalent). No price field is unaccounted for.</p>
+</section>
+
+<section id="transparency">
+  <h2>Pricing transparency by provider (supplementary)</h2>
+  <p>Added in version 1.2.0, after the cost results were known, so it is a supplementary, post-hoc view and not part of the cost model. The same six criteria apply to every provider, LongScribe included, and count only what the vendor's own pages state: LongScribe's 2 GiB paid-plan upload limit and its lack of a per-file duration cap are known from its code but not printed, so they count as unpublished. Cells show how many of the provider's plan rows meet the criterion; "n/a" means the criterion does not apply (no annual plan, no paid allowance). No score or ranking is formed.</p>
+  {transparency_table()}
+</section>
+
 <section id="method">
   <h2>Method</h2>
   <ul>
     <li><strong>Workloads.</strong> One user transcribes saved recordings: {meta['scenarios']} workloads from 1 to 300 hours a month (1, 5, 10, 20, 50, 100, 156, 300 hours) with equal file lengths of 3, 15, 30, 60, 180, 360 or 600 minutes where the hours divide evenly, plus three 400-minute files (20 hours). Files are spread evenly over 30 days; the peak day carries ceil(files ÷ 30) files. No splitting, no second accounts.</li>
     <li><strong>Gates first.</strong> A plan is <em>excluded</em> when the workload breaks a published limit: per-file duration, per-file size, files per month, per day or lifetime, or a one-time trial. Size limits are applied with one stated assumption: 128 kbit/s MP3, {meta['mb_per_minute_assumption']} MB per minute.</li>
-    <li><strong>Cost.</strong> Base price plus any published overage: whole packs where the vendor sells packs, per-minute proration where the vendor bills per minute or second. Annual plans use the invoice ÷ 12; annual pools are compared with 12 months of demand. Top-ups are counted in the month they are bought; carried-over minutes are not valued, which is conservative for LongScribe's non-expiring pack and UniScribe's 90-day packs.</li>
-    <li><strong>Statuses.</strong> <em>estimate</em>: every relevant limit is published. <em>estimate †</em>: a price exists but a relevant limit (per-file duration, fair use) is not published. <em>unknown</em>: allowance, billing cadence, seat terms or overage price not published. <em>excluded</em>: a published limit fails. <em>separate tier</em>: a different transcription mode (LongScribe Accurate, High Accuracy).</li>
+    <li><strong>Cost.</strong> Base price plus any published overage: whole packs where the vendor sells packs, per-minute proration where the vendor bills per minute or second. Annual plans use the invoice ÷ 12; annual pools are compared with 12 months of demand. Top-ups are counted in the month they are bought; carried-over minutes are not valued, which is conservative for LongScribe's non-expiring pack and UniScribe's 90-day packs. A separate file splits each pack purchase into the value of minutes used and minutes left (<a href="#pack-cost-split">pack split</a>).</li>
+    <li><strong>Statuses.</strong> <em>estimate</em>: every relevant limit is published. <em>estimate †</em>: a price exists but a relevant limit (per-file duration, fair use) is not published. <em>unknown</em>: allowance, billing cadence, seat terms or overage price not published. <em>excluded</em>: a published limit fails. <em>separate tier</em>: a different transcription mode (LongScribe Accurate, High Accuracy). Since 1.2.0 the summary tables show <em>estimate</em> results (fully documented) and <em>estimate †</em> results (conditional) in separate tables.</li>
     <li><strong>Summary tables</strong> pick each product's lowest numeric result, preferring a fully published estimate on ties. They are per-product minimums under the model, not a ranking of products.</li>
     <li><strong>Checks.</strong> An independent script recomputes all {numeric_total:,} numeric costs and every gate from the CSV files alone; {meta['evaluations']:,} results, 0 disagreements. Tests pin the audit findings, and a fresh build must reproduce the committed files byte for byte.</li>
-    <li><strong>Sources.</strong> {n_sources_confirmed} of {len(sources)} source rows were confirmed or corrected on {meta['observed_date']}, four of them in a browser because automated fetching was blocked. See <a href="sources.csv">sources.csv</a>.</li>
+    <li><strong>Sources.</strong> {n_sources_confirmed} of {len(sources)} source rows were confirmed or corrected on {meta['observed_date']}, four of them in a browser because automated fetching was blocked. See <a href="sources.csv">sources.csv</a> and the <a href="#evidence">evidence archive</a>.</li>
   </ul>
 </section>
 
@@ -510,7 +603,7 @@ def page() -> str:
     <li>No capacity, speed, fair-use or quality test. A low price says nothing about accuracy, editing tools, languages, speaker labels or export formats.</li>
     <li>The 30 products were chosen pragmatically, then extended; the set was not pre-registered and does not represent the market.</li>
     <li>LongScribe's limits were verified in code; competitors' only on public pages. A competitor's hidden limit can make its number too optimistic; an unpublished generous allowance can make it too pessimistic.</li>
-    <li>The one-time pack makes LongScribe's Free plan the cheapest LongScribe option for some high-volume workloads (<a href="#finding-longscribe">finding 7</a>). That reflects a rule deployed the same day; it may change, and we do not present it as a plan.</li>
+    <li>The one-time pack makes LongScribe's Free plan the cheapest LongScribe option for some high-volume workloads (<a href="#finding-longscribe">LongScribe finding</a>). That reflects a rule deployed the same day; it may change, and we do not present it as a plan.</li>
     <li>Prices change often. Every number is a snapshot of {meta['observed_date']}; check the vendor's page before buying.</li>
     <li>Per-seat plans assume one seat. Team plans without published seat minimums are not costed.</li>
   </ul>
@@ -523,6 +616,7 @@ def page() -> str:
 
 <section id="changes">
   <h2>Audit and changes</h2>
+  <p class="small">Version 1.2.0 ({MODIFIED}) corrects one rule that favoured LongScribe, changes presentation and adds evidence. Correction: 1.1.0 did not flag LongScribe's missing per-file duration limit because it was known from LongScribe's own code, but LongScribe's public pages do not state it, so under the rule applied to everyone else it is unpublished; 109 LongScribe results moved from fully documented to conditional (†) and no cost changed. Version 1.2.0 also separates fully documented from conditional estimates in every summary table and in the calculator, adds the source evidence archive and price checks, a purchase-versus-use split for pack-based plans, and a supplementary pricing-transparency table. Release 1.1.0 remains available (DOI <a href="https://doi.org/{PREVIOUS_DOI}">{PREVIOUS_DOI}</a>).</p>
   <p class="small">Version 1.1.0 is the first public release. It replaces an unpublished draft (1.0.0) after an independent audit on {meta['observed_date']} that corrected: LongScribe's per-file size limits and top-up job cap (from code), Sonix annual pools and invoices, missing Transcribethis.io annual plans, Simon Says overage rounding, the Temi source, money rounding of hourly overage, the mixing of annual and monthly billing in the summary, and the treatment of unpublished limits (now flagged †, previously passed silently). Details in the repository's <a href="{REPO}/blob/main/pricing-limits/CHANGELOG.md">CHANGELOG</a>.</p>
 </section>
 
@@ -536,7 +630,9 @@ def page() -> str:
   <ul>
     <li><a href="plans.csv" download>plans.csv</a>: {meta['plan_rows']} plan inputs with limits, notes and source URLs.</li>
     <li><a href="scenario_results.csv" download>scenario_results.csv</a> and <a href="scenario_results.json">scenario_results.json</a>: all {meta['evaluations']:,} plan × workload results with status and reason.</li>
-    <li><a href="summary_no_commitment.csv" download>summary_no_commitment.csv</a>, <a href="summary_any_billing.csv" download>summary_any_billing.csv</a>: the two tables above.</li>
+    <li><a href="summary_documented_no_commitment.csv" download>summary_documented_no_commitment.csv</a>, <a href="summary_documented_any_billing.csv" download>summary_documented_any_billing.csv</a>: fully documented summary tables. <a href="summary_no_commitment.csv" download>summary_no_commitment.csv</a>, <a href="summary_any_billing.csv" download>summary_any_billing.csv</a>: the same including conditional estimates.</li>
+    <li><a href="pack_cost_split.csv" download>pack_cost_split.csv</a>: pack purchases split into minutes used and left. <a href="pricing_transparency.csv" download>pricing_transparency.csv</a>: supplementary transparency table.</li>
+    <li><a href="capture_manifest.csv" download>capture_manifest.csv</a>, <a href="price_checks.csv" download>price_checks.csv</a>, <a href="browser_checks.csv" download>browser_checks.csv</a>: source evidence archive.</li>
     <li><a href="sources.csv" download>sources.csv</a>, <a href="longscribe_audit.csv" download>longscribe_audit.csv</a>, <a href="scenarios.csv" download>scenarios.csv</a>. <a href="CITATION.cff" download>CITATION.cff</a>. <a href="SHA256SUMS">SHA256SUMS</a>.</li>
     <li><a href="{REPO}/tree/{RELEASE_TAG}/pricing-limits">Repository release {RELEASE_TAG}</a>: model, independent audit, tests and methodology (Python standard library).</li>
   </ul>
@@ -544,7 +640,7 @@ def page() -> str:
 
 <section id="cite">
   <h2>Cite this benchmark</h2>
-  <p class="small">{doi_line}LongScribe (2026). <i>{e(TITLE)}.</i> Version {meta['version']}, prices observed {meta['observed_date']}. {URL}</p>
+  <p class="small">{doi_line}All versions: <a href="https://doi.org/{CONCEPT_DOI}">{CONCEPT_DOI}</a>. LongScribe (2026). <i>{e(TITLE)}.</i> Version {meta['version']}, prices observed {meta['observed_date']}. {URL}</p>
 </section>
 
 <section id="related">
