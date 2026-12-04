@@ -14,15 +14,15 @@ buttons have accessible names,pass,0
 form controls labelled,pass,"5 controls, 0 unlabelled"
 images have alt text,pass,0
 tables have a caption or label,pass,20/20
-table headers have scope,pass,288/288
+table headers have scope,pass,293/293
 every linked download is exported,pass,
 downloads carry ?v=<version> (CDN cache),pass,
 JSON-LD parses,pass,
 JSON-LD types,pass,"BreadcrumbList, Dataset, FAQPage, TechArticle"
-Dataset version matches release,pass,1.4.2
+Dataset version matches release,pass,1.4.3
 Dataset license,pass,
 Dataset distribution files exported,pass,20 files
-FAQ answers present,pass,8
+FAQ answers present,pass,13
 not checked: colour contrast on the live site,not_checked,see the release's site checklist
 not checked: screen-reader walkthrough,not_checked,see the release's site checklist
 not checked: search-engine indexing and rich-result eligibility,not_checked,see the release's site checklist

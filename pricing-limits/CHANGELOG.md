@@ -1,5 +1,24 @@
 # Changelog
 
+## 1.4.3 — 2026-12-05
+
+Report text and checks. No price, limit, modeled cost or status changed.
+
+- **Corrected finding.** The long-file finding (three 400-minute files a month) filtered the summary
+  for "no eligible plan", a label the model never writes, so 1.4.2 printed "0 of 22 products ... ()".
+  It now reports the 4 products whose month-to-month plans all break a published limit (Notta, Otter,
+  ScreenApp, UniScribe), names the 3 that are annual-only or not costed, and states that none of the
+  15 modeled prices for that workload rests on fully published limits.
+- **Five quick answers** (also in the FAQPage structured data), each computed from the result files:
+  cheapest for 10 hours a month, most usable free minutes, cost of 100 hours, annual commitments, and
+  free-plan exports (not answerable from this dataset; stated as such).
+- **Source note.** Temi's home page now first redirects to a Rev promotion; its "continue using Temi"
+  link shows the same $0.25 per minute and one-transcript trial (rechecked 2026-12-05, `sources.csv`).
+- **Tests** (`tests/test_checks_143.py`): one second over a per-file limit, one file over a free cap,
+  monthly reset, costs never falling or becoming feasible again as volume grows (checked on all real
+  results), the long-file finding matching the summary, no empty lists in findings or answers, and the
+  FAQ structured data matching the quick-answer table. Against the 1.4.2 report three of them fail.
+
 ## 1.4.2 — 2026-12-04
 
 Evidence excerpts. No price, limit, modeled cost, status or attribution changed.

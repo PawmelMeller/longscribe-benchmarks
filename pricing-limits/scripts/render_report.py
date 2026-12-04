@@ -23,11 +23,12 @@ DESCRIPTION = ("What 22 AI transcription tools cost for 42 monthly workloads (1-
 PUBLISHED = "2026-12-04"
 REPO = "https://github.com/PawmelMeller/longscribe-benchmarks"
 HF_DATASET = "https://huggingface.co/datasets/LongScribe/ai-transcription-pricing-benchmark-2026"
-RELEASE_TAG = "ai-transcription-pricing-benchmark-2026-v1.4.2"
-MODIFIED = "2026-12-04"
-DOI = "10.5281/zenodo.24846086"  # Zenodo version DOI of release 1.4.2
+RELEASE_TAG = "ai-transcription-pricing-benchmark-2026-v1.4.3"
+MODIFIED = "2026-12-05"
+DOI = ""  # Zenodo version DOI of release 1.4.3 (added after the Zenodo upload)
 CONCEPT_DOI = "10.5281/zenodo.24837335"  # resolves to the latest version
-PREVIOUS_DOI = "10.5281/zenodo.24845689"  # release 1.4.1
+PREVIOUS_DOI = "10.5281/zenodo.24846086"  # release 1.4.2
+DOI_141 = "10.5281/zenodo.24845689"  # release 1.4.1
 DOI_140 = "10.5281/zenodo.24844610"  # release 1.4.0
 DOI_130 = "10.5281/zenodo.24844108"  # release 1.3.0
 DOI_120 = "10.5281/zenodo.24842629"  # release 1.2.0
@@ -144,8 +145,15 @@ r20_all = ranked("20h_60min", no_commit)
 r20_annual = ranked("20h_60min", any_billing)
 r100 = ranked("100h_60min", no_commit)
 r300 = ranked("300h_60min", no_commit)
+# 1.4.3: the summary writes "limits exceeded" when every month-to-month plan breaks a published limit. Up to 1.4.2 this
+# filter looked for "no eligible plan", a label the summary never writes, so the finding printed "0 of 22 ... ()".
 long_none = [r["provider"] for r in no_commit if r.get("20h_400min_status") not in NUMERIC
-             and r["20h_400min"] in ("no eligible plan",)]
+             and r["20h_400min"] == "limits exceeded"]
+long_other = [(r["provider"], r["20h_400min"]) for r in no_commit if r.get("20h_400min_status") not in NUMERIC
+              and r["20h_400min"] != "limits exceeded"]
+long_numeric = [r for r in no_commit if r.get("20h_400min_status") in NUMERIC]
+long_documented = [r["provider"] for r in long_numeric if r["20h_400min_status"] == "estimate"]
+assert long_none, "long-file finding: no provider exceeds limits; reword the finding before publishing"
 metered = [(Decimal(r["100h_60min"]), r["provider"]) for r in no_commit
            if r["provider"] in ("GoTranscript", "Temi", "Maestra", "TranscribeMe") and r.get("100h_60min_status") in NUMERIC]
 free_rows = [p for p in plans if p["billing"] == "free"]
@@ -214,6 +222,54 @@ doc_cells_changed = int(sens_overview["documented_only"]["product_summary_cells_
 doc_cells_pct = round(100 * doc_cells_changed / cells_total)
 
 
+NO_COMMIT_BILLING = ("free", "monthly", "usage")
+
+
+def cheapest_by_product(scenario: str, documented: bool) -> list[tuple[Decimal, str, str]]:
+    """Per-product minimum without a commitment, cheapest first (1.4.3 quick answers). The same
+    selection as summary_no_commitment.csv, read from scenario_results.csv for any of the 42 workloads."""
+    best: dict[str, tuple[Decimal, str, str]] = {}
+    for r in results:
+        if r["scenario"] != scenario or r["billing"] not in NO_COMMIT_BILLING or r["status"] not in NUMERIC:
+            continue
+        if documented and r["status"] != "estimate":
+            continue
+        item = (Decimal(r["modeled_monthly_usd"]), r["provider"],
+                f'{r["plan"]} ({r["billing"]})' + ("" if r["status"] == "estimate" else "†"))
+        if r["provider"] not in best or item < best[r["provider"]]:
+            best[r["provider"]] = item
+    return sorted(best.values())
+
+
+q10_doc, q10_all = cheapest_by_product("10h_60min", True), cheapest_by_product("10h_60min", False)
+q100_doc, q100_all = cheapest_by_product("100h_60min", True), cheapest_by_product("100h_60min", False)
+free_monthly = sorted(((int(p["quota_minutes"]), p["provider"], p["plan"]) for p in plans
+                       if p["billing"] == "free" and p["quota_period"] == "month" and p["quota_minutes"]), reverse=True)
+free_no_quota = sorted(f'{p["provider"]} {p["plan"]}' for p in plans
+                       if p["billing"] == "free" and not (p["quota_period"] == "month" and p["quota_minutes"]))
+annual_providers = sorted({p["provider"] for p in plans if p["billing"] == "annual"})
+# Products whose every no-commitment summary cell is "annual billing only": a paid workload needs a 12-month prepayment.
+annual_only = sorted(r["provider"] for r in no_commit if all(r[c] == "annual billing only" for c, _ in SUMMARY_COLS))
+annual_optional = [p for p in annual_providers if p not in annual_only]
+
+
+def free_max_hours(provider: str, plan: str) -> tuple[int, bool] | None:
+    """Largest monthly hours in 60-minute files the free plan carries at $0, and whether that is fully documented."""
+    ok = [(int(s["hours"]), r["status"] == "estimate") for s in scenarios if s["file_minutes"] == "60"
+          for r in results if r["scenario"] == s["scenario"] and (r["provider"], r["plan"], r["billing"]) == (provider, plan, "free")
+          and r["status"] in NUMERIC and Decimal(r["modeled_monthly_usd"]) == 0]
+    return max(ok) if ok else None
+
+
+def free_minutes_text() -> str:
+    bits = []
+    for minutes, prov, plan in free_monthly:
+        cap = free_max_hours(prov, plan)
+        carry = (f"carries up to {cap[0]} h of one-hour files" + ("" if cap[1] else "†")) if cap else "carries no one-hour-file workload at $0"
+        bits.append(f"{prov} {plan} {minutes:,} min ({carry})")
+    return "; ".join(bits)
+
+
 def rv(measure: str) -> str:
     value, of = rob[measure]
     return f"{value} of {of}" if of else str(value)
@@ -269,8 +325,13 @@ FINDINGS = [
      "because they cannot repeat every month."),
     ("finding-long-files",
      "Long files are the binding limit",
-     f"For three 400-minute recordings a month, {len(long_none)} of {len(no_commit)} products have no plan whose published "
-     f"per-file limit fits without a commitment ({', '.join(long_none)}). Per-file limits, not monthly minutes, decide these cases."),
+     f"For three 400-minute recordings a month, {len(long_none)} of {len(no_commit)} products have no month-to-month plan "
+     f"that stays within its published limits ({', '.join(long_none)}); "
+     f"{'; '.join(f'{p}: {v}' for p, v in long_other)}. The other {len(long_numeric)} have a modeled price, but "
+     + (f"only {len(long_documented)} ({', '.join(long_documented)}) rest on fully published limits"
+        if long_documented else "none of them rests on fully published limits: every one depends on a per-file or "
+        "fair-use limit the vendor does not publish (†)")
+     + ". Per-file limits, not monthly minutes, decide these cases."),
     ("finding-longscribe",
      "LongScribe's own position",
      f"LongScribe Premium is $9.99 a month for 5,000 minutes and 500 recordings; eligible new subscribers pay "
@@ -333,6 +394,30 @@ QA = [
     ("What is the cheapest AI transcription plan for 20 hours a month?",
      f"With monthly billing and only published limits: {fmt_list(r20_verified, 2)}. With annual prepayment: {fmt_list(r20_annual, 2)}. "
      "No plan is cheapest for every workload."),
+    ("Which AI transcription service is cheapest for 10 hours per month?",
+     f"For ten one-hour files a month without an annual commitment, the lowest costs with every relevant limit published are: "
+     f"{fmt_list(q10_doc, 3) or 'none'}. Including results that depend on an unpublished limit (†): {fmt_list(q10_all, 3)}. "
+     "These are list prices before tax for one modeled month; the cheapest plan changes with file length and volume, "
+     "and a † result is not a confirmed capacity."),
+    ("Which transcription tools offer the most usable free minutes?",
+     f"Published recurring free minutes per month: {free_minutes_text()}. "
+     f"Free plans without a published monthly minute quota: {', '.join(free_no_quota)}. "
+     "Per-file and recording caps decide how much of a quota is usable; † = depends on a limit the vendor does not publish. "
+     "LongScribe, the publisher, is listed by the same rule."),
+    ("How much does it cost to transcribe 100 hours a month?",
+     f"For one hundred one-hour files a month without an annual commitment, the lowest fully documented costs are "
+     f"{fmt_list(q100_doc, 3) or 'none'}; including conditional results (†): {fmt_list(q100_all, 3)}. "
+     f"Per-minute services scale linearly ({', '.join(f'{p} {usd(c)}' for c, p in sorted(metered))}). "
+     "No capacity at this volume was tested."),
+    ("Which services require annual commitments?",
+     f"{len(annual_only)} of {len(no_commit)} products price their paid plans only with annual billing "
+     f"({', '.join(annual_only) or 'none'}). {len(annual_optional)} more offer an annual option next to monthly or "
+     f"pay-as-you-go billing ({', '.join(annual_optional)}). Annual figures in this report are the invoice divided by 12 "
+     "and are paid upfront; they are never shown as the month-to-month price."),
+    ("Which free plans allow full transcript exports?",
+     "This dataset does not record export formats or export locks, so it cannot answer this. Export behavior we observed "
+     "on free plans in our own tests is reported in the free AI transcription tools benchmark, for the products and "
+     "dates tested there."),
     ("Which free transcription plans can be used every month?",
      f"For one hour a month as two 30-minute files: {', '.join(free_1h)}. For 20 hours: {', '.join(free_20h) or 'none'}. "
      "† = passes only if a limit the vendor does not publish does not bind; it is not a guaranteed capacity."),
@@ -880,7 +965,8 @@ def page() -> str:
 
 <section id="changes">
   <h2>Audit and changes</h2>
-  <p class="small">Version 1.4.2 ({MODIFIED}) corrects evidence excerpts without changing any price, limit, cost or status. Each checked value's excerpt is now taken from the occurrence printed for the row's own plan, the one the attribution audit relies on, instead of the first occurrence on the page, and a plan price is never matched to a pack or per-unit price. 67 excerpts (18 prices, 49 limits) move to the right card or sentence, including the four the 1.4.1 blind check flagged and two it could not see (UniScribe Standard $20 had pointed to a minute pack, Simon Says Starter $15 to the hourly rate); all {excerpt_own} automatically attributed excerpts now sit at their own plan. Release 1.4.1 remains available (DOI <a href="https://doi.org/{PREVIOUS_DOI}">{PREVIOUS_DOI}</a>).</p>
+  <p class="small">Version 1.4.3 ({MODIFIED}) corrects the text of one finding and adds answers; no price, limit, cost or status changed. Up to 1.4.2 the long-file finding looked for a summary label the model never writes, so it printed "0 of 22 products" with an empty list; it now reports the {len(long_none)} products whose month-to-month plans all break a published limit at three 400-minute files, and that none of the {len(long_numeric)} modeled prices for that workload rests on fully published limits. Five quick answers were added (10 and 100 hours a month, free minutes, annual commitments, free-plan exports), each computed from the result files. Temi's home page now first shows a Rev promotion; its "continue using Temi" link leads to the same $0.25 per minute and one-transcript trial recorded on 2026-12-04 (rechecked 2026-12-05). Release 1.4.2 remains available (DOI <a href="https://doi.org/{PREVIOUS_DOI}">{PREVIOUS_DOI}</a>).</p>
+  <p class="small">Version 1.4.2 (2026-12-04) corrects evidence excerpts without changing any price, limit, cost or status. Each checked value's excerpt is now taken from the occurrence printed for the row's own plan, the one the attribution audit relies on, instead of the first occurrence on the page, and a plan price is never matched to a pack or per-unit price. 67 excerpts (18 prices, 49 limits) move to the right card or sentence, including the four the 1.4.1 blind check flagged and two it could not see (UniScribe Standard $20 had pointed to a minute pack, Simon Says Starter $15 to the hourly rate); all {excerpt_own} automatically attributed excerpts now sit at their own plan. Release 1.4.1 remains available (DOI <a href="https://doi.org/{DOI_141}">{DOI_141}</a>).</p>
   <p class="small">Version 1.4.1 adds two checks without changing any price, limit, cost or status: a second blind replication from the corrected methodology ({repl2['same status']:,} of {repl2['plan x workload results']:,} statuses and {repl2['identical cost to the cent']:,} of {repl2['costs compared (both numeric)']:,} costs identical) and a blind check of the {len(blind_check)} automatic plan attributions (none attributed to another plan; {blind['value_confirmed_elsewhere_on_page']} automatic excerpts pointed to the wrong sentence, the values are confirmed elsewhere on the same page). It writes down the rule for free plans that transcribe only the first minutes of a file. Release 1.4.0 remains available (DOI <a href="https://doi.org/{DOI_140}">{DOI_140}</a>).</p>
   <p class="small">Version 1.4.0 adds checks without changing any price, limit, cost or status: a plan-attribution audit of all {len(attribution)} checked values ({attr_wrong} misattributed), a blind replication by a separate AI agent ({repl['identical cost to the cent']:,} of {repl['costs compared (both numeric)']:,} costs identical), a combined robustness grid on all 42 workloads, a LongScribe public-information-only variant and tax variants. It fixes the methodology's outdated sentence on LongScribe's per-file duration and writes down the evaluation order and edge rules the replication had to guess. Release 1.3.0 remains available (DOI <a href="https://doi.org/{DOI_130}">{DOI_130}</a>).</p>
   <p class="small">Version 1.3.0 adds checks and context without changing any cost or status: every limit is now checked against the captured sources ({limits_public} of {len(limit_checks)} confirmed by a public page or archive), source pages are submitted to the Internet Archive ({wayback_saved} of {len(wayback)} saved), tax statements are recorded, a sensitivity analysis and a twelve-month simulation are added, the transparency table gains two columns, the summary label "no eligible plan" is split into "limits exceeded", "not costed" and both, edge-case tests and continuous integration are added, the next wave's protocol is pre-registered, and the ElevenLabs annual rows now cite the speech-to-text page that prints their allowance. Release 1.2.0 remains available (DOI <a href="https://doi.org/{DOI_120}">{DOI_120}</a>).</p>

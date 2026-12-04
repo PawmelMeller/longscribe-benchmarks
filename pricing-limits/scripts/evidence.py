@@ -54,7 +54,9 @@ SOURCES = [
     ("GoTranscript", "AI per-minute rates", "https://gotranscript.com/cheap-automated-transcription-rates", D, FETCH,
      "partly confirmed", "$0.20/min confirmed; $0.02/min subscription terms are behind a login."),
     ("Temi", "price and trial", "https://www.temi.com/", D, BROWSER, "corrected source",
-     "Help article returned no content; home page states $0.25 per audio minute and a free trial of one transcript under 45 minutes."),
+     "Help article returned no content; home page states $0.25 per audio minute and a free trial of one transcript under 45 minutes. "
+     "Recheck 2026-12-05: the home page first redirects to a Rev promotion (/try-rev); its 'continue using Temi' link "
+     "shows the same $0.25 per minute and one-transcript trial."),
     ("Simon Says", "PAYG, plans, overage rounding", "https://www.simonsaysai.com/pricing", D, FETCH, "corrected",
      "Overage is billed per hour, rounded to the minute (the draft said prorated per minute)."),
     ("ScreenApp", "free trial, plans, per-file caps", "https://screenapp.io/pricing", D, FETCH, "confirmed",

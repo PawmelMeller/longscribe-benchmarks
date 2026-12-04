@@ -4,8 +4,8 @@ title: "AI Transcription Pricing & Free Limits Benchmark 2026"
 type: dataset
 authors:
   - name: LongScribe
-version: "1.4.2"
-doi: "10.5281/zenodo.24846086"
+version: "1.4.3"
+doi: "10.5281/zenodo.24837335"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.24846086"
@@ -13,7 +13,7 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.24837335"
     description: "All versions (resolves to the latest)"
-date-released: "2026-12-04"
+date-released: "2026-12-05"
 abstract: >-
   Published list prices and usage limits of 104 plan and billing variants of 22 AI
   transcription products, evaluated with a deterministic cost model on 42 monthly
