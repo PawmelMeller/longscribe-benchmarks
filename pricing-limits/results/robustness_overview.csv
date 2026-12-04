@@ -1,0 +1,13 @@
+measure,value,of
+stable_conditional_allowed_all,71,84
+stable_conditional_allowed_without_longscribe,60,84
+stable_documented_only_all,84,84
+stable_documented_only_without_longscribe,84,84
+evidence_rules_agree_all,12,84
+evidence_rules_disagree_conditional_pick_is_longscribe,43,72
+evidence_rules_agree_without_longscribe,21,84
+longscribe_public_only_results_changed,23,4368
+longscribe_public_only_standard_results_changed,0,
+longscribe_public_only_summary_cells_changed,0,
+tax_all_products_cheapest_paid_changed,0,56
+tax_only_stated_exclusive_cheapest_paid_changed,6,56

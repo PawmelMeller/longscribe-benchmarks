@@ -1,0 +1,337 @@
+scenario,scope,evidence,products,cheapest_paid_at_128k_even,monthly_usd,status,size_schedule_variants,same_plan,distinct_cheapest_providers
+1h_3min,no_commitment,conditional_allowed,all,TranscribeMe Machine transcription (usage),4.20,estimate_open_limits,6,6,TranscribeMe
+1h_3min,no_commitment,conditional_allowed,without_longscribe,TranscribeMe Machine transcription (usage),4.20,estimate_open_limits,6,6,TranscribeMe
+1h_3min,no_commitment,documented_only,all,UniScribe Basic (monthly),10.00,estimate,6,6,UniScribe
+1h_3min,no_commitment,documented_only,without_longscribe,UniScribe Basic (monthly),10.00,estimate,6,6,UniScribe
+1h_3min,any_billing,conditional_allowed,all,TranscribeMe Machine transcription (usage),4.20,estimate_open_limits,6,6,TranscribeMe
+1h_3min,any_billing,conditional_allowed,without_longscribe,TranscribeMe Machine transcription (usage),4.20,estimate_open_limits,6,6,TranscribeMe
+1h_3min,any_billing,documented_only,all,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+1h_3min,any_billing,documented_only,without_longscribe,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+1h_15min,no_commitment,conditional_allowed,all,TranscribeMe Machine transcription (usage),4.20,estimate_open_limits,6,6,TranscribeMe
+1h_15min,no_commitment,conditional_allowed,without_longscribe,TranscribeMe Machine transcription (usage),4.20,estimate_open_limits,6,6,TranscribeMe
+1h_15min,no_commitment,documented_only,all,UniScribe Basic (monthly),10.00,estimate,6,6,UniScribe
+1h_15min,no_commitment,documented_only,without_longscribe,UniScribe Basic (monthly),10.00,estimate,6,6,UniScribe
+1h_15min,any_billing,conditional_allowed,all,TranscribeMe Machine transcription (usage),4.20,estimate_open_limits,6,6,TranscribeMe
+1h_15min,any_billing,conditional_allowed,without_longscribe,TranscribeMe Machine transcription (usage),4.20,estimate_open_limits,6,6,TranscribeMe
+1h_15min,any_billing,documented_only,all,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+1h_15min,any_billing,documented_only,without_longscribe,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+1h_30min,no_commitment,conditional_allowed,all,TranscribeMe Machine transcription (usage),4.20,estimate_open_limits,6,6,TranscribeMe
+1h_30min,no_commitment,conditional_allowed,without_longscribe,TranscribeMe Machine transcription (usage),4.20,estimate_open_limits,6,6,TranscribeMe
+1h_30min,no_commitment,documented_only,all,UniScribe Basic (monthly),10.00,estimate,6,6,UniScribe
+1h_30min,no_commitment,documented_only,without_longscribe,UniScribe Basic (monthly),10.00,estimate,6,6,UniScribe
+1h_30min,any_billing,conditional_allowed,all,TranscribeMe Machine transcription (usage),4.20,estimate_open_limits,6,6,TranscribeMe
+1h_30min,any_billing,conditional_allowed,without_longscribe,TranscribeMe Machine transcription (usage),4.20,estimate_open_limits,6,6,TranscribeMe
+1h_30min,any_billing,documented_only,all,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+1h_30min,any_billing,documented_only,without_longscribe,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+1h_60min,no_commitment,conditional_allowed,all,TranscribeMe Machine transcription (usage),4.20,estimate_open_limits,6,6,TranscribeMe
+1h_60min,no_commitment,conditional_allowed,without_longscribe,TranscribeMe Machine transcription (usage),4.20,estimate_open_limits,6,6,TranscribeMe
+1h_60min,no_commitment,documented_only,all,UniScribe Basic (monthly),10.00,estimate,6,6,UniScribe
+1h_60min,no_commitment,documented_only,without_longscribe,UniScribe Basic (monthly),10.00,estimate,6,6,UniScribe
+1h_60min,any_billing,conditional_allowed,all,TranscribeMe Machine transcription (usage),4.20,estimate_open_limits,6,6,TranscribeMe
+1h_60min,any_billing,conditional_allowed,without_longscribe,TranscribeMe Machine transcription (usage),4.20,estimate_open_limits,6,6,TranscribeMe
+1h_60min,any_billing,documented_only,all,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+1h_60min,any_billing,documented_only,without_longscribe,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+5h_3min,no_commitment,conditional_allowed,all,LongScribe Premium (monthly),9.99,estimate_open_limits,6,6,LongScribe
+5h_3min,no_commitment,conditional_allowed,without_longscribe,Transkriptor Lite (monthly),9.99,estimate_open_limits,6,6,Transkriptor
+5h_3min,no_commitment,documented_only,all,UniScribe Basic (monthly),10.00,estimate,6,6,UniScribe
+5h_3min,no_commitment,documented_only,without_longscribe,UniScribe Basic (monthly),10.00,estimate,6,6,UniScribe
+5h_3min,any_billing,conditional_allowed,all,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+5h_3min,any_billing,conditional_allowed,without_longscribe,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+5h_3min,any_billing,documented_only,all,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+5h_3min,any_billing,documented_only,without_longscribe,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+5h_15min,no_commitment,conditional_allowed,all,LongScribe Premium (monthly),9.99,estimate_open_limits,6,6,LongScribe
+5h_15min,no_commitment,conditional_allowed,without_longscribe,Transkriptor Lite (monthly),9.99,estimate_open_limits,6,6,Transkriptor
+5h_15min,no_commitment,documented_only,all,UniScribe Basic (monthly),10.00,estimate,6,6,UniScribe
+5h_15min,no_commitment,documented_only,without_longscribe,UniScribe Basic (monthly),10.00,estimate,6,6,UniScribe
+5h_15min,any_billing,conditional_allowed,all,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+5h_15min,any_billing,conditional_allowed,without_longscribe,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+5h_15min,any_billing,documented_only,all,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+5h_15min,any_billing,documented_only,without_longscribe,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+5h_30min,no_commitment,conditional_allowed,all,LongScribe Premium (monthly),9.99,estimate_open_limits,6,6,LongScribe
+5h_30min,no_commitment,conditional_allowed,without_longscribe,Transkriptor Lite (monthly),9.99,estimate_open_limits,6,6,Transkriptor
+5h_30min,no_commitment,documented_only,all,UniScribe Basic (monthly),10.00,estimate,6,6,UniScribe
+5h_30min,no_commitment,documented_only,without_longscribe,UniScribe Basic (monthly),10.00,estimate,6,6,UniScribe
+5h_30min,any_billing,conditional_allowed,all,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+5h_30min,any_billing,conditional_allowed,without_longscribe,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+5h_30min,any_billing,documented_only,all,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+5h_30min,any_billing,documented_only,without_longscribe,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+5h_60min,no_commitment,conditional_allowed,all,LongScribe Premium (monthly),9.99,estimate_open_limits,6,6,LongScribe
+5h_60min,no_commitment,conditional_allowed,without_longscribe,Transkriptor Lite (monthly),9.99,estimate_open_limits,6,6,Transkriptor
+5h_60min,no_commitment,documented_only,all,UniScribe Basic (monthly),10.00,estimate,6,6,UniScribe
+5h_60min,no_commitment,documented_only,without_longscribe,UniScribe Basic (monthly),10.00,estimate,6,6,UniScribe
+5h_60min,any_billing,conditional_allowed,all,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+5h_60min,any_billing,conditional_allowed,without_longscribe,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+5h_60min,any_billing,documented_only,all,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+5h_60min,any_billing,documented_only,without_longscribe,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+10h_3min,no_commitment,conditional_allowed,all,LongScribe Premium (monthly),9.99,estimate_open_limits,6,6,LongScribe
+10h_3min,no_commitment,conditional_allowed,without_longscribe,UniScribe Basic (monthly),10.00,estimate,6,6,UniScribe
+10h_3min,no_commitment,documented_only,all,UniScribe Basic (monthly),10.00,estimate,6,6,UniScribe
+10h_3min,no_commitment,documented_only,without_longscribe,UniScribe Basic (monthly),10.00,estimate,6,6,UniScribe
+10h_3min,any_billing,conditional_allowed,all,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+10h_3min,any_billing,conditional_allowed,without_longscribe,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+10h_3min,any_billing,documented_only,all,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+10h_3min,any_billing,documented_only,without_longscribe,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+10h_15min,no_commitment,conditional_allowed,all,LongScribe Premium (monthly),9.99,estimate_open_limits,6,6,LongScribe
+10h_15min,no_commitment,conditional_allowed,without_longscribe,UniScribe Basic (monthly),10.00,estimate,6,6,UniScribe
+10h_15min,no_commitment,documented_only,all,UniScribe Basic (monthly),10.00,estimate,6,6,UniScribe
+10h_15min,no_commitment,documented_only,without_longscribe,UniScribe Basic (monthly),10.00,estimate,6,6,UniScribe
+10h_15min,any_billing,conditional_allowed,all,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+10h_15min,any_billing,conditional_allowed,without_longscribe,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+10h_15min,any_billing,documented_only,all,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+10h_15min,any_billing,documented_only,without_longscribe,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+10h_30min,no_commitment,conditional_allowed,all,LongScribe Premium (monthly),9.99,estimate_open_limits,6,6,LongScribe
+10h_30min,no_commitment,conditional_allowed,without_longscribe,UniScribe Basic (monthly),10.00,estimate,6,6,UniScribe
+10h_30min,no_commitment,documented_only,all,UniScribe Basic (monthly),10.00,estimate,6,6,UniScribe
+10h_30min,no_commitment,documented_only,without_longscribe,UniScribe Basic (monthly),10.00,estimate,6,6,UniScribe
+10h_30min,any_billing,conditional_allowed,all,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+10h_30min,any_billing,conditional_allowed,without_longscribe,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+10h_30min,any_billing,documented_only,all,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+10h_30min,any_billing,documented_only,without_longscribe,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+10h_60min,no_commitment,conditional_allowed,all,LongScribe Premium (monthly),9.99,estimate_open_limits,6,6,LongScribe
+10h_60min,no_commitment,conditional_allowed,without_longscribe,UniScribe Basic (monthly),10.00,estimate,6,6,UniScribe
+10h_60min,no_commitment,documented_only,all,UniScribe Basic (monthly),10.00,estimate,6,6,UniScribe
+10h_60min,no_commitment,documented_only,without_longscribe,UniScribe Basic (monthly),10.00,estimate,6,6,UniScribe
+10h_60min,any_billing,conditional_allowed,all,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+10h_60min,any_billing,conditional_allowed,without_longscribe,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+10h_60min,any_billing,documented_only,all,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+10h_60min,any_billing,documented_only,without_longscribe,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+10h_600min,no_commitment,conditional_allowed,all,LongScribe Premium (monthly),9.99,estimate_open_limits,6,6,LongScribe
+10h_600min,no_commitment,conditional_allowed,without_longscribe,Transkriptor Pro (monthly),19.99,estimate_open_limits,6,6,Transkriptor
+10h_600min,no_commitment,documented_only,all,,,,6,6,
+10h_600min,no_commitment,documented_only,without_longscribe,,,,6,6,
+10h_600min,any_billing,conditional_allowed,all,Transkriptor Pro (annual),8.33,estimate_open_limits,6,6,Transkriptor
+10h_600min,any_billing,conditional_allowed,without_longscribe,Transkriptor Pro (annual),8.33,estimate_open_limits,6,6,Transkriptor
+10h_600min,any_billing,documented_only,all,,,,6,6,
+10h_600min,any_billing,documented_only,without_longscribe,,,,6,6,
+20h_3min,no_commitment,conditional_allowed,all,LongScribe Premium (monthly),9.99,estimate_open_limits,6,6,LongScribe
+20h_3min,no_commitment,conditional_allowed,without_longscribe,UniScribe Basic (monthly),10.00,estimate,6,6,UniScribe
+20h_3min,no_commitment,documented_only,all,UniScribe Basic (monthly),10.00,estimate,6,6,UniScribe
+20h_3min,no_commitment,documented_only,without_longscribe,UniScribe Basic (monthly),10.00,estimate,6,6,UniScribe
+20h_3min,any_billing,conditional_allowed,all,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+20h_3min,any_billing,conditional_allowed,without_longscribe,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+20h_3min,any_billing,documented_only,all,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+20h_3min,any_billing,documented_only,without_longscribe,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+20h_15min,no_commitment,conditional_allowed,all,LongScribe Premium (monthly),9.99,estimate_open_limits,6,6,LongScribe
+20h_15min,no_commitment,conditional_allowed,without_longscribe,UniScribe Basic (monthly),10.00,estimate,6,6,UniScribe
+20h_15min,no_commitment,documented_only,all,UniScribe Basic (monthly),10.00,estimate,6,6,UniScribe
+20h_15min,no_commitment,documented_only,without_longscribe,UniScribe Basic (monthly),10.00,estimate,6,6,UniScribe
+20h_15min,any_billing,conditional_allowed,all,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+20h_15min,any_billing,conditional_allowed,without_longscribe,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+20h_15min,any_billing,documented_only,all,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+20h_15min,any_billing,documented_only,without_longscribe,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+20h_30min,no_commitment,conditional_allowed,all,LongScribe Premium (monthly),9.99,estimate_open_limits,6,6,LongScribe
+20h_30min,no_commitment,conditional_allowed,without_longscribe,UniScribe Basic (monthly),10.00,estimate,6,6,UniScribe
+20h_30min,no_commitment,documented_only,all,UniScribe Basic (monthly),10.00,estimate,6,6,UniScribe
+20h_30min,no_commitment,documented_only,without_longscribe,UniScribe Basic (monthly),10.00,estimate,6,6,UniScribe
+20h_30min,any_billing,conditional_allowed,all,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+20h_30min,any_billing,conditional_allowed,without_longscribe,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+20h_30min,any_billing,documented_only,all,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+20h_30min,any_billing,documented_only,without_longscribe,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+20h_60min,no_commitment,conditional_allowed,all,LongScribe Premium (monthly),9.99,estimate_open_limits,6,6,LongScribe
+20h_60min,no_commitment,conditional_allowed,without_longscribe,UniScribe Basic (monthly),10.00,estimate,6,6,UniScribe
+20h_60min,no_commitment,documented_only,all,UniScribe Basic (monthly),10.00,estimate,6,6,UniScribe
+20h_60min,no_commitment,documented_only,without_longscribe,UniScribe Basic (monthly),10.00,estimate,6,6,UniScribe
+20h_60min,any_billing,conditional_allowed,all,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+20h_60min,any_billing,conditional_allowed,without_longscribe,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+20h_60min,any_billing,documented_only,all,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+20h_60min,any_billing,documented_only,without_longscribe,UniScribe Basic (annual),6.00,estimate,6,6,UniScribe
+20h_600min,no_commitment,conditional_allowed,all,LongScribe Premium (monthly),9.99,estimate_open_limits,6,6,LongScribe
+20h_600min,no_commitment,conditional_allowed,without_longscribe,Transkriptor Pro (monthly),19.99,estimate_open_limits,6,6,Transkriptor
+20h_600min,no_commitment,documented_only,all,,,,6,6,
+20h_600min,no_commitment,documented_only,without_longscribe,,,,6,6,
+20h_600min,any_billing,conditional_allowed,all,Transkriptor Pro (annual),8.33,estimate_open_limits,6,6,Transkriptor
+20h_600min,any_billing,conditional_allowed,without_longscribe,Transkriptor Pro (annual),8.33,estimate_open_limits,6,6,Transkriptor
+20h_600min,any_billing,documented_only,all,,,,6,6,
+20h_600min,any_billing,documented_only,without_longscribe,,,,6,6,
+50h_3min,no_commitment,conditional_allowed,all,LongScribe Free + one-time top-up (usage),10.00,estimate_open_limits,6,6,LongScribe
+50h_3min,no_commitment,conditional_allowed,without_longscribe,UniScribe Standard (monthly),20.00,estimate,6,6,UniScribe
+50h_3min,no_commitment,documented_only,all,UniScribe Standard (monthly),20.00,estimate,6,6,UniScribe
+50h_3min,no_commitment,documented_only,without_longscribe,UniScribe Standard (monthly),20.00,estimate,6,6,UniScribe
+50h_3min,any_billing,conditional_allowed,all,LongScribe Free + one-time top-up (usage),10.00,estimate_open_limits,6,6,LongScribe
+50h_3min,any_billing,conditional_allowed,without_longscribe,Transcript LOL Unlimited (annual),10.00,estimate_open_limits,6,6,Transcript LOL
+50h_3min,any_billing,documented_only,all,UniScribe Standard (annual),12.00,estimate,6,6,UniScribe
+50h_3min,any_billing,documented_only,without_longscribe,UniScribe Standard (annual),12.00,estimate,6,6,UniScribe
+50h_15min,no_commitment,conditional_allowed,all,LongScribe Premium (monthly),9.99,estimate_open_limits,6,6,LongScribe
+50h_15min,no_commitment,conditional_allowed,without_longscribe,Transcribethis.io Standard (monthly),19.99,estimate_open_limits,6,3,Transcribethis.io; UniScribe
+50h_15min,no_commitment,documented_only,all,UniScribe Standard (monthly),20.00,estimate,6,6,UniScribe
+50h_15min,no_commitment,documented_only,without_longscribe,UniScribe Standard (monthly),20.00,estimate,6,6,UniScribe
+50h_15min,any_billing,conditional_allowed,all,Transcribethis.io Standard (annual),8.33,estimate_open_limits,6,3,LongScribe; Transcribethis.io
+50h_15min,any_billing,conditional_allowed,without_longscribe,Transcribethis.io Standard (annual),8.33,estimate_open_limits,6,3,Transcribethis.io; Transcript LOL
+50h_15min,any_billing,documented_only,all,UniScribe Standard (annual),12.00,estimate,6,6,UniScribe
+50h_15min,any_billing,documented_only,without_longscribe,UniScribe Standard (annual),12.00,estimate,6,6,UniScribe
+50h_30min,no_commitment,conditional_allowed,all,LongScribe Premium (monthly),9.99,estimate_open_limits,6,6,LongScribe
+50h_30min,no_commitment,conditional_allowed,without_longscribe,Transcribethis.io Standard (monthly),19.99,estimate_open_limits,6,3,Transcribethis.io; UniScribe
+50h_30min,no_commitment,documented_only,all,UniScribe Standard (monthly),20.00,estimate,6,6,UniScribe
+50h_30min,no_commitment,documented_only,without_longscribe,UniScribe Standard (monthly),20.00,estimate,6,6,UniScribe
+50h_30min,any_billing,conditional_allowed,all,Transcribethis.io Standard (annual),8.33,estimate_open_limits,6,3,LongScribe; Transcribethis.io
+50h_30min,any_billing,conditional_allowed,without_longscribe,Transcribethis.io Standard (annual),8.33,estimate_open_limits,6,3,Transcribethis.io; Transcript LOL
+50h_30min,any_billing,documented_only,all,UniScribe Standard (annual),12.00,estimate,6,6,UniScribe
+50h_30min,any_billing,documented_only,without_longscribe,UniScribe Standard (annual),12.00,estimate,6,6,UniScribe
+50h_60min,no_commitment,conditional_allowed,all,LongScribe Premium (monthly),9.99,estimate_open_limits,6,6,LongScribe
+50h_60min,no_commitment,conditional_allowed,without_longscribe,Transcribethis.io Standard (monthly),19.99,estimate_open_limits,6,3,Transcribethis.io; UniScribe
+50h_60min,no_commitment,documented_only,all,UniScribe Standard (monthly),20.00,estimate,6,6,UniScribe
+50h_60min,no_commitment,documented_only,without_longscribe,UniScribe Standard (monthly),20.00,estimate,6,6,UniScribe
+50h_60min,any_billing,conditional_allowed,all,Transcribethis.io Standard (annual),8.33,estimate_open_limits,6,3,LongScribe; Transcribethis.io
+50h_60min,any_billing,conditional_allowed,without_longscribe,Transcribethis.io Standard (annual),8.33,estimate_open_limits,6,3,Transcribethis.io; Transcript LOL
+50h_60min,any_billing,documented_only,all,UniScribe Standard (annual),12.00,estimate,6,6,UniScribe
+50h_60min,any_billing,documented_only,without_longscribe,UniScribe Standard (annual),12.00,estimate,6,6,UniScribe
+50h_600min,no_commitment,conditional_allowed,all,LongScribe Premium (monthly),9.99,estimate_open_limits,6,6,LongScribe
+50h_600min,no_commitment,conditional_allowed,without_longscribe,TurboScribe Unlimited (monthly),20.00,estimate_open_limits,6,6,TurboScribe
+50h_600min,no_commitment,documented_only,all,,,,6,6,
+50h_600min,no_commitment,documented_only,without_longscribe,,,,6,6,
+50h_600min,any_billing,conditional_allowed,all,LongScribe Premium (monthly),9.99,estimate_open_limits,6,6,LongScribe
+50h_600min,any_billing,conditional_allowed,without_longscribe,Transcript LOL Unlimited (annual),10.00,estimate_open_limits,6,6,Transcript LOL
+50h_600min,any_billing,documented_only,all,,,,6,6,
+50h_600min,any_billing,documented_only,without_longscribe,,,,6,6,
+100h_3min,no_commitment,conditional_allowed,all,LongScribe Free + one-time top-up (usage),10.00,estimate_open_limits,6,6,LongScribe
+100h_3min,no_commitment,conditional_allowed,without_longscribe,TurboScribe Unlimited (monthly),20.00,estimate_open_limits,6,6,TurboScribe
+100h_3min,no_commitment,documented_only,all,Otter Business (monthly),30.00,estimate,6,6,Otter
+100h_3min,no_commitment,documented_only,without_longscribe,Otter Business (monthly),30.00,estimate,6,6,Otter
+100h_3min,any_billing,conditional_allowed,all,LongScribe Free + one-time top-up (usage),10.00,estimate_open_limits,6,6,LongScribe
+100h_3min,any_billing,conditional_allowed,without_longscribe,Transcript LOL Unlimited (annual),10.00,estimate_open_limits,6,6,Transcript LOL
+100h_3min,any_billing,documented_only,all,UniScribe Pro (annual),18.00,estimate,6,6,UniScribe
+100h_3min,any_billing,documented_only,without_longscribe,UniScribe Pro (annual),18.00,estimate,6,6,UniScribe
+100h_15min,no_commitment,conditional_allowed,all,LongScribe Free + one-time top-up (usage),10.00,estimate_open_limits,6,6,LongScribe
+100h_15min,no_commitment,conditional_allowed,without_longscribe,Transcribethis.io Standard (monthly),19.99,estimate_open_limits,6,3,Transcribethis.io; TurboScribe
+100h_15min,no_commitment,documented_only,all,Otter Business (monthly),30.00,estimate,6,6,Otter
+100h_15min,no_commitment,documented_only,without_longscribe,Otter Business (monthly),30.00,estimate,6,6,Otter
+100h_15min,any_billing,conditional_allowed,all,Transcribethis.io Standard (annual),8.33,estimate_open_limits,6,3,LongScribe; Transcribethis.io
+100h_15min,any_billing,conditional_allowed,without_longscribe,Transcribethis.io Standard (annual),8.33,estimate_open_limits,6,3,Transcribethis.io; Transcript LOL
+100h_15min,any_billing,documented_only,all,UniScribe Pro (annual),18.00,estimate,6,6,UniScribe
+100h_15min,any_billing,documented_only,without_longscribe,UniScribe Pro (annual),18.00,estimate,6,6,UniScribe
+100h_30min,no_commitment,conditional_allowed,all,LongScribe Free + one-time top-up (usage),10.00,estimate_open_limits,6,6,LongScribe
+100h_30min,no_commitment,conditional_allowed,without_longscribe,Transcribethis.io Standard (monthly),19.99,estimate_open_limits,6,3,Transcribethis.io; TurboScribe
+100h_30min,no_commitment,documented_only,all,Otter Business (monthly),30.00,estimate,6,6,Otter
+100h_30min,no_commitment,documented_only,without_longscribe,Otter Business (monthly),30.00,estimate,6,6,Otter
+100h_30min,any_billing,conditional_allowed,all,Transcribethis.io Standard (annual),8.33,estimate_open_limits,6,3,LongScribe; Transcribethis.io
+100h_30min,any_billing,conditional_allowed,without_longscribe,Transcribethis.io Standard (annual),8.33,estimate_open_limits,6,3,Transcribethis.io; Transcript LOL
+100h_30min,any_billing,documented_only,all,UniScribe Pro (annual),18.00,estimate,6,6,UniScribe
+100h_30min,any_billing,documented_only,without_longscribe,UniScribe Pro (annual),18.00,estimate,6,6,UniScribe
+100h_60min,no_commitment,conditional_allowed,all,LongScribe Free + one-time top-up (usage),10.00,estimate_open_limits,6,6,LongScribe
+100h_60min,no_commitment,conditional_allowed,without_longscribe,Transcribethis.io Standard (monthly),19.99,estimate_open_limits,6,3,Transcribethis.io; TurboScribe
+100h_60min,no_commitment,documented_only,all,Otter Business (monthly),30.00,estimate,6,6,Otter
+100h_60min,no_commitment,documented_only,without_longscribe,Otter Business (monthly),30.00,estimate,6,6,Otter
+100h_60min,any_billing,conditional_allowed,all,Transcribethis.io Standard (annual),8.33,estimate_open_limits,6,3,LongScribe; Transcribethis.io
+100h_60min,any_billing,conditional_allowed,without_longscribe,Transcribethis.io Standard (annual),8.33,estimate_open_limits,6,3,Transcribethis.io; Transcript LOL
+100h_60min,any_billing,documented_only,all,UniScribe Pro (annual),18.00,estimate,6,6,UniScribe
+100h_60min,any_billing,documented_only,without_longscribe,UniScribe Pro (annual),18.00,estimate,6,6,UniScribe
+100h_600min,no_commitment,conditional_allowed,all,LongScribe Premium Pro (monthly),14.99,estimate_open_limits,6,6,LongScribe
+100h_600min,no_commitment,conditional_allowed,without_longscribe,TurboScribe Unlimited (monthly),20.00,estimate_open_limits,6,6,TurboScribe
+100h_600min,no_commitment,documented_only,all,,,,6,6,
+100h_600min,no_commitment,documented_only,without_longscribe,,,,6,6,
+100h_600min,any_billing,conditional_allowed,all,Transcript LOL Unlimited (annual),10.00,estimate_open_limits,6,6,Transcript LOL
+100h_600min,any_billing,conditional_allowed,without_longscribe,Transcript LOL Unlimited (annual),10.00,estimate_open_limits,6,6,Transcript LOL
+100h_600min,any_billing,documented_only,all,,,,6,6,
+100h_600min,any_billing,documented_only,without_longscribe,,,,6,6,
+156h_3min,no_commitment,conditional_allowed,all,LongScribe Free + one-time top-up (usage),10.00,estimate_open_limits,6,6,LongScribe
+156h_3min,no_commitment,conditional_allowed,without_longscribe,TurboScribe Unlimited (monthly),20.00,estimate_open_limits,6,6,TurboScribe
+156h_3min,no_commitment,documented_only,all,UniScribe Pro (monthly),70.00,estimate,6,6,UniScribe
+156h_3min,no_commitment,documented_only,without_longscribe,UniScribe Pro (monthly),70.00,estimate,6,6,UniScribe
+156h_3min,any_billing,conditional_allowed,all,LongScribe Free + one-time top-up (usage),10.00,estimate_open_limits,6,6,LongScribe
+156h_3min,any_billing,conditional_allowed,without_longscribe,Transcript LOL Unlimited (annual),10.00,estimate_open_limits,6,6,Transcript LOL
+156h_3min,any_billing,documented_only,all,UniScribe Pro (annual),58.00,estimate,6,6,UniScribe
+156h_3min,any_billing,documented_only,without_longscribe,UniScribe Pro (annual),58.00,estimate,6,6,UniScribe
+156h_15min,no_commitment,conditional_allowed,all,LongScribe Free + one-time top-up (usage),10.00,estimate_open_limits,6,6,LongScribe
+156h_15min,no_commitment,conditional_allowed,without_longscribe,TurboScribe Unlimited (monthly),20.00,estimate_open_limits,6,6,TurboScribe
+156h_15min,no_commitment,documented_only,all,UniScribe Pro (monthly),70.00,estimate,6,6,UniScribe
+156h_15min,no_commitment,documented_only,without_longscribe,UniScribe Pro (monthly),70.00,estimate,6,6,UniScribe
+156h_15min,any_billing,conditional_allowed,all,LongScribe Free + one-time top-up (usage),10.00,estimate_open_limits,6,6,LongScribe
+156h_15min,any_billing,conditional_allowed,without_longscribe,Transcript LOL Unlimited (annual),10.00,estimate_open_limits,6,6,Transcript LOL
+156h_15min,any_billing,documented_only,all,UniScribe Pro (annual),58.00,estimate,6,6,UniScribe
+156h_15min,any_billing,documented_only,without_longscribe,UniScribe Pro (annual),58.00,estimate,6,6,UniScribe
+156h_30min,no_commitment,conditional_allowed,all,LongScribe Free + one-time top-up (usage),10.00,estimate_open_limits,6,6,LongScribe
+156h_30min,no_commitment,conditional_allowed,without_longscribe,Transcribethis.io Standard (monthly),19.99,estimate_open_limits,6,3,Transcribethis.io; TurboScribe
+156h_30min,no_commitment,documented_only,all,UniScribe Pro (monthly),70.00,estimate,6,6,UniScribe
+156h_30min,no_commitment,documented_only,without_longscribe,UniScribe Pro (monthly),70.00,estimate,6,6,UniScribe
+156h_30min,any_billing,conditional_allowed,all,Transcribethis.io Standard (annual),8.33,estimate_open_limits,6,3,LongScribe; Transcribethis.io
+156h_30min,any_billing,conditional_allowed,without_longscribe,Transcribethis.io Standard (annual),8.33,estimate_open_limits,6,3,Transcribethis.io; Transcript LOL
+156h_30min,any_billing,documented_only,all,UniScribe Pro (annual),58.00,estimate,6,6,UniScribe
+156h_30min,any_billing,documented_only,without_longscribe,UniScribe Pro (annual),58.00,estimate,6,6,UniScribe
+156h_60min,no_commitment,conditional_allowed,all,LongScribe Free + one-time top-up (usage),10.00,estimate_open_limits,6,6,LongScribe
+156h_60min,no_commitment,conditional_allowed,without_longscribe,Transcribethis.io Standard (monthly),19.99,estimate_open_limits,6,3,Transcribethis.io; TurboScribe
+156h_60min,no_commitment,documented_only,all,UniScribe Pro (monthly),70.00,estimate,6,6,UniScribe
+156h_60min,no_commitment,documented_only,without_longscribe,UniScribe Pro (monthly),70.00,estimate,6,6,UniScribe
+156h_60min,any_billing,conditional_allowed,all,Transcribethis.io Standard (annual),8.33,estimate_open_limits,6,3,LongScribe; Transcribethis.io
+156h_60min,any_billing,conditional_allowed,without_longscribe,Transcribethis.io Standard (annual),8.33,estimate_open_limits,6,3,Transcribethis.io; Transcript LOL
+156h_60min,any_billing,documented_only,all,UniScribe Pro (annual),58.00,estimate,6,6,UniScribe
+156h_60min,any_billing,documented_only,without_longscribe,UniScribe Pro (annual),58.00,estimate,6,6,UniScribe
+156h_180min,no_commitment,conditional_allowed,all,LongScribe Premium Pro (monthly),14.99,estimate_open_limits,6,4,LongScribe
+156h_180min,no_commitment,conditional_allowed,without_longscribe,Transcribethis.io Standard (monthly),19.99,estimate_open_limits,6,3,Transcribethis.io; TurboScribe
+156h_180min,no_commitment,documented_only,all,UniScribe Pro (monthly),70.00,estimate,6,6,UniScribe
+156h_180min,no_commitment,documented_only,without_longscribe,UniScribe Pro (monthly),70.00,estimate,6,6,UniScribe
+156h_180min,any_billing,conditional_allowed,all,Transcribethis.io Standard (annual),8.33,estimate_open_limits,6,3,LongScribe; Transcribethis.io; Transcript LOL
+156h_180min,any_billing,conditional_allowed,without_longscribe,Transcribethis.io Standard (annual),8.33,estimate_open_limits,6,3,Transcribethis.io; Transcript LOL
+156h_180min,any_billing,documented_only,all,UniScribe Pro (annual),58.00,estimate,6,6,UniScribe
+156h_180min,any_billing,documented_only,without_longscribe,UniScribe Pro (annual),58.00,estimate,6,6,UniScribe
+156h_360min,no_commitment,conditional_allowed,all,LongScribe Premium Pro (monthly),14.99,estimate_open_limits,6,6,LongScribe
+156h_360min,no_commitment,conditional_allowed,without_longscribe,TurboScribe Unlimited (monthly),20.00,estimate_open_limits,6,6,TurboScribe
+156h_360min,no_commitment,documented_only,all,,,,6,6,
+156h_360min,no_commitment,documented_only,without_longscribe,,,,6,6,
+156h_360min,any_billing,conditional_allowed,all,Transcript LOL Unlimited (annual),10.00,estimate_open_limits,6,6,Transcript LOL
+156h_360min,any_billing,conditional_allowed,without_longscribe,Transcript LOL Unlimited (annual),10.00,estimate_open_limits,6,6,Transcript LOL
+156h_360min,any_billing,documented_only,all,,,,6,6,
+156h_360min,any_billing,documented_only,without_longscribe,,,,6,6,
+300h_3min,no_commitment,conditional_allowed,all,LongScribe Free + one-time top-up (usage),20.00,estimate_open_limits,6,6,LongScribe
+300h_3min,no_commitment,conditional_allowed,without_longscribe,TurboScribe Unlimited (monthly),20.00,estimate_open_limits,6,6,TurboScribe
+300h_3min,no_commitment,documented_only,all,UniScribe Pro (monthly),110.00,estimate,6,6,UniScribe
+300h_3min,no_commitment,documented_only,without_longscribe,UniScribe Pro (monthly),110.00,estimate,6,6,UniScribe
+300h_3min,any_billing,conditional_allowed,all,Transcript LOL Unlimited (annual),10.00,estimate_open_limits,6,6,Transcript LOL
+300h_3min,any_billing,conditional_allowed,without_longscribe,Transcript LOL Unlimited (annual),10.00,estimate_open_limits,6,6,Transcript LOL
+300h_3min,any_billing,documented_only,all,UniScribe Pro (annual),98.00,estimate,6,6,UniScribe
+300h_3min,any_billing,documented_only,without_longscribe,UniScribe Pro (annual),98.00,estimate,6,6,UniScribe
+300h_15min,no_commitment,conditional_allowed,all,LongScribe Premium Pro (monthly),14.99,estimate_open_limits,6,6,LongScribe
+300h_15min,no_commitment,conditional_allowed,without_longscribe,TurboScribe Unlimited (monthly),20.00,estimate_open_limits,6,6,TurboScribe
+300h_15min,no_commitment,documented_only,all,UniScribe Pro (monthly),110.00,estimate,6,6,UniScribe
+300h_15min,no_commitment,documented_only,without_longscribe,UniScribe Pro (monthly),110.00,estimate,6,6,UniScribe
+300h_15min,any_billing,conditional_allowed,all,Transcript LOL Unlimited (annual),10.00,estimate_open_limits,6,6,Transcript LOL
+300h_15min,any_billing,conditional_allowed,without_longscribe,Transcript LOL Unlimited (annual),10.00,estimate_open_limits,6,6,Transcript LOL
+300h_15min,any_billing,documented_only,all,UniScribe Pro (annual),98.00,estimate,6,6,UniScribe
+300h_15min,any_billing,documented_only,without_longscribe,UniScribe Pro (annual),98.00,estimate,6,6,UniScribe
+300h_30min,no_commitment,conditional_allowed,all,LongScribe Premium Pro (monthly),14.99,estimate_open_limits,6,6,LongScribe
+300h_30min,no_commitment,conditional_allowed,without_longscribe,Transcribethis.io Standard (monthly),19.99,estimate_open_limits,6,3,Transcribethis.io; TurboScribe
+300h_30min,no_commitment,documented_only,all,UniScribe Pro (monthly),110.00,estimate,6,6,UniScribe
+300h_30min,no_commitment,documented_only,without_longscribe,UniScribe Pro (monthly),110.00,estimate,6,6,UniScribe
+300h_30min,any_billing,conditional_allowed,all,Transcribethis.io Standard (annual),8.33,estimate_open_limits,6,3,Transcribethis.io; Transcript LOL
+300h_30min,any_billing,conditional_allowed,without_longscribe,Transcribethis.io Standard (annual),8.33,estimate_open_limits,6,3,Transcribethis.io; Transcript LOL
+300h_30min,any_billing,documented_only,all,UniScribe Pro (annual),98.00,estimate,6,6,UniScribe
+300h_30min,any_billing,documented_only,without_longscribe,UniScribe Pro (annual),98.00,estimate,6,6,UniScribe
+300h_60min,no_commitment,conditional_allowed,all,LongScribe Premium Pro (monthly),14.99,estimate_open_limits,6,6,LongScribe
+300h_60min,no_commitment,conditional_allowed,without_longscribe,Transcribethis.io Standard (monthly),19.99,estimate_open_limits,6,3,Transcribethis.io; TurboScribe
+300h_60min,no_commitment,documented_only,all,UniScribe Pro (monthly),110.00,estimate,6,6,UniScribe
+300h_60min,no_commitment,documented_only,without_longscribe,UniScribe Pro (monthly),110.00,estimate,6,6,UniScribe
+300h_60min,any_billing,conditional_allowed,all,Transcribethis.io Standard (annual),8.33,estimate_open_limits,6,3,Transcribethis.io; Transcript LOL
+300h_60min,any_billing,conditional_allowed,without_longscribe,Transcribethis.io Standard (annual),8.33,estimate_open_limits,6,3,Transcribethis.io; Transcript LOL
+300h_60min,any_billing,documented_only,all,UniScribe Pro (annual),98.00,estimate,6,6,UniScribe
+300h_60min,any_billing,documented_only,without_longscribe,UniScribe Pro (annual),98.00,estimate,6,6,UniScribe
+300h_180min,no_commitment,conditional_allowed,all,LongScribe Premium Pro (monthly),14.99,estimate_open_limits,6,6,LongScribe
+300h_180min,no_commitment,conditional_allowed,without_longscribe,Transcribethis.io Standard (monthly),19.99,estimate_open_limits,6,3,Transcribethis.io; TurboScribe
+300h_180min,no_commitment,documented_only,all,UniScribe Pro (monthly),110.00,estimate,6,6,UniScribe
+300h_180min,no_commitment,documented_only,without_longscribe,UniScribe Pro (monthly),110.00,estimate,6,6,UniScribe
+300h_180min,any_billing,conditional_allowed,all,Transcribethis.io Standard (annual),8.33,estimate_open_limits,6,3,Transcribethis.io; Transcript LOL
+300h_180min,any_billing,conditional_allowed,without_longscribe,Transcribethis.io Standard (annual),8.33,estimate_open_limits,6,3,Transcribethis.io; Transcript LOL
+300h_180min,any_billing,documented_only,all,UniScribe Pro (annual),98.00,estimate,6,6,UniScribe
+300h_180min,any_billing,documented_only,without_longscribe,UniScribe Pro (annual),98.00,estimate,6,6,UniScribe
+300h_360min,no_commitment,conditional_allowed,all,LongScribe Premium Pro (monthly),14.99,estimate_open_limits,6,6,LongScribe
+300h_360min,no_commitment,conditional_allowed,without_longscribe,TurboScribe Unlimited (monthly),20.00,estimate_open_limits,6,6,TurboScribe
+300h_360min,no_commitment,documented_only,all,,,,6,6,
+300h_360min,no_commitment,documented_only,without_longscribe,,,,6,6,
+300h_360min,any_billing,conditional_allowed,all,Transcript LOL Unlimited (annual),10.00,estimate_open_limits,6,6,Transcript LOL
+300h_360min,any_billing,conditional_allowed,without_longscribe,Transcript LOL Unlimited (annual),10.00,estimate_open_limits,6,6,Transcript LOL
+300h_360min,any_billing,documented_only,all,,,,6,6,
+300h_360min,any_billing,documented_only,without_longscribe,,,,6,6,
+300h_600min,no_commitment,conditional_allowed,all,LongScribe Premium Pro (monthly),14.99,estimate_open_limits,6,6,LongScribe
+300h_600min,no_commitment,conditional_allowed,without_longscribe,TurboScribe Unlimited (monthly),20.00,estimate_open_limits,6,6,TurboScribe
+300h_600min,no_commitment,documented_only,all,,,,6,6,
+300h_600min,no_commitment,documented_only,without_longscribe,,,,6,6,
+300h_600min,any_billing,conditional_allowed,all,Transcript LOL Unlimited (annual),10.00,estimate_open_limits,6,6,Transcript LOL
+300h_600min,any_billing,conditional_allowed,without_longscribe,Transcript LOL Unlimited (annual),10.00,estimate_open_limits,6,6,Transcript LOL
+300h_600min,any_billing,documented_only,all,,,,6,6,
+300h_600min,any_billing,documented_only,without_longscribe,,,,6,6,
+20h_400min,no_commitment,conditional_allowed,all,LongScribe Premium (monthly),9.99,estimate_open_limits,6,6,LongScribe
+20h_400min,no_commitment,conditional_allowed,without_longscribe,Transkriptor Pro (monthly),19.99,estimate_open_limits,6,6,Transkriptor
+20h_400min,no_commitment,documented_only,all,,,,6,6,
+20h_400min,no_commitment,documented_only,without_longscribe,,,,6,6,
+20h_400min,any_billing,conditional_allowed,all,Transkriptor Pro (annual),8.33,estimate_open_limits,6,6,Transkriptor
+20h_400min,any_billing,conditional_allowed,without_longscribe,Transkriptor Pro (annual),8.33,estimate_open_limits,6,6,Transkriptor
+20h_400min,any_billing,documented_only,all,,,,6,6,
+20h_400min,any_billing,documented_only,without_longscribe,,,,6,6,

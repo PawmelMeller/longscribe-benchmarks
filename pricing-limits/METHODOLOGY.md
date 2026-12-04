@@ -1,4 +1,4 @@
-# Methodology — version 1.3.0
+# Methodology — version 1.4.0
 
 ## Question
 
@@ -69,8 +69,11 @@ assumed because language support differs.
    never expire, UniScribe's last 90 days).
 5. **Flags.** A numeric result is `estimate` when every relevant limit is published and
    `estimate_open_limits` (†) when at least one is not: a per-file duration limit, or a fair-use cap
-   on a plan advertised as unlimited or without a minute pool. LongScribe's per-file duration is
-   known from code (no cap beyond the minute budget).
+   on a plan advertised as unlimited or without a minute pool (`minute_pool = none_published`).
+   LongScribe's per-file duration is known only from its own code and is not printed on its pricing
+   page, so since 1.2.0 it is treated as unpublished like any other vendor's: every numeric result
+   of LongScribe's standard plans is †. (Versions 1.2.0 and 1.3.0 of this file still carried the
+   1.1.0 sentence here; the blind replication found it. The results always followed the 1.2.0 rule.)
 6. **Separate tiers.** LongScribe Accurate (3 plan minutes per audio minute) and High Accuracy are
    priced but reported as `separate_tier` and never enter the summaries.
 7. **Summaries** take each product's lowest numeric result, preferring `estimate` over † on ties,
@@ -83,6 +86,39 @@ assumed because language support differs.
    used at the pack's per-minute rate, the unused minutes and the vendor's stated validity. Later
    use of carried-over minutes is not modeled.
 
+## Evaluation order and edge rules (stated in 1.4.0)
+
+These rules were always applied by the code; 1.4.0 writes them down because the blind replication
+(below) had to guess them. Each item names the replication note (`replication/replication_notes.md`).
+
+- **Order (all notes).** Gates first (`excluded`), then the separate-tier rule, then unpublished
+  terms (`unknown`), then cost and the † flag. A plan that is not costed can therefore still be
+  `excluded` where it breaks a published limit.
+- **Limits met exactly pass** (G13): a gate fails only when the workload is strictly above it.
+- **Lifetime and one-time allowances** (G2, G8): a lifetime file cap or a one-time trial cannot
+  sustain a recurring monthly workload, so the plan is `excluded` on every workload.
+- **LongScribe Free + one-time top-up** (G3): the 3-recording cap is lifted only by a positive pack
+  balance. In the modeled month one $10 pack is bought when the workload has more than 3 recordings
+  or more than 1,000 minutes (packs = ceil(excess minutes / 10,000), at least 1); otherwise the
+  cost is $0. The 90 MB upload cap still applies.
+- **Annual pools** (G4): monthly cost = (annual invoice + overage on 12 × monthly demand beyond the
+  pool) / 12.
+- **Paid plan over its pool with no overage price** (G5): `unknown`, not `excluded` (the vendor may
+  sell more minutes at a price we cannot see). A free plan over its allowance is `excluded`.
+- **† triggers** (G6): only an empty `max_file_minutes` or `minute_pool = none_published`. Free plans
+  with `minute_pool = bounded_by_file_limits` are not †, because their daily and per-file caps bound
+  the month. An unpublished per-file size or file-count limit does not make a result †: no product
+  is assumed to have one. This is a choice; see the sensitivity grid.
+- **Export, seats, unresolved billing** (G7, G9, G10): Notta Free is excluded for lacking transcript
+  export; Transkriptor Team and Notta Business are `unknown` (minimum seats not published); billing
+  `unresolved` and `quota_period = unpublished` are `unknown`.
+- **Rounding** (G11, G12): Decimal throughout, one half-up rounding to cents at the end; annual base
+  = invoice / commitment months; whole packs = ceil(excess / block); prorated = excess × price / block.
+- **Separate tiers** (G15): Accurate mode consumes 3 plan minutes per audio minute, including pack
+  minutes; High Accuracy = $24.99 plus $12.99 per 1,000 minutes beyond 2,000.
+- **Not modeled** (G14, G16): concurrency notes ("one file at a time"); whether credits are granted
+  upfront or monthly (with even demand and prorated overage the cost is the same).
+
 ## Sensitivity analysis (1.3.0, post-hoc)
 
 `scripts/sensitivity.py` re-runs the unchanged model with one assumption changed at a time: 64 and
@@ -90,6 +126,40 @@ assumed because language support differs.
 bind); only fully documented results counted; LongScribe removed. It reports the plan statuses
 that change, the per-product summary cells that change (`sensitivity_cell_changes.csv` lists each),
 and the cheapest overall and cheapest paid plan for the seven reference workloads.
+
+## Combined robustness grid (1.4.0, post-hoc)
+
+`scripts/robustness.py` runs every combination of size assumption (64/128/192 kbit/s), upload
+schedule (even / one day), evidence rule (conditional allowed / documented only) and product set
+(all / without LongScribe), 24 variants, on all 42 workloads with and without annual billing, and
+records the cheapest paid plan (cost above $0) in each (`results/robustness_grid.csv`,
+`results/robustness_stability.csv`). It also runs two further checks:
+
+- **LongScribe public-only.** The five LongScribe values known only from its code are blanked, as
+  for any vendor's unprinted limit (`results/longscribe_public_only.csv`).
+- **Tax variants.** Hypothetical rates of 0/19/23/27% are applied to every price, and also only to
+  the two products whose pages say prices exclude tax (`results/tax_variants.csv`). The rates are
+  illustrative.
+
+## Plan-attribution audit (1.4.0)
+
+`scripts/attribution_audit.py` checks that each of the 384 checked values (159 prices, 225 limits)
+belongs to the plan it is recorded for, not only that it is printed on the page. For every
+occurrence of the value on the captured page it finds the plan name printed nearest before it
+(within 1,500 characters). Values whose nearest name is another plan (comparison tables, "Everything
+in Basic, plus") were reviewed by reading the page. The verdict and reasoning are in
+`evidence/attribution_review.csv`. The reviewer was an AI assistant (Claude), not an independent
+human. Values confirmed in a rendered page or archive copy are attributed by their recorded
+excerpt; derived values are arithmetic on checked values.
+
+## Blind replication (1.4.0)
+
+A separate AI agent (Claude, a new session) re-implemented the model from `METHODOLOGY.md` 1.3.0,
+`data/plans.csv` and `data/scenarios.csv` only, without the code or any result (`replication/`).
+`scripts/replication_compare.py` compares its output with the published results
+(`results/replication_comparison.csv`, `results/replication_summary.csv`). The agent listed 17
+points where the text was silent or ambiguous; the rules it guessed are now stated above. This is a
+technical replication by an AI agent, not an independent human or peer review.
 
 ## Twelve-month view (1.3.0, post-hoc)
 
@@ -137,8 +207,11 @@ repository root.
 
 - List prices and published limits only: no tax, currency conversion, regional pricing, checkout,
   real entitlement, throughput, fair-use enforcement or quality.
-- The sensitivity analysis, the twelve-month view and the transparency table were designed after
-  the first results were known; they are supplementary and do not change the main results.
+- The sensitivity analysis, the robustness grid, the twelve-month view and the transparency table
+  were designed after the first results were known; they are supplementary and do not change the
+  main results.
+- The plan-attribution review and the blind replication were done by AI assistants. They check
+  consistency and documentation, not the truth of the vendors' pages.
 - Evidence is asymmetric: LongScribe from code, competitors from public pages.
 - A competitor's unpublished limit can make its number too optimistic; an unpublished generous
   allowance can make it too pessimistic.

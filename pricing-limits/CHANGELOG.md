@@ -1,5 +1,41 @@
 # Changelog
 
+## 1.4.0 — 2026-12-04
+
+Checks and documentation. No price, limit, modeled cost or status changed.
+
+- **Plan-attribution audit** (`scripts/attribution_audit.py`, `evidence/attribution_audit.csv`,
+  `evidence/attribution_review.csv`): all 384 checked values (159 prices, 225 limits) are tied to
+  their plan, not only found on the page. 287 by the nearest printed plan name; 55 in comparison
+  tables or "Everything in X, plus" lists, reviewed by reading the page with the reasoning
+  recorded; 21 by the recorded rendered-page or archive excerpt; 16 derived; 5 LongScribe values
+  with no public source. None was attributed to the wrong plan. The review was done by an AI
+  assistant. Transcribethis.io names its paid plans differently on its cards (Standard, Premium)
+  and in its annual billing note (Pro, Business).
+- **Blind replication** (`replication/`, `scripts/replication_compare.py`,
+  `results/replication_*.csv`): a separate AI agent re-implemented the model from METHODOLOGY 1.3.0
+  and the two input files only. All 2,605 costs match to the cent; 4,259 of 4,368 statuses match.
+  The 109 others are LongScribe results: METHODOLOGY step 5 still carried the 1.1.0 sentence that
+  LongScribe's per-file duration counts as published. Fixed. The agent's 17 notes on unstated rules
+  are now written in METHODOLOGY ("Evaluation order and edge rules").
+- **Combined robustness grid** (`scripts/robustness.py`, `results/robustness_*.csv`): 24
+  combinations of size assumption, upload schedule, evidence rule and product set on all 42
+  workloads. The cheapest fully documented paid plan is the same in all size x schedule variants for
+  84 of 84 workload cells (conditional: 71 of 84); the two evidence rules agree on 12 of 84 (in 43 of
+  the 72 others the conditional pick is LongScribe; without LongScribe they agree on 21 of 84).
+- **LongScribe public-only variant** (`results/longscribe_public_only.csv`): its five code-only
+  values blanked. 23 High Accuracy results become "not costed"; no standard result or summary cell
+  changes.
+- **Tax variants** (`results/tax_variants.csv`): 0/19/23/27% on every price never changes the
+  cheapest plan; on only the two products that state prices exclude tax, 0, 3 and 3 of 14 cells
+  change at 19, 23 and 27%.
+- **Page checks** (`scripts/check_page.py`, `results/page_checks.csv`): 24 static SEO,
+  structured-data and accessibility checks. Fixed: page title shortened to 62 characters, meta
+  description to 157, the disclosure heading level (h1 then h3), and 11 tables without an
+  accessible name (now labelled by their section heading).
+- New headline finding: counting only fully documented results changes 234 of 308 per-product
+  summary cells (76%).
+
 ## 1.3.0 — 2026-12-04
 
 Checks and context. No price, limit, modeled cost or status changed.

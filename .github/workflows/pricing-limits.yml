@@ -26,8 +26,12 @@ jobs:
           python scripts/audit_independent.py
           python scripts/sensitivity.py
           python scripts/twelve_months.py
+          python scripts/robustness.py
+          python replication/replicate.py
+          python scripts/replication_compare.py
           python scripts/transparency.py
           python scripts/render_report.py
+          python scripts/check_page.py
           python scripts/package.py
           git diff --exit-code
       - name: Checksums

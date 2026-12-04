@@ -38,6 +38,16 @@ SITE_FILES = {
     "results/sensitivity_variants.csv": "sensitivity_variants.csv",
     "results/sensitivity_cell_changes.csv": "sensitivity_cell_changes.csv",
     "results/twelve_month_costs.csv": "twelve_month_costs.csv",
+    "evidence/attribution_audit.csv": "attribution_audit.csv",
+    "evidence/attribution_review.csv": "attribution_review.csv",
+    "results/robustness_overview.csv": "robustness_overview.csv",
+    "results/robustness_stability.csv": "robustness_stability.csv",
+    "results/robustness_grid.csv": "robustness_grid.csv",
+    "results/longscribe_public_only.csv": "longscribe_public_only.csv",
+    "results/tax_variants.csv": "tax_variants.csv",
+    "results/replication_summary.csv": "replication_summary.csv",
+    "results/replication_comparison.csv": "replication_comparison.csv",
+    "results/page_checks.csv": "page_checks.csv",
     "CITATION.cff": "CITATION.cff",
 }
 
