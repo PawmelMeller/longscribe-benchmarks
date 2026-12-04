@@ -387,7 +387,7 @@
   </form>
   <p id="calc-summary" class="small" aria-live="polite"></p>
   <div class="scroll" id="calc-wrap" hidden><table id="calc-out"><thead><tr><th scope="col">Product</th><th scope="col">Plan</th><th scope="col">Billing</th><th class="n" scope="col">Monthly cost</th><th scope="col">Status</th><th scope="col">Why</th></tr></thead><tbody></tbody></table></div>
-  <noscript><p class="small">The calculator needs JavaScript. All results are in the tables above and in <a href="scenario_results.csv">scenario_results.csv</a>.</p></noscript>
+  <noscript><p class="small">The calculator needs JavaScript. All results are in the tables above and in <a href="scenario_results.csv?v=1.2.0">scenario_results.csv</a>.</p></noscript>
 </section>
 
 <section id="free-plans">
@@ -407,7 +407,7 @@
   <h3 id="pack-cost-split">One-time packs: purchase versus minutes used</h3>
   <p>The cost tables count a pack in the month it is bought (cash outlay). A non-expiring pack keeps its unused minutes, so the same purchase can also be read as the value of the minutes actually used. Both views for LongScribe's Free plan plus a $10 pack:</p>
   <div class="scroll"><table id="table-pack-split"><thead><tr><th scope="col">Workload</th><th class="n" scope="col">Bought this month</th><th class="n" scope="col">Value of minutes used</th><th class="n" scope="col">Pack minutes used</th><th class="n" scope="col">Minutes left</th><th scope="col">Unused minutes</th></tr></thead><tbody><tr><td>5h · 60min</td><td class="n">$10.00</td><td class="n">$0.00</td><td class="n">0</td><td class="n">10,000</td><td>no expiry</td></tr><tr><td>20h · 60min</td><td class="n">$10.00</td><td class="n">$0.20</td><td class="n">200</td><td class="n">9,800</td><td>no expiry</td></tr><tr><td>50h · 60min</td><td class="n">$10.00</td><td class="n">$2.00</td><td class="n">2,000</td><td class="n">8,000</td><td>no expiry</td></tr><tr><td>100h · 60min</td><td class="n">$10.00</td><td class="n">$5.00</td><td class="n">5,000</td><td class="n">5,000</td><td>no expiry</td></tr><tr><td>300h · 60min</td><td class="n">$20.00</td><td class="n">$17.00</td><td class="n">17,000</td><td class="n">3,000</td><td>no expiry</td></tr></tbody></table></div>
-  <p class="small">The same split for every pack-based plan (LongScribe top-ups, UniScribe 90-day packs, Maestra pay-as-you-go) is in <a href="pack_cost_split.csv">pack_cost_split.csv</a>. Later use of carried-over minutes is not modeled, because it depends on future months.</p>
+  <p class="small">The same split for every pack-based plan (LongScribe top-ups, UniScribe 90-day packs, Maestra pay-as-you-go) is in <a href="pack_cost_split.csv?v=1.2.0">pack_cost_split.csv</a>. Later use of carried-over minutes is not modeled, because it depends on future months.</p>
   <h3 id="accurate-mode">Accurate mode capacity</h3>
   <div class="scroll"><table><thead><tr><th scope="col">Plan</th><th scope="col">Mode</th><th scope="col">Price, USD</th><th scope="col">Plan minutes per audio minute</th><th scope="col">Audio minutes included</th></tr></thead><tbody><tr><td>Premium</td><td>Standard</td><td>9.99</td><td>1</td><td>5000</td></tr><tr><td>Premium</td><td>Accurate</td><td>9.99</td><td>3</td><td>1666</td></tr><tr><td>Premium Pro</td><td>Standard</td><td>14.99</td><td>1</td><td>20000</td></tr><tr><td>Premium Pro</td><td>Accurate</td><td>14.99</td><td>3</td><td>6666</td></tr></tbody></table></div>
   <p class="small">Accurate and High Accuracy are listed as separate tiers in the results and never enter the comparison tables. Compare current plans on the <a href="/pricing">LongScribe pricing page</a>; for a buyer's guide to pricing models see <a href="/transcription-software-pricing">transcription software pricing</a>.</p>
@@ -435,8 +435,8 @@
 
 <section id="evidence">
   <h2>Source evidence archive</h2>
-  <p>On 2026-12-04 (from 18:52 UTC) we fetched each of the 28 public source URLs once, without login or cookies, and recorded the HTTP status, the final URL and SHA-256 hashes of the raw response and of its extracted text (<a href="capture_manifest.csv">capture_manifest.csv</a>). The copies themselves are third-party pages and are kept locally, not redistributed; the hashes let anyone holding a copy check it. The captures are not proof of what a page said on any earlier date.</p>
-  <p>Each price in the model was then checked against those captures (<a href="price_checks.csv">price_checks.csv</a>): 133 price fields occur in the page HTML, 10 occur only in the page as rendered in a browser after a billing toggle or behind a block of automated requests (<a href="browser_checks.csv">browser_checks.csv</a>), and 16 are derived from a printed price (an annual invoice divided by 12, or 12 × a printed monthly equivalent). No price field is unaccounted for.</p>
+  <p>On 2026-12-04 (from 18:52 UTC) we fetched each of the 28 public source URLs once, without login or cookies, and recorded the HTTP status, the final URL and SHA-256 hashes of the raw response and of its extracted text (<a href="capture_manifest.csv?v=1.2.0">capture_manifest.csv</a>). The copies themselves are third-party pages and are kept locally, not redistributed; the hashes let anyone holding a copy check it. The captures are not proof of what a page said on any earlier date.</p>
+  <p>Each price in the model was then checked against those captures (<a href="price_checks.csv?v=1.2.0">price_checks.csv</a>): 133 price fields occur in the page HTML, 10 occur only in the page as rendered in a browser after a billing toggle or behind a block of automated requests (<a href="browser_checks.csv?v=1.2.0">browser_checks.csv</a>), and 16 are derived from a printed price (an annual invoice divided by 12, or 12 × a printed monthly equivalent). No price field is unaccounted for.</p>
 </section>
 
 <section id="transparency">
@@ -454,7 +454,7 @@
     <li><strong>Statuses.</strong> <em>estimate</em>: every relevant limit is published. <em>estimate †</em>: a price exists but a relevant limit (per-file duration, fair use) is not published. <em>unknown</em>: allowance, billing cadence, seat terms or overage price not published. <em>excluded</em>: a published limit fails. <em>separate tier</em>: a different transcription mode (LongScribe Accurate, High Accuracy). Since 1.2.0 the summary tables show <em>estimate</em> results (fully documented) and <em>estimate †</em> results (conditional) in separate tables.</li>
     <li><strong>Summary tables</strong> pick each product's lowest numeric result, preferring a fully published estimate on ties. They are per-product minimums under the model, not a ranking of products.</li>
     <li><strong>Checks.</strong> An independent script recomputes all 2,488 numeric costs and every gate from the CSV files alone; 4,368 results, 0 disagreements. Tests pin the audit findings, and a fresh build must reproduce the committed files byte for byte.</li>
-    <li><strong>Sources.</strong> 23 of 28 source rows were confirmed or corrected on 2026-12-04, four of them in a browser because automated fetching was blocked. See <a href="sources.csv">sources.csv</a> and the <a href="#evidence">evidence archive</a>.</li>
+    <li><strong>Sources.</strong> 23 of 28 source rows were confirmed or corrected on 2026-12-04, four of them in a browser because automated fetching was blocked. See <a href="sources.csv?v=1.2.0">sources.csv</a> and the <a href="#evidence">evidence archive</a>.</li>
   </ul>
 </section>
 
@@ -490,12 +490,12 @@
 <section id="downloads" aria-labelledby="downloads-h">
   <h2 id="downloads-h">Downloads</h2>
   <ul>
-    <li><a href="plans.csv" download>plans.csv</a>: 104 plan inputs with limits, notes and source URLs.</li>
-    <li><a href="scenario_results.csv" download>scenario_results.csv</a> and <a href="scenario_results.json">scenario_results.json</a>: all 4,368 plan × workload results with status and reason.</li>
-    <li><a href="summary_documented_no_commitment.csv" download>summary_documented_no_commitment.csv</a>, <a href="summary_documented_any_billing.csv" download>summary_documented_any_billing.csv</a>: fully documented summary tables. <a href="summary_no_commitment.csv" download>summary_no_commitment.csv</a>, <a href="summary_any_billing.csv" download>summary_any_billing.csv</a>: the same including conditional estimates.</li>
-    <li><a href="pack_cost_split.csv" download>pack_cost_split.csv</a>: pack purchases split into minutes used and left. <a href="pricing_transparency.csv" download>pricing_transparency.csv</a>: supplementary transparency table.</li>
-    <li><a href="capture_manifest.csv" download>capture_manifest.csv</a>, <a href="price_checks.csv" download>price_checks.csv</a>, <a href="browser_checks.csv" download>browser_checks.csv</a>: source evidence archive.</li>
-    <li><a href="sources.csv" download>sources.csv</a>, <a href="longscribe_audit.csv" download>longscribe_audit.csv</a>, <a href="scenarios.csv" download>scenarios.csv</a>. <a href="CITATION.cff" download>CITATION.cff</a>. <a href="SHA256SUMS">SHA256SUMS</a>.</li>
+    <li><a href="plans.csv?v=1.2.0" download>plans.csv</a>: 104 plan inputs with limits, notes and source URLs.</li>
+    <li><a href="scenario_results.csv?v=1.2.0" download>scenario_results.csv</a> and <a href="scenario_results.json?v=1.2.0">scenario_results.json</a>: all 4,368 plan × workload results with status and reason.</li>
+    <li><a href="summary_documented_no_commitment.csv?v=1.2.0" download>summary_documented_no_commitment.csv</a>, <a href="summary_documented_any_billing.csv?v=1.2.0" download>summary_documented_any_billing.csv</a>: fully documented summary tables. <a href="summary_no_commitment.csv?v=1.2.0" download>summary_no_commitment.csv</a>, <a href="summary_any_billing.csv?v=1.2.0" download>summary_any_billing.csv</a>: the same including conditional estimates.</li>
+    <li><a href="pack_cost_split.csv?v=1.2.0" download>pack_cost_split.csv</a>: pack purchases split into minutes used and left. <a href="pricing_transparency.csv?v=1.2.0" download>pricing_transparency.csv</a>: supplementary transparency table.</li>
+    <li><a href="capture_manifest.csv?v=1.2.0" download>capture_manifest.csv</a>, <a href="price_checks.csv?v=1.2.0" download>price_checks.csv</a>, <a href="browser_checks.csv?v=1.2.0" download>browser_checks.csv</a>: source evidence archive.</li>
+    <li><a href="sources.csv?v=1.2.0" download>sources.csv</a>, <a href="longscribe_audit.csv?v=1.2.0" download>longscribe_audit.csv</a>, <a href="scenarios.csv?v=1.2.0" download>scenarios.csv</a>. <a href="CITATION.cff?v=1.2.0" download>CITATION.cff</a>. <a href="SHA256SUMS?v=1.2.0">SHA256SUMS</a>.</li>
     <li><a href="https://github.com/PawmelMeller/longscribe-benchmarks/tree/ai-transcription-pricing-benchmark-2026-v1.2.0/pricing-limits">Repository release ai-transcription-pricing-benchmark-2026-v1.2.0</a>: model, independent audit, tests and methodology (Python standard library).</li>
     <li><a href="https://huggingface.co/datasets/LongScribe/ai-transcription-pricing-benchmark-2026">Hugging Face dataset</a>: the same CSV files with a dataset card (column descriptions, method, limitations, Python example).</li>
   </ul>
@@ -529,6 +529,6 @@
       <a href="/tools">All transcription tools</a>
     </nav>
   </footer>
-  <script src="calculator.js" defer></script>
+  <script src="calculator.js?v=1.2.0" defer></script>
 </body>
 </html>

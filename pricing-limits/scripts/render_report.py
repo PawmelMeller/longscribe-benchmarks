@@ -6,6 +6,7 @@ from __future__ import annotations
 
 import csv
 import json
+import re
 from decimal import Decimal
 from html import escape
 from pathlib import Path
@@ -693,9 +694,20 @@ def page() -> str:
 """
 
 
+def versioned_links(html: str) -> str:
+    """Append ?v=<version> to links to this release's own files (not to absolute URLs).
+
+    The CDN caches CSV, JSON and JS by URL for hours; without a version query a new release can
+    be served next to the previous release's calculator.js or CSVs, which then fail SHA256SUMS.
+    """
+    version = meta["version"]
+    return re.sub(r'(href|src)="([A-Za-z0-9_.-]+\.(?:csv|json|js|cff|md)|SHA256SUMS)"',
+                  lambda m: f'{m.group(1)}="{m.group(2)}?v={version}"', html)
+
+
 def main() -> None:
     OUT.mkdir(exist_ok=True)
-    (OUT / "index.html").write_text(page(), encoding="utf-8", newline="\n")
+    (OUT / "index.html").write_text(versioned_links(page()), encoding="utf-8", newline="\n")
     (OUT / "calculator-data.json").write_text(json.dumps(calculator_data(), separators=(",", ":"), ensure_ascii=False) + "\n",
                                               encoding="utf-8", newline="\n")
     print("report written:", OUT / "index.html")
