@@ -21,7 +21,7 @@ DESCRIPTION = ("What 22 AI transcription tools cost for 42 monthly workloads, fr
 PUBLISHED = "2026-12-04"
 REPO = "https://github.com/PawmelMeller/longscribe-benchmarks"
 RELEASE_TAG = "ai-transcription-pricing-benchmark-2026-v1.1.0"
-DOI = ""  # filled in after the Zenodo deposit, then the page is rebuilt
+DOI = "10.5281/zenodo.24837336"  # Zenodo version DOI of release 1.1.0
 
 SUMMARY_COLS = [("1h_30min", "1 h<br><span class=muted>2 × 30 min</span>"),
                 ("5h_60min", "5 h<br><span class=muted>5 × 60 min</span>"),

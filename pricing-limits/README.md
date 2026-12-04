@@ -73,7 +73,8 @@ A fresh build reproduces the committed `data/` and `results/` byte for byte (tes
 ## Cite
 
 LongScribe (2026). *AI Transcription Pricing & Free Limits Benchmark 2026.* Version 1.1.0, prices
-observed 2026-12-04. https://longscribe.com/research/ai-transcription-pricing-benchmark/ — see
+observed 2026-12-04. https://doi.org/10.5281/zenodo.24837336 — report:
+https://longscribe.com/research/ai-transcription-pricing-benchmark/ — see
 `CITATION.cff`. Data licence CC BY 4.0; vendor names and trademarks belong to their owners.
 
 ## Corrections

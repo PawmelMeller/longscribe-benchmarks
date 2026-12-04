@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.0 DOI note — 2026-12-04
+
+Release 1.1.0 is archived on Zenodo as https://doi.org/10.5281/zenodo.24837336. Only `CITATION.cff`, the
+report page and the checksums were updated to show the DOI; no data, code or result changed.
+
 ## 1.1.0 — 2026-12-04 (first public release)
 
 Version 1.0.0 was an unpublished draft. An independent audit on 2026-12-04 re-read every vendor

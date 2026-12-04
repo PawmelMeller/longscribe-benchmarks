@@ -5,6 +5,7 @@ type: dataset
 authors:
   - name: LongScribe
 version: "1.1.0"
+doi: "10.5281/zenodo.24837336"
 date-released: "2026-12-04"
 abstract: >-
   Published list prices and usage limits of 104 plan and billing variants of 22 AI
