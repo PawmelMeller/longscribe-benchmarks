@@ -1,0 +1,5 @@
+plan,mode,price_usd,plan_minutes,plan_minutes_per_audio_minute,included_audio_minutes
+Premium,Standard,9.99,5000,1,5000
+Premium,Accurate,9.99,5000,3,1666
+Premium Pro,Standard,14.99,20000,1,20000
+Premium Pro,Accurate,14.99,20000,3,6666

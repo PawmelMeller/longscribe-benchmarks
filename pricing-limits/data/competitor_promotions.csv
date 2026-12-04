@@ -1,0 +1,6 @@
+provider,plan,offer,first_month_usd,renewal_month_usd,first_year_usd,modeled,conditions,source
+ElevenLabs,Starter,"first month $1, then $6/month",1.00,6.00,67.00,no,'First-month offers ... can be used once'; banner says 'Ends December 15' (no year printed),https://elevenlabs.io/pricing
+ElevenLabs,Creator,"first month $11, then $22/month",11.00,22.00,253.00,no,can be used once; end date for this tier not stated,https://elevenlabs.io/pricing
+Otter,Pro / Business annual,50% off annual plans (Cyber Monday banner),,,,no,no end date shown; a further $4.17 Pro annual line is limited to India-issued cards,https://otter.ai/pricing
+Notta,Pro / Business,'40% OFF' badges on plan cards,,,,no,terms of the badge not stated next to it; list prices used,https://www.notta.ai/en/pricing
+Transcribethis.io,Standard / Premium,discounted paid trial $5.99 / $7.99,,,,no,FAQ says it is offered only in some places in the app,https://transcribethis.io/pricing

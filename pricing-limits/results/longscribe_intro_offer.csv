@@ -1,0 +1,43 @@
+scenario,status,first_month_usd,renewal_month_usd,first_year_usd,first_year_monthly_equivalent_usd,notes
+1h_3min,estimate,4.99,9.99,114.88,9.57,"eligible new Premium subscriber; workload within the 5,000-minute allowance"
+1h_15min,estimate,4.99,9.99,114.88,9.57,"eligible new Premium subscriber; workload within the 5,000-minute allowance"
+1h_30min,estimate,4.99,9.99,114.88,9.57,"eligible new Premium subscriber; workload within the 5,000-minute allowance"
+1h_60min,estimate,4.99,9.99,114.88,9.57,"eligible new Premium subscriber; workload within the 5,000-minute allowance"
+5h_3min,estimate,4.99,9.99,114.88,9.57,"eligible new Premium subscriber; workload within the 5,000-minute allowance"
+5h_15min,estimate,4.99,9.99,114.88,9.57,"eligible new Premium subscriber; workload within the 5,000-minute allowance"
+5h_30min,estimate,4.99,9.99,114.88,9.57,"eligible new Premium subscriber; workload within the 5,000-minute allowance"
+5h_60min,estimate,4.99,9.99,114.88,9.57,"eligible new Premium subscriber; workload within the 5,000-minute allowance"
+10h_3min,estimate,4.99,9.99,114.88,9.57,"eligible new Premium subscriber; workload within the 5,000-minute allowance"
+10h_15min,estimate,4.99,9.99,114.88,9.57,"eligible new Premium subscriber; workload within the 5,000-minute allowance"
+10h_30min,estimate,4.99,9.99,114.88,9.57,"eligible new Premium subscriber; workload within the 5,000-minute allowance"
+10h_60min,estimate,4.99,9.99,114.88,9.57,"eligible new Premium subscriber; workload within the 5,000-minute allowance"
+10h_600min,estimate,4.99,9.99,114.88,9.57,"eligible new Premium subscriber; workload within the 5,000-minute allowance"
+20h_3min,estimate,4.99,9.99,114.88,9.57,"eligible new Premium subscriber; workload within the 5,000-minute allowance"
+20h_15min,estimate,4.99,9.99,114.88,9.57,"eligible new Premium subscriber; workload within the 5,000-minute allowance"
+20h_30min,estimate,4.99,9.99,114.88,9.57,"eligible new Premium subscriber; workload within the 5,000-minute allowance"
+20h_60min,estimate,4.99,9.99,114.88,9.57,"eligible new Premium subscriber; workload within the 5,000-minute allowance"
+20h_600min,estimate,4.99,9.99,114.88,9.57,"eligible new Premium subscriber; workload within the 5,000-minute allowance"
+50h_3min,excluded,,,,,1000 files exceed 500 files/month
+50h_15min,estimate,4.99,9.99,114.88,9.57,"eligible new Premium subscriber; workload within the 5,000-minute allowance"
+50h_30min,estimate,4.99,9.99,114.88,9.57,"eligible new Premium subscriber; workload within the 5,000-minute allowance"
+50h_60min,estimate,4.99,9.99,114.88,9.57,"eligible new Premium subscriber; workload within the 5,000-minute allowance"
+50h_600min,estimate,4.99,9.99,114.88,9.57,"eligible new Premium subscriber; workload within the 5,000-minute allowance"
+100h_3min,excluded,,,,,2000 files exceed 500 files/month
+100h_15min,estimate,14.99,19.99,,,first month includes a top-up; first-year total not computed because carried-over top-up minutes would lower later months
+100h_30min,estimate,14.99,19.99,,,first month includes a top-up; first-year total not computed because carried-over top-up minutes would lower later months
+100h_60min,estimate,14.99,19.99,,,first month includes a top-up; first-year total not computed because carried-over top-up minutes would lower later months
+100h_600min,estimate,14.99,19.99,,,first month includes a top-up; first-year total not computed because carried-over top-up minutes would lower later months
+156h_3min,excluded,,,,,3120 files exceed 500 files/month
+156h_15min,excluded,,,,,624 files exceed 500 files/month
+156h_30min,estimate,14.99,19.99,,,first month includes a top-up; first-year total not computed because carried-over top-up minutes would lower later months
+156h_60min,estimate,14.99,19.99,,,first month includes a top-up; first-year total not computed because carried-over top-up minutes would lower later months
+156h_180min,estimate,14.99,19.99,,,first month includes a top-up; first-year total not computed because carried-over top-up minutes would lower later months
+156h_360min,estimate,14.99,19.99,,,first month includes a top-up; first-year total not computed because carried-over top-up minutes would lower later months
+300h_3min,excluded,,,,,6000 files exceed 500 files/month
+300h_15min,excluded,,,,,1200 files exceed 500 files/month
+300h_30min,excluded,,,,,600 files exceed 500 files/month
+300h_60min,estimate,24.99,29.99,,,first month includes a top-up; first-year total not computed because carried-over top-up minutes would lower later months
+300h_180min,estimate,24.99,29.99,,,first month includes a top-up; first-year total not computed because carried-over top-up minutes would lower later months
+300h_360min,estimate,24.99,29.99,,,first month includes a top-up; first-year total not computed because carried-over top-up minutes would lower later months
+300h_600min,estimate,24.99,29.99,,,first month includes a top-up; first-year total not computed because carried-over top-up minutes would lower later months
+20h_400min,estimate,4.99,9.99,114.88,9.57,"eligible new Premium subscriber; workload within the 5,000-minute allowance"
