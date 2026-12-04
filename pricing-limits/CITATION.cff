@@ -5,7 +5,11 @@ type: dataset
 authors:
   - name: LongScribe
 version: "1.4.2"
+doi: "10.5281/zenodo.24846086"
 identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24846086"
+    description: "Version 1.4.2"
   - type: doi
     value: "10.5281/zenodo.24837335"
     description: "All versions (resolves to the latest)"
