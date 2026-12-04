@@ -31,10 +31,11 @@ def test_attribution_covers_every_checked_value_and_none_is_misattributed():
 
 
 def test_blind_replication_matches_every_cost_and_explains_every_difference():
-    summary = {r["measure"]: int(r["value"]) for r in rows("results/replication_summary.csv")}
+    summary = {r["measure"]: r["value"] for r in rows("results/replication_summary.csv") if r["round"] == "1"}
+    summary = {k: v if "version" in k else int(v) for k, v in summary.items()}
     assert summary["costs compared (both numeric)"] == summary["identical cost to the cent"] == 2605
     assert summary["unexplained differences"] == 0
-    diffs = rows("results/replication_comparison.csv")
+    diffs = [d for d in rows("results/replication_comparison.csv") if d["round"] == "1"]
     assert len(diffs) == summary["different status"] == 109
     assert all(d["provider"] == "LongScribe" and d["explanation"].startswith("G1:") for d in diffs)
 

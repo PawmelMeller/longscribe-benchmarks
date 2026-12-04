@@ -23,11 +23,12 @@ DESCRIPTION = ("What 22 AI transcription tools cost for 42 monthly workloads (1-
 PUBLISHED = "2026-12-04"
 REPO = "https://github.com/PawmelMeller/longscribe-benchmarks"
 HF_DATASET = "https://huggingface.co/datasets/LongScribe/ai-transcription-pricing-benchmark-2026"
-RELEASE_TAG = "ai-transcription-pricing-benchmark-2026-v1.4.0"
+RELEASE_TAG = "ai-transcription-pricing-benchmark-2026-v1.4.1"
 MODIFIED = "2026-12-04"
-DOI = "10.5281/zenodo.24844610"  # Zenodo version DOI of release 1.4.0
+DOI = ""  # Zenodo version DOI of release 1.4.1 (added after the Zenodo upload)
 CONCEPT_DOI = "10.5281/zenodo.24837335"  # resolves to the latest version
-PREVIOUS_DOI = "10.5281/zenodo.24844108"  # release 1.3.0
+PREVIOUS_DOI = "10.5281/zenodo.24844610"  # release 1.4.0
+DOI_130 = "10.5281/zenodo.24844108"  # release 1.3.0
 DOI_120 = "10.5281/zenodo.24842629"  # release 1.2.0
 FIRST_DOI = "10.5281/zenodo.24837336"  # release 1.1.0
 
@@ -73,7 +74,14 @@ sens_variants = read("results/sensitivity_variants.csv")
 sens_cells = read("results/sensitivity_cell_changes.csv")
 twelve = read("results/twelve_month_costs.csv")
 attribution = read("evidence/attribution_audit.csv")
-repl = {r["measure"]: int(r["value"]) for r in read("results/replication_summary.csv")}
+repl_rounds = {}
+for _r in read("results/replication_summary.csv"):
+    repl_rounds.setdefault(_r["round"], {})[_r["measure"]] = _r["value"] if "version" in _r["measure"] else int(_r["value"])
+repl, repl2 = repl_rounds["1"], repl_rounds["2"]
+blind_check = read("evidence/attribution_blind_check.csv")
+blind = {k: sum(b["outcome"] == k for b in blind_check) for k in
+         ("same_plan", "same_plan_by_label", "recorded_plan_among_several", "value_confirmed_elsewhere_on_page")}
+assert sum(blind.values()) == len(blind_check)
 rob = {r["measure"]: (int(r["value"]), r["of"]) for r in read("results/robustness_overview.csv")}
 rob_stab = read("results/robustness_stability.csv")
 tax_var = read("results/tax_variants.csv")
@@ -289,13 +297,14 @@ FINDINGS = [
      f"for 20 one-hour files the cheapest paid option becomes {paid(paid20_doc)}. Unpublished limits, not the model's "
      "assumptions, are the main source of uncertainty."),
     ("finding-replication",
-     "An independent re-implementation reproduces every cost",
+     "Two blind re-implementations reproduce every result",
      f"A separate AI agent rebuilt the model from the written methodology and the input files only, without the code or "
-     f"results. It reproduced {repl['identical cost to the cent']:,} of {repl['costs compared (both numeric)']:,} costs to the "
-     f"cent and {repl['same status']:,} of {repl['plan x workload results']:,} statuses. The {repl['different status']} other "
-     "statuses traced to one outdated sentence in the methodology (fixed in 1.4.0); it also listed "
-     f"{repl['documentation gaps reported']} places where the text was silent, now written down. This is a technical "
-     "replication by an AI agent, not a human peer review."),
+     f"results. The first run (methodology 1.3.0) matched {repl['identical cost to the cent']:,} of "
+     f"{repl['costs compared (both numeric)']:,} costs to the cent and {repl['same status']:,} of "
+     f"{repl['plan x workload results']:,} statuses; the others traced to one outdated sentence, and "
+     f"{repl['documentation gaps reported']} unstated rules were then written down. A second agent given the corrected "
+     f"methodology 1.4.0 matched all {repl2['same status']:,} statuses and all {repl2['identical cost to the cent']:,} costs. "
+     "These are technical replications by AI agents, not a human peer review."),
     ("finding-twelve-months",
      "First-month prices overstate pack-based plans",
      f"In {tw_differs} of {len(twelve):,} costed results the twelve-month average differs from the modeled month, all of them "
@@ -329,9 +338,9 @@ QA = [
      f"summary cells. A lot on unpublished limits: counting only fully documented results changes "
      f"{sens_overview['documented_only']['product_summary_cells_changed']} of them. See the sensitivity section."),
     ("Has the model been independently replicated?",
-     f"Technically, yes: an AI agent re-implemented it blind from the methodology and inputs and matched all "
-     f"{repl['identical cost to the cent']:,} costs to the cent; the only status differences came from an outdated sentence in "
-     "the methodology, now corrected. No human peer review has been done."),
+     f"Technically, yes: two AI agents re-implemented it blind from the methodology and inputs. The second, given the "
+     f"corrected methodology, matched all {repl2['same status']:,} statuses and all {repl2['identical cost to the cent']:,} "
+     "costs to the cent. No human peer review has been done."),
     ("Are 'unlimited' transcription plans really unlimited?",
      "None of the unlimited plans in this benchmark publishes a numeric fair-use cap; several reserve the right to act on unusual usage. "
      "We show their price with a † and do not claim the capacity was tested."),
@@ -605,6 +614,7 @@ def json_ld() -> str:
         ("Sensitivity analysis, per variant and workload (CSV)", "sensitivity_variants.csv", "text/csv"),
         ("Twelve-month cash view of every costed result (CSV)", "twelve_month_costs.csv", "text/csv"),
         ("Plan-attribution audit of every checked price and limit (CSV)", "attribution_audit.csv", "text/csv"),
+        ("Blind check of the automatic plan attributions (CSV)", "attribution_blind_check.csv", "text/csv"),
         ("Robustness grid: cheapest paid plan under 24 assumption combinations (CSV)", "robustness_grid.csv", "text/csv"),
         ("Blind replication compared with the published results (CSV)", "replication_summary.csv", "text/csv"),
         ("Source verification log (CSV)", "sources.csv", "text/csv"),
@@ -789,6 +799,7 @@ def page() -> str:
   <p>Version 1.3.0 checks every limit the model uses (monthly allowance, per-file duration and size, file counts, overage blocks) the same way (<a href="limit_checks.csv">limit_checks.csv</a>): of {len(limit_checks)} limit values, {limit_counts['found']} occur in the captured page HTML next to their unit, {limit_counts['found_in_rendered_page']} only in the browser-rendered page and {limit_counts['found_in_public_archive']} in an Internet Archive copy; {limit_counts['own_code']} are known only from LongScribe's code and are not confirmed by a public page. The script matches numbers and units, not plan cards: each row shows the excerpt so a reader can judge the match.</p>
   <h3 id="attribution">Each value belongs to the right plan</h3>
   <p>Finding a number on the page does not prove it belongs to the plan it was recorded for; "$10" can sit on the neighbouring card. Version 1.4.0 checks the plan behind all {len(attribution)} checked prices and limits (<a href="attribution_audit.csv">attribution_audit.csv</a>): for {attr['attributed']} the plan's own name is the nearest plan name printed before the value; {attr['attributed_on_review']} sit in comparison tables or "Everything in Basic, plus" lists, where the nearest name is another plan, and were reviewed by reading the page, with the reasoning recorded (<a href="attribution_review.csv">attribution_review.csv</a>); {attr['attributed_by_recorded_excerpt']} were confirmed in a rendered page or archive copy whose recorded excerpt names the plan; {attr['derived_from_checked_value']} are arithmetic on a checked value; {attr['own_code_not_public']} are LongScribe values with no public source. {'No value was' if attr_wrong == 0 else f'{attr_wrong} values were'} attributed to the wrong plan. One inconsistency is the vendor's: Transcribethis.io calls its paid plans Standard and Premium on the plan cards but Pro and Business in its annual billing note. The review was done by an AI assistant, not an independent human expert.</p>
+  <p>Version 1.4.1 checks the {len(blind_check)} automatic attributions a second way (<a href="attribution_blind_check.csv">attribution_blind_check.csv</a>): a separate AI agent, shown only the page text around each value and the provider's plan names, not the recorded plan, said which plan the value is stated for. It named the recorded plan in {blind['same_plan']} cases; in {blind['recorded_plan_among_several']} the value is stated for several plans including the recorded one (Sonix's "$10/hr on any subscription plan", LongScribe's 90 MB Free cap); {blind['same_plan_by_label']} differs only in our label (the Free allowance of "Free + one-time top-up"). In {blind['value_confirmed_elsewhere_on_page']} the automatic match pointed to the wrong sentence: UniScribe's $10 Basic price matched the add-on pack line and ScreenApp's 50 files matched "AI chats &amp; templates per month: 50". Both values are printed for that plan elsewhere on the same page ("$6 / month $10" on the Basic card; "Transcriptions per month: 50"), so no recorded value changes.</p>
   <h3 id="public-archive">Independent public copies</h3>
   <p>Because our own copies are not redistributed, each source URL was also submitted to the Internet Archive on the observation date: {wayback_saved} of {len(wayback)} were saved; the others ({wayback_failed}) returned errors to the archive and are recorded as such (<a href="wayback_snapshots.csv">wayback_snapshots.csv</a>). Anyone can open them. Pages served by location differ: from Poland GoTranscript shows its per-minute price in euros (€0.18 at a rate of 0.9236), while the archived copy shows $0.20.</p>
   <h3 id="tax">Tax statements</h3>
@@ -821,8 +832,9 @@ def page() -> str:
 
 <section id="replication">
   <h2>Blind replication</h2>
-  <p>Added in 1.4.0. A separate AI agent (a new Claude session) was given only the 1.3.0 methodology, <a href="plans.csv">plans.csv</a> and <a href="scenarios.csv">scenarios.csv</a>, and wrote its own model without seeing our code or results (<a href="{REPO}/tree/{RELEASE_TAG}/pricing-limits/replication">its code, output and notes</a>). Compared with the published results (<a href="replication_summary.csv">replication_summary.csv</a>, every difference in <a href="replication_comparison.csv">replication_comparison.csv</a>): {repl['identical cost to the cent']:,} of {repl['costs compared (both numeric)']:,} costs identical to the cent; {repl['same status']:,} of {repl['plan x workload results']:,} statuses identical; {repl['unexplained differences']} unexplained differences.</p>
-  <p>The {repl['different status']} differing statuses are all LongScribe results the agent marked fully documented: the 1.3.0 methodology still contained the 1.1.0 sentence saying LongScribe's per-file duration counts as published, although the 1.2.0 correction (and the data) treat it as unpublished. The sentence is fixed. The agent also listed {repl['documentation gaps reported']} places where the methodology was silent (evaluation order, whether a limit met exactly passes, annual-pool overage, the LongScribe pack rule and others); all are now written in the methodology. A replication by an AI agent checks that the method is fully specified and correctly implemented; it is not a human peer review and does not check the vendors' pages.</p>
+  <p>Added in 1.4.0; second round in 1.4.1. A separate AI agent (a new Claude session) was given only the 1.3.0 methodology, <a href="plans.csv">plans.csv</a> and <a href="scenarios.csv">scenarios.csv</a>, and wrote its own model without seeing our code or results (<a href="{REPO}/tree/{RELEASE_TAG}/pricing-limits/replication">its code, output and notes</a>). Compared with the published results (<a href="replication_summary.csv">replication_summary.csv</a>, every difference in <a href="replication_comparison.csv">replication_comparison.csv</a>): {repl['identical cost to the cent']:,} of {repl['costs compared (both numeric)']:,} costs identical to the cent; {repl['same status']:,} of {repl['plan x workload results']:,} statuses identical; {repl['unexplained differences']} unexplained differences.</p>
+  <p>The {repl['different status']} differing statuses are all LongScribe results the agent marked fully documented: the 1.3.0 methodology still contained the 1.1.0 sentence saying LongScribe's per-file duration counts as published, although the 1.2.0 correction (and the data) treat it as unpublished. The sentence is fixed. The agent also listed {repl['documentation gaps reported']} places where the methodology was silent (evaluation order, whether a limit met exactly passes, annual-pool overage, the LongScribe pack rule and others); all are now written in the methodology. </p>
+  <p>Round 2 (1.4.1): a new agent was given the corrected 1.4.0 methodology and the same two input files (<a href="{REPO}/tree/{RELEASE_TAG}/pricing-limits/replication/round2">its code, output and notes</a>). It matched {repl2['same status']:,} of {repl2['plan x workload results']:,} statuses and {repl2['identical cost to the cent']:,} of {repl2['costs compared (both numeric)']:,} costs to the cent, with {repl2['unexplained differences']} differences. It reported {repl2['documentation gaps reported']} remaining point of interpretation: whether a free plan that transcribes only the first minutes of a file (Transcribethis.io Free, Notta Free) rejects longer files or cuts them short. Either reading leaves the workload undelivered, so the result is the same; the rule is now written down. A replication by an AI agent checks that the method is fully specified and correctly implemented; it is not a human peer review and does not check the vendors' pages.</p>
 </section>
 
 <section id="transparency">
@@ -865,7 +877,8 @@ def page() -> str:
 
 <section id="changes">
   <h2>Audit and changes</h2>
-  <p class="small">Version 1.4.0 ({MODIFIED}) adds checks without changing any price, limit, cost or status: a plan-attribution audit of all {len(attribution)} checked values ({attr_wrong} misattributed), a blind replication by a separate AI agent ({repl['identical cost to the cent']:,} of {repl['costs compared (both numeric)']:,} costs identical), a combined robustness grid on all 42 workloads, a LongScribe public-information-only variant and tax variants. It fixes the methodology's outdated sentence on LongScribe's per-file duration and writes down the evaluation order and edge rules the replication had to guess. Release 1.3.0 remains available (DOI <a href="https://doi.org/{PREVIOUS_DOI}">{PREVIOUS_DOI}</a>).</p>
+  <p class="small">Version 1.4.1 ({MODIFIED}) adds two checks without changing any price, limit, cost or status: a second blind replication from the corrected methodology ({repl2['same status']:,} of {repl2['plan x workload results']:,} statuses and {repl2['identical cost to the cent']:,} of {repl2['costs compared (both numeric)']:,} costs identical) and a blind check of the {len(blind_check)} automatic plan attributions (none attributed to another plan; {blind['value_confirmed_elsewhere_on_page']} automatic excerpts pointed to the wrong sentence, the values are confirmed elsewhere on the same page). It writes down the rule for free plans that transcribe only the first minutes of a file. Release 1.4.0 remains available (DOI <a href="https://doi.org/{PREVIOUS_DOI}">{PREVIOUS_DOI}</a>).</p>
+  <p class="small">Version 1.4.0 adds checks without changing any price, limit, cost or status: a plan-attribution audit of all {len(attribution)} checked values ({attr_wrong} misattributed), a blind replication by a separate AI agent ({repl['identical cost to the cent']:,} of {repl['costs compared (both numeric)']:,} costs identical), a combined robustness grid on all 42 workloads, a LongScribe public-information-only variant and tax variants. It fixes the methodology's outdated sentence on LongScribe's per-file duration and writes down the evaluation order and edge rules the replication had to guess. Release 1.3.0 remains available (DOI <a href="https://doi.org/{DOI_130}">{DOI_130}</a>).</p>
   <p class="small">Version 1.3.0 adds checks and context without changing any cost or status: every limit is now checked against the captured sources ({limits_public} of {len(limit_checks)} confirmed by a public page or archive), source pages are submitted to the Internet Archive ({wayback_saved} of {len(wayback)} saved), tax statements are recorded, a sensitivity analysis and a twelve-month simulation are added, the transparency table gains two columns, the summary label "no eligible plan" is split into "limits exceeded", "not costed" and both, edge-case tests and continuous integration are added, the next wave's protocol is pre-registered, and the ElevenLabs annual rows now cite the speech-to-text page that prints their allowance. Release 1.2.0 remains available (DOI <a href="https://doi.org/{DOI_120}">{DOI_120}</a>).</p>
   <p class="small">Version 1.2.0 corrects one rule that favoured LongScribe, changes presentation and adds evidence. Correction: 1.1.0 did not flag LongScribe's missing per-file duration limit because it was known from LongScribe's own code, but LongScribe's public pages do not state it, so under the rule applied to everyone else it is unpublished; 109 LongScribe results moved from fully documented to conditional (†) and no cost changed. Version 1.2.0 also separates fully documented from conditional estimates in every summary table and in the calculator, adds the source evidence archive and price checks, a purchase-versus-use split for pack-based plans, and a supplementary pricing-transparency table. Release 1.1.0 remains available (DOI <a href="https://doi.org/{FIRST_DOI}">{FIRST_DOI}</a>).</p>
   <p class="small">Version 1.1.0 is the first public release. It replaces an unpublished draft (1.0.0) after an independent audit on {meta['observed_date']} that corrected: LongScribe's per-file size limits and top-up job cap (from code), Sonix annual pools and invoices, missing Transcribethis.io annual plans, Simon Says overage rounding, the Temi source, money rounding of hourly overage, the mixing of annual and monthly billing in the summary, and the treatment of unpublished limits (now flagged †, previously passed silently). Details in the repository's <a href="{REPO}/blob/main/pricing-limits/CHANGELOG.md">CHANGELOG</a>.</p>
@@ -883,7 +896,7 @@ def page() -> str:
     <li><a href="scenario_results.csv" download>scenario_results.csv</a> and <a href="scenario_results.json">scenario_results.json</a>: all {meta['evaluations']:,} plan × workload results with status and reason.</li>
     <li><a href="summary_documented_no_commitment.csv" download>summary_documented_no_commitment.csv</a>, <a href="summary_documented_any_billing.csv" download>summary_documented_any_billing.csv</a>: fully documented summary tables. <a href="summary_no_commitment.csv" download>summary_no_commitment.csv</a>, <a href="summary_any_billing.csv" download>summary_any_billing.csv</a>: the same including conditional estimates.</li>
     <li><a href="pack_cost_split.csv" download>pack_cost_split.csv</a>: pack purchases split into minutes used and left. <a href="pricing_transparency.csv" download>pricing_transparency.csv</a>: supplementary transparency table.</li>
-    <li><a href="capture_manifest.csv" download>capture_manifest.csv</a>, <a href="price_checks.csv" download>price_checks.csv</a>, <a href="limit_checks.csv" download>limit_checks.csv</a>, <a href="browser_checks.csv" download>browser_checks.csv</a>, <a href="wayback_snapshots.csv" download>wayback_snapshots.csv</a>, <a href="tax_statements.csv" download>tax_statements.csv</a>, <a href="attribution_audit.csv" download>attribution_audit.csv</a>, <a href="attribution_review.csv" download>attribution_review.csv</a>: source evidence archive.</li>
+    <li><a href="capture_manifest.csv" download>capture_manifest.csv</a>, <a href="price_checks.csv" download>price_checks.csv</a>, <a href="limit_checks.csv" download>limit_checks.csv</a>, <a href="browser_checks.csv" download>browser_checks.csv</a>, <a href="wayback_snapshots.csv" download>wayback_snapshots.csv</a>, <a href="tax_statements.csv" download>tax_statements.csv</a>, <a href="attribution_audit.csv" download>attribution_audit.csv</a>, <a href="attribution_review.csv" download>attribution_review.csv</a>, <a href="attribution_blind_check.csv" download>attribution_blind_check.csv</a>: source evidence archive.</li>
     <li><a href="robustness_overview.csv" download>robustness_overview.csv</a>, <a href="robustness_stability.csv" download>robustness_stability.csv</a>, <a href="robustness_grid.csv" download>robustness_grid.csv</a>, <a href="longscribe_public_only.csv" download>longscribe_public_only.csv</a>, <a href="tax_variants.csv" download>tax_variants.csv</a>: robustness checks. <a href="replication_summary.csv" download>replication_summary.csv</a>, <a href="replication_comparison.csv" download>replication_comparison.csv</a>: blind replication.</li>
     <li><a href="sensitivity_overview.csv" download>sensitivity_overview.csv</a>, <a href="sensitivity_variants.csv" download>sensitivity_variants.csv</a>, <a href="sensitivity_cell_changes.csv" download>sensitivity_cell_changes.csv</a>: sensitivity analysis. <a href="twelve_month_costs.csv" download>twelve_month_costs.csv</a>: twelve-month view.</li>
     <li><a href="sources.csv" download>sources.csv</a>, <a href="longscribe_audit.csv" download>longscribe_audit.csv</a>, <a href="scenarios.csv" download>scenarios.csv</a>. <a href="CITATION.cff" download>CITATION.cff</a>. <a href="SHA256SUMS">SHA256SUMS</a>.</li>

@@ -1,5 +1,20 @@
 # Changelog
 
+## 1.4.1 — 2026-12-04
+
+Checks and documentation. No price, limit, modeled cost or status changed.
+
+- **Second blind replication** (`replication/round2/`, `results/replication_*.csv` now have a `round`
+  column): a new AI agent re-implemented the model from METHODOLOGY 1.4.0 and the two input files
+  only. All 4,368 statuses and all 2,605 costs match. Its one remaining note (free plans that
+  transcribe only the first minutes of a file) is now stated in the edge rules; it changes no result.
+- **Blind check of the 287 automatic plan attributions** (`evidence/attribution_blind_check.csv`): a
+  separate AI agent saw only the page text around each value and the provider's plan names. 277 name
+  the recorded plan, 5 several plans including it, 1 differs only in our label. In 4 the automatic
+  match pointed to the wrong sentence (UniScribe Basic $10 matched the add-on pack line; ScreenApp
+  Pro 50 files matched the AI-chat allowance); the values are printed for those plans elsewhere on
+  the same page, so nothing changes.
+
 ## 1.4.0 — 2026-12-04
 
 Checks and documentation. No price, limit, modeled cost or status changed.

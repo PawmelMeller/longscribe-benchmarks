@@ -45,6 +45,7 @@ SITE_FILES = {
     "results/robustness_grid.csv": "robustness_grid.csv",
     "results/longscribe_public_only.csv": "longscribe_public_only.csv",
     "results/tax_variants.csv": "tax_variants.csv",
+    "evidence/attribution_blind_check.csv": "attribution_blind_check.csv",
     "results/replication_summary.csv": "replication_summary.csv",
     "results/replication_comparison.csv": "replication_comparison.csv",
     "results/page_checks.csv": "page_checks.csv",

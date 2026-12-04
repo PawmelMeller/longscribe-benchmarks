@@ -28,6 +28,7 @@ jobs:
           python scripts/twelve_months.py
           python scripts/robustness.py
           python replication/replicate.py
+          python replication/round2/replicate.py
           python scripts/replication_compare.py
           python scripts/transparency.py
           python scripts/render_report.py
