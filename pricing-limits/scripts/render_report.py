@@ -22,7 +22,7 @@ PUBLISHED = "2026-12-04"
 REPO = "https://github.com/PawmelMeller/longscribe-benchmarks"
 RELEASE_TAG = "ai-transcription-pricing-benchmark-2026-v1.2.0"
 MODIFIED = "2026-12-04"
-DOI = ""  # Zenodo version DOI of release 1.2.0, filled in after the deposit
+DOI = "10.5281/zenodo.24842629"  # Zenodo version DOI of release 1.2.0
 CONCEPT_DOI = "10.5281/zenodo.24837335"  # resolves to the latest version
 PREVIOUS_DOI = "10.5281/zenodo.24837336"  # release 1.1.0
 
