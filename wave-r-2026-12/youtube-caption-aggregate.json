@@ -1,0 +1,16 @@
+{
+  "study": "YouTube tools benchmark, December 2026 wave R",
+  "product": "YouTubeTranscript.dev",
+  "access_class": "free",
+  "video": "ytb26-b01",
+  "source": "automatic captions, reported by service",
+  "reference_words": 1544,
+  "substitutions": 20,
+  "deletions": 10,
+  "insertions": 0,
+  "wer": 0.019430051813471502,
+  "wer_asr_text_v1": 0.0356448476992871,
+  "timing_comparable": false,
+  "other_caption_cells": "not attempted: zero credits",
+  "observed_cost": "one free credit per this caption extraction"
+}
