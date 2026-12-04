@@ -74,7 +74,11 @@
       ". Prices observed " + data.observed + ", model " + data.version + ".";
     wrap.hidden = false;
   }
-  fetch("calculator-data.json").then(function (r) { return r.json(); }).then(function (d) {
+  // The page loads this script as calculator.js?v=<release>; fetch the data file of that release.
+  var own = document.querySelector('script[src^="calculator.js"]');
+  var src = own ? own.getAttribute("src") : "";
+  var query = src.indexOf("?") > 0 ? src.slice(src.indexOf("?")) : "";
+  fetch("calculator-data.json" + query).then(function (r) { return r.json(); }).then(function (d) {
     data = d;
     form.hidden = false;
     fillLengths();
