@@ -5,3 +5,9 @@ youtube-tools/results-v1.0.0/** -text
 extensions-2026-12/** -text
 pricing-limits/** -text
 wave-r-2026-12/** -text
+audit-2026-12-05/** -text
+# Hashed inputs at the repository root and in youtube-tools are compared byte-for-byte by scripts and tests.
+dataset_manifest.public30.json -text
+results.public30.* -text
+youtube-tools/*.csv -text
+youtube-tools/*.json -text
