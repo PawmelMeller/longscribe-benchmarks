@@ -20,6 +20,7 @@ DESCRIPTION = ("What 22 AI transcription tools cost for 42 monthly workloads, fr
                "free-plan limits, file caps and annual vs monthly billing, with open data and an interactive calculator.")
 PUBLISHED = "2026-12-04"
 REPO = "https://github.com/PawmelMeller/longscribe-benchmarks"
+HF_DATASET = "https://huggingface.co/datasets/LongScribe/ai-transcription-pricing-benchmark-2026"
 RELEASE_TAG = "ai-transcription-pricing-benchmark-2026-v1.2.0"
 MODIFIED = "2026-12-04"
 DOI = "10.5281/zenodo.24842629"  # Zenodo version DOI of release 1.2.0
@@ -420,7 +421,7 @@ def json_ld() -> str:
     }
     if DOI:
         dataset["identifier"] = {"@type": "PropertyValue", "propertyID": "DOI", "value": DOI}
-        dataset["sameAs"] = ["https://doi.org/" + DOI, "https://doi.org/" + CONCEPT_DOI]
+        dataset["sameAs"] = ["https://doi.org/" + DOI, "https://doi.org/" + CONCEPT_DOI, HF_DATASET]
     graph = {"@context": "https://schema.org", "@graph": [
         {"@type": "TechArticle", "@id": URL + "#article", "headline": SEO_TITLE, "description": DESCRIPTION,
          "author": {"@type": "Organization", "name": "LongScribe", "url": "https://longscribe.com/"},
@@ -635,6 +636,7 @@ def page() -> str:
     <li><a href="capture_manifest.csv" download>capture_manifest.csv</a>, <a href="price_checks.csv" download>price_checks.csv</a>, <a href="browser_checks.csv" download>browser_checks.csv</a>: source evidence archive.</li>
     <li><a href="sources.csv" download>sources.csv</a>, <a href="longscribe_audit.csv" download>longscribe_audit.csv</a>, <a href="scenarios.csv" download>scenarios.csv</a>. <a href="CITATION.cff" download>CITATION.cff</a>. <a href="SHA256SUMS">SHA256SUMS</a>.</li>
     <li><a href="{REPO}/tree/{RELEASE_TAG}/pricing-limits">Repository release {RELEASE_TAG}</a>: model, independent audit, tests and methodology (Python standard library).</li>
+    <li><a href="{HF_DATASET}">Hugging Face dataset</a>: the same CSV files with a dataset card (column descriptions, method, limitations, Python example).</li>
   </ul>
 </section>
 
