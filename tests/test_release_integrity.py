@@ -11,7 +11,8 @@ import pytest
 
 ROOT = Path(__file__).resolve().parents[1]
 RELEASES = [ROOT / "public30" / "v1.0.0", ROOT / "free-tools" / "analysis-v1.1.0",
-            ROOT / "youtube-tools" / "results-v1.0.0", ROOT / "extensions-2026-12"]
+            ROOT / "youtube-tools" / "results-v1.0.0", ROOT / "extensions-2026-12",
+            ROOT / "audit-2026-12-05"]
 
 
 def rows(path: Path) -> list[dict]:
