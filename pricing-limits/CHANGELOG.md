@@ -2,7 +2,8 @@
 
 ## 1.4.3 — 2026-12-05
 
-Report text and checks. No price, limit, modeled cost or status changed.
+Report text and checks. No price, limit, modeled cost or status changed. Version DOI
+10.5281/zenodo.24848050.
 
 - **Corrected finding.** The long-file finding (three 400-minute files a month) filtered the summary
   for "no eligible plan", a label the model never writes, so 1.4.2 printed "0 of 22 products ... ()".
