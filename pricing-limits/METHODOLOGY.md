@@ -155,6 +155,14 @@ in Basic, plus") were reviewed by reading the page. The verdict and reasoning ar
 human. Values confirmed in a rendered page or archive copy are attributed by their recorded
 excerpt; derived values are arithmetic on checked values.
 
+Excerpts (1.4.2): `capture_evidence.py` and `check_limits.py` record the excerpt of the occurrence
+printed for the row's own plan (the plan name printed nearest before it, as in this audit) whenever
+there is one, and otherwise the first occurrence; a plan price is never matched where the number is
+followed by a per-unit or pack marker ("$10/500 min", "$10/hr"); a file count is matched as "label:
+number" before "number label". `attribution_audit.csv` records the plan nearest the excerpt's own
+value (`excerpt_plan`): for all 287 automatically attributed values it is the recorded plan. 1.4.2
+moved 67 excerpts (18 prices, 49 limits); no value, status or attribution changed.
+
 Blind check (1.4.1): for the 287 values attributed automatically by the nearest plan name, a separate
 AI agent was shown only the page text around the value (700 characters before, 160 after) and the
 provider's plan names, not the recorded plan, and said which plan the value is stated for

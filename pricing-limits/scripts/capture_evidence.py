@@ -26,6 +26,8 @@ from decimal import Decimal
 from html.parser import HTMLParser
 from pathlib import Path
 
+from plan_names import pick, provider_names
+
 ROOT = Path(__file__).resolve().parents[1]
 LOCAL = ROOT / "evidence-local"
 OUT = ROOT / "evidence"
@@ -107,12 +109,22 @@ def price_patterns(value: str) -> list[str]:
     return [rf"(?<![\d.]){re.escape(form)}(?!\d)" for form in sorted(forms, key=len, reverse=True)]
 
 
-def check(text: str, value: str) -> tuple[str, str]:
-    for pattern in price_patterns(value):
-        match = re.search(pattern, text)
-        if match:
-            start, end = max(0, match.start() - 45), min(len(text), match.end() + 45)
-            return "found", text[start:end].strip()
+# A plan price is never a per-unit or pack price: "$10/500 min", "$10 per 500 extra minutes", "$10/hr" (1.4.2).
+PACK_AFTER = re.compile(r"\s?(?:/|per)\s?(?:[\d,.]+\s?k?\s?)?(?:extra\s+|additional\s+)?"
+                        r"(?:min|mins|minutes?|hr|hrs|hours?)\b", re.I)
+
+
+def is_pack_price(text: str, match: re.Match) -> bool:
+    return bool(PACK_AFTER.match(text, match.end()))
+
+
+def check(text: str, value: str, plan: str | None = None, names: dict | None = None) -> tuple[str, str]:
+    """Is the price printed? The excerpt comes from the occurrence printed for `plan` if there is one (1.4.2)."""
+    matches = [m for pattern in price_patterns(value) for m in re.finditer(pattern, text) if not is_pack_price(text, m)]
+    match = pick(text, matches, plan, names)
+    if match:
+        start, end = max(0, match.start() - 45), min(len(text), match.end() + 45)
+        return "found", text[start:end].strip()
     return "not_found", ""
 
 
@@ -163,37 +175,39 @@ def main() -> int:
     checks = []
     browser = browser_confirmations()
     with (ROOT / "data" / "plans.csv").open(encoding="utf-8") as handle:
-        for row in csv.DictReader(handle):
-            sources = [u for u in (row["source"], row["source_2"]) if u.startswith("https://")]
-            results = {}
-            for field in ("monthly_usd", "upfront_usd"):
-                value = row[field]
-                if not value or Decimal(value) <= 0:
-                    continue
-                status, excerpt, where = "no_capture", "", ""
-                for url in sources:
-                    if texts.get(url):
-                        status, excerpt = check(texts[url], value)
-                        where = url
-                        if status == "found":
-                            break
-                results[field] = [status, excerpt, where]
-            # An annual row prints either the invoice or a monthly equivalent; the other is derived.
-            monthly, upfront = results.get("monthly_usd"), results.get("upfront_usd")
-            if row["billing"] == "annual" and monthly and upfront:
-                if monthly[0] == "not_found" and upfront[0] == "found":
-                    monthly[0] = "derived_upfront_div_12"
-                elif upfront[0] == "not_found" and monthly[0] == "found":
-                    upfront[0] = "derived_12x_printed_monthly_equivalent"
-            for field, (status, excerpt, where) in results.items():
-                if status == "not_found":
-                    status = "not_in_static_html"
-                confirmed = browser.get((row["provider"], row["plan"], row["billing"], field))
-                if status in {"not_in_static_html", "no_capture"} and confirmed:
-                    status, excerpt, where = "found_in_rendered_page", confirmed["excerpt"], confirmed["url"]
-                checks.append({"provider": row["provider"], "plan": row["plan"], "billing": row["billing"],
-                               "field": field, "value_usd": row[field], "result": status,
-                               "checked_url": where, "excerpt": excerpt})
+        plan_rows = list(csv.DictReader(handle))
+    names = provider_names(plan_rows)
+    for row in plan_rows:
+        sources = [u for u in (row["source"], row["source_2"]) if u.startswith("https://")]
+        results = {}
+        for field in ("monthly_usd", "upfront_usd"):
+            value = row[field]
+            if not value or Decimal(value) <= 0:
+                continue
+            status, excerpt, where = "no_capture", "", ""
+            for url in sources:
+                if texts.get(url):
+                    status, excerpt = check(texts[url], value, row["plan"], names[row["provider"]])
+                    where = url
+                    if status == "found":
+                        break
+            results[field] = [status, excerpt, where]
+        # An annual row prints either the invoice or a monthly equivalent; the other is derived.
+        monthly, upfront = results.get("monthly_usd"), results.get("upfront_usd")
+        if row["billing"] == "annual" and monthly and upfront:
+            if monthly[0] == "not_found" and upfront[0] == "found":
+                monthly[0] = "derived_upfront_div_12"
+            elif upfront[0] == "not_found" and monthly[0] == "found":
+                upfront[0] = "derived_12x_printed_monthly_equivalent"
+        for field, (status, excerpt, where) in results.items():
+            if status == "not_found":
+                status = "not_in_static_html"
+            confirmed = browser.get((row["provider"], row["plan"], row["billing"], field))
+            if status in {"not_in_static_html", "no_capture"} and confirmed:
+                status, excerpt, where = "found_in_rendered_page", confirmed["excerpt"], confirmed["url"]
+            checks.append({"provider": row["provider"], "plan": row["plan"], "billing": row["billing"],
+                           "field": field, "value_usd": row[field], "result": status,
+                           "checked_url": where, "excerpt": excerpt})
     if manifest:
         with (OUT / "capture_manifest.csv").open("w", newline="", encoding="utf-8") as handle:
             writer = csv.DictWriter(handle, fieldnames=list(manifest[0]), lineterminator="\n")

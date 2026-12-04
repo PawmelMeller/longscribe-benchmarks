@@ -2,7 +2,7 @@ provider,plan,billing,field,value,result,checked_url,excerpt
 LongScribe,Free,free,quota_minutes,1000,found,https://longscribe.com/pricing,"ion"": ""Free plan with up to 3 recordings and 1000 transcription minutes per month.""}, {""@type"": ""Offer"", ""name"": ""Lo"
 LongScribe,Free,free,max_file_mb,94.3718,found,https://longscribe.com/pricing,"rding limit, and Free uploads stay capped at 90 MB per file.""}}, {""@type"": ""Question"", ""name"":"
 LongScribe,Free,free,files_month,3,found,https://longscribe.com/pricing,".com/"", ""description"": ""Free plan with up to 3 recordings and 1000 transcription minutes per month.""},"
-LongScribe,Free + one-time top-up,usage,quota_minutes,1000,found,https://longscribe.com/pricing,"ion"": ""Free plan with up to 3 recordings and 1000 transcription minutes per month.""}, {""@type"": ""Offer"", ""name"": ""Lo"
+LongScribe,Free + one-time top-up,usage,quota_minutes,1000,found,https://longscribe.com/pricing,"Yes. The free plan includes 3 recordings and 1000 minutes each month, and you can run a short demo bef"
 LongScribe,Free + one-time top-up,usage,max_file_mb,94.3718,found,https://longscribe.com/pricing,"rding limit, and Free uploads stay capped at 90 MB per file.""}}, {""@type"": ""Question"", ""name"":"
 LongScribe,Free + one-time top-up,usage,overage_block_minutes,10000,found,https://longscribe.com/pricing,"er"", ""text"": ""Yes. The one-time top-up costs $10 for 10,000 extra transcription minutes. It is a single payment with no recurring su"
 LongScribe,Free + one-time top-up,usage,overage_block_usd,10.0,found,https://longscribe.com/pricing,"er"", ""text"": ""Yes. The one-time top-up costs $10 for 10,000 extra transcription minutes. It i"
@@ -39,33 +39,33 @@ UniScribe,Free,free,quota_minutes,120,found,https://www.uniscribe.co/pricing,"xt
 UniScribe,Free,free,max_file_minutes,30,found,https://www.uniscribe.co/pricing,anscription per month Each file can be up to 30 minutes long. Upload 1 file at a time. Limited to tr
 UniScribe,Free,free,files_day,3,found,https://www.uniscribe.co/pricing,"ranscription per month. You can upload up to 3 files per day."" } }, { ""@type"": ""Question"", ""name"""
 UniScribe,Basic,monthly,quota_minutes,1200,found,https://www.uniscribe.co/pricing,illed monthly · Cancel anytime Subscribe now 1200 minutes of transcription per month $10 per 500 extra
-UniScribe,Basic,monthly,max_file_minutes,300,found,https://www.uniscribe.co/pricing,"aded file can be up to 5GB in size and up to 5 hours in length."" } }, { ""@type"": ""Question"", ""nam"
-UniScribe,Basic,monthly,max_file_mb,5000.0,found,https://www.uniscribe.co/pricing,"r"", ""text"": ""Each uploaded file can be up to 5GB in size and up to 5 hours in length."" } }, {"
+UniScribe,Basic,monthly,max_file_minutes,300,found,https://www.uniscribe.co/pricing,per 500 extra minutes Each file can be up to 5 hours long / 5 GB. Upload 50 files at a time. No d
+UniScribe,Basic,monthly,max_file_mb,5000.0,found,https://www.uniscribe.co/pricing,inutes Each file can be up to 5 hours long / 5 GB. Upload 50 files at a time. No daily file li
 UniScribe,Basic,monthly,overage_block_minutes,500,found,https://www.uniscribe.co/pricing,"es are fixed packages for extra usage (Basic $10/500 min, Standard $15/1,000 min, Pro $20/3,000 min)."
 UniScribe,Basic,monthly,overage_block_usd,10.0,found,https://www.uniscribe.co/pricing,"es are fixed packages for extra usage (Basic $10/500 min, Standard $15/1,000 min, Pro $20/3,0"
 UniScribe,Basic,annual,quota_minutes,1200,found,https://www.uniscribe.co/pricing,illed monthly · Cancel anytime Subscribe now 1200 minutes of transcription per month $10 per 500 extra
-UniScribe,Basic,annual,max_file_minutes,300,found,https://www.uniscribe.co/pricing,"aded file can be up to 5GB in size and up to 5 hours in length."" } }, { ""@type"": ""Question"", ""nam"
-UniScribe,Basic,annual,max_file_mb,5000.0,found,https://www.uniscribe.co/pricing,"r"", ""text"": ""Each uploaded file can be up to 5GB in size and up to 5 hours in length."" } }, {"
+UniScribe,Basic,annual,max_file_minutes,300,found,https://www.uniscribe.co/pricing,per 500 extra minutes Each file can be up to 5 hours long / 5 GB. Upload 50 files at a time. No d
+UniScribe,Basic,annual,max_file_mb,5000.0,found,https://www.uniscribe.co/pricing,inutes Each file can be up to 5 hours long / 5 GB. Upload 50 files at a time. No daily file li
 UniScribe,Basic,annual,overage_block_minutes,500,found,https://www.uniscribe.co/pricing,"es are fixed packages for extra usage (Basic $10/500 min, Standard $15/1,000 min, Pro $20/3,000 min)."
 UniScribe,Basic,annual,overage_block_usd,10.0,found,https://www.uniscribe.co/pricing,"es are fixed packages for extra usage (Basic $10/500 min, Standard $15/1,000 min, Pro $20/3,0"
 UniScribe,Standard,monthly,quota_minutes,3000,found,https://www.uniscribe.co/pricing,illed monthly · Cancel anytime Subscribe now 3000 minutes of transcription per month $15 per 1000 extr
-UniScribe,Standard,monthly,max_file_minutes,300,found,https://www.uniscribe.co/pricing,"aded file can be up to 5GB in size and up to 5 hours in length."" } }, { ""@type"": ""Question"", ""nam"
-UniScribe,Standard,monthly,max_file_mb,5000.0,found,https://www.uniscribe.co/pricing,"r"", ""text"": ""Each uploaded file can be up to 5GB in size and up to 5 hours in length."" } }, {"
+UniScribe,Standard,monthly,max_file_minutes,300,found,https://www.uniscribe.co/pricing,er 1000 extra minutes Each file can be up to 5 hours long / 5 GB. Upload 50 files at a time. No d
+UniScribe,Standard,monthly,max_file_mb,5000.0,found,https://www.uniscribe.co/pricing,inutes Each file can be up to 5 hours long / 5 GB. Upload 50 files at a time. No daily file li
 UniScribe,Standard,monthly,overage_block_minutes,1000,found,https://www.uniscribe.co/pricing,"for extra usage (Basic $10/500 min, Standard $15/1,000 min, Pro $20/3,000 min). They are available to s"
 UniScribe,Standard,monthly,overage_block_usd,15.0,found,https://www.uniscribe.co/pricing,"for extra usage (Basic $10/500 min, Standard $15/1,000 min, Pro $20/3,000 min). They are avai"
 UniScribe,Standard,annual,quota_minutes,3000,found,https://www.uniscribe.co/pricing,illed monthly · Cancel anytime Subscribe now 3000 minutes of transcription per month $15 per 1000 extr
-UniScribe,Standard,annual,max_file_minutes,300,found,https://www.uniscribe.co/pricing,"aded file can be up to 5GB in size and up to 5 hours in length."" } }, { ""@type"": ""Question"", ""nam"
-UniScribe,Standard,annual,max_file_mb,5000.0,found,https://www.uniscribe.co/pricing,"r"", ""text"": ""Each uploaded file can be up to 5GB in size and up to 5 hours in length."" } }, {"
+UniScribe,Standard,annual,max_file_minutes,300,found,https://www.uniscribe.co/pricing,er 1000 extra minutes Each file can be up to 5 hours long / 5 GB. Upload 50 files at a time. No d
+UniScribe,Standard,annual,max_file_mb,5000.0,found,https://www.uniscribe.co/pricing,inutes Each file can be up to 5 hours long / 5 GB. Upload 50 files at a time. No daily file li
 UniScribe,Standard,annual,overage_block_minutes,1000,found,https://www.uniscribe.co/pricing,"for extra usage (Basic $10/500 min, Standard $15/1,000 min, Pro $20/3,000 min). They are available to s"
 UniScribe,Standard,annual,overage_block_usd,15.0,found,https://www.uniscribe.co/pricing,"for extra usage (Basic $10/500 min, Standard $15/1,000 min, Pro $20/3,000 min). They are avai"
 UniScribe,Pro,monthly,quota_minutes,6000,found,https://www.uniscribe.co/pricing,illed monthly · Cancel anytime Subscribe now 6000 minutes of transcription per month $20 per 3000 extr
-UniScribe,Pro,monthly,max_file_minutes,300,found,https://www.uniscribe.co/pricing,"aded file can be up to 5GB in size and up to 5 hours in length."" } }, { ""@type"": ""Question"", ""nam"
-UniScribe,Pro,monthly,max_file_mb,5000.0,found,https://www.uniscribe.co/pricing,"r"", ""text"": ""Each uploaded file can be up to 5GB in size and up to 5 hours in length."" } }, {"
+UniScribe,Pro,monthly,max_file_minutes,300,found,https://www.uniscribe.co/pricing,er 3000 extra minutes Each file can be up to 5 hours long / 5 GB. Upload 50 files at a time. No d
+UniScribe,Pro,monthly,max_file_mb,5000.0,found,https://www.uniscribe.co/pricing,inutes Each file can be up to 5 hours long / 5 GB. Upload 50 files at a time. No daily file li
 UniScribe,Pro,monthly,overage_block_minutes,3000,found,https://www.uniscribe.co/pricing,"sic $10/500 min, Standard $15/1,000 min, Pro $20/3,000 min). They are available to subscription and LTD"
 UniScribe,Pro,monthly,overage_block_usd,20.0,found,https://www.uniscribe.co/pricing,"sic $10/500 min, Standard $15/1,000 min, Pro $20/3,000 min). They are available to subscripti"
 UniScribe,Pro,annual,quota_minutes,6000,found,https://www.uniscribe.co/pricing,illed monthly · Cancel anytime Subscribe now 6000 minutes of transcription per month $20 per 3000 extr
-UniScribe,Pro,annual,max_file_minutes,300,found,https://www.uniscribe.co/pricing,"aded file can be up to 5GB in size and up to 5 hours in length."" } }, { ""@type"": ""Question"", ""nam"
-UniScribe,Pro,annual,max_file_mb,5000.0,found,https://www.uniscribe.co/pricing,"r"", ""text"": ""Each uploaded file can be up to 5GB in size and up to 5 hours in length."" } }, {"
+UniScribe,Pro,annual,max_file_minutes,300,found,https://www.uniscribe.co/pricing,er 3000 extra minutes Each file can be up to 5 hours long / 5 GB. Upload 50 files at a time. No d
+UniScribe,Pro,annual,max_file_mb,5000.0,found,https://www.uniscribe.co/pricing,inutes Each file can be up to 5 hours long / 5 GB. Upload 50 files at a time. No daily file li
 UniScribe,Pro,annual,overage_block_minutes,3000,found,https://www.uniscribe.co/pricing,"sic $10/500 min, Standard $15/1,000 min, Pro $20/3,000 min). They are available to subscription and LTD"
 UniScribe,Pro,annual,overage_block_usd,20.0,found,https://www.uniscribe.co/pricing,"sic $10/500 min, Standard $15/1,000 min, Pro $20/3,000 min). They are available to subscripti"
 Notta,Free,free,quota_minutes,120,found,https://www.notta.ai/en/pricing,Notta $ 0 USD No credit card required 1 seat 120 transcription minutes/month Up to 3 minutes per conversation 50 fi
@@ -77,9 +77,9 @@ Notta,Pro,monthly,files_month,100,found,https://www.notta.ai/en/pricing,on minut
 Notta,Pro,annual,quota_minutes,1800,found,https://www.notta.ai/en/pricing,"/month Total $97.99 · Billed annually 1 seat 1,800 transcription minutes/month Up to 5 hours per recording 100 file u"
 Notta,Pro,annual,max_file_minutes,300,found,https://www.notta.ai/en/pricing,"seat 1,800 transcription minutes/month Up to 5 hours per recording 100 file uploads/month 100 AI"
 Notta,Pro,annual,files_month,100,found,https://www.notta.ai/en/pricing,on minutes/month Up to 5 hours per recording 100 file uploads/month 100 AI Summary/month Get Pro P
-Notta,Business,monthly,max_file_minutes,300,found,https://www.notta.ai/en/pricing,"seat 1,800 transcription minutes/month Up to 5 hours per recording 100 file uploads/month 100 AI"
+Notta,Business,monthly,max_file_minutes,300,found,https://www.notta.ai/en/pricing,nually seat(s) Unlimited transcription Up to 5 hours per recording 200 file uploads/month 200 AI
 Notta,Business,monthly,files_month,200,found,https://www.notta.ai/en/pricing,ed transcription Up to 5 hours per recording 200 file uploads/month 200 AI Summary/month Get Busin
-Notta,Business,annual,max_file_minutes,300,found,https://www.notta.ai/en/pricing,"seat 1,800 transcription minutes/month Up to 5 hours per recording 100 file uploads/month 100 AI"
+Notta,Business,annual,max_file_minutes,300,found,https://www.notta.ai/en/pricing,nually seat(s) Unlimited transcription Up to 5 hours per recording 200 file uploads/month 200 AI
 Notta,Business,annual,files_month,200,found,https://www.notta.ai/en/pricing,ed transcription Up to 5 hours per recording 200 file uploads/month 200 AI Summary/month Get Busin
 Otter,Basic,free,quota_minutes,300,found,https://otter.ai/pricing,Multi-language support iOS and Android apps 300 monthly transcription minutes New Otter MCP server Pro For individuals and
 Otter,Basic,free,max_file_minutes,30,found,https://otter.ai/pricing,user Max transcription time per conversation 30 minutes 90 minutes 4 hours 4 hours Max number of rea
@@ -91,30 +91,30 @@ Otter,Pro,annual,quota_minutes,1200,found,https://otter.ai/pricing,$16 .99 $8 .4
 Otter,Pro,annual,max_file_minutes,90,found,https://otter.ai/pricing,"file imports Everything in Basic, plus Up to 90 mins /meeting New Advanced meeting templates Unli"
 Otter,Pro,annual,files_month,10,found,https://otter.ai/pricing,"-app recording minutes Advanced AI workflows 10 monthly audio/video file imports Everything in Basic, plus"
 Otter,Business,monthly,quota_minutes,6000,found,https://otter.ai/pricing,"minutes per user * 1,200 minutes per user * 6,000 minutes per user 6,000 minutes per user Max transcri"
-Otter,Business,monthly,max_file_minutes,240,found,https://otter.ai/pricing,"file imports* Everything in Pro, plus Up to 4 hours /meeting Enhanced admin features: activity l"
+Otter,Business,monthly,max_file_minutes,240,found,https://otter.ai/pricing,time per conversation 30 minutes 90 minutes 4 hours 4 hours Max number of real-time recordings a
 Otter,Business,annual,quota_minutes,6000,found,https://otter.ai/pricing,"minutes per user * 1,200 minutes per user * 6,000 minutes per user 6,000 minutes per user Max transcri"
-Otter,Business,annual,max_file_minutes,240,found,https://otter.ai/pricing,"file imports* Everything in Pro, plus Up to 4 hours /meeting Enhanced admin features: activity l"
-Sonix,Free trial,trial,quota_minutes,30,found,https://sonix.ai/pricing,ing accuracy. Start free trial Contact sales 30 min free trial No credit card required Cancel an
+Otter,Business,annual,max_file_minutes,240,found,https://otter.ai/pricing,time per conversation 30 minutes 90 minutes 4 hours 4 hours Max number of real-time recordings a
+Sonix,Free trial,trial,quota_minutes,30,found,https://sonix.ai/pricing,anslation in 54+ languages. Start free trial 30 minutes free No credit card Cancel anytime Product T
 Sonix,Pay As You Go,usage,overage_block_minutes,60,found,https://sonix.ai/pricing,h free Pay As You Go For occasional projects $10/hr Start with Pay as You Go Pay as you go trans
 Sonix,Pay As You Go,usage,overage_block_usd,10.0,found,https://sonix.ai/pricing,h free Pay As You Go For occasional projects $10/hr Start with Pay as You Go Pay as you go tr
 Sonix,Core,monthly,quota_minutes,300,found,https://sonix.ai/pricing,/yr Save $25 Start with Core Start with Core 5 hrs/mo 60 hrs/yr transcription & translation 5 h
 Sonix,Core,monthly,overage_block_minutes,60,found,https://sonix.ai/pricing,h free Pay As You Go For occasional projects $10/hr Start with Pay as You Go Pay as you go trans
-Sonix,Core,monthly,overage_block_usd,10.0,found,https://sonix.ai/pricing,h free Pay As You Go For occasional projects $10/hr Start with Pay as You Go Pay as you go tr
+Sonix,Core,monthly,overage_block_usd,10.0,found,https://sonix.ai/pricing,"yValue"",""name"":""Usage overage rate"",""value"":""10.00 USD per audio hour""},{""@type"":""PropertyValue"",""n"
 Sonix,Core,annual,quota_minutes,3600,found,https://sonix.ai/pricing,$25 Start with Core Start with Core 5 hrs/mo 60 hrs/yr transcription & translation 5 hrs/mo 60 h
 Sonix,Core,annual,overage_block_minutes,60,found,https://sonix.ai/pricing,h free Pay As You Go For occasional projects $10/hr Start with Pay as You Go Pay as you go trans
-Sonix,Core,annual,overage_block_usd,10.0,found,https://sonix.ai/pricing,h free Pay As You Go For occasional projects $10/hr Start with Pay as You Go Pay as you go tr
+Sonix,Core,annual,overage_block_usd,10.0,found,https://sonix.ai/pricing,"yValue"",""name"":""Usage overage rate"",""value"":""10.00 USD per audio hour""},{""@type"":""PropertyValue"",""n"
 Sonix,Advanced,monthly,quota_minutes,1200,found,https://sonix.ai/pricing,$50 Start with Advanced Start with Advanced 20 hrs/mo 240 hrs/yr transcription & translation 25
 Sonix,Advanced,monthly,overage_block_minutes,60,found,https://sonix.ai/pricing,h free Pay As You Go For occasional projects $10/hr Start with Pay as You Go Pay as you go trans
-Sonix,Advanced,monthly,overage_block_usd,10.0,found,https://sonix.ai/pricing,h free Pay As You Go For occasional projects $10/hr Start with Pay as You Go Pay as you go tr
+Sonix,Advanced,monthly,overage_block_usd,10.0,found,https://sonix.ai/pricing,"yValue"",""name"":""Usage overage rate"",""value"":""10.00 USD per audio hour""},{""@type"":""PropertyValue"",""n"
 Sonix,Advanced,annual,quota_minutes,14400,found,https://sonix.ai/pricing,with Advanced Start with Advanced 20 hrs/mo 240 hrs/yr transcription & translation 25 hrs/mo 300
 Sonix,Advanced,annual,overage_block_minutes,60,found,https://sonix.ai/pricing,h free Pay As You Go For occasional projects $10/hr Start with Pay as You Go Pay as you go trans
-Sonix,Advanced,annual,overage_block_usd,10.0,found,https://sonix.ai/pricing,h free Pay As You Go For occasional projects $10/hr Start with Pay as You Go Pay as you go tr
+Sonix,Advanced,annual,overage_block_usd,10.0,found,https://sonix.ai/pricing,"yValue"",""name"":""Usage overage rate"",""value"":""10.00 USD per audio hour""},{""@type"":""PropertyValue"",""n"
 Sonix,Pro,monthly,quota_minutes,2400,found,https://sonix.ai/pricing,80/yr Save $80 Start with Pro Start with Pro 40 hrs/mo 480 hrs/yr transcription & translation 10
-Sonix,Pro,monthly,overage_block_minutes,60,found,https://sonix.ai/pricing,h free Pay As You Go For occasional projects $10/hr Start with Pay as You Go Pay as you go trans
-Sonix,Pro,monthly,overage_block_usd,10.0,found,https://sonix.ai/pricing,h free Pay As You Go For occasional projects $10/hr Start with Pay as You Go Pay as you go tr
+Sonix,Pro,monthly,overage_block_minutes,60,found,https://sonix.ai/pricing,hours on any subscription plan are billed at $10/hr. Pay As You Go Core Advanced Pro Key summary
+Sonix,Pro,monthly,overage_block_usd,10.0,found,https://sonix.ai/pricing,hours on any subscription plan are billed at $10/hr. Pay As You Go Core Advanced Pro Key summ
 Sonix,Pro,annual,quota_minutes,28800,found,https://sonix.ai/pricing,"$80 Start with Pro Start with Pro 40 hrs/mo 480 hrs/yr transcription & translation 100 hrs/mo 1,"
-Sonix,Pro,annual,overage_block_minutes,60,found,https://sonix.ai/pricing,h free Pay As You Go For occasional projects $10/hr Start with Pay as You Go Pay as you go trans
-Sonix,Pro,annual,overage_block_usd,10.0,found,https://sonix.ai/pricing,h free Pay As You Go For occasional projects $10/hr Start with Pay as You Go Pay as you go tr
+Sonix,Pro,annual,overage_block_minutes,60,found,https://sonix.ai/pricing,hours on any subscription plan are billed at $10/hr. Pay As You Go Core Advanced Pro Key summary
+Sonix,Pro,annual,overage_block_usd,10.0,found,https://sonix.ai/pricing,hours on any subscription plan are billed at $10/hr. Pay As You Go Core Advanced Pro Key summ
 HappyScribe,Free,trial,quota_minutes,10,found,https://help.happyscribe.com/en/articles/6906232-plans-and-pricing,"ms"":[{""content"":[{""type"":""paragraph"",""text"":""10-minute free trial of AI Transcription, Subtitling a"
 HappyScribe,Basic,monthly,quota_minutes,120,found,https://help.happyscribe.com/en/articles/6906232-plans-and-pricing,"or $8.50/month if billed annually) Includes: 120 minutes of AI transcription, subtitling, and transla"
 HappyScribe,Basic,monthly,overage_block_minutes,1,found,https://help.happyscribe.com/en/articles/6906232-plans-and-pricing,translation per month Additional credits at $0.20/min Unlimited meeting recordings (90 minutes per
@@ -123,25 +123,25 @@ HappyScribe,Basic,annual,quota_minutes,1440,found,https://help.happyscribe.com/e
 HappyScribe,Basic,annual,overage_block_minutes,1,found,https://help.happyscribe.com/en/articles/6906232-plans-and-pricing,translation per month Additional credits at $0.20/min Unlimited meeting recordings (90 minutes per
 HappyScribe,Basic,annual,overage_block_usd,0.2,found,https://help.happyscribe.com/en/articles/6906232-plans-and-pricing,translation per month Additional credits at $0.20/min Unlimited meeting recordings (90 minutes
 HappyScribe,Pro,monthly,quota_minutes,600,found,https://help.happyscribe.com/en/articles/6906232-plans-and-pricing,"(or $19/month if billed annually) Includes: 600 minutes of AI transcription, subtitling, and transla"
-HappyScribe,Pro,monthly,overage_block_minutes,1,found,https://help.happyscribe.com/en/articles/6906232-plans-and-pricing,translation per month Additional credits at $0.20/min Unlimited meeting recordings (90 minutes per
-HappyScribe,Pro,monthly,overage_block_usd,0.2,found,https://help.happyscribe.com/en/articles/6906232-plans-and-pricing,translation per month Additional credits at $0.20/min Unlimited meeting recordings (90 minutes
+HappyScribe,Pro,monthly,overage_block_minutes,1,found,https://help.happyscribe.com/en/articles/6906232-plans-and-pricing,translation per month Additional credits at $0.20/min Unlimited meeting recordings with unlimited
+HappyScribe,Pro,monthly,overage_block_usd,0.2,found,https://help.happyscribe.com/en/articles/6906232-plans-and-pricing,translation per month Additional credits at $0.20/min Unlimited meeting recordings with unlimi
 HappyScribe,Pro,annual,quota_minutes,7200,found,https://help.happyscribe.com/en/articles/6906232-plans-and-pricing,"XML, EDL, etc.) Customize Notetaker branding 7,200 minutes of AI credits per year (annual plan) Human p"
-HappyScribe,Pro,annual,overage_block_minutes,1,found,https://help.happyscribe.com/en/articles/6906232-plans-and-pricing,translation per month Additional credits at $0.20/min Unlimited meeting recordings (90 minutes per
-HappyScribe,Pro,annual,overage_block_usd,0.2,found,https://help.happyscribe.com/en/articles/6906232-plans-and-pricing,translation per month Additional credits at $0.20/min Unlimited meeting recordings (90 minutes
+HappyScribe,Pro,annual,overage_block_minutes,1,found,https://help.happyscribe.com/en/articles/6906232-plans-and-pricing,translation per month Additional credits at $0.20/min Unlimited meeting recordings with unlimited
+HappyScribe,Pro,annual,overage_block_usd,0.2,found,https://help.happyscribe.com/en/articles/6906232-plans-and-pricing,translation per month Additional credits at $0.20/min Unlimited meeting recordings with unlimi
 HappyScribe,Business,monthly,quota_minutes,6000,found,https://help.happyscribe.com/en/articles/6906232-plans-and-pricing,"(or $59/month if billed annually) Includes: 6,000 minutes of AI transcription, subtitling, and transla"
-HappyScribe,Business,monthly,overage_block_minutes,1,found,https://help.happyscribe.com/en/articles/6906232-plans-and-pricing,translation per month Additional credits at $0.20/min Unlimited meeting recordings (90 minutes per
-HappyScribe,Business,monthly,overage_block_usd,0.2,found,https://help.happyscribe.com/en/articles/6906232-plans-and-pricing,translation per month Additional credits at $0.20/min Unlimited meeting recordings (90 minutes
+HappyScribe,Business,monthly,overage_block_minutes,1,found,https://help.happyscribe.com/en/articles/6906232-plans-and-pricing,translation per month Additional credits at $0.20/min Unlimited meeting recordings with unlimited
+HappyScribe,Business,monthly,overage_block_usd,0.2,found,https://help.happyscribe.com/en/articles/6906232-plans-and-pricing,translation per month Additional credits at $0.20/min Unlimited meeting recordings with unlimi
 HappyScribe,Business,annual,quota_minutes,72000,found,https://help.happyscribe.com/en/articles/6906232-plans-and-pricing,"ssions Unlimited Style guides and Glossaries 72,000 minutes of AI credits per year (annual plan) Human p"
-HappyScribe,Business,annual,overage_block_minutes,1,found,https://help.happyscribe.com/en/articles/6906232-plans-and-pricing,translation per month Additional credits at $0.20/min Unlimited meeting recordings (90 minutes per
-HappyScribe,Business,annual,overage_block_usd,0.2,found,https://help.happyscribe.com/en/articles/6906232-plans-and-pricing,translation per month Additional credits at $0.20/min Unlimited meeting recordings (90 minutes
+HappyScribe,Business,annual,overage_block_minutes,1,found,https://help.happyscribe.com/en/articles/6906232-plans-and-pricing,translation per month Additional credits at $0.20/min Unlimited meeting recordings with unlimited
+HappyScribe,Business,annual,overage_block_usd,0.2,found,https://help.happyscribe.com/en/articles/6906232-plans-and-pricing,translation per month Additional credits at $0.20/min Unlimited meeting recordings with unlimi
 Descript,Free,free,quota_minutes,60,found,https://www.descript.com/pricing,n Descript included in your plan per editor. 60 minutes (1 hr) / month 600 minutes (10 hrs) / month
-Descript,Hobbyist,monthly,quota_minutes,600,found,https://www.descript.com/pricing,r plan per editor. 60 minutes (1 hr) / month 600 minutes (10 hrs) / month 1800 minutes (30 hrs) / mon
-Descript,Hobbyist,annual,quota_minutes,600,found,https://www.descript.com/pricing,r plan per editor. 60 minutes (1 hr) / month 600 minutes (10 hrs) / month 1800 minutes (30 hrs) / mon
-Descript,Creator,monthly,quota_minutes,1800,found,https://www.descript.com/pricing,(1 hr) / month 600 minutes (10 hrs) / month 1800 minutes (30 hrs) / month 2400 minutes (40 hrs) / mon
-Descript,Creator,annual,quota_minutes,1800,found,https://www.descript.com/pricing,(1 hr) / month 600 minutes (10 hrs) / month 1800 minutes (30 hrs) / month 2400 minutes (40 hrs) / mon
+Descript,Hobbyist,monthly,quota_minutes,600,found,https://www.descript.com/pricing,"te your projects, watermark-free Get started 10 media hours / month 400 AI credits / month Export 1080p,"
+Descript,Hobbyist,annual,quota_minutes,600,found,https://www.descript.com/pricing,"te your projects, watermark-free Get started 10 media hours / month 400 AI credits / month Export 1080p,"
+Descript,Creator,monthly,quota_minutes,1800,found,https://www.descript.com/pricing,"k advanced AI-powered creativity Get started 30 media hours / month 800 AI credits / month +1,000 bonus"
+Descript,Creator,annual,quota_minutes,1800,found,https://www.descript.com/pricing,"k advanced AI-powered creativity Get started 30 media hours / month 800 AI credits / month +1,000 bonus"
 Descript,Business,monthly,quota_minutes,2400,found,https://www.descript.com/pricing,0 hrs) / month 1800 minutes (30 hrs) / month 2400 minutes (40 hrs) / month Top up media minutes Purcha
 Descript,Business,annual,quota_minutes,2400,found,https://www.descript.com/pricing,0 hrs) / month 1800 minutes (30 hrs) / month 2400 minutes (40 hrs) / month Top up media minutes Purcha
-Rev,Free,free,quota_minutes,45,found,https://www.rev.com/pricing,"cription"": ""English only; 5 files at a time; 45 AI transcription and caption minutes per month; 1 user; Document Editor (Beta); p"
+Rev,Free,free,quota_minutes,45,found,https://www.rev.com/pricing,le app for dictation and recording on the go 45 AI transcription & caption minutes/month · 1 user View All Features See More Fe
 Rev,Essentials,monthly,quota_minutes,5000,found,https://www.rev.com/pricing,"files at once; prebuilt workflow templates; 5,000 AI minutes per user per month; up to 3 users; 3% (month"
 Rev,Essentials,annual,quota_minutes,5000,found,https://www.rev.com/pricing,"files at once; prebuilt workflow templates; 5,000 AI minutes per user per month; up to 3 users; 3% (month"
 Rev,Pro,monthly,quota_minutes,10000,found,https://www.rev.com/pricing,"es; image analysis; Clio Manage integration; 10,000 AI minutes per user per month; up to 5 users; 5% (month"
@@ -152,8 +152,8 @@ Maestra,Lite,unresolved,quota_minutes,180,found,https://maestra.ai/pricing,hat y
 Maestra,Basic,unresolved,quota_minutes,360,found,https://maestra.ai/pricing,hat you get: Transcription in 125+ languages 360 mins/mo AI summary Custom dictionary MaestraCloud
 Maestra,Premium,unresolved,quota_minutes,900,found,https://maestra.ai/pricing,"hat you get: Transcription in 125+ languages 900 mins/mo Everything in Basic, plus: Maestra Teams"
 Transkriptor,Lite,monthly,quota_minutes,300,found,https://transkriptor.com/pricing/,g out $9.99 /month Get Started Main Features 300 minutes of transcription time per month Upload and c
-Transkriptor,Pro,monthly,quota_minutes,2400,found,https://transkriptor.com/pricing/,"t Started Includes everything in Lite, plus: 2,400 minutes of transcription time per month Access to AI"
-Transkriptor,Pro,annual,quota_minutes,2400,found,https://transkriptor.com/pricing/,"t Started Includes everything in Lite, plus: 2,400 minutes of transcription time per month Access to AI"
+Transkriptor,Pro,monthly,quota_minutes,2400,found,https://transkriptor.com/pricing/,"month"":""/month"",""Get Started"":""Get Started"",""2,400 minutes/month for transcriptions"":""2,400 minutes/mon"
+Transkriptor,Pro,annual,quota_minutes,2400,found,https://transkriptor.com/pricing/,"month"":""/month"",""Get Started"":""Get Started"",""2,400 minutes/month for transcriptions"":""2,400 minutes/mon"
 Transkriptor,Bulk 100h,monthly,quota_minutes,6000,found,https://transkriptor.com/pricing/,Bulk Offers for You Monthly Annual Save 50% 100 Hours $60 /month 250 Hours $150 /month 500 Hours $
 Transkriptor,Bulk 100h,annual,quota_minutes,6000,found,https://transkriptor.com/pricing/,Bulk Offers for You Monthly Annual Save 50% 100 Hours $60 /month 250 Hours $150 /month 500 Hours $
 Transkriptor,Bulk 250h,monthly,quota_minutes,15000,found,https://transkriptor.com/pricing/,Monthly Annual Save 50% 100 Hours $60 /month 250 Hours $150 /month 500 Hours $300 /month 1000 Hours
@@ -162,8 +162,8 @@ Transkriptor,Bulk 500h,monthly,quota_minutes,30000,found,https://transkriptor.co
 Transkriptor,Bulk 500h,annual,quota_minutes,30000,found,https://transkriptor.com/pricing/,% 100 Hours $60 /month 250 Hours $150 /month 500 Hours $300 /month 1000 Hours $600 /month 100 Hours
 Transkriptor,Bulk 1000h,monthly,quota_minutes,60000,found,https://transkriptor.com/pricing/,250 Hours $150 /month 500 Hours $300 /month 1000 Hours $600 /month 100 Hours $60 50% Off $30 /month
 Transkriptor,Bulk 1000h,annual,quota_minutes,60000,found,https://transkriptor.com/pricing/,250 Hours $150 /month 500 Hours $300 /month 1000 Hours $600 /month 100 Hours $60 50% Off $30 /month
-Transkriptor,Team,monthly,quota_minutes,3000,found,https://transkriptor.com/pricing/,"Team Plan Includes everything in Pro, plus: 3,000 minutes of transcription time per seat per month Cus"
-Transkriptor,Team,annual,quota_minutes,3000,found,https://transkriptor.com/pricing/,"Team Plan Includes everything in Pro, plus: 3,000 minutes of transcription time per seat per month Cus"
+Transkriptor,Team,monthly,quota_minutes,3000,found,https://transkriptor.com/pricing/,"month/seat"",""Get Team Plan"":""Get Team Plan"",""3,000 min/seat/month for transcriptions"":""3,000 min/se"
+Transkriptor,Team,annual,quota_minutes,3000,found,https://transkriptor.com/pricing/,"month/seat"",""Get Team Plan"":""Get Team Plan"",""3,000 min/seat/month for transcriptions"":""3,000 min/se"
 Transcribethis.io,Free,free,max_file_minutes,5,found,https://transcribethis.io/pricing,Free Files/day 3 Max size 50 MB Length First 5 minutes transcribed Storage 150 MB 3 files per day F
 Transcribethis.io,Free,free,max_file_mb,50.0,found,https://transcribethis.io/pricing,ption with no card Free Files/day 3 Max size 50 MB Length First 5 minutes transcribed Storage 1
 Transcribethis.io,Free,free,files_day,3,found,https://transcribethis.io/pricing,h First 5 minutes transcribed Storage 150 MB 3 files per day First 5 minutes of each file transcr
@@ -191,7 +191,7 @@ Simon Says,Starter,monthly,overage_block_usd,7.5,found,https://www.simonsaysai.c
 Simon Says,Starter,annual,quota_minutes,1440,found,https://www.simonsaysai.com/pricing,"ing in Pay as you go, and: 2 hours credit/mo 24 hours credit/yr Reduced cost to transcribe ($7.50"
 Simon Says,Starter,annual,overage_block_minutes,60,found,https://www.simonsaysai.com/pricing,hours credit/yr Reduced cost to transcribe ($7.50 per additional hour) Assembly mode to edit your videos Custom di
 Simon Says,Starter,annual,overage_block_usd,7.5,found,https://www.simonsaysai.com/pricing,hours credit/yr Reduced cost to transcribe ($7.50 per additional hour) Assembly mode to edit y
-Simon Says,Pro,monthly,quota_minutes,240,found,https://www.simonsaysai.com/pricing,"d to get started Everything in Starter, and: 4 hours credit/mo 48 hours credit/yr Reduced cost to"
+Simon Says,Pro,monthly,quota_minutes,240,found,https://www.simonsaysai.com/pricing,s across the globe Summary 2 hours per month 4 hours per month 30 hours per month Credit included
 Simon Says,Pro,monthly,overage_block_minutes,60,found,https://www.simonsaysai.com/pricing,hours credit/yr Reduced cost to transcribe ($6.50 per additional hour) Increased file size maximum to 20GB Collabo
 Simon Says,Pro,monthly,overage_block_usd,6.5,found,https://www.simonsaysai.com/pricing,hours credit/yr Reduced cost to transcribe ($6.50 per additional hour) Increased file size max
 Simon Says,Pro,annual,quota_minutes,2880,found,https://www.simonsaysai.com/pricing,"verything in Starter, and: 4 hours credit/mo 48 hours credit/yr Reduced cost to transcribe ($6.50"
@@ -208,11 +208,11 @@ Transcript LOL,Free,free,files_day,2,found,https://transcript.lol/pricing,Get st
 Transcript LOL,Unlimited,annual,max_file_minutes,600,found,https://transcript.lol/pricing,scripts Transcribe as many files as you want 10 Hour Uploads Each file can be upto 10 hours long
 Transcript LOL,Unlimited,annual,max_file_mb,5000.0,found,https://transcript.lol/pricing,ploads Each file can be upto 10 hours long / 5 GB. Upload 10 files at a time Summaries Summari
 ScreenApp,Free,trial,max_file_minutes,45,found,https://screenapp.io/pricing,to try: 2 Uploads & imports to try: 3 Up to 45 minutes per recording Try now No credit card require
-ScreenApp,Free,trial,files_lifetime,2,found,https://screenapp.io/pricing,mplates per month: 10 Transcriptions to try: 2 Uploads & imports to try: 3 Up to 45 minutes per rec
-ScreenApp,Pro,monthly,max_file_minutes,120,found,https://screenapp.io/pricing,and links Recordings Up to 45 min each Up to 2 hours each Up to 3 hours each Uploads & imports 3
-ScreenApp,Pro,monthly,files_month,50,found,https://screenapp.io/pricing,"s and videos AI chats & templates per month: 50 Transcriptions per month: 50 Start free trial 7 days free,"
-ScreenApp,Pro,annual,max_file_minutes,120,found,https://screenapp.io/pricing,and links Recordings Up to 45 min each Up to 2 hours each Up to 3 hours each Uploads & imports 3
-ScreenApp,Pro,annual,files_month,50,found,https://screenapp.io/pricing,"s and videos AI chats & templates per month: 50 Transcriptions per month: 50 Start free trial 7 days free,"
+ScreenApp,Free,trial,files_lifetime,2,found,https://screenapp.io/pricing,template AI chats & templates per month: 10 Transcriptions to try: 2 Uploads & imports to try: 3 Up to 45 minutes
+ScreenApp,Pro,monthly,max_file_minutes,120,found,https://screenapp.io/pricing,e Pro Recording and uploads Recordings Up to 2 hours each Uploads & imports 500/mo AI allowances
+ScreenApp,Pro,monthly,files_month,50,found,https://screenapp.io/pricing,"nd videos AI chats & templates per month: 50 Transcriptions per month: 50 Start free trial 7 days free, then $228/year"
+ScreenApp,Pro,annual,max_file_minutes,120,found,https://screenapp.io/pricing,e Pro Recording and uploads Recordings Up to 2 hours each Uploads & imports 500/mo AI allowances
+ScreenApp,Pro,annual,files_month,50,found,https://screenapp.io/pricing,"nd videos AI chats & templates per month: 50 Transcriptions per month: 50 Start free trial 7 days free, then $228/year"
 ScreenApp,Max,monthly,max_file_minutes,180,found,https://screenapp.io/pricing,ploads & imports: Unlimited Recordings up to 3 hours each Choose Max Need a custom plan? Contact
 ScreenApp,Max,annual,max_file_minutes,180,found,https://screenapp.io/pricing,ploads & imports: Unlimited Recordings up to 3 hours each Choose Max Need a custom plan? Contact
 ElevenLabs,Free,free,quota_minutes,12,found,https://elevenlabs.io/speech-to-text,"dia, SG data residency HIPAA BAA Limited use 12 minutes ~ $7.21 Limited 99 Limited Up to 32 Yes, API"

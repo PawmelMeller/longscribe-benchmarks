@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.4.2 — 2026-12-04
+
+Evidence excerpts. No price, limit, modeled cost, status or attribution changed.
+
+- Excerpts in `evidence/price_checks.csv` and `evidence/limit_checks.csv` now come from the occurrence
+  printed for the row's own plan (shared logic in `scripts/plan_names.py`, also used by the
+  attribution audit) instead of the first occurrence on the page. A plan price is never matched to a
+  per-unit or pack price, and file counts are matched as "label: number" first. 67 excerpts moved
+  (18 prices, 49 limits), including the four flagged by the 1.4.1 blind check (UniScribe Basic $10,
+  ScreenApp Pro 50 files) and two it could not see (UniScribe Standard $20 had pointed to the Pro
+  minute pack, Simon Says Starter annual $15 to the hourly rate).
+- `evidence/attribution_audit.csv` gains `excerpt_plan`, the plan printed nearest the excerpt's
+  value; all 287 automatically attributed excerpts sit at their own plan (tested).
+
 ## 1.4.1 — 2026-12-04
 
 Checks and documentation. No price, limit, modeled cost or status changed.
