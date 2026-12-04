@@ -1,8 +1,17 @@
-measure,value
-plan x workload results,4368
-same status,4259
-different status,109
-costs compared (both numeric),2605
-identical cost to the cent,2605
-unexplained differences,0
-documentation gaps reported,17
+round,measure,value
+1,methodology version given,1.3.0
+1,plan x workload results,4368
+1,same status,4259
+1,different status,109
+1,costs compared (both numeric),2605
+1,identical cost to the cent,2605
+1,unexplained differences,0
+1,documentation gaps reported,17
+2,methodology version given,1.4.0
+2,plan x workload results,4368
+2,same status,4368
+2,different status,0
+2,costs compared (both numeric),2605
+2,identical cost to the cent,2605
+2,unexplained differences,0
+2,documentation gaps reported,1

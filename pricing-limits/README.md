@@ -3,7 +3,7 @@
 Published list prices and usage limits of **104 plan and billing variants of 22 AI transcription
 products**, evaluated with a deterministic cost model on **42 monthly saved-file workloads**
 (1 to 300 hours a month) — **4,368 plan × workload results**. Prices and limits observed on
-vendor pages on **2026-12-04**. Version **1.4.0**.
+vendor pages on **2026-12-04**. Version **1.4.1**.
 
 Report: https://longscribe.com/research/ai-transcription-pricing-benchmark/
 
@@ -62,7 +62,8 @@ published. Since 1.2.0 the summaries come in two kinds:
 | `results/twelve_month_costs.csv` | Twelve-month cash view of every costed result (1.3.0) |
 | `protocol/PREREGISTRATION_WAVE2.md`, `protocol/candidates_wave2.csv` | Pre-registered protocol and candidate list of the next wave |
 | `evidence/attribution_audit.csv`, `evidence/attribution_review.csv` | Each checked price and limit tied to its plan, with review reasoning (1.4.0) |
-| `replication/` | Blind re-implementation by a separate AI agent: code, output, documentation-gap notes (1.4.0) |
+| `evidence/attribution_blind_check.csv` | Blind second check of the 287 automatic plan attributions (1.4.1) |
+| `replication/`, `replication/round2/` | Blind re-implementations by separate AI agents: code, output, documentation-gap notes (1.4.0, 1.4.1) |
 | `results/replication_summary.csv`, `replication_comparison.csv` | Replication compared with the published results (1.4.0) |
 | `results/robustness_overview.csv`, `robustness_stability.csv`, `robustness_grid.csv` | Combined robustness grid on all 42 workloads (1.4.0) |
 | `results/longscribe_public_only.csv`, `results/tax_variants.csv` | LongScribe public-only variant; illustrative tax variants (1.4.0) |
@@ -101,6 +102,7 @@ python pricing-limits/scripts/attribution_audit.py           # needs the local c
 python pricing-limits/scripts/twelve_months.py
 python pricing-limits/scripts/robustness.py
 python pricing-limits/replication/replicate.py
+python pricing-limits/replication/round2/replicate.py
 python pricing-limits/scripts/replication_compare.py
 python pricing-limits/scripts/transparency.py
 python pricing-limits/scripts/audit_independent.py
@@ -119,9 +121,9 @@ that time from one location (Poland, no login); it is not evidence of earlier pa
 
 ## Cite
 
-LongScribe (2026). *AI Transcription Pricing & Free Limits Benchmark 2026.* Version 1.4.0, prices
-observed 2026-12-04. https://doi.org/10.5281/zenodo.24844610 (all versions:
-https://doi.org/10.5281/zenodo.24837335; 1.3.0:
+LongScribe (2026). *AI Transcription Pricing & Free Limits Benchmark 2026.* Version 1.4.1, prices
+observed 2026-12-04. All versions: https://doi.org/10.5281/zenodo.24837335 (1.4.0:
+https://doi.org/10.5281/zenodo.24844610; 1.3.0:
 https://doi.org/10.5281/zenodo.24844108; 1.2.0:
 https://doi.org/10.5281/zenodo.24842629; 1.1.0: https://doi.org/10.5281/zenodo.24837336) — report:
 https://longscribe.com/research/ai-transcription-pricing-benchmark/ — see

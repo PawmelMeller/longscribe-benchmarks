@@ -116,6 +116,9 @@ These rules were always applied by the code; 1.4.0 writes them down because the 
   = invoice / commitment months; whole packs = ceil(excess / block); prorated = excess × price / block.
 - **Separate tiers** (G15): Accurate mode consumes 3 plan minutes per audio minute, including pack
   minutes; High Accuracy = $24.99 plus $12.99 per 1,000 minutes beyond 2,000.
+- **First-minutes-only free plans** (stated in 1.4.1, round-2 note 1): where a free plan transcribes only
+  the first N minutes of a file (Transcribethis.io Free, Notta Free), `max_file_minutes` is a per-file
+  gate: a longer file is not fully transcribed, so the plan is `excluded`.
 - **Not modeled** (G14, G16): concurrency notes ("one file at a time"); whether credits are granted
   upfront or monthly (with even demand and prorated overage the cost is the same).
 
@@ -152,7 +155,15 @@ in Basic, plus") were reviewed by reading the page. The verdict and reasoning ar
 human. Values confirmed in a rendered page or archive copy are attributed by their recorded
 excerpt; derived values are arithmetic on checked values.
 
-## Blind replication (1.4.0)
+Blind check (1.4.1): for the 287 values attributed automatically by the nearest plan name, a separate
+AI agent was shown only the page text around the value (700 characters before, 160 after) and the
+provider's plan names, not the recorded plan, and said which plan the value is stated for
+(`evidence/attribution_blind_check.csv`, reasons only; the contexts are third-party text and are not
+republished). 277 name the recorded plan, 5 name several plans including it, 1 differs only in our
+label. In 4 the automatic match pointed to the wrong sentence (UniScribe Basic $10, ScreenApp Pro 50
+files); each value is printed for that plan elsewhere on the same page, recorded in `resolution`.
+
+## Blind replication (1.4.0, round 2 in 1.4.1)
 
 A separate AI agent (Claude, a new session) re-implemented the model from `METHODOLOGY.md` 1.3.0,
 `data/plans.csv` and `data/scenarios.csv` only, without the code or any result (`replication/`).
@@ -160,6 +171,11 @@ A separate AI agent (Claude, a new session) re-implemented the model from `METHO
 (`results/replication_comparison.csv`, `results/replication_summary.csv`). The agent listed 17
 points where the text was silent or ambiguous; the rules it guessed are now stated above. This is a
 technical replication by an AI agent, not an independent human or peer review.
+
+Round 2 (1.4.1, `replication/round2/`): a new agent was given METHODOLOGY 1.4.0 and the same two
+input files. All 4,368 statuses and all 2,605 costs match. It noted one remaining point of
+interpretation (first-minutes-only free plans), now stated in the edge rules; it does not change any
+result.
 
 ## Twelve-month view (1.3.0, post-hoc)
 
