@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "AI Transcription Pricing & Free Limits Benchmark 2026"
+type: dataset
+authors:
+  - name: LongScribe
+version: "1.1.0"
+date-released: "2026-12-04"
+abstract: >-
+  Published list prices and usage limits of 104 plan and billing variants of 22 AI
+  transcription products, evaluated with a deterministic cost model on 42 monthly
+  saved-file workloads (4,368 plan x workload results). Prices observed 2026-12-04
+  on vendor pages; unpublished limits are flagged, never treated as unlimited. No
+  purchases and no new transcription runs. LongScribe is the publisher and a
+  participant.
+repository-code: "https://github.com/PawmelMeller/longscribe-benchmarks"
+url: "https://longscribe.com/research/ai-transcription-pricing-benchmark/"
+license: CC-BY-4.0
+keywords:
+  - transcription pricing
+  - speech to text
+  - free plan limits
+  - benchmark
+  - open data

@@ -1,0 +1,29 @@
+provider,field_group,url,observed_date,method,result,note
+LongScribe,"prices, allowances, recording caps, top-up",https://longscribe.com/pricing,2026-12-04,fetched official page,confirmed,"Free $0 1,000 min/3 recordings; Premium $9.99 5,000/500; Premium Pro $14.99 20,000/2,000; High Accuracy $24.99 2,000; top-up $10/10,000."
+LongScribe,live configuration,https://longscribe.com/api/platforms,2026-12-04,public JSON endpoint,confirmed,"premium_price_label $9.99/mo; premium_intro_offer $4.99 first_month; free_monthly_jobs 3; top-up 10,000 for $10."
+LongScribe,entitlement code,"private application repository, main 011dac5e",2026-12-04,source code review,confirmed,See data/longscribe_audit.csv.
+TurboScribe,Free and Unlimited prices and limits,https://turboscribe.ai/pricing,2026-12-04,rendered in a browser and read,confirmed,"Automated fetch returned HTTP 403. Free 3 files/day, 30 min/file; Unlimited $120 billed annually, 10 h / 5 GB per file."
+UniScribe,"plans, file caps, overage packs",https://www.uniscribe.co/pricing,2026-12-04,fetched official page,confirmed,Annual invoices $72/$144/$216; overage packs valid 90 days.
+Notta,"plans, uploads, monthly prices",https://www.notta.ai/en/pricing,2026-12-04,rendered in a browser and read,confirmed,"Monthly toggle: Pro $13.49, Business $27.99; annual $97.99/$199.99. Support article returned HTTP 403."
+Otter,"plans, imports, conversation length",https://otter.ai/pricing,2026-12-04,fetched official page,confirmed,Annual invoices not printed; derived as 12 x monthly equivalent. Cyber Monday 50% annual banner not modeled.
+Sonix,"PAYG, plans, annual hours",https://sonix.ai/pricing,2026-12-04,fetched official page,corrected,Annual hours apply to the whole year and annual invoices are printed ($275/$550/$880); the draft treated them as derived monthly quotas.
+HappyScribe,"plans, credits, annual grant",https://help.happyscribe.com/en/articles/6906232-plans-and-pricing,2026-12-04,rendered in a browser and read,confirmed,Automated fetch returned HTTP 403. Annual credits are granted at once for the year.
+Descript,"plans, media hours, free export",https://www.descript.com/pricing,2026-12-04,fetched official page,confirmed,Free export watermarked and 720p; annual totals not printed.
+Rev,"plans, seats, annual invoices",https://www.rev.com/pricing,2026-12-04,fetched official page,confirmed,Annual $305.90/$575.88 per seat; maximum seats 3/5.
+Maestra,PAYG and subscriptions,https://maestra.ai/pricing,2026-12-04,fetched official page,partly confirmed,"Subscription prices sit under the Yearly toggle; monthly prices not captured, so not costed."
+Transkriptor,"plans, bulk offers, team",https://transkriptor.com/pricing/,2026-12-04,fetched official page,confirmed,Unused minutes expire monthly; per-file limits not published.
+Transcribethis.io,"plans, daily files, per-file limits, annual billing",https://transcribethis.io/pricing,2026-12-04,fetched official page,corrected,Annual billing $99.99/$139.99 added (missing in the draft); vendor lists no minute pool and no overage charges.
+Transcribe by Wreally,licence and hourly rate,https://transcribe.wreally.com/pricing,2026-12-04,fetched official page,confirmed,$20/year plus $6/hour ($0.10/min).
+GoTranscript,AI per-minute rates,https://gotranscript.com/cheap-automated-transcription-rates,2026-12-04,fetched official page,partly confirmed,$0.20/min confirmed; $0.02/min subscription terms are behind a login.
+Temi,price and trial,https://www.temi.com/,2026-12-04,rendered in a browser and read,corrected source,Help article returned no content; home page states $0.25 per audio minute and a free trial of one transcript under 45 minutes.
+Simon Says,"PAYG, plans, overage rounding",https://www.simonsaysai.com/pricing,2026-12-04,fetched official page,corrected,"Overage is billed per hour, rounded to the minute (the draft said prorated per minute)."
+ScreenApp,"free trial, plans, per-file caps",https://screenapp.io/pricing,2026-12-04,fetched official page,confirmed,Free allowances are labelled 'to try'.
+ElevenLabs,"speech-to-text minutes, annual prices, promotions",https://elevenlabs.io/pricing,2026-12-04,fetched official page,confirmed,Free 12 min in the STT table conflicts with 10k credits at 330 credits/min; table value used.
+Transcript LOL,free and unlimited plans,https://transcript.lol/pricing,2026-12-04,fetched official page,confirmed,Unlimited: 10 h / 5 GB per file; monthly price not captured.
+TranscribeMe,machine transcription rate,https://www.transcribeme.com/machine-express/,2026-12-04,fetched official page,confirmed,$0.07 per audio minute; no speaker identification.
+Riverside,free transcription tool,https://riverside.com/transcription,2026-12-04,fetched official page,confirmed,"Unlimited free transcriptions, TXT/SRT; no file or minute limit published."
+Clipchamp,free autocaptions,https://support.microsoft.com/en-us/clipchamp/feature-comparison-between-clipchamp-for-work-and-personal-versions,2026-12-04,fetched official page,confirmed,Free includes automatic transcript and SRT download; no caption usage limit stated.
+Amberscript,plans (EUR),https://www.amberscript.com/en/pricing/,2026-12-04,fetched official page,confirmed,"EUR only: Starter EUR 19 (5 h), Pro EUR 29 (10 h), Power EUR 49 (25 h)."
+Trint,pricing,https://trint.com/pricing,2026-12-04,fetched official page,not available,HTTP 404 on 2026-12-04.
+VEED,pricing,https://www.veed.io/pricing,2026-12-04,fetched official page,partly confirmed,Prices not in fetched text; subtitles subject to 50 h/month fair use.
+Fireflies.ai,pricing,https://fireflies.ai/pricing,2026-12-04,fetched official page,partly confirmed,Plan names visible; prices not in fetched text.

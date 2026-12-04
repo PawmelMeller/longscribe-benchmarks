@@ -1,0 +1,41 @@
+.report .kicker { display:inline-block; margin-bottom:1rem; padding:.28rem .7rem; border:1px solid var(--line); border-radius:99px; font-size:.78rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+    .report .status { display:inline-block; margin-top:.4rem; font-size:.85rem; font-weight:600; color:var(--muted); }
+    .report .subtitle { font:700 1.2rem "Manrope", sans-serif; color:var(--muted); margin:.2em 0 .8em; }
+    .report section { margin-top:2.5rem; }
+    .report section > h2 { padding-bottom:.45rem; border-bottom:1px solid var(--line); }
+    .report h3 { font:700 1.08rem "Manrope", sans-serif; margin:1.4em 0 .3em; }
+    .report .box { background:var(--surface); border:1px solid var(--line); border-radius:14px; padding:1rem 1.2rem; box-shadow:var(--shadow); }
+    .report section.box > h3:first-child { margin-top:0; }
+    .report .box.disc { border-left:4px solid var(--coral); }
+    .report .small { font-size:.92rem; } .report .muted { color:var(--muted); }
+    .report .scroll { overflow-x:auto; margin:1rem 0 .7rem; border:1px solid var(--line); border-radius:12px; background:var(--surface); }
+    .report table { border-collapse:collapse; width:100%; font-size:.93rem; font-variant-numeric:tabular-nums; }
+    .report th, .report td { border-bottom:1px solid var(--line); padding:.6rem .8rem; text-align:left; vertical-align:top; }
+    .report th { background:var(--surface-soft); font-size:.78rem; text-transform:uppercase; letter-spacing:.05em; color:var(--muted); }
+    .report tr:last-child td { border-bottom:0; }
+    .report td.n, .report th.n { text-align:right; white-space:nowrap; }
+    .report tr.sep td { background:var(--surface-soft); color:var(--muted); font-size:.78rem; font-weight:700; text-transform:uppercase; letter-spacing:.06em; }
+    .report .tag { font-size:.78rem; font-weight:700; border-radius:99px; padding:.1rem .6rem; background:var(--surface-soft); border:1px solid var(--line); white-space:nowrap; }
+    .report .tag.w, .report .tag.b { background:var(--coral-soft); }
+    .report .bars { display:grid; gap:.55rem; margin:1rem 0; }
+    .report .bar { display:grid; grid-template-columns:minmax(130px,220px) 1fr 4.2rem; gap:.75rem; align-items:center; font-size:.93rem; }
+    .report .bar .t { height:.8rem; background:var(--surface-soft); border:1px solid var(--line); border-radius:99px; overflow:hidden; }
+    .report .bar .t i { display:block; height:100%; background:var(--ink); border-radius:99px; }
+    .report .bar.x .t i { background:var(--coral); } .report .bar.o .t i { background:var(--muted); opacity:.6; }
+    .report .bar b { text-align:right; font-variant-numeric:tabular-nums; }
+    .report .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:.8rem; }
+    .report .grid .box h3 { margin:0; font:600 .9rem "DM Sans", sans-serif; color:var(--muted); }
+    .report .big { font:800 2rem "Manrope", sans-serif; letter-spacing:-.01em; }
+    .report code { font-size:.88em; overflow-wrap:anywhere; background:var(--surface-soft); border:1px solid var(--line); padding:.05em .35em; border-radius:5px; }
+    .report ul { padding-left:1.2rem; } .report li + li { margin-top:.3rem; }
+    nav[aria-label="On this page"] { position:sticky; top:0; z-index:5; background:color-mix(in srgb, var(--cream) 92%, transparent); backdrop-filter:blur(8px); border-bottom:1px solid var(--line); margin:1rem -.5rem 0; padding:.35rem .5rem; }
+    nav[aria-label="On this page"] ul { display:flex; overflow-x:auto; gap:.3rem; list-style:none; padding:0; margin:0; }
+    nav[aria-label="On this page"] a { display:block; white-space:nowrap; padding:.35rem .85rem; border-radius:99px; text-decoration:none; font-size:.9rem; font-weight:600; color:var(--muted); }
+    @media (max-width:40rem) { .report .bar { grid-template-columns:1fr 3.6rem; } .report .bar .t { grid-column:1/-1; order:3; } }
+
+    .report { width: min(980px, calc(100% - 40px)); margin: 0 auto; padding: 44px 0 56px; position: relative; z-index: 1; font-size: 1.0625rem; line-height: 1.65; color: var(--ink); }
+    .report h1, .report h2 { font-family: "Manrope", sans-serif; font-weight: 800; color: var(--ink); }
+    .report h1 { margin: 0 0 .2em; font-size: clamp(2.1rem, 5.4vw, 3.4rem); line-height: 1.06; letter-spacing: -.035em; }
+    .report h2 { font-size: clamp(1.45rem, 3.4vw, 2rem); line-height: 1.2; margin: 0 0 .55em; letter-spacing: -.02em; }
+    .report p { max-width: 74ch; margin: .75em 0; }
+    .report a { color: var(--timestamp-ink); text-underline-offset: .18em; }

@@ -1,0 +1,31 @@
+product,in_usd_model,status,reason,source
+LongScribe,yes,modeled,see data/plans.csv,
+TurboScribe,yes,modeled,see data/plans.csv,
+UniScribe,yes,modeled,see data/plans.csv,
+Notta,yes,modeled,see data/plans.csv,
+Otter,yes,modeled,see data/plans.csv,
+Sonix,yes,modeled,see data/plans.csv,
+HappyScribe,yes,modeled,see data/plans.csv,
+Descript,yes,modeled,see data/plans.csv,
+Rev,yes,modeled,see data/plans.csv,
+Maestra,yes,modeled,see data/plans.csv,
+Transkriptor,yes,modeled,see data/plans.csv,
+Transcribethis.io,yes,modeled,see data/plans.csv,
+Transcribe by Wreally,yes,modeled,see data/plans.csv,
+GoTranscript,yes,modeled,see data/plans.csv,
+Temi,yes,modeled,see data/plans.csv,
+Simon Says,yes,modeled,see data/plans.csv,
+Transcript LOL,yes,modeled,see data/plans.csv,
+ScreenApp,yes,modeled,see data/plans.csv,
+ElevenLabs,yes,modeled,see data/plans.csv,
+TranscribeMe,yes,modeled,see data/plans.csv,
+Clipchamp,yes,modeled,see data/plans.csv,
+Riverside,yes,modeled,see data/plans.csv,
+Amberscript,no,EUR only,prices published in EUR only; not converted,https://www.amberscript.com/en/pricing/
+Trint,no,unresolved,pricing page returned 404; Starter 7 files/month in terms,https://www.trint.com/docs/terms-conditions
+VEED,no,unresolved,prices not readable; paid subtitles 50 h/month fair use,https://www.veed.io/pricing
+Kapwing,no,adjacent,video editor bundle; standalone transcript export unresolved,https://www.kapwing.com/help/subscription-faq/
+Zeemo,no,adjacent,shared caption credits; transcript conversion unresolved,https://zeemo.ai/pricing
+Fireflies.ai,no,adjacent,meeting assistant; file-upload terms not verified,https://fireflies.ai/pricing
+MeetGeek,no,adjacent,meeting assistant; imported-file quotas unresolved,https://meetgeek.ai/pricing
+AudioPen,no,out of scope,rewrites notes; not a verbatim transcript,https://www.audiopen.ai/pricing

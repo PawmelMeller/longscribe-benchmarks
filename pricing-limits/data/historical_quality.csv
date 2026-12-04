@@ -1,0 +1,18 @@
+provider,tested_configuration,outcome,wer_pct_N1,access_class,run_role,reference_words,source,test_date,paid_plan_transfer
+Descript,Free,completed,19.0066,free,first run,3946,https://github.com/PawmelMeller/longscribe-benchmarks/blob/main/public30/v1.0.0/runs.csv,2026-11-28,not established
+Happy Scribe,"Free, exhausted account",limit,,free,first run,3946,https://github.com/PawmelMeller/longscribe-benchmarks/blob/main/public30/v1.0.0/runs.csv,2026-11-28,not established
+LongScribe,Accurate,completed,21.4648,admin_diagnostic,first run,3946,https://github.com/PawmelMeller/longscribe-benchmarks/blob/main/public30/v1.0.0/runs.csv,2026-11-28,not established
+LongScribe,High Accuracy,completed,30.3852,admin_diagnostic,first run,3946,https://github.com/PawmelMeller/longscribe-benchmarks/blob/main/public30/v1.0.0/runs.csv,2026-11-28,not established
+LongScribe,Standard,completed,21.6422,admin_diagnostic,first run,3946,https://github.com/PawmelMeller/longscribe-benchmarks/blob/main/public30/v1.0.0/runs.csv,2026-11-28,not established
+Notta,Free,limit,,free,first run,3946,https://github.com/PawmelMeller/longscribe-benchmarks/blob/main/public30/v1.0.0/runs.csv,2026-11-28,not established
+Otter.ai,Basic,limit,,free,first run,3946,https://github.com/PawmelMeller/longscribe-benchmarks/blob/main/public30/v1.0.0/runs.csv,2026-11-28,not established
+Rev,Free,completed,22.2504,free,first run,3946,https://github.com/PawmelMeller/longscribe-benchmarks/blob/main/public30/v1.0.0/runs.csv,2026-11-28,not established
+Sonix,30-minute trial,completed,17.3087,existing_trial,first run,3946,https://github.com/PawmelMeller/longscribe-benchmarks/blob/main/public30/v1.0.0/runs.csv,2026-11-28,not established
+Transkriptor,Partial free trial,limit,,free,first run,3946,https://github.com/PawmelMeller/longscribe-benchmarks/blob/main/public30/v1.0.0/runs.csv,2026-11-28,not established
+TurboScribe,Free Whale,completed,22.6812,free,first run,3946,https://github.com/PawmelMeller/longscribe-benchmarks/blob/main/public30/v1.0.0/runs.csv,2026-11-28,not established
+Otter.ai,"Pro trial, new account",completed,18.373,existing_trial,follow-up; separate,3946,https://github.com/PawmelMeller/longscribe-benchmarks/blob/main/public30/v1.0.0/runs.csv,2026-11-28,not established
+LongScribe,"High Accuracy, rerun after fix #1595",completed,17.4354,admin_diagnostic,post-fix repeat; not in the first-run comparison set,3946,https://github.com/PawmelMeller/longscribe-benchmarks/blob/main/public30/v1.0.0/runs.csv,2026-11-28,not established
+LongScribe,"High Accuracy, repeat 1 of 4 after fix #1595",completed,17.3847,admin_diagnostic,post-fix repeat; not in the first-run comparison set,3946,https://github.com/PawmelMeller/longscribe-benchmarks/blob/main/public30/v1.0.0/runs.csv,2026-11-28,not established
+LongScribe,"High Accuracy, repeat 2 of 4 after fix #1595",completed,17.7648,admin_diagnostic,post-fix repeat; not in the first-run comparison set,3946,https://github.com/PawmelMeller/longscribe-benchmarks/blob/main/public30/v1.0.0/runs.csv,2026-11-28,not established
+LongScribe,"High Accuracy, repeat 3 of 4 after fix #1595",completed,17.6888,admin_diagnostic,post-fix repeat; not in the first-run comparison set,3946,https://github.com/PawmelMeller/longscribe-benchmarks/blob/main/public30/v1.0.0/runs.csv,2026-11-28,not established
+LongScribe,"High Accuracy, repeat 4 of 4 after fix #1595",completed,18.145,admin_diagnostic,post-fix repeat; not in the first-run comparison set,3946,https://github.com/PawmelMeller/longscribe-benchmarks/blob/main/public30/v1.0.0/runs.csv,2026-11-28,not established
