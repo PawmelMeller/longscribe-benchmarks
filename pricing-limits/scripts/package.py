@@ -47,9 +47,11 @@ def sha(path: Path) -> str:
 
 
 def package_sums() -> None:
-    files = sorted(p for p in ROOT.rglob("*") if p.is_file() and p.name != "SHA256SUMS"
-                   and "__pycache__" not in p.parts and ".pytest_cache" not in p.parts
-                   and "evidence-local" not in p.parts)
+    # Sorted by the POSIX path string, so the order is the same on every OS (Windows Path ordering
+    # ignores case).
+    files = sorted((p for p in ROOT.rglob("*") if p.is_file() and p.name != "SHA256SUMS"
+                    and "__pycache__" not in p.parts and ".pytest_cache" not in p.parts
+                    and "evidence-local" not in p.parts), key=lambda p: p.relative_to(ROOT).as_posix())
     lines = [f"{sha(p)}  {p.relative_to(ROOT).as_posix()}" for p in files]
     (ROOT / "SHA256SUMS").write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
     print(f"SHA256SUMS: {len(lines)} files")
