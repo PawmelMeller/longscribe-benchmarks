@@ -92,8 +92,8 @@ that time from one location (Poland, no login); it is not evidence of earlier pa
 ## Cite
 
 LongScribe (2026). *AI Transcription Pricing & Free Limits Benchmark 2026.* Version 1.2.0, prices
-observed 2026-12-04. All versions: https://doi.org/10.5281/zenodo.24837335 (1.1.0:
-https://doi.org/10.5281/zenodo.24837336) — report:
+observed 2026-12-04. https://doi.org/10.5281/zenodo.24842629 (all versions:
+https://doi.org/10.5281/zenodo.24837335; 1.1.0: https://doi.org/10.5281/zenodo.24837336) — report:
 https://longscribe.com/research/ai-transcription-pricing-benchmark/ — see
 `CITATION.cff`. Data licence CC BY 4.0; vendor names and trademarks belong to their owners.
 
