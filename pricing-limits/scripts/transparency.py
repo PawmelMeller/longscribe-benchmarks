@@ -5,7 +5,8 @@ pre-set cost model. Every criterion is applied the same way to every provider, L
 included, and only counts what the vendor's own pages state: facts LongScribe knows from its own
 code but does not print on its pricing page count as unpublished. No score or ranking is formed.
 
-Inputs: data/plans.csv and evidence/price_checks.csv. Output: results/pricing_transparency.csv.
+Inputs: data/plans.csv, evidence/price_checks.csv, evidence/limit_checks.csv and
+evidence/tax_statements.csv (1.3.0). Output: results/pricing_transparency.csv.
 """
 from __future__ import annotations
 
@@ -36,6 +37,10 @@ def main() -> None:
         plans = [r for r in csv.DictReader(handle) if r["billing"] != "unresolved"]
     with (ROOT / "evidence" / "price_checks.csv").open(encoding="utf-8") as handle:
         checks = list(csv.DictReader(handle))
+    with (ROOT / "evidence" / "limit_checks.csv").open(encoding="utf-8") as handle:
+        limit_checks = list(csv.DictReader(handle))
+    with (ROOT / "evidence" / "tax_statements.csv").open(encoding="utf-8") as handle:
+        tax = {r["provider"]: r["tax_statement_in_static_html"] for r in csv.DictReader(handle)}
     out = []
     for provider in sorted({p["provider"] for p in plans}, key=str.lower):
         rows = [p for p in plans if p["provider"] == provider]
@@ -54,6 +59,10 @@ def main() -> None:
             per_file_size_published=share(rows, size_published),
             overage_price_published=share(paid_with_pool, lambda p: p["overage_block_minutes"] != ""),
             annual_invoice_printed=share(annual, lambda c: c["result"] in PRINTED),
+            # 1.3.0: limits the model uses that a public source confirms (own_code does not count).
+            limits_confirmed_publicly=share([c for c in limit_checks if c["provider"] == provider],
+                                            lambda c: c["result"] != "own_code"),
+            tax_terms_on_page=tax.get(provider, "no_capture"),
         ))
     with (ROOT / "results" / "pricing_transparency.csv").open("w", newline="", encoding="utf-8") as handle:
         writer = csv.DictWriter(handle, fieldnames=list(out[0]), lineterminator="\n")

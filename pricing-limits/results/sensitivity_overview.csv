@@ -1,0 +1,7 @@
+variant,plan_status_changes_all_42_workloads,product_summary_cells,product_summary_cells_changed
+baseline,0,308,0
+documented_only,0,308,234
+bitrate_64,2,308,0
+bitrate_192,0,308,0
+one_day_batch,51,308,6
+without_longscribe,0,294,0

@@ -1,0 +1,241 @@
+variant,scope,scenario,provider,baseline,variant_value
+documented_only,no_commitment,1h_30min,Descript,0.00 Free (free),conditional only
+documented_only,no_commitment,5h_60min,Descript,24.00 Hobbyist (monthly),conditional only
+documented_only,no_commitment,20h_60min,Descript,35.00 Creator (monthly),conditional only
+documented_only,no_commitment,20h_400min,Descript,35.00 Creator (monthly),conditional only
+documented_only,no_commitment,1h_30min,ElevenLabs,6.00 Starter (monthly),conditional only
+documented_only,no_commitment,5h_60min,ElevenLabs,22.00 Creator (monthly),conditional only
+documented_only,no_commitment,20h_60min,ElevenLabs,99.00 Pro (monthly),conditional only
+documented_only,no_commitment,20h_400min,ElevenLabs,99.00 Pro (monthly),conditional only
+documented_only,no_commitment,1h_30min,GoTranscript,12.00 AI Pay As You Go (usage),conditional only
+documented_only,no_commitment,5h_60min,GoTranscript,60.00 AI Pay As You Go (usage),conditional only
+documented_only,no_commitment,20h_60min,GoTranscript,240.00 AI Pay As You Go (usage),conditional only
+documented_only,no_commitment,20h_400min,GoTranscript,240.00 AI Pay As You Go (usage),conditional only
+documented_only,no_commitment,50h_60min,GoTranscript,600.00 AI Pay As You Go (usage),conditional only
+documented_only,no_commitment,100h_60min,GoTranscript,1200.00 AI Pay As You Go (usage),conditional only
+documented_only,no_commitment,300h_60min,GoTranscript,3600.00 AI Pay As You Go (usage),conditional only
+documented_only,no_commitment,1h_30min,HappyScribe,17.00 Basic (monthly),conditional only
+documented_only,no_commitment,5h_60min,HappyScribe,29.00 Pro (monthly),conditional only
+documented_only,no_commitment,20h_60min,HappyScribe,89.00 Business (monthly),conditional only
+documented_only,no_commitment,20h_400min,HappyScribe,89.00 Business (monthly),conditional only
+documented_only,no_commitment,50h_60min,HappyScribe,89.00 Business (monthly),conditional only
+documented_only,no_commitment,100h_60min,HappyScribe,89.00 Business (monthly),conditional only
+documented_only,no_commitment,300h_60min,HappyScribe,2489.00 Business (monthly),conditional only
+documented_only,no_commitment,1h_30min,LongScribe,0.00 Free (free),conditional only
+documented_only,no_commitment,5h_60min,LongScribe,9.99 Premium (monthly),conditional only
+documented_only,no_commitment,20h_60min,LongScribe,9.99 Premium (monthly),conditional only
+documented_only,no_commitment,20h_400min,LongScribe,9.99 Premium (monthly),conditional only
+documented_only,no_commitment,50h_60min,LongScribe,9.99 Premium (monthly),conditional only
+documented_only,no_commitment,100h_60min,LongScribe,10.00 Free + one-time top-up (usage),conditional only
+documented_only,no_commitment,300h_60min,LongScribe,14.99 Premium Pro (monthly),conditional only
+documented_only,no_commitment,1h_30min,Maestra,12.00 Pay As You Go (usage),conditional only
+documented_only,no_commitment,5h_60min,Maestra,60.00 Pay As You Go (usage),conditional only
+documented_only,no_commitment,20h_60min,Maestra,240.00 Pay As You Go (usage),conditional only
+documented_only,no_commitment,20h_400min,Maestra,240.00 Pay As You Go (usage),conditional only
+documented_only,no_commitment,50h_60min,Maestra,600.00 Pay As You Go (usage),conditional only
+documented_only,no_commitment,100h_60min,Maestra,1200.00 Pay As You Go (usage),conditional only
+documented_only,no_commitment,300h_60min,Maestra,3600.00 Pay As You Go (usage),conditional only
+documented_only,no_commitment,1h_30min,Rev,29.99 Essentials (monthly),conditional only
+documented_only,no_commitment,5h_60min,Rev,29.99 Essentials (monthly),conditional only
+documented_only,no_commitment,20h_60min,Rev,29.99 Essentials (monthly),conditional only
+documented_only,no_commitment,20h_400min,Rev,29.99 Essentials (monthly),conditional only
+documented_only,no_commitment,50h_60min,Rev,29.99 Essentials (monthly),conditional only
+documented_only,no_commitment,100h_60min,Rev,59.99 Pro (monthly),conditional only
+documented_only,no_commitment,1h_30min,Riverside,0.00 Free transcription tool (free),conditional only
+documented_only,no_commitment,5h_60min,Riverside,0.00 Free transcription tool (free),conditional only
+documented_only,no_commitment,20h_60min,Riverside,0.00 Free transcription tool (free),conditional only
+documented_only,no_commitment,20h_400min,Riverside,0.00 Free transcription tool (free),conditional only
+documented_only,no_commitment,50h_60min,Riverside,0.00 Free transcription tool (free),conditional only
+documented_only,no_commitment,100h_60min,Riverside,0.00 Free transcription tool (free),conditional only
+documented_only,no_commitment,300h_60min,Riverside,0.00 Free transcription tool (free),conditional only
+documented_only,no_commitment,1h_30min,ScreenApp,30.00 Pro (monthly),conditional only
+documented_only,no_commitment,5h_60min,ScreenApp,30.00 Pro (monthly),conditional only
+documented_only,no_commitment,20h_60min,ScreenApp,30.00 Pro (monthly),conditional only
+documented_only,no_commitment,50h_60min,ScreenApp,30.00 Pro (monthly),conditional only
+documented_only,no_commitment,100h_60min,ScreenApp,69.00 Max (monthly),conditional only
+documented_only,no_commitment,300h_60min,ScreenApp,69.00 Max (monthly),conditional only
+documented_only,no_commitment,1h_30min,Simon Says,15.00 Pay As You Go (usage),conditional only
+documented_only,no_commitment,5h_60min,Simon Says,42.50 Starter (monthly),conditional only
+documented_only,no_commitment,20h_60min,Simon Says,144.00 Pro (monthly),conditional only
+documented_only,no_commitment,20h_400min,Simon Says,144.00 Pro (monthly),conditional only
+documented_only,no_commitment,50h_60min,Simon Says,230.00 Pro+ (monthly),conditional only
+documented_only,no_commitment,100h_60min,Simon Says,430.00 Pro+ (monthly),conditional only
+documented_only,no_commitment,300h_60min,Simon Says,1230.00 Pro+ (monthly),conditional only
+documented_only,no_commitment,1h_30min,Sonix,10.00 Pay As You Go (usage),conditional only
+documented_only,no_commitment,5h_60min,Sonix,25.00 Core (monthly),conditional only
+documented_only,no_commitment,20h_60min,Sonix,50.00 Advanced (monthly),conditional only
+documented_only,no_commitment,20h_400min,Sonix,50.00 Advanced (monthly),conditional only
+documented_only,no_commitment,50h_60min,Sonix,180.00 Pro (monthly),conditional only
+documented_only,no_commitment,100h_60min,Sonix,680.00 Pro (monthly),conditional only
+documented_only,no_commitment,300h_60min,Sonix,2680.00 Pro (monthly),conditional only
+documented_only,no_commitment,1h_30min,Temi,15.00 Pay As You Go (usage),conditional only
+documented_only,no_commitment,5h_60min,Temi,75.00 Pay As You Go (usage),conditional only
+documented_only,no_commitment,20h_60min,Temi,300.00 Pay As You Go (usage),conditional only
+documented_only,no_commitment,20h_400min,Temi,300.00 Pay As You Go (usage),conditional only
+documented_only,no_commitment,50h_60min,Temi,750.00 Pay As You Go (usage),conditional only
+documented_only,no_commitment,100h_60min,Temi,1500.00 Pay As You Go (usage),conditional only
+documented_only,no_commitment,300h_60min,Temi,4500.00 Pay As You Go (usage),conditional only
+documented_only,no_commitment,1h_30min,Transcribe by Wreally,annual billing only,limits exceeded or not costed
+documented_only,no_commitment,5h_60min,Transcribe by Wreally,annual billing only,limits exceeded or not costed
+documented_only,no_commitment,20h_60min,Transcribe by Wreally,annual billing only,limits exceeded or not costed
+documented_only,no_commitment,20h_400min,Transcribe by Wreally,annual billing only,limits exceeded or not costed
+documented_only,no_commitment,50h_60min,Transcribe by Wreally,annual billing only,limits exceeded or not costed
+documented_only,no_commitment,100h_60min,Transcribe by Wreally,annual billing only,limits exceeded or not costed
+documented_only,no_commitment,300h_60min,Transcribe by Wreally,annual billing only,limits exceeded or not costed
+documented_only,no_commitment,1h_30min,TranscribeMe,4.20 Machine transcription (usage),conditional only
+documented_only,no_commitment,5h_60min,TranscribeMe,21.00 Machine transcription (usage),conditional only
+documented_only,no_commitment,20h_60min,TranscribeMe,84.00 Machine transcription (usage),conditional only
+documented_only,no_commitment,20h_400min,TranscribeMe,84.00 Machine transcription (usage),conditional only
+documented_only,no_commitment,50h_60min,TranscribeMe,210.00 Machine transcription (usage),conditional only
+documented_only,no_commitment,100h_60min,TranscribeMe,420.00 Machine transcription (usage),conditional only
+documented_only,no_commitment,300h_60min,TranscribeMe,1260.00 Machine transcription (usage),conditional only
+documented_only,no_commitment,1h_30min,Transcribethis.io,19.99 Standard (monthly),conditional only
+documented_only,no_commitment,5h_60min,Transcribethis.io,19.99 Standard (monthly),conditional only
+documented_only,no_commitment,20h_60min,Transcribethis.io,19.99 Standard (monthly),conditional only
+documented_only,no_commitment,20h_400min,Transcribethis.io,29.99 Premium (monthly),conditional only
+documented_only,no_commitment,50h_60min,Transcribethis.io,19.99 Standard (monthly),conditional only
+documented_only,no_commitment,100h_60min,Transcribethis.io,19.99 Standard (monthly),conditional only
+documented_only,no_commitment,300h_60min,Transcribethis.io,19.99 Standard (monthly),conditional only
+documented_only,no_commitment,1h_30min,Transcript LOL,annual billing only,limits exceeded or not costed
+documented_only,no_commitment,5h_60min,Transcript LOL,annual billing only,limits exceeded or not costed
+documented_only,no_commitment,20h_60min,Transcript LOL,annual billing only,limits exceeded or not costed
+documented_only,no_commitment,20h_400min,Transcript LOL,annual billing only,limits exceeded or not costed
+documented_only,no_commitment,50h_60min,Transcript LOL,annual billing only,limits exceeded or not costed
+documented_only,no_commitment,100h_60min,Transcript LOL,annual billing only,limits exceeded or not costed
+documented_only,no_commitment,300h_60min,Transcript LOL,annual billing only,limits exceeded or not costed
+documented_only,no_commitment,1h_30min,Transkriptor,9.99 Lite (monthly),conditional only
+documented_only,no_commitment,5h_60min,Transkriptor,9.99 Lite (monthly),conditional only
+documented_only,no_commitment,20h_60min,Transkriptor,19.99 Pro (monthly),conditional only
+documented_only,no_commitment,20h_400min,Transkriptor,19.99 Pro (monthly),conditional only
+documented_only,no_commitment,50h_60min,Transkriptor,60.00 Bulk 100h (monthly),conditional only
+documented_only,no_commitment,100h_60min,Transkriptor,60.00 Bulk 100h (monthly),conditional only
+documented_only,no_commitment,300h_60min,Transkriptor,300.00 Bulk 500h (monthly),conditional only
+documented_only,no_commitment,5h_60min,TurboScribe,20.00 Unlimited (monthly),conditional only
+documented_only,no_commitment,20h_60min,TurboScribe,20.00 Unlimited (monthly),conditional only
+documented_only,no_commitment,20h_400min,TurboScribe,20.00 Unlimited (monthly),conditional only
+documented_only,no_commitment,50h_60min,TurboScribe,20.00 Unlimited (monthly),conditional only
+documented_only,no_commitment,100h_60min,TurboScribe,20.00 Unlimited (monthly),conditional only
+documented_only,no_commitment,300h_60min,TurboScribe,20.00 Unlimited (monthly),conditional only
+documented_only,any_billing,1h_30min,Descript,0.00 Free (free),conditional only
+documented_only,any_billing,5h_60min,Descript,16.00 Hobbyist (annual),conditional only
+documented_only,any_billing,20h_60min,Descript,24.00 Creator (annual),conditional only
+documented_only,any_billing,20h_400min,Descript,24.00 Creator (annual),conditional only
+documented_only,any_billing,1h_30min,ElevenLabs,5.00 Starter (annual),conditional only
+documented_only,any_billing,5h_60min,ElevenLabs,18.33 Creator (annual),conditional only
+documented_only,any_billing,20h_60min,ElevenLabs,82.50 Pro (annual),conditional only
+documented_only,any_billing,20h_400min,ElevenLabs,82.50 Pro (annual),conditional only
+documented_only,any_billing,1h_30min,GoTranscript,12.00 AI Pay As You Go (usage),conditional only
+documented_only,any_billing,5h_60min,GoTranscript,60.00 AI Pay As You Go (usage),conditional only
+documented_only,any_billing,20h_60min,GoTranscript,240.00 AI Pay As You Go (usage),conditional only
+documented_only,any_billing,20h_400min,GoTranscript,240.00 AI Pay As You Go (usage),conditional only
+documented_only,any_billing,50h_60min,GoTranscript,600.00 AI Pay As You Go (usage),conditional only
+documented_only,any_billing,100h_60min,GoTranscript,1200.00 AI Pay As You Go (usage),conditional only
+documented_only,any_billing,300h_60min,GoTranscript,3600.00 AI Pay As You Go (usage),conditional only
+documented_only,any_billing,1h_30min,HappyScribe,8.50 Basic (annual),conditional only
+documented_only,any_billing,5h_60min,HappyScribe,19.00 Pro (annual),conditional only
+documented_only,any_billing,20h_60min,HappyScribe,59.00 Business (annual),conditional only
+documented_only,any_billing,20h_400min,HappyScribe,59.00 Business (annual),conditional only
+documented_only,any_billing,50h_60min,HappyScribe,59.00 Business (annual),conditional only
+documented_only,any_billing,100h_60min,HappyScribe,59.00 Business (annual),conditional only
+documented_only,any_billing,300h_60min,HappyScribe,2459.00 Business (annual),conditional only
+documented_only,any_billing,1h_30min,LongScribe,0.00 Free (free),conditional only
+documented_only,any_billing,5h_60min,LongScribe,9.99 Premium (monthly),conditional only
+documented_only,any_billing,20h_60min,LongScribe,9.99 Premium (monthly),conditional only
+documented_only,any_billing,20h_400min,LongScribe,9.99 Premium (monthly),conditional only
+documented_only,any_billing,50h_60min,LongScribe,9.99 Premium (monthly),conditional only
+documented_only,any_billing,100h_60min,LongScribe,10.00 Free + one-time top-up (usage),conditional only
+documented_only,any_billing,300h_60min,LongScribe,14.99 Premium Pro (monthly),conditional only
+documented_only,any_billing,1h_30min,Maestra,12.00 Pay As You Go (usage),conditional only
+documented_only,any_billing,5h_60min,Maestra,60.00 Pay As You Go (usage),conditional only
+documented_only,any_billing,20h_60min,Maestra,240.00 Pay As You Go (usage),conditional only
+documented_only,any_billing,20h_400min,Maestra,240.00 Pay As You Go (usage),conditional only
+documented_only,any_billing,50h_60min,Maestra,600.00 Pay As You Go (usage),conditional only
+documented_only,any_billing,100h_60min,Maestra,1200.00 Pay As You Go (usage),conditional only
+documented_only,any_billing,300h_60min,Maestra,3600.00 Pay As You Go (usage),conditional only
+documented_only,any_billing,1h_30min,Rev,25.49 Essentials (annual),conditional only
+documented_only,any_billing,5h_60min,Rev,25.49 Essentials (annual),conditional only
+documented_only,any_billing,20h_60min,Rev,25.49 Essentials (annual),conditional only
+documented_only,any_billing,20h_400min,Rev,25.49 Essentials (annual),conditional only
+documented_only,any_billing,50h_60min,Rev,25.49 Essentials (annual),conditional only
+documented_only,any_billing,100h_60min,Rev,47.99 Pro (annual),conditional only
+documented_only,any_billing,1h_30min,Riverside,0.00 Free transcription tool (free),conditional only
+documented_only,any_billing,5h_60min,Riverside,0.00 Free transcription tool (free),conditional only
+documented_only,any_billing,20h_60min,Riverside,0.00 Free transcription tool (free),conditional only
+documented_only,any_billing,20h_400min,Riverside,0.00 Free transcription tool (free),conditional only
+documented_only,any_billing,50h_60min,Riverside,0.00 Free transcription tool (free),conditional only
+documented_only,any_billing,100h_60min,Riverside,0.00 Free transcription tool (free),conditional only
+documented_only,any_billing,300h_60min,Riverside,0.00 Free transcription tool (free),conditional only
+documented_only,any_billing,1h_30min,ScreenApp,19.00 Pro (annual),conditional only
+documented_only,any_billing,5h_60min,ScreenApp,19.00 Pro (annual),conditional only
+documented_only,any_billing,20h_60min,ScreenApp,19.00 Pro (annual),conditional only
+documented_only,any_billing,50h_60min,ScreenApp,19.00 Pro (annual),conditional only
+documented_only,any_billing,100h_60min,ScreenApp,34.00 Max (annual),conditional only
+documented_only,any_billing,300h_60min,ScreenApp,34.00 Max (annual),conditional only
+documented_only,any_billing,1h_30min,Simon Says,15.00 Pay As You Go (usage),conditional only
+documented_only,any_billing,5h_60min,Simon Says,37.50 Starter (annual),conditional only
+documented_only,any_billing,20h_60min,Simon Says,125.00 Pro+ (annual),conditional only
+documented_only,any_billing,20h_400min,Simon Says,125.00 Pro+ (annual),conditional only
+documented_only,any_billing,50h_60min,Simon Says,205.00 Pro+ (annual),conditional only
+documented_only,any_billing,100h_60min,Simon Says,405.00 Pro+ (annual),conditional only
+documented_only,any_billing,300h_60min,Simon Says,1205.00 Pro+ (annual),conditional only
+documented_only,any_billing,1h_30min,Sonix,10.00 Pay As You Go (usage),conditional only
+documented_only,any_billing,5h_60min,Sonix,22.92 Core (annual),conditional only
+documented_only,any_billing,20h_60min,Sonix,45.83 Advanced (annual),conditional only
+documented_only,any_billing,20h_400min,Sonix,45.83 Advanced (annual),conditional only
+documented_only,any_billing,50h_60min,Sonix,173.33 Pro (annual),conditional only
+documented_only,any_billing,100h_60min,Sonix,673.33 Pro (annual),conditional only
+documented_only,any_billing,300h_60min,Sonix,2673.33 Pro (annual),conditional only
+documented_only,any_billing,1h_30min,Temi,15.00 Pay As You Go (usage),conditional only
+documented_only,any_billing,5h_60min,Temi,75.00 Pay As You Go (usage),conditional only
+documented_only,any_billing,20h_60min,Temi,300.00 Pay As You Go (usage),conditional only
+documented_only,any_billing,20h_400min,Temi,300.00 Pay As You Go (usage),conditional only
+documented_only,any_billing,50h_60min,Temi,750.00 Pay As You Go (usage),conditional only
+documented_only,any_billing,100h_60min,Temi,1500.00 Pay As You Go (usage),conditional only
+documented_only,any_billing,300h_60min,Temi,4500.00 Pay As You Go (usage),conditional only
+documented_only,any_billing,1h_30min,Transcribe by Wreally,7.67 Automatic (annual),conditional only
+documented_only,any_billing,5h_60min,Transcribe by Wreally,31.67 Automatic (annual),conditional only
+documented_only,any_billing,20h_60min,Transcribe by Wreally,121.67 Automatic (annual),conditional only
+documented_only,any_billing,20h_400min,Transcribe by Wreally,121.67 Automatic (annual),conditional only
+documented_only,any_billing,50h_60min,Transcribe by Wreally,301.67 Automatic (annual),conditional only
+documented_only,any_billing,100h_60min,Transcribe by Wreally,601.67 Automatic (annual),conditional only
+documented_only,any_billing,300h_60min,Transcribe by Wreally,1801.67 Automatic (annual),conditional only
+documented_only,any_billing,1h_30min,TranscribeMe,4.20 Machine transcription (usage),conditional only
+documented_only,any_billing,5h_60min,TranscribeMe,21.00 Machine transcription (usage),conditional only
+documented_only,any_billing,20h_60min,TranscribeMe,84.00 Machine transcription (usage),conditional only
+documented_only,any_billing,20h_400min,TranscribeMe,84.00 Machine transcription (usage),conditional only
+documented_only,any_billing,50h_60min,TranscribeMe,210.00 Machine transcription (usage),conditional only
+documented_only,any_billing,100h_60min,TranscribeMe,420.00 Machine transcription (usage),conditional only
+documented_only,any_billing,300h_60min,TranscribeMe,1260.00 Machine transcription (usage),conditional only
+documented_only,any_billing,1h_30min,Transcribethis.io,8.33 Standard (annual),conditional only
+documented_only,any_billing,5h_60min,Transcribethis.io,8.33 Standard (annual),conditional only
+documented_only,any_billing,20h_60min,Transcribethis.io,8.33 Standard (annual),conditional only
+documented_only,any_billing,20h_400min,Transcribethis.io,11.67 Premium (annual),conditional only
+documented_only,any_billing,50h_60min,Transcribethis.io,8.33 Standard (annual),conditional only
+documented_only,any_billing,100h_60min,Transcribethis.io,8.33 Standard (annual),conditional only
+documented_only,any_billing,300h_60min,Transcribethis.io,8.33 Standard (annual),conditional only
+documented_only,any_billing,1h_30min,Transcript LOL,10.00 Unlimited (annual),conditional only
+documented_only,any_billing,5h_60min,Transcript LOL,10.00 Unlimited (annual),conditional only
+documented_only,any_billing,20h_60min,Transcript LOL,10.00 Unlimited (annual),conditional only
+documented_only,any_billing,20h_400min,Transcript LOL,10.00 Unlimited (annual),conditional only
+documented_only,any_billing,50h_60min,Transcript LOL,10.00 Unlimited (annual),conditional only
+documented_only,any_billing,100h_60min,Transcript LOL,10.00 Unlimited (annual),conditional only
+documented_only,any_billing,300h_60min,Transcript LOL,10.00 Unlimited (annual),conditional only
+documented_only,any_billing,1h_30min,Transkriptor,8.33 Pro (annual),conditional only
+documented_only,any_billing,5h_60min,Transkriptor,8.33 Pro (annual),conditional only
+documented_only,any_billing,20h_60min,Transkriptor,8.33 Pro (annual),conditional only
+documented_only,any_billing,20h_400min,Transkriptor,8.33 Pro (annual),conditional only
+documented_only,any_billing,50h_60min,Transkriptor,30.00 Bulk 100h (annual),conditional only
+documented_only,any_billing,100h_60min,Transkriptor,30.00 Bulk 100h (annual),conditional only
+documented_only,any_billing,300h_60min,Transkriptor,150.00 Bulk 500h (annual),conditional only
+documented_only,any_billing,5h_60min,TurboScribe,10.00 Unlimited (annual),conditional only
+documented_only,any_billing,20h_60min,TurboScribe,10.00 Unlimited (annual),conditional only
+documented_only,any_billing,20h_400min,TurboScribe,10.00 Unlimited (annual),conditional only
+documented_only,any_billing,50h_60min,TurboScribe,10.00 Unlimited (annual),conditional only
+documented_only,any_billing,100h_60min,TurboScribe,10.00 Unlimited (annual),conditional only
+documented_only,any_billing,300h_60min,TurboScribe,10.00 Unlimited (annual),conditional only
+one_day_batch,no_commitment,50h_60min,Transcribethis.io,19.99 Standard (monthly),29.99 Premium (monthly)
+one_day_batch,no_commitment,100h_60min,Transcribethis.io,19.99 Standard (monthly),29.99 Premium (monthly)
+one_day_batch,no_commitment,300h_60min,Transcribethis.io,19.99 Standard (monthly),29.99 Premium (monthly)
+one_day_batch,any_billing,50h_60min,Transcribethis.io,8.33 Standard (annual),11.67 Premium (annual)
+one_day_batch,any_billing,100h_60min,Transcribethis.io,8.33 Standard (annual),11.67 Premium (annual)
+one_day_batch,any_billing,300h_60min,Transcribethis.io,8.33 Standard (annual),11.67 Premium (annual)

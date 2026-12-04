@@ -31,6 +31,13 @@ SITE_FILES = {
     "evidence/capture_manifest.csv": "capture_manifest.csv",
     "evidence/price_checks.csv": "price_checks.csv",
     "evidence/browser_checks.csv": "browser_checks.csv",
+    "evidence/limit_checks.csv": "limit_checks.csv",
+    "evidence/wayback_snapshots.csv": "wayback_snapshots.csv",
+    "evidence/tax_statements.csv": "tax_statements.csv",
+    "results/sensitivity_overview.csv": "sensitivity_overview.csv",
+    "results/sensitivity_variants.csv": "sensitivity_variants.csv",
+    "results/sensitivity_cell_changes.csv": "sensitivity_cell_changes.csv",
+    "results/twelve_month_costs.csv": "twelve_month_costs.csv",
     "CITATION.cff": "CITATION.cff",
 }
 

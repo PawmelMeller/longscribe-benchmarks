@@ -1,4 +1,4 @@
-# Methodology — version 1.2.0
+# Methodology — version 1.3.0
 
 ## Question
 
@@ -11,7 +11,8 @@ a recurring monthly volume of saved recordings, and which limits decide whether 
 excluded with a reason (EUR-only pricing, unreadable or missing pricing pages, meeting assistants or
 editors whose transcript export terms are unresolved, a note-rewriting tool). The set was chosen
 pragmatically and extended during the work; it was not pre-registered and does not represent the
-market.
+market. The next wave is pre-registered (`protocol/PREREGISTRATION_WAVE2.md`, frozen 2026-12-04
+before any wave-2 data): fixed candidate rule, inclusion criteria, sources, workloads and analyses.
 
 ## Data collection
 
@@ -30,6 +31,18 @@ market.
   (`evidence/browser_checks.csv`), or derived from a printed price (invoice ÷ 12, or 12 × a printed
   monthly equivalent). The captures were taken on the observation date and are not evidence of
   earlier page contents.
+- **Limit checks (added in 1.3.0).** `scripts/check_limits.py` looks for every limit value the
+  model uses in the same captures, as a number with its unit and with words that tie it to the
+  field within 60 characters (for example "per file", "up to", "month"). It matches text, not plan
+  cards, so each row carries an excerpt. Of 225 values, 209 are found in the HTML, 9 only in the
+  rendered page, 2 in an Internet Archive copy and 5 only in LongScribe's code.
+- **Public copies (1.3.0).** Each source URL was submitted to the Internet Archive on the observation
+  date (`evidence/wayback_snapshots.csv`), so the pages can be checked without our local copies. 25 of
+  28 were saved; three sites (Transkriptor, Trint, TurboScribe) returned origin errors to the archive.
+- **Location and tax (1.3.0).** Pages were read from Poland. GoTranscript converts its displayed
+  price to euros by location (the archived US copy shows the $0.20 used here). Only 2 of 22
+  products state on the page whether prices include tax (`evidence/tax_statements.csv`); prices are
+  used as displayed and no tax or currency conversion is applied.
 
 ## Workloads
 
@@ -70,12 +83,31 @@ assumed because language support differs.
    used at the pack's per-minute rate, the unused minutes and the vendor's stated validity. Later
    use of carried-over minutes is not modeled.
 
+## Sensitivity analysis (1.3.0, post-hoc)
+
+`scripts/sensitivity.py` re-runs the unchanged model with one assumption changed at a time: 64 and
+192 kbit/s MP3 instead of 128 kbit/s; all of the month's files uploaded on one day (daily caps
+bind); only fully documented results counted; LongScribe removed. It reports the plan statuses
+that change, the per-product summary cells that change (`sensitivity_cell_changes.csv` lists each),
+and the cheapest overall and cheapest paid plan for the seven reference workloads.
+
+## Twelve-month view (1.3.0, post-hoc)
+
+`scripts/twelve_months.py` simulates twelve identical months for every costed result, recording by
+recording: allowances reset monthly; a pack is bought when the next recording does not fit in the
+remaining allowance plus pack balance; packs last as long as the vendor states (LongScribe no
+expiry, UniScribe 90 days = month of purchase plus two; otherwise no carry-over); LongScribe's
+3-recording cap applies whenever its pack balance is zero, as in its code. Non-pack plans are 12 ×
+the modeled month; annual plans pay the invoice in month 1. With carry-over disabled the
+simulation reproduces 12 × the modeled month exactly (tested).
+
 ## Supplementary analysis (post-hoc, 1.2.0)
 
 `results/pricing_transparency.csv` was added after the 1.1.0 results were known. For each provider
 it counts the plan rows that meet six criteria: price in the page HTML, minute allowance published,
 per-file duration published, per-file size published, overage price published (paid plans with an
-allowance), annual invoice printed. Only what the vendor's own pages state counts, for LongScribe
+allowance), annual invoice printed. 1.3.0 adds two: limit values confirmed by a public source
+(from `evidence/limit_checks.csv`) and whether the page states tax terms. Only what the vendor's own pages state counts, for LongScribe
 too (its paid-plan 2 GiB upload limit is known from code but not printed). It forms no score or
 ranking and does not feed the cost model.
 
@@ -83,9 +115,15 @@ ranking and does not feed the cost model.
 
 - `scripts/audit_independent.py` re-derives every gate and every numeric cost from the CSV files,
   without importing the model: 4,368 results, 0 disagreements.
+- The audit covers 2,605 costed results: 2,488 standard-mode estimates (`estimate` and
+  `estimate_open_limits`) plus 117 `separate_tier` results.
 - `tests/test_pricing_model.py` pins the audit findings (LongScribe entitlements, Sonix pools,
   rounding, trial exclusion, unpublished limits) and checks that a fresh build reproduces the
   committed files byte for byte.
+- `tests/test_edge_cases.py` (1.3.0) tests every rule at its boundary: limits met exactly and
+  exceeded by one unit, MB and MiB, whole blocks and proration, annual pools, unpublished terms,
+  ties, summary labels, the LongScribe top-up cap, and the consistency of the sensitivity and
+  twelve-month scripts with the main results. GitHub Actions rebuilds and tests on every change.
 
 ## Accuracy data
 
@@ -99,6 +137,8 @@ repository root.
 
 - List prices and published limits only: no tax, currency conversion, regional pricing, checkout,
   real entitlement, throughput, fair-use enforcement or quality.
+- The sensitivity analysis, the twelve-month view and the transparency table were designed after
+  the first results were known; they are supplementary and do not change the main results.
 - Evidence is asymmetric: LongScribe from code, competitors from public pages.
 - A competitor's unpublished limit can make its number too optimistic; an unpublished generous
   allowance can make it too pessimistic.

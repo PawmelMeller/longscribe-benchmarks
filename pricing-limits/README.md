@@ -3,7 +3,7 @@
 Published list prices and usage limits of **104 plan and billing variants of 22 AI transcription
 products**, evaluated with a deterministic cost model on **42 monthly saved-file workloads**
 (1 to 300 hours a month) — **4,368 plan × workload results**. Prices and limits observed on
-vendor pages on **2026-12-04**. Version **1.2.0**.
+vendor pages on **2026-12-04**. Version **1.3.0**.
 
 Report: https://longscribe.com/research/ai-transcription-pricing-benchmark/
 
@@ -54,7 +54,13 @@ published. Since 1.2.0 the summaries come in two kinds:
 | `results/pricing_transparency.csv` | Supplementary, post-hoc: published conditions per provider |
 | `evidence/capture_manifest.csv` | One capture per source URL: time (UTC), HTTP status, SHA-256 of raw response and text |
 | `evidence/price_checks.csv` | Every price field checked against the captured source, with a short excerpt |
-| `evidence/browser_checks.csv` | Prices visible only in a browser-rendered page, with time and excerpt |
+| `evidence/browser_checks.csv` | Prices and limits visible only in a browser-rendered page or an archive copy, with time and excerpt |
+| `evidence/limit_checks.csv` | Every limit the model uses checked against the captured source, with excerpt (1.3.0) |
+| `evidence/wayback_snapshots.csv` | Internet Archive snapshot of every source URL (1.3.0) |
+| `evidence/tax_statements.csv` | What each product's page says about tax (1.3.0) |
+| `results/sensitivity_overview.csv`, `sensitivity_variants.csv`, `sensitivity_cell_changes.csv` | Sensitivity analysis (1.3.0) |
+| `results/twelve_month_costs.csv` | Twelve-month cash view of every costed result (1.3.0) |
+| `protocol/PREREGISTRATION_WAVE2.md`, `protocol/candidates_wave2.csv` | Pre-registered protocol and candidate list of the next wave |
 | `results/longscribe_intro_offer.csv` | LongScribe first-month offer ($4.99, then $9.99) |
 | `results/longscribe_mode_capacity.csv` | Standard vs Accurate capacity |
 | `results/summary.json` | Counts and version |
@@ -63,6 +69,9 @@ published. Since 1.2.0 the summaries come in two kinds:
 | `scripts/evidence.py` | Writes the evidence ledgers |
 | `scripts/capture_evidence.py` | Captures sources (network) or re-checks prices from local copies (`--offline`) |
 | `scripts/transparency.py` | Builds the supplementary transparency table |
+| `scripts/check_limits.py` | Checks limits and tax statements against the local source copies |
+| `scripts/archive_sources.py` | Saves every source URL to the Internet Archive |
+| `scripts/sensitivity.py`, `scripts/twelve_months.py` | Sensitivity analysis and twelve-month view |
 | `scripts/render_report.py` | Builds `report/index.html` and the calculator data |
 | `report/` | Published page, calculator script and data |
 | `tests/` | Regression tests (pytest) |
@@ -77,13 +86,17 @@ Python 3.10+ standard library; pytest for the tests.
 python pricing-limits/scripts/evidence.py
 python pricing-limits/scripts/build.py
 python pricing-limits/scripts/capture_evidence.py --offline   # needs the local copies; skip otherwise
+python pricing-limits/scripts/check_limits.py                 # needs the local copies; skip otherwise
+python pricing-limits/scripts/sensitivity.py
+python pricing-limits/scripts/twelve_months.py
 python pricing-limits/scripts/transparency.py
 python pricing-limits/scripts/audit_independent.py
 python pricing-limits/scripts/render_report.py
 python -m pytest -q pricing-limits/tests
 ```
 
-A fresh build reproduces the committed `data/` and `results/` byte for byte (tested).
+A fresh build reproduces the committed `data/` and `results/` byte for byte (tested, and checked
+by GitHub Actions on every change).
 
 The local source copies (`evidence-local/`) are third-party pages and are not distributed; the
 manifest's hashes let anyone holding a copy verify it. A capture records what a server returned at
@@ -91,9 +104,9 @@ that time from one location (Poland, no login); it is not evidence of earlier pa
 
 ## Cite
 
-LongScribe (2026). *AI Transcription Pricing & Free Limits Benchmark 2026.* Version 1.2.0, prices
-observed 2026-12-04. https://doi.org/10.5281/zenodo.24842629 (all versions:
-https://doi.org/10.5281/zenodo.24837335; 1.1.0: https://doi.org/10.5281/zenodo.24837336) — report:
+LongScribe (2026). *AI Transcription Pricing & Free Limits Benchmark 2026.* Version 1.3.0, prices
+observed 2026-12-04. All versions: https://doi.org/10.5281/zenodo.24837335 (1.2.0:
+https://doi.org/10.5281/zenodo.24842629; 1.1.0: https://doi.org/10.5281/zenodo.24837336) — report:
 https://longscribe.com/research/ai-transcription-pricing-benchmark/ — see
 `CITATION.cff`. Data licence CC BY 4.0; vendor names and trademarks belong to their owners.
 
