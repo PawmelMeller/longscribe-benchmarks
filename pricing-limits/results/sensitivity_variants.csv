@@ -1,0 +1,85 @@
+variant,scenario,scope,cheapest_provider,cheapest_plan,cheapest_monthly_usd,cheapest_status,cheapest_paid_provider,cheapest_paid_plan,cheapest_paid_monthly_usd,cheapest_paid_status,numeric_plan_results
+baseline,1h_30min,no_commitment,TurboScribe,Free (free),0.00,estimate,TranscribeMe,Machine transcription (usage),4.20,estimate_open_limits,48
+baseline,5h_60min,no_commitment,Riverside,Free transcription tool (free),0.00,estimate_open_limits,LongScribe,Premium (monthly),9.99,estimate_open_limits,43
+baseline,20h_60min,no_commitment,Riverside,Free transcription tool (free),0.00,estimate_open_limits,LongScribe,Premium (monthly),9.99,estimate_open_limits,39
+baseline,20h_400min,no_commitment,Riverside,Free transcription tool (free),0.00,estimate_open_limits,LongScribe,Premium (monthly),9.99,estimate_open_limits,30
+baseline,50h_60min,no_commitment,Riverside,Free transcription tool (free),0.00,estimate_open_limits,LongScribe,Premium (monthly),9.99,estimate_open_limits,34
+baseline,100h_60min,no_commitment,Riverside,Free transcription tool (free),0.00,estimate_open_limits,LongScribe,Free + one-time top-up (usage),10.00,estimate_open_limits,32
+baseline,300h_60min,no_commitment,Riverside,Free transcription tool (free),0.00,estimate_open_limits,LongScribe,Premium Pro (monthly),14.99,estimate_open_limits,28
+baseline,1h_30min,any_billing,TurboScribe,Free (free),0.00,estimate,TranscribeMe,Machine transcription (usage),4.20,estimate_open_limits,83
+baseline,5h_60min,any_billing,Riverside,Free transcription tool (free),0.00,estimate_open_limits,UniScribe,Basic (annual),6.00,estimate,77
+baseline,20h_60min,any_billing,Riverside,Free transcription tool (free),0.00,estimate_open_limits,UniScribe,Basic (annual),6.00,estimate,70
+baseline,20h_400min,any_billing,Riverside,Free transcription tool (free),0.00,estimate_open_limits,Transkriptor,Pro (annual),8.33,estimate_open_limits,53
+baseline,50h_60min,any_billing,Riverside,Free transcription tool (free),0.00,estimate_open_limits,Transcribethis.io,Standard (annual),8.33,estimate_open_limits,60
+baseline,100h_60min,any_billing,Riverside,Free transcription tool (free),0.00,estimate_open_limits,Transcribethis.io,Standard (annual),8.33,estimate_open_limits,56
+baseline,300h_60min,any_billing,Riverside,Free transcription tool (free),0.00,estimate_open_limits,Transcribethis.io,Standard (annual),8.33,estimate_open_limits,48
+documented_only,1h_30min,no_commitment,TurboScribe,Free (free),0.00,estimate,UniScribe,Basic (monthly),10.00,estimate,8
+documented_only,5h_60min,no_commitment,UniScribe,Basic (monthly),10.00,estimate,UniScribe,Basic (monthly),10.00,estimate,6
+documented_only,20h_60min,no_commitment,UniScribe,Basic (monthly),10.00,estimate,UniScribe,Basic (monthly),10.00,estimate,5
+documented_only,20h_400min,no_commitment,,,,,,,,,0
+documented_only,50h_60min,no_commitment,UniScribe,Standard (monthly),20.00,estimate,UniScribe,Standard (monthly),20.00,estimate,4
+documented_only,100h_60min,no_commitment,Otter,Business (monthly),30.00,estimate,Otter,Business (monthly),30.00,estimate,4
+documented_only,300h_60min,no_commitment,UniScribe,Pro (monthly),110.00,estimate,UniScribe,Pro (monthly),110.00,estimate,3
+documented_only,1h_30min,any_billing,TurboScribe,Free (free),0.00,estimate,UniScribe,Basic (annual),6.00,estimate,14
+documented_only,5h_60min,any_billing,UniScribe,Basic (annual),6.00,estimate,UniScribe,Basic (annual),6.00,estimate,12
+documented_only,20h_60min,any_billing,UniScribe,Basic (annual),6.00,estimate,UniScribe,Basic (annual),6.00,estimate,10
+documented_only,20h_400min,any_billing,,,,,,,,,0
+documented_only,50h_60min,any_billing,UniScribe,Standard (annual),12.00,estimate,UniScribe,Standard (annual),12.00,estimate,8
+documented_only,100h_60min,any_billing,UniScribe,Pro (annual),18.00,estimate,UniScribe,Pro (annual),18.00,estimate,8
+documented_only,300h_60min,any_billing,UniScribe,Pro (annual),98.00,estimate,UniScribe,Pro (annual),98.00,estimate,6
+bitrate_64,1h_30min,no_commitment,TurboScribe,Free (free),0.00,estimate,TranscribeMe,Machine transcription (usage),4.20,estimate_open_limits,48
+bitrate_64,5h_60min,no_commitment,Riverside,Free transcription tool (free),0.00,estimate_open_limits,LongScribe,Premium (monthly),9.99,estimate_open_limits,43
+bitrate_64,20h_60min,no_commitment,Riverside,Free transcription tool (free),0.00,estimate_open_limits,LongScribe,Premium (monthly),9.99,estimate_open_limits,39
+bitrate_64,20h_400min,no_commitment,Riverside,Free transcription tool (free),0.00,estimate_open_limits,LongScribe,Premium (monthly),9.99,estimate_open_limits,30
+bitrate_64,50h_60min,no_commitment,Riverside,Free transcription tool (free),0.00,estimate_open_limits,LongScribe,Premium (monthly),9.99,estimate_open_limits,34
+bitrate_64,100h_60min,no_commitment,Riverside,Free transcription tool (free),0.00,estimate_open_limits,LongScribe,Free + one-time top-up (usage),10.00,estimate_open_limits,32
+bitrate_64,300h_60min,no_commitment,Riverside,Free transcription tool (free),0.00,estimate_open_limits,LongScribe,Premium Pro (monthly),14.99,estimate_open_limits,28
+bitrate_64,1h_30min,any_billing,TurboScribe,Free (free),0.00,estimate,TranscribeMe,Machine transcription (usage),4.20,estimate_open_limits,83
+bitrate_64,5h_60min,any_billing,Riverside,Free transcription tool (free),0.00,estimate_open_limits,UniScribe,Basic (annual),6.00,estimate,77
+bitrate_64,20h_60min,any_billing,Riverside,Free transcription tool (free),0.00,estimate_open_limits,UniScribe,Basic (annual),6.00,estimate,70
+bitrate_64,20h_400min,any_billing,Riverside,Free transcription tool (free),0.00,estimate_open_limits,Transkriptor,Pro (annual),8.33,estimate_open_limits,53
+bitrate_64,50h_60min,any_billing,Riverside,Free transcription tool (free),0.00,estimate_open_limits,Transcribethis.io,Standard (annual),8.33,estimate_open_limits,60
+bitrate_64,100h_60min,any_billing,Riverside,Free transcription tool (free),0.00,estimate_open_limits,Transcribethis.io,Standard (annual),8.33,estimate_open_limits,56
+bitrate_64,300h_60min,any_billing,Riverside,Free transcription tool (free),0.00,estimate_open_limits,Transcribethis.io,Standard (annual),8.33,estimate_open_limits,48
+bitrate_192,1h_30min,no_commitment,TurboScribe,Free (free),0.00,estimate,TranscribeMe,Machine transcription (usage),4.20,estimate_open_limits,48
+bitrate_192,5h_60min,no_commitment,Riverside,Free transcription tool (free),0.00,estimate_open_limits,LongScribe,Premium (monthly),9.99,estimate_open_limits,43
+bitrate_192,20h_60min,no_commitment,Riverside,Free transcription tool (free),0.00,estimate_open_limits,LongScribe,Premium (monthly),9.99,estimate_open_limits,39
+bitrate_192,20h_400min,no_commitment,Riverside,Free transcription tool (free),0.00,estimate_open_limits,LongScribe,Premium (monthly),9.99,estimate_open_limits,30
+bitrate_192,50h_60min,no_commitment,Riverside,Free transcription tool (free),0.00,estimate_open_limits,LongScribe,Premium (monthly),9.99,estimate_open_limits,34
+bitrate_192,100h_60min,no_commitment,Riverside,Free transcription tool (free),0.00,estimate_open_limits,LongScribe,Free + one-time top-up (usage),10.00,estimate_open_limits,32
+bitrate_192,300h_60min,no_commitment,Riverside,Free transcription tool (free),0.00,estimate_open_limits,LongScribe,Premium Pro (monthly),14.99,estimate_open_limits,28
+bitrate_192,1h_30min,any_billing,TurboScribe,Free (free),0.00,estimate,TranscribeMe,Machine transcription (usage),4.20,estimate_open_limits,83
+bitrate_192,5h_60min,any_billing,Riverside,Free transcription tool (free),0.00,estimate_open_limits,UniScribe,Basic (annual),6.00,estimate,77
+bitrate_192,20h_60min,any_billing,Riverside,Free transcription tool (free),0.00,estimate_open_limits,UniScribe,Basic (annual),6.00,estimate,70
+bitrate_192,20h_400min,any_billing,Riverside,Free transcription tool (free),0.00,estimate_open_limits,Transkriptor,Pro (annual),8.33,estimate_open_limits,53
+bitrate_192,50h_60min,any_billing,Riverside,Free transcription tool (free),0.00,estimate_open_limits,Transcribethis.io,Standard (annual),8.33,estimate_open_limits,60
+bitrate_192,100h_60min,any_billing,Riverside,Free transcription tool (free),0.00,estimate_open_limits,Transcribethis.io,Standard (annual),8.33,estimate_open_limits,56
+bitrate_192,300h_60min,any_billing,Riverside,Free transcription tool (free),0.00,estimate_open_limits,Transcribethis.io,Standard (annual),8.33,estimate_open_limits,48
+one_day_batch,1h_30min,no_commitment,TurboScribe,Free (free),0.00,estimate,TranscribeMe,Machine transcription (usage),4.20,estimate_open_limits,48
+one_day_batch,5h_60min,no_commitment,Riverside,Free transcription tool (free),0.00,estimate_open_limits,LongScribe,Premium (monthly),9.99,estimate_open_limits,43
+one_day_batch,20h_60min,no_commitment,Riverside,Free transcription tool (free),0.00,estimate_open_limits,LongScribe,Premium (monthly),9.99,estimate_open_limits,39
+one_day_batch,20h_400min,no_commitment,Riverside,Free transcription tool (free),0.00,estimate_open_limits,LongScribe,Premium (monthly),9.99,estimate_open_limits,30
+one_day_batch,50h_60min,no_commitment,Riverside,Free transcription tool (free),0.00,estimate_open_limits,LongScribe,Premium (monthly),9.99,estimate_open_limits,33
+one_day_batch,100h_60min,no_commitment,Riverside,Free transcription tool (free),0.00,estimate_open_limits,LongScribe,Free + one-time top-up (usage),10.00,estimate_open_limits,31
+one_day_batch,300h_60min,no_commitment,Riverside,Free transcription tool (free),0.00,estimate_open_limits,LongScribe,Premium Pro (monthly),14.99,estimate_open_limits,27
+one_day_batch,1h_30min,any_billing,TurboScribe,Free (free),0.00,estimate,TranscribeMe,Machine transcription (usage),4.20,estimate_open_limits,83
+one_day_batch,5h_60min,any_billing,Riverside,Free transcription tool (free),0.00,estimate_open_limits,UniScribe,Basic (annual),6.00,estimate,77
+one_day_batch,20h_60min,any_billing,Riverside,Free transcription tool (free),0.00,estimate_open_limits,UniScribe,Basic (annual),6.00,estimate,70
+one_day_batch,20h_400min,any_billing,Riverside,Free transcription tool (free),0.00,estimate_open_limits,Transkriptor,Pro (annual),8.33,estimate_open_limits,53
+one_day_batch,50h_60min,any_billing,Riverside,Free transcription tool (free),0.00,estimate_open_limits,LongScribe,Premium (monthly),9.99,estimate_open_limits,58
+one_day_batch,100h_60min,any_billing,Riverside,Free transcription tool (free),0.00,estimate_open_limits,LongScribe,Free + one-time top-up (usage),10.00,estimate_open_limits,54
+one_day_batch,300h_60min,any_billing,Riverside,Free transcription tool (free),0.00,estimate_open_limits,Transcript LOL,Unlimited (annual),10.00,estimate_open_limits,46
+without_longscribe,1h_30min,no_commitment,TurboScribe,Free (free),0.00,estimate,TranscribeMe,Machine transcription (usage),4.20,estimate_open_limits,44
+without_longscribe,5h_60min,no_commitment,Riverside,Free transcription tool (free),0.00,estimate_open_limits,Transkriptor,Lite (monthly),9.99,estimate_open_limits,40
+without_longscribe,20h_60min,no_commitment,Riverside,Free transcription tool (free),0.00,estimate_open_limits,UniScribe,Basic (monthly),10.00,estimate,36
+without_longscribe,20h_400min,no_commitment,Riverside,Free transcription tool (free),0.00,estimate_open_limits,Transkriptor,Pro (monthly),19.99,estimate_open_limits,28
+without_longscribe,50h_60min,no_commitment,Riverside,Free transcription tool (free),0.00,estimate_open_limits,Transcribethis.io,Standard (monthly),19.99,estimate_open_limits,31
+without_longscribe,100h_60min,no_commitment,Riverside,Free transcription tool (free),0.00,estimate_open_limits,Transcribethis.io,Standard (monthly),19.99,estimate_open_limits,29
+without_longscribe,300h_60min,no_commitment,Riverside,Free transcription tool (free),0.00,estimate_open_limits,Transcribethis.io,Standard (monthly),19.99,estimate_open_limits,25
+without_longscribe,1h_30min,any_billing,TurboScribe,Free (free),0.00,estimate,TranscribeMe,Machine transcription (usage),4.20,estimate_open_limits,79
+without_longscribe,5h_60min,any_billing,Riverside,Free transcription tool (free),0.00,estimate_open_limits,UniScribe,Basic (annual),6.00,estimate,74
+without_longscribe,20h_60min,any_billing,Riverside,Free transcription tool (free),0.00,estimate_open_limits,UniScribe,Basic (annual),6.00,estimate,67
+without_longscribe,20h_400min,any_billing,Riverside,Free transcription tool (free),0.00,estimate_open_limits,Transkriptor,Pro (annual),8.33,estimate_open_limits,51
+without_longscribe,50h_60min,any_billing,Riverside,Free transcription tool (free),0.00,estimate_open_limits,Transcribethis.io,Standard (annual),8.33,estimate_open_limits,57
+without_longscribe,100h_60min,any_billing,Riverside,Free transcription tool (free),0.00,estimate_open_limits,Transcribethis.io,Standard (annual),8.33,estimate_open_limits,53
+without_longscribe,300h_60min,any_billing,Riverside,Free transcription tool (free),0.00,estimate_open_limits,Transcribethis.io,Standard (annual),8.33,estimate_open_limits,45

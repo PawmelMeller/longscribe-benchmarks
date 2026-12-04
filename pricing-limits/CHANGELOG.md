@@ -1,5 +1,46 @@
 # Changelog
 
+## 1.3.0 — 2026-12-04
+
+Checks and context. No price, limit, modeled cost or status changed.
+
+- **Limit evidence.** `scripts/check_limits.py` checks all 225 limit values the model uses
+  (allowance, per-file duration and size, file counts, overage blocks and prices) against the
+  captured sources, requiring words that tie each number to its field. `evidence/limit_checks.csv`:
+  209 in the static HTML, 9 only in the browser-rendered page, 2 in an Internet Archive copy, 5 known
+  only from LongScribe's code (the 2 GiB paid upload cap on four rows and the High Accuracy pack
+  size). Every other product's limits used by the model are confirmed by a public source.
+- **Independent public copies.** `scripts/archive_sources.py` asked the Internet Archive to save each
+  source URL (`evidence/wayback_snapshots.csv`): 25 of 28 saved; Transkriptor, Trint and TurboScribe
+  returned origin errors (HTTP 520/523) on two attempts each, recorded as such. The archived GoTranscript page shows the $0.20 per
+  minute used in the model; from Poland the same page shows €0.18 (rate 0.9236).
+- **Tax statements.** `evidence/tax_statements.csv`: only 2 of 22 products (ElevenLabs,
+  Transcribethis.io) state on the captured page that prices exclude tax; LongScribe does not say.
+- **Sensitivity analysis** (`scripts/sensitivity.py`, `results/sensitivity_*.csv`): 64 and
+  192 kbit/s size assumption, one-day upload batch, documented results only, and without
+  LongScribe. The bitrate changes 2 and 0 plan statuses and no summary cell; the one-day batch 51
+  statuses and 6 of 308 cells; documented only 234 of 308 cells.
+- **Twelve-month view** (`scripts/twelve_months.py`, `results/twelve_month_costs.csv`): every
+  costed result simulated over twelve identical months, recording by recording, with packs kept as
+  long as the vendor states. In 125 of 2,605 results the average differs from the modeled month
+  (LongScribe Free plus packs at 100 hours: $10.00 in month one, $5.00 a month over a year).
+- **Summary labels.** "No eligible plan" is split into "limits exceeded", "not costed" and "limits
+  exceeded or not costed", so a broken published limit is never reported together with an
+  unpublished price.
+- **Report fixes.** The audit line states both denominators (2,605 costed results = 2,488
+  standard-mode estimates + 117 separate-tier results). Free plans that pass only conditionally
+  carry a † in the findings and answers. The LongScribe finding adds the twelve-month cost, the
+  cheapest paid option without LongScribe and LongScribe's unconfirmed limits.
+- **Transparency table** gains two columns: limits confirmed by a public source, tax terms on page.
+- **Tests and CI.** `tests/test_edge_cases.py` covers every rule at its boundary; a GitHub Actions
+  workflow rebuilds all outputs, requires byte-identical files, verifies checksums and runs the
+  tests on every change.
+- **Pre-registration.** `protocol/PREREGISTRATION_WAVE2.md` and `protocol/candidates_wave2.csv`
+  fix the next wave's product-selection rule, sources, workloads and analyses before any data is
+  collected. Wave 1 remains not pre-registered.
+- The ElevenLabs annual rows now also cite the speech-to-text page, which prints their allowance
+  (`source_2`); no value changed.
+
 ## 1.2.0 — 2026-12-04
 
 Presentation, evidence and one correction of a rule that favoured LongScribe. No price, limit or

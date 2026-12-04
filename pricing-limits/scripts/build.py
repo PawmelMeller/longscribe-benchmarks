@@ -16,12 +16,17 @@ from plans import FIELDS, OBSERVED, PLANS
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 RESULTS = ROOT / "results"
-VERSION = "1.2.0"
+VERSION = "1.3.0"
 
 # A file's size is not part of any workload description, but several plans cap
 # size rather than duration. To apply those caps we assume one common format:
 # 128 kbit/s MP3 = 0.96 MB per minute (decimal megabytes).
 MB_PER_MINUTE = Decimal("0.96")
+# scripts/sensitivity.py re-runs the model with 64 and 192 kbit/s (0.48 and 1.44 MB per minute).
+
+
+def kbits(mb_per_minute: Decimal) -> int:
+    return int(mb_per_minute * 1000 * 8 / 60)
 ACCURATE_MULTIPLIER = 3
 CENTS = Decimal("0.01")
 
@@ -68,7 +73,7 @@ def gate_violations(p: dict, s: dict) -> list[str]:
     if p["max_file_minutes"] is not None and s["file_minutes"] > p["max_file_minutes"]:
         out.append(f"file longer than the {p['max_file_minutes']}-minute per-file limit")
     if p["max_file_mb"] is not None and D(s["file_minutes"]) * MB_PER_MINUTE > D(p["max_file_mb"]):
-        out.append(f"file size at 128 kbit/s MP3 ({D(s['file_minutes']) * MB_PER_MINUTE:.0f} MB) exceeds the "
+        out.append(f"file size at {kbits(MB_PER_MINUTE)} kbit/s MP3 ({D(s['file_minutes']) * MB_PER_MINUTE:.0f} MB) exceeds the "
                    f"{float(p['max_file_mb']):.0f} MB per-file limit")
     if p["files_month"] is not None and s["files"] > p["files_month"]:
         out.append(f"{s['files']} files exceed {p['files_month']} files/month")
@@ -240,14 +245,18 @@ def build_summary(results: list[dict], providers: list[str], allow_annual: bool,
                 seen = {r["status"] for r in results if r["provider"] == provider and r["scenario"] == scenario}
                 annual_only = cheapest(results, provider, scenario, True, statuses) is not None
                 conditional = cheapest(results, provider, scenario, allow_annual) is not None
+                # 1.3.0: "no eligible plan" is split, so a broken published limit is never
+                # reported together with a price or term the vendor does not publish.
                 if annual_only:
                     row[scenario] = "annual billing only"
                 elif conditional:
                     row[scenario] = "conditional only"
                 elif seen <= {"unknown", "separate_tier"}:
                     row[scenario] = "not costed"
+                elif seen <= {"excluded", "separate_tier"}:
+                    row[scenario] = "limits exceeded"
                 else:
-                    row[scenario] = "no eligible plan"
+                    row[scenario] = "limits exceeded or not costed"
                 row[f"{scenario}_plan"] = ""
                 row[f"{scenario}_status"] = ""
             else:

@@ -1,0 +1,36 @@
+name: pricing-limits
+
+on:
+  push:
+    branches: [main]
+    paths: ["pricing-limits/**", ".github/workflows/pricing-limits.yml"]
+  pull_request:
+    paths: ["pricing-limits/**", ".github/workflows/pricing-limits.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install pytest
+      - name: Rebuild every output and require byte-identical files
+        run: |
+          cd pricing-limits
+          python scripts/build.py > /dev/null
+          python scripts/audit_independent.py
+          python scripts/sensitivity.py
+          python scripts/twelve_months.py
+          python scripts/transparency.py
+          python scripts/render_report.py
+          python scripts/package.py
+          git diff --exit-code
+      - name: Checksums
+        run: cd pricing-limits && sha256sum -c SHA256SUMS
+      - name: Tests
+        run: python -m pytest -q pricing-limits/tests

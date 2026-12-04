@@ -285,7 +285,8 @@ for name, price, mins in [("Free", 0, 12), ("Starter", 6, 91), ("Creator", 22, 3
         "extra-hour rates are marked approximate and are not modeled.")
 for name, invoice, mins in [("Starter", 60, 91), ("Creator", 220, 367), ("Pro", 990, 1818)]:
     add("ElevenLabs", name, "annual", round(invoice / 12, 4), invoice, mins, "month", "https://elevenlabs.io/pricing",
-        f"${invoice} billed yearly; assumes the monthly plan's speech-to-text allowance each month.")
+        f"${invoice} billed yearly; assumes the monthly plan's speech-to-text allowance each month.",
+        source_2=el)  # 1.3.0: the allowance itself is printed on the speech-to-text page
 add("TranscribeMe", "Machine transcription", "usage", 0, 0, 0, "none", "https://www.transcribeme.com/machine-express/",
     "$0.07 per audio minute; no speaker identification; file and billing-increment limits not published.",
     block_minutes=1, block_usd=0.07, overage_rounding="prorated", overage_terms="$0.07/min")

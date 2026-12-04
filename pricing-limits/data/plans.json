@@ -2668,7 +2668,7 @@
   "per_user": false,
   "evidence": "vendor_page",
   "source": "https://elevenlabs.io/pricing",
-  "source_2": "",
+  "source_2": "https://elevenlabs.io/speech-to-text",
   "observed_date": "2026-12-04",
   "notes": "$60 billed yearly; assumes the monthly plan's speech-to-text allowance each month."
  },
@@ -2695,7 +2695,7 @@
   "per_user": false,
   "evidence": "vendor_page",
   "source": "https://elevenlabs.io/pricing",
-  "source_2": "",
+  "source_2": "https://elevenlabs.io/speech-to-text",
   "observed_date": "2026-12-04",
   "notes": "$220 billed yearly; assumes the monthly plan's speech-to-text allowance each month."
  },
@@ -2722,7 +2722,7 @@
   "per_user": false,
   "evidence": "vendor_page",
   "source": "https://elevenlabs.io/pricing",
-  "source_2": "",
+  "source_2": "https://elevenlabs.io/speech-to-text",
   "observed_date": "2026-12-04",
   "notes": "$990 billed yearly; assumes the monthly plan's speech-to-text allowance each month."
  },

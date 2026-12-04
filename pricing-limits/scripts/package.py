@@ -31,6 +31,13 @@ SITE_FILES = {
     "evidence/capture_manifest.csv": "capture_manifest.csv",
     "evidence/price_checks.csv": "price_checks.csv",
     "evidence/browser_checks.csv": "browser_checks.csv",
+    "evidence/limit_checks.csv": "limit_checks.csv",
+    "evidence/wayback_snapshots.csv": "wayback_snapshots.csv",
+    "evidence/tax_statements.csv": "tax_statements.csv",
+    "results/sensitivity_overview.csv": "sensitivity_overview.csv",
+    "results/sensitivity_variants.csv": "sensitivity_variants.csv",
+    "results/sensitivity_cell_changes.csv": "sensitivity_cell_changes.csv",
+    "results/twelve_month_costs.csv": "twelve_month_costs.csv",
     "CITATION.cff": "CITATION.cff",
 }
 
@@ -40,9 +47,11 @@ def sha(path: Path) -> str:
 
 
 def package_sums() -> None:
-    files = sorted(p for p in ROOT.rglob("*") if p.is_file() and p.name != "SHA256SUMS"
-                   and "__pycache__" not in p.parts and ".pytest_cache" not in p.parts
-                   and "evidence-local" not in p.parts)
+    # Sorted by the POSIX path string, so the order is the same on every OS (Windows Path ordering
+    # ignores case).
+    files = sorted((p for p in ROOT.rglob("*") if p.is_file() and p.name != "SHA256SUMS"
+                    and "__pycache__" not in p.parts and ".pytest_cache" not in p.parts
+                    and "evidence-local" not in p.parts), key=lambda p: p.relative_to(ROOT).as_posix())
     lines = [f"{sha(p)}  {p.relative_to(ROOT).as_posix()}" for p in files]
     (ROOT / "SHA256SUMS").write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
     print(f"SHA256SUMS: {len(lines)} files")
