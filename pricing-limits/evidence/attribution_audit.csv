@@ -1,0 +1,385 @@
+kind,provider,plan,billing,field,value,check_result,automatic,nearest_plan_name,review_verdict,review_note,final
+price,LongScribe,Premium,monthly,monthly_usd,9.99,found,same_plan,Premium,,,attributed
+price,LongScribe,Premium,monthly,upfront_usd,9.99,found,same_plan,Premium,,,attributed
+price,LongScribe,Premium (Accurate mode),monthly,monthly_usd,9.99,found,other_plan_nearer,Premium,attributed_on_review,"Accurate-mode rows reuse the Premium / Premium Pro price and allowance (a mode of the same plan, priced at 3x minutes); the one-time top-up ($10 / 10,000 minutes) is offered to every plan ('Paid plans keep their monthly recording limits'); Free uploads 'capped at 90 MB' (90 MiB = 94.37 MB); High Accuracy pack price from the public /api/platforms JSON.",attributed_on_review
+price,LongScribe,Premium (Accurate mode),monthly,upfront_usd,9.99,found,other_plan_nearer,Premium,attributed_on_review,"Accurate-mode rows reuse the Premium / Premium Pro price and allowance (a mode of the same plan, priced at 3x minutes); the one-time top-up ($10 / 10,000 minutes) is offered to every plan ('Paid plans keep their monthly recording limits'); Free uploads 'capped at 90 MB' (90 MiB = 94.37 MB); High Accuracy pack price from the public /api/platforms JSON.",attributed_on_review
+price,LongScribe,Premium Pro,monthly,monthly_usd,14.99,found,same_plan,Premium Pro,,,attributed
+price,LongScribe,Premium Pro,monthly,upfront_usd,14.99,found,same_plan,Premium Pro,,,attributed
+price,LongScribe,Premium Pro (Accurate mode),monthly,monthly_usd,14.99,found,other_plan_nearer,Premium Pro,attributed_on_review,"Accurate-mode rows reuse the Premium / Premium Pro price and allowance (a mode of the same plan, priced at 3x minutes); the one-time top-up ($10 / 10,000 minutes) is offered to every plan ('Paid plans keep their monthly recording limits'); Free uploads 'capped at 90 MB' (90 MiB = 94.37 MB); High Accuracy pack price from the public /api/platforms JSON.",attributed_on_review
+price,LongScribe,Premium Pro (Accurate mode),monthly,upfront_usd,14.99,found,other_plan_nearer,Premium Pro,attributed_on_review,"Accurate-mode rows reuse the Premium / Premium Pro price and allowance (a mode of the same plan, priced at 3x minutes); the one-time top-up ($10 / 10,000 minutes) is offered to every plan ('Paid plans keep their monthly recording limits'); Free uploads 'capped at 90 MB' (90 MiB = 94.37 MB); High Accuracy pack price from the public /api/platforms JSON.",attributed_on_review
+price,LongScribe,High Accuracy,monthly,monthly_usd,24.99,found,same_plan,High Accuracy,,,attributed
+price,LongScribe,High Accuracy,monthly,upfront_usd,24.99,found,same_plan,High Accuracy,,,attributed
+price,TurboScribe,Unlimited,monthly,monthly_usd,20.0,found_in_rendered_page,not_text_checked,,,,attributed_by_recorded_excerpt
+price,TurboScribe,Unlimited,monthly,upfront_usd,20.0,found_in_rendered_page,not_text_checked,,,,attributed_by_recorded_excerpt
+price,TurboScribe,Unlimited,annual,monthly_usd,10.0,found_in_rendered_page,not_text_checked,,,,attributed_by_recorded_excerpt
+price,TurboScribe,Unlimited,annual,upfront_usd,120.0,found_in_rendered_page,not_text_checked,,,,attributed_by_recorded_excerpt
+price,UniScribe,Basic,monthly,monthly_usd,10.0,found,same_plan,Basic,,,attributed
+price,UniScribe,Basic,monthly,upfront_usd,10.0,found,same_plan,Basic,,,attributed
+price,UniScribe,Basic,annual,monthly_usd,6.0,found,same_plan,Basic,,,attributed
+price,UniScribe,Basic,annual,upfront_usd,72.0,found,same_plan,Basic,,,attributed
+price,UniScribe,Standard,monthly,monthly_usd,20.0,found,same_plan,Standard,,,attributed
+price,UniScribe,Standard,monthly,upfront_usd,20.0,found,same_plan,Standard,,,attributed
+price,UniScribe,Standard,annual,monthly_usd,12.0,found,same_plan,Standard,,,attributed
+price,UniScribe,Standard,annual,upfront_usd,144.0,found,same_plan,Standard,,,attributed
+price,UniScribe,Pro,monthly,monthly_usd,30.0,found,same_plan,Pro,,,attributed
+price,UniScribe,Pro,monthly,upfront_usd,30.0,found,same_plan,Pro,,,attributed
+price,UniScribe,Pro,annual,monthly_usd,18.0,found,same_plan,Pro,,,attributed
+price,UniScribe,Pro,annual,upfront_usd,216.0,found,same_plan,Pro,,,attributed
+price,Notta,Pro,monthly,monthly_usd,13.49,found_in_rendered_page,not_text_checked,,,,attributed_by_recorded_excerpt
+price,Notta,Pro,monthly,upfront_usd,13.49,found_in_rendered_page,not_text_checked,,,,attributed_by_recorded_excerpt
+price,Notta,Pro,annual,monthly_usd,8.1658,found,same_plan,Pro,,,attributed
+price,Notta,Pro,annual,upfront_usd,97.99,found,same_plan,Pro,,,attributed
+price,Notta,Business,monthly,monthly_usd,27.99,found_in_rendered_page,not_text_checked,,,,attributed_by_recorded_excerpt
+price,Notta,Business,monthly,upfront_usd,27.99,found_in_rendered_page,not_text_checked,,,,attributed_by_recorded_excerpt
+price,Notta,Business,annual,monthly_usd,16.6658,found,same_plan,Business,,,attributed
+price,Notta,Business,annual,upfront_usd,199.99,found,same_plan,Business,,,attributed
+price,Otter,Pro,monthly,monthly_usd,16.99,found_in_rendered_page,not_text_checked,,,,attributed_by_recorded_excerpt
+price,Otter,Pro,monthly,upfront_usd,16.99,found_in_rendered_page,not_text_checked,,,,attributed_by_recorded_excerpt
+price,Otter,Pro,annual,monthly_usd,8.33,found,same_plan,Pro,,,attributed
+price,Otter,Pro,annual,upfront_usd,99.96,derived_12x_printed_monthly_equivalent,not_text_checked,,,,derived_from_checked_value
+price,Otter,Business,monthly,monthly_usd,30.0,found,same_plan,Business,,,attributed
+price,Otter,Business,monthly,upfront_usd,30.0,found,same_plan,Business,,,attributed
+price,Otter,Business,annual,monthly_usd,19.99,found,same_plan,Business,,,attributed
+price,Otter,Business,annual,upfront_usd,239.88,derived_12x_printed_monthly_equivalent,not_text_checked,,,,derived_from_checked_value
+price,Sonix,Core,monthly,monthly_usd,25.0,found,same_plan,Core,,,attributed
+price,Sonix,Core,monthly,upfront_usd,25.0,found,same_plan,Core,,,attributed
+price,Sonix,Core,annual,monthly_usd,22.9167,derived_upfront_div_12,not_text_checked,,,,derived_from_checked_value
+price,Sonix,Core,annual,upfront_usd,275.0,found,same_plan,Core,,,attributed
+price,Sonix,Advanced,monthly,monthly_usd,50.0,found,same_plan,Advanced,,,attributed
+price,Sonix,Advanced,monthly,upfront_usd,50.0,found,same_plan,Advanced,,,attributed
+price,Sonix,Advanced,annual,monthly_usd,45.8333,derived_upfront_div_12,not_text_checked,,,,derived_from_checked_value
+price,Sonix,Advanced,annual,upfront_usd,550.0,found,same_plan,Advanced,,,attributed
+price,Sonix,Pro,monthly,monthly_usd,80.0,found,same_plan,Pro,,,attributed
+price,Sonix,Pro,monthly,upfront_usd,80.0,found,same_plan,Pro,,,attributed
+price,Sonix,Pro,annual,monthly_usd,73.3333,derived_upfront_div_12,not_text_checked,,,,derived_from_checked_value
+price,Sonix,Pro,annual,upfront_usd,880.0,found,same_plan,Pro,,,attributed
+price,HappyScribe,Basic,monthly,monthly_usd,17.0,found,same_plan,Basic,,,attributed
+price,HappyScribe,Basic,monthly,upfront_usd,17.0,found,same_plan,Basic,,,attributed
+price,HappyScribe,Basic,annual,monthly_usd,8.5,found,same_plan,Basic,,,attributed
+price,HappyScribe,Basic,annual,upfront_usd,102.0,derived_12x_printed_monthly_equivalent,not_text_checked,,,,derived_from_checked_value
+price,HappyScribe,Pro,monthly,monthly_usd,29.0,found,same_plan,Pro,,,attributed
+price,HappyScribe,Pro,monthly,upfront_usd,29.0,found,same_plan,Pro,,,attributed
+price,HappyScribe,Pro,annual,monthly_usd,19.0,found,same_plan,Pro,,,attributed
+price,HappyScribe,Pro,annual,upfront_usd,228.0,derived_12x_printed_monthly_equivalent,not_text_checked,,,,derived_from_checked_value
+price,HappyScribe,Business,monthly,monthly_usd,89.0,found,same_plan,Business,,,attributed
+price,HappyScribe,Business,monthly,upfront_usd,89.0,found,same_plan,Business,,,attributed
+price,HappyScribe,Business,annual,monthly_usd,59.0,found,same_plan,Business,,,attributed
+price,HappyScribe,Business,annual,upfront_usd,708.0,derived_12x_printed_monthly_equivalent,not_text_checked,,,,derived_from_checked_value
+price,Descript,Hobbyist,monthly,monthly_usd,24.0,found,same_plan,Hobbyist,,,attributed
+price,Descript,Hobbyist,monthly,upfront_usd,24.0,found,same_plan,Hobbyist,,,attributed
+price,Descript,Hobbyist,annual,monthly_usd,16.0,found,same_plan,Hobbyist,,,attributed
+price,Descript,Hobbyist,annual,upfront_usd,192.0,derived_12x_printed_monthly_equivalent,not_text_checked,,,,derived_from_checked_value
+price,Descript,Creator,monthly,monthly_usd,35.0,found,same_plan,Creator,,,attributed
+price,Descript,Creator,monthly,upfront_usd,35.0,found,same_plan,Creator,,,attributed
+price,Descript,Creator,annual,monthly_usd,24.0,found,same_plan,Creator,,,attributed
+price,Descript,Creator,annual,upfront_usd,288.0,derived_12x_printed_monthly_equivalent,not_text_checked,,,,derived_from_checked_value
+price,Descript,Business,monthly,monthly_usd,65.0,found,same_plan,Business,,,attributed
+price,Descript,Business,monthly,upfront_usd,65.0,found,same_plan,Business,,,attributed
+price,Descript,Business,annual,monthly_usd,50.0,found,same_plan,Business,,,attributed
+price,Descript,Business,annual,upfront_usd,600.0,derived_12x_printed_monthly_equivalent,not_text_checked,,,,derived_from_checked_value
+price,Rev,Essentials,monthly,monthly_usd,29.99,found,same_plan,Essentials,,,attributed
+price,Rev,Essentials,monthly,upfront_usd,29.99,found,same_plan,Essentials,,,attributed
+price,Rev,Essentials,annual,monthly_usd,25.4917,found,same_plan,Essentials,,,attributed
+price,Rev,Essentials,annual,upfront_usd,305.9,found,same_plan,Essentials,,,attributed
+price,Rev,Pro,monthly,monthly_usd,59.99,found,same_plan,Pro,,,attributed
+price,Rev,Pro,monthly,upfront_usd,59.99,found,same_plan,Pro,,,attributed
+price,Rev,Pro,annual,monthly_usd,47.99,found,same_plan,Pro,,,attributed
+price,Rev,Pro,annual,upfront_usd,575.88,found,same_plan,Pro,,,attributed
+price,Maestra,Lite,unresolved,monthly_usd,23.0,found,same_plan,Lite,,,attributed
+price,Maestra,Basic,unresolved,monthly_usd,39.0,found,same_plan,Basic,,,attributed
+price,Maestra,Premium,unresolved,monthly_usd,79.0,found,same_plan,Premium,,,attributed
+price,Transkriptor,Lite,monthly,monthly_usd,9.99,found,same_plan,Lite,,,attributed
+price,Transkriptor,Lite,monthly,upfront_usd,9.99,found,same_plan,Lite,,,attributed
+price,Transkriptor,Pro,monthly,monthly_usd,19.99,found,same_plan,Pro,,,attributed
+price,Transkriptor,Pro,monthly,upfront_usd,19.99,found,same_plan,Pro,,,attributed
+price,Transkriptor,Pro,annual,monthly_usd,8.3325,found,same_plan,Pro,,,attributed
+price,Transkriptor,Pro,annual,upfront_usd,99.99,found,same_plan,Pro,,,attributed
+price,Transkriptor,Bulk 100h,monthly,monthly_usd,60.0,found,same_plan,Bulk 100h,,,attributed
+price,Transkriptor,Bulk 100h,monthly,upfront_usd,60.0,found,same_plan,Bulk 100h,,,attributed
+price,Transkriptor,Bulk 100h,annual,monthly_usd,30.0,found,same_plan,Bulk 100h,,,attributed
+price,Transkriptor,Bulk 100h,annual,upfront_usd,360.0,found,same_plan,Bulk 100h,,,attributed
+price,Transkriptor,Bulk 250h,monthly,monthly_usd,150.0,found,same_plan,Bulk 250h,,,attributed
+price,Transkriptor,Bulk 250h,monthly,upfront_usd,150.0,found,same_plan,Bulk 250h,,,attributed
+price,Transkriptor,Bulk 250h,annual,monthly_usd,75.0,found,same_plan,Bulk 250h,,,attributed
+price,Transkriptor,Bulk 250h,annual,upfront_usd,900.0,found,same_plan,Bulk 250h,,,attributed
+price,Transkriptor,Bulk 500h,monthly,monthly_usd,300.0,found,same_plan,Bulk 500h,,,attributed
+price,Transkriptor,Bulk 500h,monthly,upfront_usd,300.0,found,same_plan,Bulk 500h,,,attributed
+price,Transkriptor,Bulk 500h,annual,monthly_usd,150.0,found,same_plan,Bulk 500h,,,attributed
+price,Transkriptor,Bulk 500h,annual,upfront_usd,1800.0,found,same_plan,Bulk 500h,,,attributed
+price,Transkriptor,Bulk 1000h,monthly,monthly_usd,600.0,found,same_plan,Bulk 1000h,,,attributed
+price,Transkriptor,Bulk 1000h,monthly,upfront_usd,600.0,found,same_plan,Bulk 1000h,,,attributed
+price,Transkriptor,Bulk 1000h,annual,monthly_usd,300.0,found,same_plan,Bulk 1000h,,,attributed
+price,Transkriptor,Bulk 1000h,annual,upfront_usd,3600.0,found,same_plan,Bulk 1000h,,,attributed
+price,Transkriptor,Team,monthly,monthly_usd,30.0,found,same_plan,Team,,,attributed
+price,Transkriptor,Team,monthly,upfront_usd,30.0,found,same_plan,Team,,,attributed
+price,Transkriptor,Team,annual,monthly_usd,20.0,found,same_plan,Team,,,attributed
+price,Transkriptor,Team,annual,upfront_usd,240.0,found,same_plan,Team,,,attributed
+price,Transcribethis.io,Standard,monthly,monthly_usd,19.99,found,same_plan,Standard,,,attributed
+price,Transcribethis.io,Standard,monthly,upfront_usd,19.99,found,same_plan,Standard,,,attributed
+price,Transcribethis.io,Standard,annual,monthly_usd,8.3325,found,same_plan,Standard,,,attributed
+price,Transcribethis.io,Standard,annual,upfront_usd,99.99,found,same_plan,Standard,,,attributed
+price,Transcribethis.io,Premium,monthly,monthly_usd,29.99,found,same_plan,Premium,,,attributed
+price,Transcribethis.io,Premium,monthly,upfront_usd,29.99,found,same_plan,Premium,,,attributed
+price,Transcribethis.io,Premium,annual,monthly_usd,11.6658,found,other_plan_nearer,Standard,attributed_on_review,"Plan cards and comparison table name the plans Free, Standard, Premium ('Files per day 3 20 Unlimited'). The annual billing paragraph calls the paid plans 'Pro' ($99.99/yr) and 'Business' ($139.99/yr): a naming inconsistency on the vendor page. Matched by tier order and by the monthly prices ($19.99 / $29.99) printed in both places.",attributed_on_review
+price,Transcribethis.io,Premium,annual,upfront_usd,139.99,found,same_plan,Premium,,,attributed
+price,Transcribe by Wreally,Automatic,annual,monthly_usd,1.6667,derived_upfront_div_12,not_text_checked,,,,derived_from_checked_value
+price,Transcribe by Wreally,Automatic,annual,upfront_usd,20.0,found,same_plan,Automatic,,,attributed
+price,Simon Says,Starter,monthly,monthly_usd,20.0,found,same_plan,Starter,,,attributed
+price,Simon Says,Starter,monthly,upfront_usd,20.0,found,same_plan,Starter,,,attributed
+price,Simon Says,Starter,annual,monthly_usd,15.0,found,same_plan,Starter,,,attributed
+price,Simon Says,Starter,annual,upfront_usd,180.0,derived_12x_printed_monthly_equivalent,not_text_checked,,,,derived_from_checked_value
+price,Simon Says,Pro,monthly,monthly_usd,40.0,found,same_plan,Pro,,,attributed
+price,Simon Says,Pro,monthly,upfront_usd,40.0,found,same_plan,Pro,,,attributed
+price,Simon Says,Pro,annual,monthly_usd,33.0,found,same_plan,Pro,,,attributed
+price,Simon Says,Pro,annual,upfront_usd,396.0,derived_12x_printed_monthly_equivalent,not_text_checked,,,,derived_from_checked_value
+price,Simon Says,Pro+,monthly,monthly_usd,150.0,found,same_plan,Pro+,,,attributed
+price,Simon Says,Pro+,monthly,upfront_usd,150.0,found,same_plan,Pro+,,,attributed
+price,Simon Says,Pro+,annual,monthly_usd,125.0,found,same_plan,Pro+,,,attributed
+price,Simon Says,Pro+,annual,upfront_usd,1500.0,derived_12x_printed_monthly_equivalent,not_text_checked,,,,derived_from_checked_value
+price,Transcript LOL,Unlimited,annual,monthly_usd,10.0,found,same_plan,Unlimited,,,attributed
+price,Transcript LOL,Unlimited,annual,upfront_usd,120.0,found,same_plan,Unlimited,,,attributed
+price,ScreenApp,Pro,monthly,monthly_usd,30.0,found,same_plan,Pro,,,attributed
+price,ScreenApp,Pro,monthly,upfront_usd,30.0,found,same_plan,Pro,,,attributed
+price,ScreenApp,Pro,annual,monthly_usd,19.0,found,same_plan,Pro,,,attributed
+price,ScreenApp,Pro,annual,upfront_usd,228.0,found,same_plan,Pro,,,attributed
+price,ScreenApp,Max,monthly,monthly_usd,69.0,found,same_plan,Max,,,attributed
+price,ScreenApp,Max,monthly,upfront_usd,69.0,found,same_plan,Max,,,attributed
+price,ScreenApp,Max,annual,monthly_usd,34.0,found,same_plan,Max,,,attributed
+price,ScreenApp,Max,annual,upfront_usd,408.0,derived_12x_printed_monthly_equivalent,not_text_checked,,,,derived_from_checked_value
+price,ElevenLabs,Starter,monthly,monthly_usd,6.0,found,same_plan,Starter,,,attributed
+price,ElevenLabs,Starter,monthly,upfront_usd,6.0,found,same_plan,Starter,,,attributed
+price,ElevenLabs,Creator,monthly,monthly_usd,22.0,found,same_plan,Creator,,,attributed
+price,ElevenLabs,Creator,monthly,upfront_usd,22.0,found,same_plan,Creator,,,attributed
+price,ElevenLabs,Pro,monthly,monthly_usd,99.0,found,same_plan,Pro,,,attributed
+price,ElevenLabs,Pro,monthly,upfront_usd,99.0,found,same_plan,Pro,,,attributed
+price,ElevenLabs,Starter,annual,monthly_usd,5.0,found,same_plan,Starter,,,attributed
+price,ElevenLabs,Starter,annual,upfront_usd,60.0,found,same_plan,Starter,,,attributed
+price,ElevenLabs,Creator,annual,monthly_usd,18.3333,found,same_plan,Creator,,,attributed
+price,ElevenLabs,Creator,annual,upfront_usd,220.0,found,same_plan,Creator,,,attributed
+price,ElevenLabs,Pro,annual,monthly_usd,82.5,found,same_plan,Pro,,,attributed
+price,ElevenLabs,Pro,annual,upfront_usd,990.0,found,same_plan,Pro,,,attributed
+limit,LongScribe,Free,free,quota_minutes,1000,found,same_plan,Free,,,attributed
+limit,LongScribe,Free,free,max_file_mb,94.3718,found,same_plan,Free,,,attributed
+limit,LongScribe,Free,free,files_month,3,found,same_plan,Free,,,attributed
+limit,LongScribe,Free + one-time top-up,usage,quota_minutes,1000,found,same_plan,Free + one-time top-up,,,attributed
+limit,LongScribe,Free + one-time top-up,usage,max_file_mb,94.3718,found,other_plan_nearer,Free,attributed_on_review,"Accurate-mode rows reuse the Premium / Premium Pro price and allowance (a mode of the same plan, priced at 3x minutes); the one-time top-up ($10 / 10,000 minutes) is offered to every plan ('Paid plans keep their monthly recording limits'); Free uploads 'capped at 90 MB' (90 MiB = 94.37 MB); High Accuracy pack price from the public /api/platforms JSON.",attributed_on_review
+limit,LongScribe,Free + one-time top-up,usage,overage_block_minutes,10000,found,same_plan,Free + one-time top-up,,,attributed
+limit,LongScribe,Free + one-time top-up,usage,overage_block_usd,10.0,found,same_plan,Free + one-time top-up,,,attributed
+limit,LongScribe,Premium,monthly,quota_minutes,5000,found,same_plan,Premium,,,attributed
+limit,LongScribe,Premium,monthly,max_file_mb,2147.4836,own_code,not_text_checked,,,,own_code_not_public
+limit,LongScribe,Premium,monthly,files_month,500,found,same_plan,Premium,,,attributed
+limit,LongScribe,Premium,monthly,overage_block_minutes,10000,found,other_plan_nearer,Free + one-time top-up,attributed_on_review,"Accurate-mode rows reuse the Premium / Premium Pro price and allowance (a mode of the same plan, priced at 3x minutes); the one-time top-up ($10 / 10,000 minutes) is offered to every plan ('Paid plans keep their monthly recording limits'); Free uploads 'capped at 90 MB' (90 MiB = 94.37 MB); High Accuracy pack price from the public /api/platforms JSON.",attributed_on_review
+limit,LongScribe,Premium,monthly,overage_block_usd,10.0,found,other_plan_nearer,Free; Free + one-time top-up,attributed_on_review,"Accurate-mode rows reuse the Premium / Premium Pro price and allowance (a mode of the same plan, priced at 3x minutes); the one-time top-up ($10 / 10,000 minutes) is offered to every plan ('Paid plans keep their monthly recording limits'); Free uploads 'capped at 90 MB' (90 MiB = 94.37 MB); High Accuracy pack price from the public /api/platforms JSON.",attributed_on_review
+limit,LongScribe,Premium (Accurate mode),monthly,quota_minutes,5000,found,other_plan_nearer,Premium,attributed_on_review,"Accurate-mode rows reuse the Premium / Premium Pro price and allowance (a mode of the same plan, priced at 3x minutes); the one-time top-up ($10 / 10,000 minutes) is offered to every plan ('Paid plans keep their monthly recording limits'); Free uploads 'capped at 90 MB' (90 MiB = 94.37 MB); High Accuracy pack price from the public /api/platforms JSON.",attributed_on_review
+limit,LongScribe,Premium (Accurate mode),monthly,max_file_mb,2147.4836,own_code,not_text_checked,,,,own_code_not_public
+limit,LongScribe,Premium (Accurate mode),monthly,files_month,500,found,other_plan_nearer,Premium,attributed_on_review,"Accurate-mode rows reuse the Premium / Premium Pro price and allowance (a mode of the same plan, priced at 3x minutes); the one-time top-up ($10 / 10,000 minutes) is offered to every plan ('Paid plans keep their monthly recording limits'); Free uploads 'capped at 90 MB' (90 MiB = 94.37 MB); High Accuracy pack price from the public /api/platforms JSON.",attributed_on_review
+limit,LongScribe,Premium (Accurate mode),monthly,overage_block_minutes,10000,found,other_plan_nearer,Free + one-time top-up,attributed_on_review,"Accurate-mode rows reuse the Premium / Premium Pro price and allowance (a mode of the same plan, priced at 3x minutes); the one-time top-up ($10 / 10,000 minutes) is offered to every plan ('Paid plans keep their monthly recording limits'); Free uploads 'capped at 90 MB' (90 MiB = 94.37 MB); High Accuracy pack price from the public /api/platforms JSON.",attributed_on_review
+limit,LongScribe,Premium (Accurate mode),monthly,overage_block_usd,10.0,found,other_plan_nearer,Free; Free + one-time top-up,attributed_on_review,"Accurate-mode rows reuse the Premium / Premium Pro price and allowance (a mode of the same plan, priced at 3x minutes); the one-time top-up ($10 / 10,000 minutes) is offered to every plan ('Paid plans keep their monthly recording limits'); Free uploads 'capped at 90 MB' (90 MiB = 94.37 MB); High Accuracy pack price from the public /api/platforms JSON.",attributed_on_review
+limit,LongScribe,Premium Pro,monthly,quota_minutes,20000,found,same_plan,Premium Pro,,,attributed
+limit,LongScribe,Premium Pro,monthly,max_file_mb,2147.4836,own_code,not_text_checked,,,,own_code_not_public
+limit,LongScribe,Premium Pro,monthly,files_month,2000,found,same_plan,Premium Pro,,,attributed
+limit,LongScribe,Premium Pro,monthly,overage_block_minutes,10000,found,other_plan_nearer,Free + one-time top-up,attributed_on_review,"Accurate-mode rows reuse the Premium / Premium Pro price and allowance (a mode of the same plan, priced at 3x minutes); the one-time top-up ($10 / 10,000 minutes) is offered to every plan ('Paid plans keep their monthly recording limits'); Free uploads 'capped at 90 MB' (90 MiB = 94.37 MB); High Accuracy pack price from the public /api/platforms JSON.",attributed_on_review
+limit,LongScribe,Premium Pro,monthly,overage_block_usd,10.0,found,other_plan_nearer,Free; Free + one-time top-up,attributed_on_review,"Accurate-mode rows reuse the Premium / Premium Pro price and allowance (a mode of the same plan, priced at 3x minutes); the one-time top-up ($10 / 10,000 minutes) is offered to every plan ('Paid plans keep their monthly recording limits'); Free uploads 'capped at 90 MB' (90 MiB = 94.37 MB); High Accuracy pack price from the public /api/platforms JSON.",attributed_on_review
+limit,LongScribe,Premium Pro (Accurate mode),monthly,quota_minutes,20000,found,other_plan_nearer,Premium Pro,attributed_on_review,"Accurate-mode rows reuse the Premium / Premium Pro price and allowance (a mode of the same plan, priced at 3x minutes); the one-time top-up ($10 / 10,000 minutes) is offered to every plan ('Paid plans keep their monthly recording limits'); Free uploads 'capped at 90 MB' (90 MiB = 94.37 MB); High Accuracy pack price from the public /api/platforms JSON.",attributed_on_review
+limit,LongScribe,Premium Pro (Accurate mode),monthly,max_file_mb,2147.4836,own_code,not_text_checked,,,,own_code_not_public
+limit,LongScribe,Premium Pro (Accurate mode),monthly,files_month,2000,found,other_plan_nearer,Premium Pro,attributed_on_review,"Accurate-mode rows reuse the Premium / Premium Pro price and allowance (a mode of the same plan, priced at 3x minutes); the one-time top-up ($10 / 10,000 minutes) is offered to every plan ('Paid plans keep their monthly recording limits'); Free uploads 'capped at 90 MB' (90 MiB = 94.37 MB); High Accuracy pack price from the public /api/platforms JSON.",attributed_on_review
+limit,LongScribe,Premium Pro (Accurate mode),monthly,overage_block_minutes,10000,found,other_plan_nearer,Free + one-time top-up,attributed_on_review,"Accurate-mode rows reuse the Premium / Premium Pro price and allowance (a mode of the same plan, priced at 3x minutes); the one-time top-up ($10 / 10,000 minutes) is offered to every plan ('Paid plans keep their monthly recording limits'); Free uploads 'capped at 90 MB' (90 MiB = 94.37 MB); High Accuracy pack price from the public /api/platforms JSON.",attributed_on_review
+limit,LongScribe,Premium Pro (Accurate mode),monthly,overage_block_usd,10.0,found,other_plan_nearer,Free; Free + one-time top-up,attributed_on_review,"Accurate-mode rows reuse the Premium / Premium Pro price and allowance (a mode of the same plan, priced at 3x minutes); the one-time top-up ($10 / 10,000 minutes) is offered to every plan ('Paid plans keep their monthly recording limits'); Free uploads 'capped at 90 MB' (90 MiB = 94.37 MB); High Accuracy pack price from the public /api/platforms JSON.",attributed_on_review
+limit,LongScribe,High Accuracy,monthly,quota_minutes,2000,found,same_plan,High Accuracy,,,attributed
+limit,LongScribe,High Accuracy,monthly,overage_block_minutes,1000,own_code,not_text_checked,,,,own_code_not_public
+limit,LongScribe,High Accuracy,monthly,overage_block_usd,12.99,found,no_plan_name_nearby,,attributed_on_review,"Accurate-mode rows reuse the Premium / Premium Pro price and allowance (a mode of the same plan, priced at 3x minutes); the one-time top-up ($10 / 10,000 minutes) is offered to every plan ('Paid plans keep their monthly recording limits'); Free uploads 'capped at 90 MB' (90 MiB = 94.37 MB); High Accuracy pack price from the public /api/platforms JSON.",attributed_on_review
+limit,TurboScribe,Free,free,max_file_minutes,30,found_in_rendered_page,not_text_checked,,,,attributed_by_recorded_excerpt
+limit,TurboScribe,Free,free,files_day,3,found_in_rendered_page,not_text_checked,,,,attributed_by_recorded_excerpt
+limit,TurboScribe,Unlimited,monthly,max_file_minutes,600,found_in_rendered_page,not_text_checked,,,,attributed_by_recorded_excerpt
+limit,TurboScribe,Unlimited,monthly,max_file_mb,5000.0,found_in_rendered_page,not_text_checked,,,,attributed_by_recorded_excerpt
+limit,TurboScribe,Unlimited,annual,max_file_minutes,600,found_in_rendered_page,not_text_checked,,,,attributed_by_recorded_excerpt
+limit,TurboScribe,Unlimited,annual,max_file_mb,5000.0,found_in_rendered_page,not_text_checked,,,,attributed_by_recorded_excerpt
+limit,UniScribe,Free,free,quota_minutes,120,found,same_plan,Free,,,attributed
+limit,UniScribe,Free,free,max_file_minutes,30,found,same_plan,Free,,,attributed
+limit,UniScribe,Free,free,files_day,3,found,same_plan,Free,,,attributed
+limit,UniScribe,Basic,monthly,quota_minutes,1200,found,same_plan,Basic,,,attributed
+limit,UniScribe,Basic,monthly,max_file_minutes,300,found,same_plan,Basic,,,attributed
+limit,UniScribe,Basic,monthly,max_file_mb,5000.0,found,same_plan,Basic,,,attributed
+limit,UniScribe,Basic,monthly,overage_block_minutes,500,found,same_plan,Basic,,,attributed
+limit,UniScribe,Basic,monthly,overage_block_usd,10.0,found,same_plan,Basic,,,attributed
+limit,UniScribe,Basic,annual,quota_minutes,1200,found,same_plan,Basic,,,attributed
+limit,UniScribe,Basic,annual,max_file_minutes,300,found,same_plan,Basic,,,attributed
+limit,UniScribe,Basic,annual,max_file_mb,5000.0,found,same_plan,Basic,,,attributed
+limit,UniScribe,Basic,annual,overage_block_minutes,500,found,same_plan,Basic,,,attributed
+limit,UniScribe,Basic,annual,overage_block_usd,10.0,found,same_plan,Basic,,,attributed
+limit,UniScribe,Standard,monthly,quota_minutes,3000,found,same_plan,Standard,,,attributed
+limit,UniScribe,Standard,monthly,max_file_minutes,300,found,same_plan,Standard,,,attributed
+limit,UniScribe,Standard,monthly,max_file_mb,5000.0,found,same_plan,Standard,,,attributed
+limit,UniScribe,Standard,monthly,overage_block_minutes,1000,found,same_plan,Standard,,,attributed
+limit,UniScribe,Standard,monthly,overage_block_usd,15.0,found,same_plan,Standard,,,attributed
+limit,UniScribe,Standard,annual,quota_minutes,3000,found,same_plan,Standard,,,attributed
+limit,UniScribe,Standard,annual,max_file_minutes,300,found,same_plan,Standard,,,attributed
+limit,UniScribe,Standard,annual,max_file_mb,5000.0,found,same_plan,Standard,,,attributed
+limit,UniScribe,Standard,annual,overage_block_minutes,1000,found,same_plan,Standard,,,attributed
+limit,UniScribe,Standard,annual,overage_block_usd,15.0,found,same_plan,Standard,,,attributed
+limit,UniScribe,Pro,monthly,quota_minutes,6000,found,same_plan,Pro,,,attributed
+limit,UniScribe,Pro,monthly,max_file_minutes,300,found,same_plan,Pro,,,attributed
+limit,UniScribe,Pro,monthly,max_file_mb,5000.0,found,same_plan,Pro,,,attributed
+limit,UniScribe,Pro,monthly,overage_block_minutes,3000,found,same_plan,Pro,,,attributed
+limit,UniScribe,Pro,monthly,overage_block_usd,20.0,found,same_plan,Pro,,,attributed
+limit,UniScribe,Pro,annual,quota_minutes,6000,found,same_plan,Pro,,,attributed
+limit,UniScribe,Pro,annual,max_file_minutes,300,found,same_plan,Pro,,,attributed
+limit,UniScribe,Pro,annual,max_file_mb,5000.0,found,same_plan,Pro,,,attributed
+limit,UniScribe,Pro,annual,overage_block_minutes,3000,found,same_plan,Pro,,,attributed
+limit,UniScribe,Pro,annual,overage_block_usd,20.0,found,same_plan,Pro,,,attributed
+limit,Notta,Free,free,quota_minutes,120,found,same_plan,Free,,,attributed
+limit,Notta,Free,free,max_file_minutes,3,found,same_plan,Free,,,attributed
+limit,Notta,Free,free,files_month,50,found,same_plan,Free,,,attributed
+limit,Notta,Pro,monthly,quota_minutes,1800,found,same_plan,Pro,,,attributed
+limit,Notta,Pro,monthly,max_file_minutes,300,found,same_plan,Pro,,,attributed
+limit,Notta,Pro,monthly,files_month,100,found,same_plan,Pro,,,attributed
+limit,Notta,Pro,annual,quota_minutes,1800,found,same_plan,Pro,,,attributed
+limit,Notta,Pro,annual,max_file_minutes,300,found,same_plan,Pro,,,attributed
+limit,Notta,Pro,annual,files_month,100,found,same_plan,Pro,,,attributed
+limit,Notta,Business,monthly,max_file_minutes,300,found,same_plan,Business,,,attributed
+limit,Notta,Business,monthly,files_month,200,found,same_plan,Business,,,attributed
+limit,Notta,Business,annual,max_file_minutes,300,found,same_plan,Business,,,attributed
+limit,Notta,Business,annual,files_month,200,found,same_plan,Business,,,attributed
+limit,Otter,Basic,free,quota_minutes,300,found,same_plan,Basic,,,attributed
+limit,Otter,Basic,free,max_file_minutes,30,found,other_plan_nearer,Business,attributed_on_review,"Comparison table: columns are Basic, Pro, Business, Enterprise in that order ('30 minutes 90 minutes 4 hours 4 hours'); the Pro card also says 'Up to 90 mins /meeting'.",attributed_on_review
+limit,Otter,Basic,free,files_lifetime,3,found,same_plan,Basic,,,attributed
+limit,Otter,Pro,monthly,quota_minutes,1200,found,same_plan,Pro,,,attributed
+limit,Otter,Pro,monthly,max_file_minutes,90,found,other_plan_nearer,Basic; Business,attributed_on_review,"Comparison table: columns are Basic, Pro, Business, Enterprise in that order ('30 minutes 90 minutes 4 hours 4 hours'); the Pro card also says 'Up to 90 mins /meeting'.",attributed_on_review
+limit,Otter,Pro,monthly,files_month,10,found,same_plan,Pro,,,attributed
+limit,Otter,Pro,annual,quota_minutes,1200,found,same_plan,Pro,,,attributed
+limit,Otter,Pro,annual,max_file_minutes,90,found,other_plan_nearer,Basic; Business,attributed_on_review,"Comparison table: columns are Basic, Pro, Business, Enterprise in that order ('30 minutes 90 minutes 4 hours 4 hours'); the Pro card also says 'Up to 90 mins /meeting'.",attributed_on_review
+limit,Otter,Pro,annual,files_month,10,found,same_plan,Pro,,,attributed
+limit,Otter,Business,monthly,quota_minutes,6000,found,same_plan,Business,,,attributed
+limit,Otter,Business,monthly,max_file_minutes,240,found,same_plan,Business,,,attributed
+limit,Otter,Business,annual,quota_minutes,6000,found,same_plan,Business,,,attributed
+limit,Otter,Business,annual,max_file_minutes,240,found,same_plan,Business,,,attributed
+limit,Sonix,Free trial,trial,quota_minutes,30,found,same_plan,Free trial,,,attributed
+limit,Sonix,Pay As You Go,usage,overage_block_minutes,60,found,same_plan,Pay As You Go,,,attributed
+limit,Sonix,Pay As You Go,usage,overage_block_usd,10.0,found,same_plan,Pay As You Go,,,attributed
+limit,Sonix,Core,monthly,quota_minutes,300,found,same_plan,Core,,,attributed
+limit,Sonix,Core,monthly,overage_block_minutes,60,found,other_plan_nearer,Pay As You Go; Pro,attributed_on_review,"Page states 'Additional hours on any subscription plan are billed at $10/hr', which covers Core and Advanced.",attributed_on_review
+limit,Sonix,Core,monthly,overage_block_usd,10.0,found,same_plan,Core,,,attributed
+limit,Sonix,Core,annual,quota_minutes,3600,found,same_plan,Core,,,attributed
+limit,Sonix,Core,annual,overage_block_minutes,60,found,other_plan_nearer,Pay As You Go; Pro,attributed_on_review,"Page states 'Additional hours on any subscription plan are billed at $10/hr', which covers Core and Advanced.",attributed_on_review
+limit,Sonix,Core,annual,overage_block_usd,10.0,found,same_plan,Core,,,attributed
+limit,Sonix,Advanced,monthly,quota_minutes,1200,found,same_plan,Advanced,,,attributed
+limit,Sonix,Advanced,monthly,overage_block_minutes,60,found,other_plan_nearer,Pay As You Go; Pro,attributed_on_review,"Page states 'Additional hours on any subscription plan are billed at $10/hr', which covers Core and Advanced.",attributed_on_review
+limit,Sonix,Advanced,monthly,overage_block_usd,10.0,found,same_plan,Advanced,,,attributed
+limit,Sonix,Advanced,annual,quota_minutes,14400,found,same_plan,Advanced,,,attributed
+limit,Sonix,Advanced,annual,overage_block_minutes,60,found,other_plan_nearer,Pay As You Go; Pro,attributed_on_review,"Page states 'Additional hours on any subscription plan are billed at $10/hr', which covers Core and Advanced.",attributed_on_review
+limit,Sonix,Advanced,annual,overage_block_usd,10.0,found,same_plan,Advanced,,,attributed
+limit,Sonix,Pro,monthly,quota_minutes,2400,found,same_plan,Pro,,,attributed
+limit,Sonix,Pro,monthly,overage_block_minutes,60,found,same_plan,Pro,,,attributed
+limit,Sonix,Pro,monthly,overage_block_usd,10.0,found,same_plan,Pro,,,attributed
+limit,Sonix,Pro,annual,quota_minutes,28800,found,same_plan,Pro,,,attributed
+limit,Sonix,Pro,annual,overage_block_minutes,60,found,same_plan,Pro,,,attributed
+limit,Sonix,Pro,annual,overage_block_usd,10.0,found,same_plan,Pro,,,attributed
+limit,HappyScribe,Free,trial,quota_minutes,10,found,same_plan,Free,,,attributed
+limit,HappyScribe,Basic,monthly,quota_minutes,120,found,same_plan,Basic,,,attributed
+limit,HappyScribe,Basic,monthly,overage_block_minutes,1,found,same_plan,Basic,,,attributed
+limit,HappyScribe,Basic,monthly,overage_block_usd,0.2,found,same_plan,Basic,,,attributed
+limit,HappyScribe,Basic,annual,quota_minutes,1440,found,other_plan_nearer,Free,attributed_on_review,"Help-centre plan cards: each card's own heading precedes it; the nearer name is from 'Everything in <previous plan>, plus'.",attributed_on_review
+limit,HappyScribe,Basic,annual,overage_block_minutes,1,found,same_plan,Basic,,,attributed
+limit,HappyScribe,Basic,annual,overage_block_usd,0.2,found,same_plan,Basic,,,attributed
+limit,HappyScribe,Pro,monthly,quota_minutes,600,found,same_plan,Pro,,,attributed
+limit,HappyScribe,Pro,monthly,overage_block_minutes,1,found,same_plan,Pro,,,attributed
+limit,HappyScribe,Pro,monthly,overage_block_usd,0.2,found,same_plan,Pro,,,attributed
+limit,HappyScribe,Pro,annual,quota_minutes,7200,found,other_plan_nearer,Basic,attributed_on_review,"Help-centre plan cards: each card's own heading precedes it; the nearer name is from 'Everything in <previous plan>, plus'.",attributed_on_review
+limit,HappyScribe,Pro,annual,overage_block_minutes,1,found,same_plan,Pro,,,attributed
+limit,HappyScribe,Pro,annual,overage_block_usd,0.2,found,same_plan,Pro,,,attributed
+limit,HappyScribe,Business,monthly,quota_minutes,6000,found,same_plan,Business,,,attributed
+limit,HappyScribe,Business,monthly,overage_block_minutes,1,found,same_plan,Business,,,attributed
+limit,HappyScribe,Business,monthly,overage_block_usd,0.2,found,same_plan,Business,,,attributed
+limit,HappyScribe,Business,annual,quota_minutes,72000,found,other_plan_nearer,Pro,attributed_on_review,"Help-centre plan cards: each card's own heading precedes it; the nearer name is from 'Everything in <previous plan>, plus'.",attributed_on_review
+limit,HappyScribe,Business,annual,overage_block_minutes,1,found,same_plan,Business,,,attributed
+limit,HappyScribe,Business,annual,overage_block_usd,0.2,found,same_plan,Business,,,attributed
+limit,Descript,Free,free,quota_minutes,60,found,other_plan_nearer,Business,attributed_on_review,"Comparison table: column order Free, Hobbyist, Creator, Business; the first value (60 minutes / month) is Free.",attributed_on_review
+limit,Descript,Hobbyist,monthly,quota_minutes,600,found,same_plan,Hobbyist,,,attributed
+limit,Descript,Hobbyist,annual,quota_minutes,600,found,same_plan,Hobbyist,,,attributed
+limit,Descript,Creator,monthly,quota_minutes,1800,found,same_plan,Creator,,,attributed
+limit,Descript,Creator,annual,quota_minutes,1800,found,same_plan,Creator,,,attributed
+limit,Descript,Business,monthly,quota_minutes,2400,found,same_plan,Business,,,attributed
+limit,Descript,Business,annual,quota_minutes,2400,found,same_plan,Business,,,attributed
+limit,Rev,Free,free,quota_minutes,45,found,same_plan,Free,,,attributed
+limit,Rev,Essentials,monthly,quota_minutes,5000,found,other_plan_nearer,Free,attributed_on_review,"Plan card: the nearer name comes from 'Everything in <previous plan>, plus'; the JSON-LD offer for the same plan states the same allowance.",attributed_on_review
+limit,Rev,Essentials,annual,quota_minutes,5000,found,other_plan_nearer,Free,attributed_on_review,"Plan card: the nearer name comes from 'Everything in <previous plan>, plus'; the JSON-LD offer for the same plan states the same allowance.",attributed_on_review
+limit,Rev,Pro,monthly,quota_minutes,10000,found,other_plan_nearer,Essentials,attributed_on_review,"Plan card: the nearer name comes from 'Everything in <previous plan>, plus'; the JSON-LD offer for the same plan states the same allowance.",attributed_on_review
+limit,Rev,Pro,annual,quota_minutes,10000,found,other_plan_nearer,Essentials,attributed_on_review,"Plan card: the nearer name comes from 'Everything in <previous plan>, plus'; the JSON-LD offer for the same plan states the same allowance.",attributed_on_review
+limit,Maestra,Pay As You Go,usage,overage_block_minutes,60,found_in_rendered_page,not_text_checked,,,,attributed_by_recorded_excerpt
+limit,Maestra,Pay As You Go,usage,overage_block_usd,12.0,found,same_plan,Pay As You Go,,,attributed
+limit,Maestra,Lite,unresolved,quota_minutes,180,found,same_plan,Lite,,,attributed
+limit,Maestra,Basic,unresolved,quota_minutes,360,found,same_plan,Basic,,,attributed
+limit,Maestra,Premium,unresolved,quota_minutes,900,found,same_plan,Premium,,,attributed
+limit,Transkriptor,Lite,monthly,quota_minutes,300,found,same_plan,Lite,,,attributed
+limit,Transkriptor,Pro,monthly,quota_minutes,2400,found,same_plan,Pro,,,attributed
+limit,Transkriptor,Pro,annual,quota_minutes,2400,found,same_plan,Pro,,,attributed
+limit,Transkriptor,Bulk 100h,monthly,quota_minutes,6000,found,same_plan,Bulk 100h,,,attributed
+limit,Transkriptor,Bulk 100h,annual,quota_minutes,6000,found,same_plan,Bulk 100h,,,attributed
+limit,Transkriptor,Bulk 250h,monthly,quota_minutes,15000,found,same_plan,Bulk 250h,,,attributed
+limit,Transkriptor,Bulk 250h,annual,quota_minutes,15000,found,same_plan,Bulk 250h,,,attributed
+limit,Transkriptor,Bulk 500h,monthly,quota_minutes,30000,found,same_plan,Bulk 500h,,,attributed
+limit,Transkriptor,Bulk 500h,annual,quota_minutes,30000,found,same_plan,Bulk 500h,,,attributed
+limit,Transkriptor,Bulk 1000h,monthly,quota_minutes,60000,found,same_plan,Bulk 1000h,,,attributed
+limit,Transkriptor,Bulk 1000h,annual,quota_minutes,60000,found,same_plan,Bulk 1000h,,,attributed
+limit,Transkriptor,Team,monthly,quota_minutes,3000,found,same_plan,Team,,,attributed
+limit,Transkriptor,Team,annual,quota_minutes,3000,found,same_plan,Team,,,attributed
+limit,Transcribethis.io,Free,free,max_file_minutes,5,found,same_plan,Free,,,attributed
+limit,Transcribethis.io,Free,free,max_file_mb,50.0,found,same_plan,Free,,,attributed
+limit,Transcribethis.io,Free,free,files_day,3,found,same_plan,Free,,,attributed
+limit,Transcribethis.io,Standard,monthly,max_file_minutes,300,found,same_plan,Standard,,,attributed
+limit,Transcribethis.io,Standard,monthly,max_file_mb,2000.0,found,same_plan,Standard,,,attributed
+limit,Transcribethis.io,Standard,monthly,files_day,20,found,other_plan_nearer,Premium,attributed_on_review,"Plan cards and comparison table name the plans Free, Standard, Premium ('Files per day 3 20 Unlimited'). The annual billing paragraph calls the paid plans 'Pro' ($99.99/yr) and 'Business' ($139.99/yr): a naming inconsistency on the vendor page. Matched by tier order and by the monthly prices ($19.99 / $29.99) printed in both places.",attributed_on_review
+limit,Transcribethis.io,Standard,annual,max_file_minutes,300,found,same_plan,Standard,,,attributed
+limit,Transcribethis.io,Standard,annual,max_file_mb,2000.0,found,same_plan,Standard,,,attributed
+limit,Transcribethis.io,Standard,annual,files_day,20,found,other_plan_nearer,Premium,attributed_on_review,"Plan cards and comparison table name the plans Free, Standard, Premium ('Files per day 3 20 Unlimited'). The annual billing paragraph calls the paid plans 'Pro' ($99.99/yr) and 'Business' ($139.99/yr): a naming inconsistency on the vendor page. Matched by tier order and by the monthly prices ($19.99 / $29.99) printed in both places.",attributed_on_review
+limit,Transcribethis.io,Premium,monthly,max_file_minutes,480,found,same_plan,Premium,,,attributed
+limit,Transcribethis.io,Premium,monthly,max_file_mb,5000.0,found,same_plan,Premium,,,attributed
+limit,Transcribethis.io,Premium,annual,max_file_minutes,480,found,same_plan,Premium,,,attributed
+limit,Transcribethis.io,Premium,annual,max_file_mb,5000.0,found,same_plan,Premium,,,attributed
+limit,Transcribe by Wreally,Automatic,annual,overage_block_minutes,60,found,same_plan,Automatic,,,attributed
+limit,Transcribe by Wreally,Automatic,annual,overage_block_usd,6.0,found,same_plan,Automatic,,,attributed
+limit,GoTranscript,AI Pay As You Go,usage,overage_block_minutes,1,found_in_public_archive,not_text_checked,,,,attributed_by_recorded_excerpt
+limit,GoTranscript,AI Pay As You Go,usage,overage_block_usd,0.2,found_in_public_archive,not_text_checked,,,,attributed_by_recorded_excerpt
+limit,Temi,Pay As You Go,usage,overage_block_minutes,1,found_in_rendered_page,not_text_checked,,,,attributed_by_recorded_excerpt
+limit,Temi,Pay As You Go,usage,overage_block_usd,0.25,found_in_rendered_page,not_text_checked,,,,attributed_by_recorded_excerpt
+limit,Simon Says,Pay As You Go,usage,overage_block_minutes,1,found,other_plan_nearer,Pro,attributed_on_review,"Plan cards in order Pay as you go, Starter, Pro, Pro+; the nearer name comes from 'Everything in <previous plan>, and'. The comparison row lists $7.50, $15, $6.50, $4 per hour for Starter, Pay as you go, Pro, Pro+ as printed on each card.",attributed_on_review
+limit,Simon Says,Pay As You Go,usage,overage_block_usd,0.25,found,other_plan_nearer,Pro,attributed_on_review,"Plan cards in order Pay as you go, Starter, Pro, Pro+; the nearer name comes from 'Everything in <previous plan>, and'. The comparison row lists $7.50, $15, $6.50, $4 per hour for Starter, Pay as you go, Pro, Pro+ as printed on each card.",attributed_on_review
+limit,Simon Says,Starter,monthly,quota_minutes,120,found,same_plan,Starter,,,attributed
+limit,Simon Says,Starter,monthly,overage_block_minutes,60,found,same_plan,Starter,,,attributed
+limit,Simon Says,Starter,monthly,overage_block_usd,7.5,found,same_plan,Starter,,,attributed
+limit,Simon Says,Starter,annual,quota_minutes,1440,found,same_plan,Starter,,,attributed
+limit,Simon Says,Starter,annual,overage_block_minutes,60,found,same_plan,Starter,,,attributed
+limit,Simon Says,Starter,annual,overage_block_usd,7.5,found,same_plan,Starter,,,attributed
+limit,Simon Says,Pro,monthly,quota_minutes,240,found,same_plan,Pro,,,attributed
+limit,Simon Says,Pro,monthly,overage_block_minutes,60,found,other_plan_nearer,Starter,attributed_on_review,"Plan cards in order Pay as you go, Starter, Pro, Pro+; the nearer name comes from 'Everything in <previous plan>, and'. The comparison row lists $7.50, $15, $6.50, $4 per hour for Starter, Pay as you go, Pro, Pro+ as printed on each card.",attributed_on_review
+limit,Simon Says,Pro,monthly,overage_block_usd,6.5,found,other_plan_nearer,Starter,attributed_on_review,"Plan cards in order Pay as you go, Starter, Pro, Pro+; the nearer name comes from 'Everything in <previous plan>, and'. The comparison row lists $7.50, $15, $6.50, $4 per hour for Starter, Pay as you go, Pro, Pro+ as printed on each card.",attributed_on_review
+limit,Simon Says,Pro,annual,quota_minutes,2880,found,other_plan_nearer,Starter,attributed_on_review,"Plan cards in order Pay as you go, Starter, Pro, Pro+; the nearer name comes from 'Everything in <previous plan>, and'. The comparison row lists $7.50, $15, $6.50, $4 per hour for Starter, Pay as you go, Pro, Pro+ as printed on each card.",attributed_on_review
+limit,Simon Says,Pro,annual,overage_block_minutes,60,found,other_plan_nearer,Starter,attributed_on_review,"Plan cards in order Pay as you go, Starter, Pro, Pro+; the nearer name comes from 'Everything in <previous plan>, and'. The comparison row lists $7.50, $15, $6.50, $4 per hour for Starter, Pay as you go, Pro, Pro+ as printed on each card.",attributed_on_review
+limit,Simon Says,Pro,annual,overage_block_usd,6.5,found,other_plan_nearer,Starter,attributed_on_review,"Plan cards in order Pay as you go, Starter, Pro, Pro+; the nearer name comes from 'Everything in <previous plan>, and'. The comparison row lists $7.50, $15, $6.50, $4 per hour for Starter, Pay as you go, Pro, Pro+ as printed on each card.",attributed_on_review
+limit,Simon Says,Pro+,monthly,quota_minutes,1800,found,other_plan_nearer,Pro,attributed_on_review,"Plan cards in order Pay as you go, Starter, Pro, Pro+; the nearer name comes from 'Everything in <previous plan>, and'. The comparison row lists $7.50, $15, $6.50, $4 per hour for Starter, Pay as you go, Pro, Pro+ as printed on each card.",attributed_on_review
+limit,Simon Says,Pro+,monthly,overage_block_minutes,60,found,other_plan_nearer,Pro,attributed_on_review,"Plan cards in order Pay as you go, Starter, Pro, Pro+; the nearer name comes from 'Everything in <previous plan>, and'. The comparison row lists $7.50, $15, $6.50, $4 per hour for Starter, Pay as you go, Pro, Pro+ as printed on each card.",attributed_on_review
+limit,Simon Says,Pro+,monthly,overage_block_usd,4.0,found,other_plan_nearer,Pro,attributed_on_review,"Plan cards in order Pay as you go, Starter, Pro, Pro+; the nearer name comes from 'Everything in <previous plan>, and'. The comparison row lists $7.50, $15, $6.50, $4 per hour for Starter, Pay as you go, Pro, Pro+ as printed on each card.",attributed_on_review
+limit,Simon Says,Pro+,annual,quota_minutes,21600,found,other_plan_nearer,Pro,attributed_on_review,"Plan cards in order Pay as you go, Starter, Pro, Pro+; the nearer name comes from 'Everything in <previous plan>, and'. The comparison row lists $7.50, $15, $6.50, $4 per hour for Starter, Pay as you go, Pro, Pro+ as printed on each card.",attributed_on_review
+limit,Simon Says,Pro+,annual,overage_block_minutes,60,found,other_plan_nearer,Pro,attributed_on_review,"Plan cards in order Pay as you go, Starter, Pro, Pro+; the nearer name comes from 'Everything in <previous plan>, and'. The comparison row lists $7.50, $15, $6.50, $4 per hour for Starter, Pay as you go, Pro, Pro+ as printed on each card.",attributed_on_review
+limit,Simon Says,Pro+,annual,overage_block_usd,4.0,found,other_plan_nearer,Pro,attributed_on_review,"Plan cards in order Pay as you go, Starter, Pro, Pro+; the nearer name comes from 'Everything in <previous plan>, and'. The comparison row lists $7.50, $15, $6.50, $4 per hour for Starter, Pay as you go, Pro, Pro+ as printed on each card.",attributed_on_review
+limit,Transcript LOL,Free,free,max_file_minutes,20,found,same_plan,Free,,,attributed
+limit,Transcript LOL,Free,free,files_day,2,found,same_plan,Free,,,attributed
+limit,Transcript LOL,Unlimited,annual,max_file_minutes,600,found,same_plan,Unlimited,,,attributed
+limit,Transcript LOL,Unlimited,annual,max_file_mb,5000.0,found,same_plan,Unlimited,,,attributed
+limit,ScreenApp,Free,trial,max_file_minutes,45,found,same_plan,Free,,,attributed
+limit,ScreenApp,Free,trial,files_lifetime,2,found,same_plan,Free,,,attributed
+limit,ScreenApp,Pro,monthly,max_file_minutes,120,found,same_plan,Pro,,,attributed
+limit,ScreenApp,Pro,monthly,files_month,50,found,same_plan,Pro,,,attributed
+limit,ScreenApp,Pro,annual,max_file_minutes,120,found,same_plan,Pro,,,attributed
+limit,ScreenApp,Pro,annual,files_month,50,found,same_plan,Pro,,,attributed
+limit,ScreenApp,Max,monthly,max_file_minutes,180,found,same_plan,Max,,,attributed
+limit,ScreenApp,Max,annual,max_file_minutes,180,found,same_plan,Max,,,attributed
+limit,ElevenLabs,Free,free,quota_minutes,12,found,other_plan_nearer,Pro,attributed_on_review,"Speech-to-text table rows are in plan order Free, Starter, Creator, Pro without row labels in the static HTML; the attribution is confirmed by the credits: 91, 367 and 1,818 minutes are 3.03 minutes per 1,000 credits for Starter (30k), Creator (121k) and Pro (600k).",attributed_on_review
+limit,ElevenLabs,Starter,monthly,quota_minutes,91,found,other_plan_nearer,Pro,attributed_on_review,"Speech-to-text table rows are in plan order Free, Starter, Creator, Pro without row labels in the static HTML; the attribution is confirmed by the credits: 91, 367 and 1,818 minutes are 3.03 minutes per 1,000 credits for Starter (30k), Creator (121k) and Pro (600k).",attributed_on_review
+limit,ElevenLabs,Creator,monthly,quota_minutes,367,found,other_plan_nearer,Pro,attributed_on_review,"Speech-to-text table rows are in plan order Free, Starter, Creator, Pro without row labels in the static HTML; the attribution is confirmed by the credits: 91, 367 and 1,818 minutes are 3.03 minutes per 1,000 credits for Starter (30k), Creator (121k) and Pro (600k).",attributed_on_review
+limit,ElevenLabs,Pro,monthly,quota_minutes,1818,found,same_plan,Pro,,,attributed
+limit,ElevenLabs,Starter,annual,quota_minutes,91,found,other_plan_nearer,Pro,attributed_on_review,"Speech-to-text table rows are in plan order Free, Starter, Creator, Pro without row labels in the static HTML; the attribution is confirmed by the credits: 91, 367 and 1,818 minutes are 3.03 minutes per 1,000 credits for Starter (30k), Creator (121k) and Pro (600k).",attributed_on_review
+limit,ElevenLabs,Creator,annual,quota_minutes,367,found,other_plan_nearer,Pro,attributed_on_review,"Speech-to-text table rows are in plan order Free, Starter, Creator, Pro without row labels in the static HTML; the attribution is confirmed by the credits: 91, 367 and 1,818 minutes are 3.03 minutes per 1,000 credits for Starter (30k), Creator (121k) and Pro (600k).",attributed_on_review
+limit,ElevenLabs,Pro,annual,quota_minutes,1818,found,same_plan,Pro,,,attributed
+limit,TranscribeMe,Machine transcription,usage,overage_block_minutes,1,found,no_plan_name_nearby,,attributed_on_review,"Single-service page (Automated Transcription, $0.07 per audio minute); no plan names to match.",attributed_on_review
+limit,TranscribeMe,Machine transcription,usage,overage_block_usd,0.07,found,same_plan,Machine transcription,,,attributed

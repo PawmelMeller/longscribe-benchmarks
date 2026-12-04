@@ -1,0 +1,113 @@
+tax_rate_percent,applied_to,scenario,scope,cheapest_paid_provider,cheapest_paid_plan,cheapest_paid_monthly_usd,same_plan_as_untaxed
+0,all_products,1h_30min,no_commitment,TranscribeMe,Machine transcription (usage),4.20,yes
+0,all_products,1h_30min,any_billing,TranscribeMe,Machine transcription (usage),4.20,yes
+0,all_products,5h_60min,no_commitment,LongScribe,Premium (monthly),9.99,yes
+0,all_products,5h_60min,any_billing,UniScribe,Basic (annual),6.00,yes
+0,all_products,20h_60min,no_commitment,LongScribe,Premium (monthly),9.99,yes
+0,all_products,20h_60min,any_billing,UniScribe,Basic (annual),6.00,yes
+0,all_products,20h_400min,no_commitment,LongScribe,Premium (monthly),9.99,yes
+0,all_products,20h_400min,any_billing,Transkriptor,Pro (annual),8.33,yes
+0,all_products,50h_60min,no_commitment,LongScribe,Premium (monthly),9.99,yes
+0,all_products,50h_60min,any_billing,Transcribethis.io,Standard (annual),8.33,yes
+0,all_products,100h_60min,no_commitment,LongScribe,Free + one-time top-up (usage),10.00,yes
+0,all_products,100h_60min,any_billing,Transcribethis.io,Standard (annual),8.33,yes
+0,all_products,300h_60min,no_commitment,LongScribe,Premium Pro (monthly),14.99,yes
+0,all_products,300h_60min,any_billing,Transcribethis.io,Standard (annual),8.33,yes
+0,only_stated_exclusive,1h_30min,no_commitment,TranscribeMe,Machine transcription (usage),4.20,yes
+0,only_stated_exclusive,1h_30min,any_billing,TranscribeMe,Machine transcription (usage),4.20,yes
+0,only_stated_exclusive,5h_60min,no_commitment,LongScribe,Premium (monthly),9.99,yes
+0,only_stated_exclusive,5h_60min,any_billing,UniScribe,Basic (annual),6.00,yes
+0,only_stated_exclusive,20h_60min,no_commitment,LongScribe,Premium (monthly),9.99,yes
+0,only_stated_exclusive,20h_60min,any_billing,UniScribe,Basic (annual),6.00,yes
+0,only_stated_exclusive,20h_400min,no_commitment,LongScribe,Premium (monthly),9.99,yes
+0,only_stated_exclusive,20h_400min,any_billing,Transkriptor,Pro (annual),8.33,yes
+0,only_stated_exclusive,50h_60min,no_commitment,LongScribe,Premium (monthly),9.99,yes
+0,only_stated_exclusive,50h_60min,any_billing,Transcribethis.io,Standard (annual),8.33,yes
+0,only_stated_exclusive,100h_60min,no_commitment,LongScribe,Free + one-time top-up (usage),10.00,yes
+0,only_stated_exclusive,100h_60min,any_billing,Transcribethis.io,Standard (annual),8.33,yes
+0,only_stated_exclusive,300h_60min,no_commitment,LongScribe,Premium Pro (monthly),14.99,yes
+0,only_stated_exclusive,300h_60min,any_billing,Transcribethis.io,Standard (annual),8.33,yes
+19,all_products,1h_30min,no_commitment,TranscribeMe,Machine transcription (usage),5.00,yes
+19,all_products,1h_30min,any_billing,TranscribeMe,Machine transcription (usage),5.00,yes
+19,all_products,5h_60min,no_commitment,LongScribe,Premium (monthly),11.89,yes
+19,all_products,5h_60min,any_billing,UniScribe,Basic (annual),7.14,yes
+19,all_products,20h_60min,no_commitment,LongScribe,Premium (monthly),11.89,yes
+19,all_products,20h_60min,any_billing,UniScribe,Basic (annual),7.14,yes
+19,all_products,20h_400min,no_commitment,LongScribe,Premium (monthly),11.89,yes
+19,all_products,20h_400min,any_billing,Transkriptor,Pro (annual),9.91,yes
+19,all_products,50h_60min,no_commitment,LongScribe,Premium (monthly),11.89,yes
+19,all_products,50h_60min,any_billing,Transcribethis.io,Standard (annual),9.91,yes
+19,all_products,100h_60min,no_commitment,LongScribe,Free + one-time top-up (usage),11.90,yes
+19,all_products,100h_60min,any_billing,Transcribethis.io,Standard (annual),9.91,yes
+19,all_products,300h_60min,no_commitment,LongScribe,Premium Pro (monthly),17.84,yes
+19,all_products,300h_60min,any_billing,Transcribethis.io,Standard (annual),9.91,yes
+19,only_stated_exclusive,1h_30min,no_commitment,TranscribeMe,Machine transcription (usage),4.20,yes
+19,only_stated_exclusive,1h_30min,any_billing,TranscribeMe,Machine transcription (usage),4.20,yes
+19,only_stated_exclusive,5h_60min,no_commitment,LongScribe,Premium (monthly),9.99,yes
+19,only_stated_exclusive,5h_60min,any_billing,UniScribe,Basic (annual),6.00,yes
+19,only_stated_exclusive,20h_60min,no_commitment,LongScribe,Premium (monthly),9.99,yes
+19,only_stated_exclusive,20h_60min,any_billing,UniScribe,Basic (annual),6.00,yes
+19,only_stated_exclusive,20h_400min,no_commitment,LongScribe,Premium (monthly),9.99,yes
+19,only_stated_exclusive,20h_400min,any_billing,Transkriptor,Pro (annual),8.33,yes
+19,only_stated_exclusive,50h_60min,no_commitment,LongScribe,Premium (monthly),9.99,yes
+19,only_stated_exclusive,50h_60min,any_billing,Transcribethis.io,Standard (annual),9.91,yes
+19,only_stated_exclusive,100h_60min,no_commitment,LongScribe,Free + one-time top-up (usage),10.00,yes
+19,only_stated_exclusive,100h_60min,any_billing,Transcribethis.io,Standard (annual),9.91,yes
+19,only_stated_exclusive,300h_60min,no_commitment,LongScribe,Premium Pro (monthly),14.99,yes
+19,only_stated_exclusive,300h_60min,any_billing,Transcribethis.io,Standard (annual),9.91,yes
+23,all_products,1h_30min,no_commitment,TranscribeMe,Machine transcription (usage),5.17,yes
+23,all_products,1h_30min,any_billing,TranscribeMe,Machine transcription (usage),5.17,yes
+23,all_products,5h_60min,no_commitment,LongScribe,Premium (monthly),12.29,yes
+23,all_products,5h_60min,any_billing,UniScribe,Basic (annual),7.38,yes
+23,all_products,20h_60min,no_commitment,LongScribe,Premium (monthly),12.29,yes
+23,all_products,20h_60min,any_billing,UniScribe,Basic (annual),7.38,yes
+23,all_products,20h_400min,no_commitment,LongScribe,Premium (monthly),12.29,yes
+23,all_products,20h_400min,any_billing,Transkriptor,Pro (annual),10.25,yes
+23,all_products,50h_60min,no_commitment,LongScribe,Premium (monthly),12.29,yes
+23,all_products,50h_60min,any_billing,Transcribethis.io,Standard (annual),10.25,yes
+23,all_products,100h_60min,no_commitment,LongScribe,Free + one-time top-up (usage),12.30,yes
+23,all_products,100h_60min,any_billing,Transcribethis.io,Standard (annual),10.25,yes
+23,all_products,300h_60min,no_commitment,LongScribe,Premium Pro (monthly),18.44,yes
+23,all_products,300h_60min,any_billing,Transcribethis.io,Standard (annual),10.25,yes
+23,only_stated_exclusive,1h_30min,no_commitment,TranscribeMe,Machine transcription (usage),4.20,yes
+23,only_stated_exclusive,1h_30min,any_billing,TranscribeMe,Machine transcription (usage),4.20,yes
+23,only_stated_exclusive,5h_60min,no_commitment,LongScribe,Premium (monthly),9.99,yes
+23,only_stated_exclusive,5h_60min,any_billing,UniScribe,Basic (annual),6.00,yes
+23,only_stated_exclusive,20h_60min,no_commitment,LongScribe,Premium (monthly),9.99,yes
+23,only_stated_exclusive,20h_60min,any_billing,UniScribe,Basic (annual),6.00,yes
+23,only_stated_exclusive,20h_400min,no_commitment,LongScribe,Premium (monthly),9.99,yes
+23,only_stated_exclusive,20h_400min,any_billing,Transkriptor,Pro (annual),8.33,yes
+23,only_stated_exclusive,50h_60min,no_commitment,LongScribe,Premium (monthly),9.99,yes
+23,only_stated_exclusive,50h_60min,any_billing,LongScribe,Premium (monthly),9.99,no
+23,only_stated_exclusive,100h_60min,no_commitment,LongScribe,Free + one-time top-up (usage),10.00,yes
+23,only_stated_exclusive,100h_60min,any_billing,LongScribe,Free + one-time top-up (usage),10.00,no
+23,only_stated_exclusive,300h_60min,no_commitment,LongScribe,Premium Pro (monthly),14.99,yes
+23,only_stated_exclusive,300h_60min,any_billing,Transcript LOL,Unlimited (annual),10.00,no
+27,all_products,1h_30min,no_commitment,TranscribeMe,Machine transcription (usage),5.33,yes
+27,all_products,1h_30min,any_billing,TranscribeMe,Machine transcription (usage),5.33,yes
+27,all_products,5h_60min,no_commitment,LongScribe,Premium (monthly),12.69,yes
+27,all_products,5h_60min,any_billing,UniScribe,Basic (annual),7.62,yes
+27,all_products,20h_60min,no_commitment,LongScribe,Premium (monthly),12.69,yes
+27,all_products,20h_60min,any_billing,UniScribe,Basic (annual),7.62,yes
+27,all_products,20h_400min,no_commitment,LongScribe,Premium (monthly),12.69,yes
+27,all_products,20h_400min,any_billing,Transkriptor,Pro (annual),10.58,yes
+27,all_products,50h_60min,no_commitment,LongScribe,Premium (monthly),12.69,yes
+27,all_products,50h_60min,any_billing,Transcribethis.io,Standard (annual),10.58,yes
+27,all_products,100h_60min,no_commitment,LongScribe,Free + one-time top-up (usage),12.70,yes
+27,all_products,100h_60min,any_billing,Transcribethis.io,Standard (annual),10.58,yes
+27,all_products,300h_60min,no_commitment,LongScribe,Premium Pro (monthly),19.04,yes
+27,all_products,300h_60min,any_billing,Transcribethis.io,Standard (annual),10.58,yes
+27,only_stated_exclusive,1h_30min,no_commitment,TranscribeMe,Machine transcription (usage),4.20,yes
+27,only_stated_exclusive,1h_30min,any_billing,TranscribeMe,Machine transcription (usage),4.20,yes
+27,only_stated_exclusive,5h_60min,no_commitment,LongScribe,Premium (monthly),9.99,yes
+27,only_stated_exclusive,5h_60min,any_billing,UniScribe,Basic (annual),6.00,yes
+27,only_stated_exclusive,20h_60min,no_commitment,LongScribe,Premium (monthly),9.99,yes
+27,only_stated_exclusive,20h_60min,any_billing,UniScribe,Basic (annual),6.00,yes
+27,only_stated_exclusive,20h_400min,no_commitment,LongScribe,Premium (monthly),9.99,yes
+27,only_stated_exclusive,20h_400min,any_billing,Transkriptor,Pro (annual),8.33,yes
+27,only_stated_exclusive,50h_60min,no_commitment,LongScribe,Premium (monthly),9.99,yes
+27,only_stated_exclusive,50h_60min,any_billing,LongScribe,Premium (monthly),9.99,no
+27,only_stated_exclusive,100h_60min,no_commitment,LongScribe,Free + one-time top-up (usage),10.00,yes
+27,only_stated_exclusive,100h_60min,any_billing,LongScribe,Free + one-time top-up (usage),10.00,no
+27,only_stated_exclusive,300h_60min,no_commitment,LongScribe,Premium Pro (monthly),14.99,yes
+27,only_stated_exclusive,300h_60min,any_billing,Transcript LOL,Unlimited (annual),10.00,no
