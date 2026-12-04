@@ -1,9 +1,9 @@
 scenario,provider,plan,billing,status,modeled_monthly_usd,upfront_usd,reason
 1h_3min,LongScribe,Free,free,excluded,,,20 files exceed 3 files/month
-1h_3min,LongScribe,Free + one-time top-up,usage,estimate,10.00,0.0,1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
-1h_3min,LongScribe,Premium,monthly,estimate,9.99,9.99,
+1h_3min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,10.00,0.0,per-file duration limit not published; 1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
+1h_3min,LongScribe,Premium,monthly,estimate_open_limits,9.99,9.99,per-file duration limit not published
 1h_3min,LongScribe,Premium (Accurate mode),monthly,separate_tier,9.99,9.99,different transcription mode; not comparable with standard-mode plans
-1h_3min,LongScribe,Premium Pro,monthly,estimate,14.99,14.99,
+1h_3min,LongScribe,Premium Pro,monthly,estimate_open_limits,14.99,14.99,per-file duration limit not published
 1h_3min,LongScribe,Premium Pro (Accurate mode),monthly,separate_tier,14.99,14.99,different transcription mode; not comparable with standard-mode plans
 1h_3min,LongScribe,High Accuracy,monthly,separate_tier,24.99,24.99,different transcription mode; not comparable with standard-mode plans
 1h_3min,TurboScribe,Free,free,estimate,0.00,0.0,
@@ -104,10 +104,10 @@ scenario,provider,plan,billing,status,modeled_monthly_usd,upfront_usd,reason
 1h_3min,Clipchamp,Free autocaptions,free,unknown,,,billing cadence or allowance not published
 1h_3min,Riverside,Free transcription tool,free,estimate_open_limits,0.00,0.0,per-file duration limit not published; no published minute cap; fair use and throughput not verified; one speaker label for multi-speaker audio
 1h_15min,LongScribe,Free,free,excluded,,,4 files exceed 3 files/month
-1h_15min,LongScribe,Free + one-time top-up,usage,estimate,10.00,0.0,1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
-1h_15min,LongScribe,Premium,monthly,estimate,9.99,9.99,
+1h_15min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,10.00,0.0,per-file duration limit not published; 1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
+1h_15min,LongScribe,Premium,monthly,estimate_open_limits,9.99,9.99,per-file duration limit not published
 1h_15min,LongScribe,Premium (Accurate mode),monthly,separate_tier,9.99,9.99,different transcription mode; not comparable with standard-mode plans
-1h_15min,LongScribe,Premium Pro,monthly,estimate,14.99,14.99,
+1h_15min,LongScribe,Premium Pro,monthly,estimate_open_limits,14.99,14.99,per-file duration limit not published
 1h_15min,LongScribe,Premium Pro (Accurate mode),monthly,separate_tier,14.99,14.99,different transcription mode; not comparable with standard-mode plans
 1h_15min,LongScribe,High Accuracy,monthly,separate_tier,24.99,24.99,different transcription mode; not comparable with standard-mode plans
 1h_15min,TurboScribe,Free,free,estimate,0.00,0.0,
@@ -207,11 +207,11 @@ scenario,provider,plan,billing,status,modeled_monthly_usd,upfront_usd,reason
 1h_15min,TranscribeMe,Machine transcription,usage,estimate_open_limits,4.20,0.0,per-file duration limit not published; no speaker identification; billing increment not published
 1h_15min,Clipchamp,Free autocaptions,free,unknown,,,billing cadence or allowance not published
 1h_15min,Riverside,Free transcription tool,free,estimate_open_limits,0.00,0.0,per-file duration limit not published; no published minute cap; fair use and throughput not verified; one speaker label for multi-speaker audio
-1h_30min,LongScribe,Free,free,estimate,0.00,0.0,
-1h_30min,LongScribe,Free + one-time top-up,usage,estimate,0.00,0.0,workload fits the Free plan; no pack needed
-1h_30min,LongScribe,Premium,monthly,estimate,9.99,9.99,
+1h_30min,LongScribe,Free,free,estimate_open_limits,0.00,0.0,per-file duration limit not published
+1h_30min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,0.00,0.0,per-file duration limit not published; workload fits the Free plan; no pack needed
+1h_30min,LongScribe,Premium,monthly,estimate_open_limits,9.99,9.99,per-file duration limit not published
 1h_30min,LongScribe,Premium (Accurate mode),monthly,separate_tier,9.99,9.99,different transcription mode; not comparable with standard-mode plans
-1h_30min,LongScribe,Premium Pro,monthly,estimate,14.99,14.99,
+1h_30min,LongScribe,Premium Pro,monthly,estimate_open_limits,14.99,14.99,per-file duration limit not published
 1h_30min,LongScribe,Premium Pro (Accurate mode),monthly,separate_tier,14.99,14.99,different transcription mode; not comparable with standard-mode plans
 1h_30min,LongScribe,High Accuracy,monthly,separate_tier,24.99,24.99,different transcription mode; not comparable with standard-mode plans
 1h_30min,TurboScribe,Free,free,estimate,0.00,0.0,
@@ -311,11 +311,11 @@ scenario,provider,plan,billing,status,modeled_monthly_usd,upfront_usd,reason
 1h_30min,TranscribeMe,Machine transcription,usage,estimate_open_limits,4.20,0.0,per-file duration limit not published; no speaker identification; billing increment not published
 1h_30min,Clipchamp,Free autocaptions,free,unknown,,,billing cadence or allowance not published
 1h_30min,Riverside,Free transcription tool,free,estimate_open_limits,0.00,0.0,per-file duration limit not published; no published minute cap; fair use and throughput not verified; one speaker label for multi-speaker audio
-1h_60min,LongScribe,Free,free,estimate,0.00,0.0,
-1h_60min,LongScribe,Free + one-time top-up,usage,estimate,0.00,0.0,workload fits the Free plan; no pack needed
-1h_60min,LongScribe,Premium,monthly,estimate,9.99,9.99,
+1h_60min,LongScribe,Free,free,estimate_open_limits,0.00,0.0,per-file duration limit not published
+1h_60min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,0.00,0.0,per-file duration limit not published; workload fits the Free plan; no pack needed
+1h_60min,LongScribe,Premium,monthly,estimate_open_limits,9.99,9.99,per-file duration limit not published
 1h_60min,LongScribe,Premium (Accurate mode),monthly,separate_tier,9.99,9.99,different transcription mode; not comparable with standard-mode plans
-1h_60min,LongScribe,Premium Pro,monthly,estimate,14.99,14.99,
+1h_60min,LongScribe,Premium Pro,monthly,estimate_open_limits,14.99,14.99,per-file duration limit not published
 1h_60min,LongScribe,Premium Pro (Accurate mode),monthly,separate_tier,14.99,14.99,different transcription mode; not comparable with standard-mode plans
 1h_60min,LongScribe,High Accuracy,monthly,separate_tier,24.99,24.99,different transcription mode; not comparable with standard-mode plans
 1h_60min,TurboScribe,Free,free,excluded,,,file longer than the 30-minute per-file limit
@@ -416,10 +416,10 @@ scenario,provider,plan,billing,status,modeled_monthly_usd,upfront_usd,reason
 1h_60min,Clipchamp,Free autocaptions,free,unknown,,,billing cadence or allowance not published
 1h_60min,Riverside,Free transcription tool,free,estimate_open_limits,0.00,0.0,per-file duration limit not published; no published minute cap; fair use and throughput not verified; one speaker label for multi-speaker audio
 5h_3min,LongScribe,Free,free,excluded,,,100 files exceed 3 files/month
-5h_3min,LongScribe,Free + one-time top-up,usage,estimate,10.00,0.0,1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
-5h_3min,LongScribe,Premium,monthly,estimate,9.99,9.99,
+5h_3min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,10.00,0.0,per-file duration limit not published; 1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
+5h_3min,LongScribe,Premium,monthly,estimate_open_limits,9.99,9.99,per-file duration limit not published
 5h_3min,LongScribe,Premium (Accurate mode),monthly,separate_tier,9.99,9.99,different transcription mode; not comparable with standard-mode plans
-5h_3min,LongScribe,Premium Pro,monthly,estimate,14.99,14.99,
+5h_3min,LongScribe,Premium Pro,monthly,estimate_open_limits,14.99,14.99,per-file duration limit not published
 5h_3min,LongScribe,Premium Pro (Accurate mode),monthly,separate_tier,14.99,14.99,different transcription mode; not comparable with standard-mode plans
 5h_3min,LongScribe,High Accuracy,monthly,separate_tier,24.99,24.99,different transcription mode; not comparable with standard-mode plans
 5h_3min,TurboScribe,Free,free,excluded,,,4 files on peak day exceed 3 files/day
@@ -520,10 +520,10 @@ scenario,provider,plan,billing,status,modeled_monthly_usd,upfront_usd,reason
 5h_3min,Clipchamp,Free autocaptions,free,unknown,,,billing cadence or allowance not published
 5h_3min,Riverside,Free transcription tool,free,estimate_open_limits,0.00,0.0,per-file duration limit not published; no published minute cap; fair use and throughput not verified; one speaker label for multi-speaker audio
 5h_15min,LongScribe,Free,free,excluded,,,20 files exceed 3 files/month
-5h_15min,LongScribe,Free + one-time top-up,usage,estimate,10.00,0.0,1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
-5h_15min,LongScribe,Premium,monthly,estimate,9.99,9.99,
+5h_15min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,10.00,0.0,per-file duration limit not published; 1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
+5h_15min,LongScribe,Premium,monthly,estimate_open_limits,9.99,9.99,per-file duration limit not published
 5h_15min,LongScribe,Premium (Accurate mode),monthly,separate_tier,9.99,9.99,different transcription mode; not comparable with standard-mode plans
-5h_15min,LongScribe,Premium Pro,monthly,estimate,14.99,14.99,
+5h_15min,LongScribe,Premium Pro,monthly,estimate_open_limits,14.99,14.99,per-file duration limit not published
 5h_15min,LongScribe,Premium Pro (Accurate mode),monthly,separate_tier,14.99,14.99,different transcription mode; not comparable with standard-mode plans
 5h_15min,LongScribe,High Accuracy,monthly,separate_tier,24.99,24.99,different transcription mode; not comparable with standard-mode plans
 5h_15min,TurboScribe,Free,free,estimate,0.00,0.0,
@@ -624,10 +624,10 @@ scenario,provider,plan,billing,status,modeled_monthly_usd,upfront_usd,reason
 5h_15min,Clipchamp,Free autocaptions,free,unknown,,,billing cadence or allowance not published
 5h_15min,Riverside,Free transcription tool,free,estimate_open_limits,0.00,0.0,per-file duration limit not published; no published minute cap; fair use and throughput not verified; one speaker label for multi-speaker audio
 5h_30min,LongScribe,Free,free,excluded,,,10 files exceed 3 files/month
-5h_30min,LongScribe,Free + one-time top-up,usage,estimate,10.00,0.0,1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
-5h_30min,LongScribe,Premium,monthly,estimate,9.99,9.99,
+5h_30min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,10.00,0.0,per-file duration limit not published; 1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
+5h_30min,LongScribe,Premium,monthly,estimate_open_limits,9.99,9.99,per-file duration limit not published
 5h_30min,LongScribe,Premium (Accurate mode),monthly,separate_tier,9.99,9.99,different transcription mode; not comparable with standard-mode plans
-5h_30min,LongScribe,Premium Pro,monthly,estimate,14.99,14.99,
+5h_30min,LongScribe,Premium Pro,monthly,estimate_open_limits,14.99,14.99,per-file duration limit not published
 5h_30min,LongScribe,Premium Pro (Accurate mode),monthly,separate_tier,14.99,14.99,different transcription mode; not comparable with standard-mode plans
 5h_30min,LongScribe,High Accuracy,monthly,separate_tier,24.99,24.99,different transcription mode; not comparable with standard-mode plans
 5h_30min,TurboScribe,Free,free,estimate,0.00,0.0,
@@ -728,10 +728,10 @@ scenario,provider,plan,billing,status,modeled_monthly_usd,upfront_usd,reason
 5h_30min,Clipchamp,Free autocaptions,free,unknown,,,billing cadence or allowance not published
 5h_30min,Riverside,Free transcription tool,free,estimate_open_limits,0.00,0.0,per-file duration limit not published; no published minute cap; fair use and throughput not verified; one speaker label for multi-speaker audio
 5h_60min,LongScribe,Free,free,excluded,,,5 files exceed 3 files/month
-5h_60min,LongScribe,Free + one-time top-up,usage,estimate,10.00,0.0,1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
-5h_60min,LongScribe,Premium,monthly,estimate,9.99,9.99,
+5h_60min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,10.00,0.0,per-file duration limit not published; 1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
+5h_60min,LongScribe,Premium,monthly,estimate_open_limits,9.99,9.99,per-file duration limit not published
 5h_60min,LongScribe,Premium (Accurate mode),monthly,separate_tier,9.99,9.99,different transcription mode; not comparable with standard-mode plans
-5h_60min,LongScribe,Premium Pro,monthly,estimate,14.99,14.99,
+5h_60min,LongScribe,Premium Pro,monthly,estimate_open_limits,14.99,14.99,per-file duration limit not published
 5h_60min,LongScribe,Premium Pro (Accurate mode),monthly,separate_tier,14.99,14.99,different transcription mode; not comparable with standard-mode plans
 5h_60min,LongScribe,High Accuracy,monthly,separate_tier,24.99,24.99,different transcription mode; not comparable with standard-mode plans
 5h_60min,TurboScribe,Free,free,excluded,,,file longer than the 30-minute per-file limit
@@ -832,10 +832,10 @@ scenario,provider,plan,billing,status,modeled_monthly_usd,upfront_usd,reason
 5h_60min,Clipchamp,Free autocaptions,free,unknown,,,billing cadence or allowance not published
 5h_60min,Riverside,Free transcription tool,free,estimate_open_limits,0.00,0.0,per-file duration limit not published; no published minute cap; fair use and throughput not verified; one speaker label for multi-speaker audio
 10h_3min,LongScribe,Free,free,excluded,,,200 files exceed 3 files/month
-10h_3min,LongScribe,Free + one-time top-up,usage,estimate,10.00,0.0,1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
-10h_3min,LongScribe,Premium,monthly,estimate,9.99,9.99,
+10h_3min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,10.00,0.0,per-file duration limit not published; 1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
+10h_3min,LongScribe,Premium,monthly,estimate_open_limits,9.99,9.99,per-file duration limit not published
 10h_3min,LongScribe,Premium (Accurate mode),monthly,separate_tier,9.99,9.99,different transcription mode; not comparable with standard-mode plans
-10h_3min,LongScribe,Premium Pro,monthly,estimate,14.99,14.99,
+10h_3min,LongScribe,Premium Pro,monthly,estimate_open_limits,14.99,14.99,per-file duration limit not published
 10h_3min,LongScribe,Premium Pro (Accurate mode),monthly,separate_tier,14.99,14.99,different transcription mode; not comparable with standard-mode plans
 10h_3min,LongScribe,High Accuracy,monthly,separate_tier,24.99,24.99,different transcription mode; not comparable with standard-mode plans
 10h_3min,TurboScribe,Free,free,excluded,,,7 files on peak day exceed 3 files/day
@@ -936,10 +936,10 @@ scenario,provider,plan,billing,status,modeled_monthly_usd,upfront_usd,reason
 10h_3min,Clipchamp,Free autocaptions,free,unknown,,,billing cadence or allowance not published
 10h_3min,Riverside,Free transcription tool,free,estimate_open_limits,0.00,0.0,per-file duration limit not published; no published minute cap; fair use and throughput not verified; one speaker label for multi-speaker audio
 10h_15min,LongScribe,Free,free,excluded,,,40 files exceed 3 files/month
-10h_15min,LongScribe,Free + one-time top-up,usage,estimate,10.00,0.0,1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
-10h_15min,LongScribe,Premium,monthly,estimate,9.99,9.99,
+10h_15min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,10.00,0.0,per-file duration limit not published; 1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
+10h_15min,LongScribe,Premium,monthly,estimate_open_limits,9.99,9.99,per-file duration limit not published
 10h_15min,LongScribe,Premium (Accurate mode),monthly,separate_tier,9.99,9.99,different transcription mode; not comparable with standard-mode plans
-10h_15min,LongScribe,Premium Pro,monthly,estimate,14.99,14.99,
+10h_15min,LongScribe,Premium Pro,monthly,estimate_open_limits,14.99,14.99,per-file duration limit not published
 10h_15min,LongScribe,Premium Pro (Accurate mode),monthly,separate_tier,14.99,14.99,different transcription mode; not comparable with standard-mode plans
 10h_15min,LongScribe,High Accuracy,monthly,separate_tier,24.99,24.99,different transcription mode; not comparable with standard-mode plans
 10h_15min,TurboScribe,Free,free,estimate,0.00,0.0,
@@ -1040,10 +1040,10 @@ scenario,provider,plan,billing,status,modeled_monthly_usd,upfront_usd,reason
 10h_15min,Clipchamp,Free autocaptions,free,unknown,,,billing cadence or allowance not published
 10h_15min,Riverside,Free transcription tool,free,estimate_open_limits,0.00,0.0,per-file duration limit not published; no published minute cap; fair use and throughput not verified; one speaker label for multi-speaker audio
 10h_30min,LongScribe,Free,free,excluded,,,20 files exceed 3 files/month
-10h_30min,LongScribe,Free + one-time top-up,usage,estimate,10.00,0.0,1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
-10h_30min,LongScribe,Premium,monthly,estimate,9.99,9.99,
+10h_30min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,10.00,0.0,per-file duration limit not published; 1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
+10h_30min,LongScribe,Premium,monthly,estimate_open_limits,9.99,9.99,per-file duration limit not published
 10h_30min,LongScribe,Premium (Accurate mode),monthly,separate_tier,9.99,9.99,different transcription mode; not comparable with standard-mode plans
-10h_30min,LongScribe,Premium Pro,monthly,estimate,14.99,14.99,
+10h_30min,LongScribe,Premium Pro,monthly,estimate_open_limits,14.99,14.99,per-file duration limit not published
 10h_30min,LongScribe,Premium Pro (Accurate mode),monthly,separate_tier,14.99,14.99,different transcription mode; not comparable with standard-mode plans
 10h_30min,LongScribe,High Accuracy,monthly,separate_tier,24.99,24.99,different transcription mode; not comparable with standard-mode plans
 10h_30min,TurboScribe,Free,free,estimate,0.00,0.0,
@@ -1144,10 +1144,10 @@ scenario,provider,plan,billing,status,modeled_monthly_usd,upfront_usd,reason
 10h_30min,Clipchamp,Free autocaptions,free,unknown,,,billing cadence or allowance not published
 10h_30min,Riverside,Free transcription tool,free,estimate_open_limits,0.00,0.0,per-file duration limit not published; no published minute cap; fair use and throughput not verified; one speaker label for multi-speaker audio
 10h_60min,LongScribe,Free,free,excluded,,,10 files exceed 3 files/month
-10h_60min,LongScribe,Free + one-time top-up,usage,estimate,10.00,0.0,1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
-10h_60min,LongScribe,Premium,monthly,estimate,9.99,9.99,
+10h_60min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,10.00,0.0,per-file duration limit not published; 1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
+10h_60min,LongScribe,Premium,monthly,estimate_open_limits,9.99,9.99,per-file duration limit not published
 10h_60min,LongScribe,Premium (Accurate mode),monthly,separate_tier,9.99,9.99,different transcription mode; not comparable with standard-mode plans
-10h_60min,LongScribe,Premium Pro,monthly,estimate,14.99,14.99,
+10h_60min,LongScribe,Premium Pro,monthly,estimate_open_limits,14.99,14.99,per-file duration limit not published
 10h_60min,LongScribe,Premium Pro (Accurate mode),monthly,separate_tier,14.99,14.99,different transcription mode; not comparable with standard-mode plans
 10h_60min,LongScribe,High Accuracy,monthly,separate_tier,24.99,24.99,different transcription mode; not comparable with standard-mode plans
 10h_60min,TurboScribe,Free,free,excluded,,,file longer than the 30-minute per-file limit
@@ -1249,9 +1249,9 @@ scenario,provider,plan,billing,status,modeled_monthly_usd,upfront_usd,reason
 10h_60min,Riverside,Free transcription tool,free,estimate_open_limits,0.00,0.0,per-file duration limit not published; no published minute cap; fair use and throughput not verified; one speaker label for multi-speaker audio
 10h_600min,LongScribe,Free,free,excluded,,,file size at 128 kbit/s MP3 (576 MB) exceeds the 94 MB per-file limit
 10h_600min,LongScribe,Free + one-time top-up,usage,excluded,,,file size at 128 kbit/s MP3 (576 MB) exceeds the 94 MB per-file limit
-10h_600min,LongScribe,Premium,monthly,estimate,9.99,9.99,
+10h_600min,LongScribe,Premium,monthly,estimate_open_limits,9.99,9.99,per-file duration limit not published
 10h_600min,LongScribe,Premium (Accurate mode),monthly,separate_tier,9.99,9.99,different transcription mode; not comparable with standard-mode plans
-10h_600min,LongScribe,Premium Pro,monthly,estimate,14.99,14.99,
+10h_600min,LongScribe,Premium Pro,monthly,estimate_open_limits,14.99,14.99,per-file duration limit not published
 10h_600min,LongScribe,Premium Pro (Accurate mode),monthly,separate_tier,14.99,14.99,different transcription mode; not comparable with standard-mode plans
 10h_600min,LongScribe,High Accuracy,monthly,separate_tier,24.99,24.99,different transcription mode; not comparable with standard-mode plans
 10h_600min,TurboScribe,Free,free,excluded,,,file longer than the 30-minute per-file limit
@@ -1352,10 +1352,10 @@ scenario,provider,plan,billing,status,modeled_monthly_usd,upfront_usd,reason
 10h_600min,Clipchamp,Free autocaptions,free,unknown,,,billing cadence or allowance not published
 10h_600min,Riverside,Free transcription tool,free,estimate_open_limits,0.00,0.0,per-file duration limit not published; no published minute cap; fair use and throughput not verified; one speaker label for multi-speaker audio
 20h_3min,LongScribe,Free,free,excluded,,,400 files exceed 3 files/month
-20h_3min,LongScribe,Free + one-time top-up,usage,estimate,10.00,0.0,1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
-20h_3min,LongScribe,Premium,monthly,estimate,9.99,9.99,
+20h_3min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,10.00,0.0,per-file duration limit not published; 1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
+20h_3min,LongScribe,Premium,monthly,estimate_open_limits,9.99,9.99,per-file duration limit not published
 20h_3min,LongScribe,Premium (Accurate mode),monthly,separate_tier,9.99,9.99,different transcription mode; not comparable with standard-mode plans
-20h_3min,LongScribe,Premium Pro,monthly,estimate,14.99,14.99,
+20h_3min,LongScribe,Premium Pro,monthly,estimate_open_limits,14.99,14.99,per-file duration limit not published
 20h_3min,LongScribe,Premium Pro (Accurate mode),monthly,separate_tier,14.99,14.99,different transcription mode; not comparable with standard-mode plans
 20h_3min,LongScribe,High Accuracy,monthly,separate_tier,24.99,24.99,different transcription mode; not comparable with standard-mode plans
 20h_3min,TurboScribe,Free,free,excluded,,,14 files on peak day exceed 3 files/day
@@ -1456,10 +1456,10 @@ scenario,provider,plan,billing,status,modeled_monthly_usd,upfront_usd,reason
 20h_3min,Clipchamp,Free autocaptions,free,unknown,,,billing cadence or allowance not published
 20h_3min,Riverside,Free transcription tool,free,estimate_open_limits,0.00,0.0,per-file duration limit not published; no published minute cap; fair use and throughput not verified; one speaker label for multi-speaker audio
 20h_15min,LongScribe,Free,free,excluded,,,80 files exceed 3 files/month
-20h_15min,LongScribe,Free + one-time top-up,usage,estimate,10.00,0.0,1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
-20h_15min,LongScribe,Premium,monthly,estimate,9.99,9.99,
+20h_15min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,10.00,0.0,per-file duration limit not published; 1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
+20h_15min,LongScribe,Premium,monthly,estimate_open_limits,9.99,9.99,per-file duration limit not published
 20h_15min,LongScribe,Premium (Accurate mode),monthly,separate_tier,9.99,9.99,different transcription mode; not comparable with standard-mode plans
-20h_15min,LongScribe,Premium Pro,monthly,estimate,14.99,14.99,
+20h_15min,LongScribe,Premium Pro,monthly,estimate_open_limits,14.99,14.99,per-file duration limit not published
 20h_15min,LongScribe,Premium Pro (Accurate mode),monthly,separate_tier,14.99,14.99,different transcription mode; not comparable with standard-mode plans
 20h_15min,LongScribe,High Accuracy,monthly,separate_tier,24.99,24.99,different transcription mode; not comparable with standard-mode plans
 20h_15min,TurboScribe,Free,free,estimate,0.00,0.0,
@@ -1560,10 +1560,10 @@ scenario,provider,plan,billing,status,modeled_monthly_usd,upfront_usd,reason
 20h_15min,Clipchamp,Free autocaptions,free,unknown,,,billing cadence or allowance not published
 20h_15min,Riverside,Free transcription tool,free,estimate_open_limits,0.00,0.0,per-file duration limit not published; no published minute cap; fair use and throughput not verified; one speaker label for multi-speaker audio
 20h_30min,LongScribe,Free,free,excluded,,,40 files exceed 3 files/month
-20h_30min,LongScribe,Free + one-time top-up,usage,estimate,10.00,0.0,1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
-20h_30min,LongScribe,Premium,monthly,estimate,9.99,9.99,
+20h_30min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,10.00,0.0,per-file duration limit not published; 1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
+20h_30min,LongScribe,Premium,monthly,estimate_open_limits,9.99,9.99,per-file duration limit not published
 20h_30min,LongScribe,Premium (Accurate mode),monthly,separate_tier,9.99,9.99,different transcription mode; not comparable with standard-mode plans
-20h_30min,LongScribe,Premium Pro,monthly,estimate,14.99,14.99,
+20h_30min,LongScribe,Premium Pro,monthly,estimate_open_limits,14.99,14.99,per-file duration limit not published
 20h_30min,LongScribe,Premium Pro (Accurate mode),monthly,separate_tier,14.99,14.99,different transcription mode; not comparable with standard-mode plans
 20h_30min,LongScribe,High Accuracy,monthly,separate_tier,24.99,24.99,different transcription mode; not comparable with standard-mode plans
 20h_30min,TurboScribe,Free,free,estimate,0.00,0.0,
@@ -1664,10 +1664,10 @@ scenario,provider,plan,billing,status,modeled_monthly_usd,upfront_usd,reason
 20h_30min,Clipchamp,Free autocaptions,free,unknown,,,billing cadence or allowance not published
 20h_30min,Riverside,Free transcription tool,free,estimate_open_limits,0.00,0.0,per-file duration limit not published; no published minute cap; fair use and throughput not verified; one speaker label for multi-speaker audio
 20h_60min,LongScribe,Free,free,excluded,,,20 files exceed 3 files/month
-20h_60min,LongScribe,Free + one-time top-up,usage,estimate,10.00,0.0,1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
-20h_60min,LongScribe,Premium,monthly,estimate,9.99,9.99,
+20h_60min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,10.00,0.0,per-file duration limit not published; 1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
+20h_60min,LongScribe,Premium,monthly,estimate_open_limits,9.99,9.99,per-file duration limit not published
 20h_60min,LongScribe,Premium (Accurate mode),monthly,separate_tier,9.99,9.99,different transcription mode; not comparable with standard-mode plans
-20h_60min,LongScribe,Premium Pro,monthly,estimate,14.99,14.99,
+20h_60min,LongScribe,Premium Pro,monthly,estimate_open_limits,14.99,14.99,per-file duration limit not published
 20h_60min,LongScribe,Premium Pro (Accurate mode),monthly,separate_tier,14.99,14.99,different transcription mode; not comparable with standard-mode plans
 20h_60min,LongScribe,High Accuracy,monthly,separate_tier,24.99,24.99,different transcription mode; not comparable with standard-mode plans
 20h_60min,TurboScribe,Free,free,excluded,,,file longer than the 30-minute per-file limit
@@ -1769,9 +1769,9 @@ scenario,provider,plan,billing,status,modeled_monthly_usd,upfront_usd,reason
 20h_60min,Riverside,Free transcription tool,free,estimate_open_limits,0.00,0.0,per-file duration limit not published; no published minute cap; fair use and throughput not verified; one speaker label for multi-speaker audio
 20h_600min,LongScribe,Free,free,excluded,,,file size at 128 kbit/s MP3 (576 MB) exceeds the 94 MB per-file limit
 20h_600min,LongScribe,Free + one-time top-up,usage,excluded,,,file size at 128 kbit/s MP3 (576 MB) exceeds the 94 MB per-file limit
-20h_600min,LongScribe,Premium,monthly,estimate,9.99,9.99,
+20h_600min,LongScribe,Premium,monthly,estimate_open_limits,9.99,9.99,per-file duration limit not published
 20h_600min,LongScribe,Premium (Accurate mode),monthly,separate_tier,9.99,9.99,different transcription mode; not comparable with standard-mode plans
-20h_600min,LongScribe,Premium Pro,monthly,estimate,14.99,14.99,
+20h_600min,LongScribe,Premium Pro,monthly,estimate_open_limits,14.99,14.99,per-file duration limit not published
 20h_600min,LongScribe,Premium Pro (Accurate mode),monthly,separate_tier,14.99,14.99,different transcription mode; not comparable with standard-mode plans
 20h_600min,LongScribe,High Accuracy,monthly,separate_tier,24.99,24.99,different transcription mode; not comparable with standard-mode plans
 20h_600min,TurboScribe,Free,free,excluded,,,file longer than the 30-minute per-file limit
@@ -1872,10 +1872,10 @@ scenario,provider,plan,billing,status,modeled_monthly_usd,upfront_usd,reason
 20h_600min,Clipchamp,Free autocaptions,free,unknown,,,billing cadence or allowance not published
 20h_600min,Riverside,Free transcription tool,free,estimate_open_limits,0.00,0.0,per-file duration limit not published; no published minute cap; fair use and throughput not verified; one speaker label for multi-speaker audio
 50h_3min,LongScribe,Free,free,excluded,,,1000 files exceed 3 files/month
-50h_3min,LongScribe,Free + one-time top-up,usage,estimate,10.00,0.0,1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
+50h_3min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,10.00,0.0,per-file duration limit not published; 1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
 50h_3min,LongScribe,Premium,monthly,excluded,,,1000 files exceed 500 files/month
 50h_3min,LongScribe,Premium (Accurate mode),monthly,excluded,,,1000 files exceed 500 files/month
-50h_3min,LongScribe,Premium Pro,monthly,estimate,14.99,14.99,
+50h_3min,LongScribe,Premium Pro,monthly,estimate_open_limits,14.99,14.99,per-file duration limit not published
 50h_3min,LongScribe,Premium Pro (Accurate mode),monthly,separate_tier,14.99,14.99,different transcription mode; not comparable with standard-mode plans
 50h_3min,LongScribe,High Accuracy,monthly,separate_tier,37.98,24.99,different transcription mode; not comparable with standard-mode plans; includes 1 extra block(s) of 1000 min; top-up bought in the month of need; carried-over minutes not valued
 50h_3min,TurboScribe,Free,free,excluded,,,34 files on peak day exceed 3 files/day
@@ -1976,10 +1976,10 @@ scenario,provider,plan,billing,status,modeled_monthly_usd,upfront_usd,reason
 50h_3min,Clipchamp,Free autocaptions,free,unknown,,,billing cadence or allowance not published
 50h_3min,Riverside,Free transcription tool,free,estimate_open_limits,0.00,0.0,per-file duration limit not published; no published minute cap; fair use and throughput not verified; one speaker label for multi-speaker audio
 50h_15min,LongScribe,Free,free,excluded,,,200 files exceed 3 files/month
-50h_15min,LongScribe,Free + one-time top-up,usage,estimate,10.00,0.0,1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
-50h_15min,LongScribe,Premium,monthly,estimate,9.99,9.99,
+50h_15min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,10.00,0.0,per-file duration limit not published; 1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
+50h_15min,LongScribe,Premium,monthly,estimate_open_limits,9.99,9.99,per-file duration limit not published
 50h_15min,LongScribe,Premium (Accurate mode),monthly,separate_tier,19.99,9.99,different transcription mode; not comparable with standard-mode plans; includes 1 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued
-50h_15min,LongScribe,Premium Pro,monthly,estimate,14.99,14.99,
+50h_15min,LongScribe,Premium Pro,monthly,estimate_open_limits,14.99,14.99,per-file duration limit not published
 50h_15min,LongScribe,Premium Pro (Accurate mode),monthly,separate_tier,14.99,14.99,different transcription mode; not comparable with standard-mode plans
 50h_15min,LongScribe,High Accuracy,monthly,separate_tier,37.98,24.99,different transcription mode; not comparable with standard-mode plans; includes 1 extra block(s) of 1000 min; top-up bought in the month of need; carried-over minutes not valued
 50h_15min,TurboScribe,Free,free,excluded,,,7 files on peak day exceed 3 files/day
@@ -2080,10 +2080,10 @@ scenario,provider,plan,billing,status,modeled_monthly_usd,upfront_usd,reason
 50h_15min,Clipchamp,Free autocaptions,free,unknown,,,billing cadence or allowance not published
 50h_15min,Riverside,Free transcription tool,free,estimate_open_limits,0.00,0.0,per-file duration limit not published; no published minute cap; fair use and throughput not verified; one speaker label for multi-speaker audio
 50h_30min,LongScribe,Free,free,excluded,,,100 files exceed 3 files/month
-50h_30min,LongScribe,Free + one-time top-up,usage,estimate,10.00,0.0,1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
-50h_30min,LongScribe,Premium,monthly,estimate,9.99,9.99,
+50h_30min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,10.00,0.0,per-file duration limit not published; 1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
+50h_30min,LongScribe,Premium,monthly,estimate_open_limits,9.99,9.99,per-file duration limit not published
 50h_30min,LongScribe,Premium (Accurate mode),monthly,separate_tier,19.99,9.99,different transcription mode; not comparable with standard-mode plans; includes 1 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued
-50h_30min,LongScribe,Premium Pro,monthly,estimate,14.99,14.99,
+50h_30min,LongScribe,Premium Pro,monthly,estimate_open_limits,14.99,14.99,per-file duration limit not published
 50h_30min,LongScribe,Premium Pro (Accurate mode),monthly,separate_tier,14.99,14.99,different transcription mode; not comparable with standard-mode plans
 50h_30min,LongScribe,High Accuracy,monthly,separate_tier,37.98,24.99,different transcription mode; not comparable with standard-mode plans; includes 1 extra block(s) of 1000 min; top-up bought in the month of need; carried-over minutes not valued
 50h_30min,TurboScribe,Free,free,excluded,,,4 files on peak day exceed 3 files/day
@@ -2184,10 +2184,10 @@ scenario,provider,plan,billing,status,modeled_monthly_usd,upfront_usd,reason
 50h_30min,Clipchamp,Free autocaptions,free,unknown,,,billing cadence or allowance not published
 50h_30min,Riverside,Free transcription tool,free,estimate_open_limits,0.00,0.0,per-file duration limit not published; no published minute cap; fair use and throughput not verified; one speaker label for multi-speaker audio
 50h_60min,LongScribe,Free,free,excluded,,,50 files exceed 3 files/month
-50h_60min,LongScribe,Free + one-time top-up,usage,estimate,10.00,0.0,1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
-50h_60min,LongScribe,Premium,monthly,estimate,9.99,9.99,
+50h_60min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,10.00,0.0,per-file duration limit not published; 1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
+50h_60min,LongScribe,Premium,monthly,estimate_open_limits,9.99,9.99,per-file duration limit not published
 50h_60min,LongScribe,Premium (Accurate mode),monthly,separate_tier,19.99,9.99,different transcription mode; not comparable with standard-mode plans; includes 1 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued
-50h_60min,LongScribe,Premium Pro,monthly,estimate,14.99,14.99,
+50h_60min,LongScribe,Premium Pro,monthly,estimate_open_limits,14.99,14.99,per-file duration limit not published
 50h_60min,LongScribe,Premium Pro (Accurate mode),monthly,separate_tier,14.99,14.99,different transcription mode; not comparable with standard-mode plans
 50h_60min,LongScribe,High Accuracy,monthly,separate_tier,37.98,24.99,different transcription mode; not comparable with standard-mode plans; includes 1 extra block(s) of 1000 min; top-up bought in the month of need; carried-over minutes not valued
 50h_60min,TurboScribe,Free,free,excluded,,,file longer than the 30-minute per-file limit
@@ -2289,9 +2289,9 @@ scenario,provider,plan,billing,status,modeled_monthly_usd,upfront_usd,reason
 50h_60min,Riverside,Free transcription tool,free,estimate_open_limits,0.00,0.0,per-file duration limit not published; no published minute cap; fair use and throughput not verified; one speaker label for multi-speaker audio
 50h_600min,LongScribe,Free,free,excluded,,,file size at 128 kbit/s MP3 (576 MB) exceeds the 94 MB per-file limit; 5 files exceed 3 files/month
 50h_600min,LongScribe,Free + one-time top-up,usage,excluded,,,file size at 128 kbit/s MP3 (576 MB) exceeds the 94 MB per-file limit
-50h_600min,LongScribe,Premium,monthly,estimate,9.99,9.99,
+50h_600min,LongScribe,Premium,monthly,estimate_open_limits,9.99,9.99,per-file duration limit not published
 50h_600min,LongScribe,Premium (Accurate mode),monthly,separate_tier,19.99,9.99,different transcription mode; not comparable with standard-mode plans; includes 1 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued
-50h_600min,LongScribe,Premium Pro,monthly,estimate,14.99,14.99,
+50h_600min,LongScribe,Premium Pro,monthly,estimate_open_limits,14.99,14.99,per-file duration limit not published
 50h_600min,LongScribe,Premium Pro (Accurate mode),monthly,separate_tier,14.99,14.99,different transcription mode; not comparable with standard-mode plans
 50h_600min,LongScribe,High Accuracy,monthly,separate_tier,37.98,24.99,different transcription mode; not comparable with standard-mode plans; includes 1 extra block(s) of 1000 min; top-up bought in the month of need; carried-over minutes not valued
 50h_600min,TurboScribe,Free,free,excluded,,,file longer than the 30-minute per-file limit
@@ -2392,10 +2392,10 @@ scenario,provider,plan,billing,status,modeled_monthly_usd,upfront_usd,reason
 50h_600min,Clipchamp,Free autocaptions,free,unknown,,,billing cadence or allowance not published
 50h_600min,Riverside,Free transcription tool,free,estimate_open_limits,0.00,0.0,per-file duration limit not published; no published minute cap; fair use and throughput not verified; one speaker label for multi-speaker audio
 100h_3min,LongScribe,Free,free,excluded,,,2000 files exceed 3 files/month
-100h_3min,LongScribe,Free + one-time top-up,usage,estimate,10.00,0.0,1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
+100h_3min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,10.00,0.0,per-file duration limit not published; 1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
 100h_3min,LongScribe,Premium,monthly,excluded,,,2000 files exceed 500 files/month
 100h_3min,LongScribe,Premium (Accurate mode),monthly,excluded,,,2000 files exceed 500 files/month
-100h_3min,LongScribe,Premium Pro,monthly,estimate,14.99,14.99,
+100h_3min,LongScribe,Premium Pro,monthly,estimate_open_limits,14.99,14.99,per-file duration limit not published
 100h_3min,LongScribe,Premium Pro (Accurate mode),monthly,separate_tier,14.99,14.99,different transcription mode; not comparable with standard-mode plans
 100h_3min,LongScribe,High Accuracy,monthly,separate_tier,76.95,24.99,different transcription mode; not comparable with standard-mode plans; includes 4 extra block(s) of 1000 min; top-up bought in the month of need; carried-over minutes not valued
 100h_3min,TurboScribe,Free,free,excluded,,,67 files on peak day exceed 3 files/day
@@ -2496,10 +2496,10 @@ scenario,provider,plan,billing,status,modeled_monthly_usd,upfront_usd,reason
 100h_3min,Clipchamp,Free autocaptions,free,unknown,,,billing cadence or allowance not published
 100h_3min,Riverside,Free transcription tool,free,estimate_open_limits,0.00,0.0,per-file duration limit not published; no published minute cap; fair use and throughput not verified; one speaker label for multi-speaker audio
 100h_15min,LongScribe,Free,free,excluded,,,400 files exceed 3 files/month
-100h_15min,LongScribe,Free + one-time top-up,usage,estimate,10.00,0.0,1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
-100h_15min,LongScribe,Premium,monthly,estimate,19.99,9.99,includes 1 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued
+100h_15min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,10.00,0.0,per-file duration limit not published; 1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
+100h_15min,LongScribe,Premium,monthly,estimate_open_limits,19.99,9.99,per-file duration limit not published; includes 1 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued
 100h_15min,LongScribe,Premium (Accurate mode),monthly,separate_tier,29.99,9.99,different transcription mode; not comparable with standard-mode plans; includes 2 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued
-100h_15min,LongScribe,Premium Pro,monthly,estimate,14.99,14.99,
+100h_15min,LongScribe,Premium Pro,monthly,estimate_open_limits,14.99,14.99,per-file duration limit not published
 100h_15min,LongScribe,Premium Pro (Accurate mode),monthly,separate_tier,14.99,14.99,different transcription mode; not comparable with standard-mode plans
 100h_15min,LongScribe,High Accuracy,monthly,separate_tier,76.95,24.99,different transcription mode; not comparable with standard-mode plans; includes 4 extra block(s) of 1000 min; top-up bought in the month of need; carried-over minutes not valued
 100h_15min,TurboScribe,Free,free,excluded,,,14 files on peak day exceed 3 files/day
@@ -2600,10 +2600,10 @@ scenario,provider,plan,billing,status,modeled_monthly_usd,upfront_usd,reason
 100h_15min,Clipchamp,Free autocaptions,free,unknown,,,billing cadence or allowance not published
 100h_15min,Riverside,Free transcription tool,free,estimate_open_limits,0.00,0.0,per-file duration limit not published; no published minute cap; fair use and throughput not verified; one speaker label for multi-speaker audio
 100h_30min,LongScribe,Free,free,excluded,,,200 files exceed 3 files/month
-100h_30min,LongScribe,Free + one-time top-up,usage,estimate,10.00,0.0,1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
-100h_30min,LongScribe,Premium,monthly,estimate,19.99,9.99,includes 1 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued
+100h_30min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,10.00,0.0,per-file duration limit not published; 1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
+100h_30min,LongScribe,Premium,monthly,estimate_open_limits,19.99,9.99,per-file duration limit not published; includes 1 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued
 100h_30min,LongScribe,Premium (Accurate mode),monthly,separate_tier,29.99,9.99,different transcription mode; not comparable with standard-mode plans; includes 2 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued
-100h_30min,LongScribe,Premium Pro,monthly,estimate,14.99,14.99,
+100h_30min,LongScribe,Premium Pro,monthly,estimate_open_limits,14.99,14.99,per-file duration limit not published
 100h_30min,LongScribe,Premium Pro (Accurate mode),monthly,separate_tier,14.99,14.99,different transcription mode; not comparable with standard-mode plans
 100h_30min,LongScribe,High Accuracy,monthly,separate_tier,76.95,24.99,different transcription mode; not comparable with standard-mode plans; includes 4 extra block(s) of 1000 min; top-up bought in the month of need; carried-over minutes not valued
 100h_30min,TurboScribe,Free,free,excluded,,,7 files on peak day exceed 3 files/day
@@ -2704,10 +2704,10 @@ scenario,provider,plan,billing,status,modeled_monthly_usd,upfront_usd,reason
 100h_30min,Clipchamp,Free autocaptions,free,unknown,,,billing cadence or allowance not published
 100h_30min,Riverside,Free transcription tool,free,estimate_open_limits,0.00,0.0,per-file duration limit not published; no published minute cap; fair use and throughput not verified; one speaker label for multi-speaker audio
 100h_60min,LongScribe,Free,free,excluded,,,100 files exceed 3 files/month
-100h_60min,LongScribe,Free + one-time top-up,usage,estimate,10.00,0.0,1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
-100h_60min,LongScribe,Premium,monthly,estimate,19.99,9.99,includes 1 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued
+100h_60min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,10.00,0.0,per-file duration limit not published; 1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
+100h_60min,LongScribe,Premium,monthly,estimate_open_limits,19.99,9.99,per-file duration limit not published; includes 1 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued
 100h_60min,LongScribe,Premium (Accurate mode),monthly,separate_tier,29.99,9.99,different transcription mode; not comparable with standard-mode plans; includes 2 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued
-100h_60min,LongScribe,Premium Pro,monthly,estimate,14.99,14.99,
+100h_60min,LongScribe,Premium Pro,monthly,estimate_open_limits,14.99,14.99,per-file duration limit not published
 100h_60min,LongScribe,Premium Pro (Accurate mode),monthly,separate_tier,14.99,14.99,different transcription mode; not comparable with standard-mode plans
 100h_60min,LongScribe,High Accuracy,monthly,separate_tier,76.95,24.99,different transcription mode; not comparable with standard-mode plans; includes 4 extra block(s) of 1000 min; top-up bought in the month of need; carried-over minutes not valued
 100h_60min,TurboScribe,Free,free,excluded,,,file longer than the 30-minute per-file limit; 4 files on peak day exceed 3 files/day
@@ -2809,9 +2809,9 @@ scenario,provider,plan,billing,status,modeled_monthly_usd,upfront_usd,reason
 100h_60min,Riverside,Free transcription tool,free,estimate_open_limits,0.00,0.0,per-file duration limit not published; no published minute cap; fair use and throughput not verified; one speaker label for multi-speaker audio
 100h_600min,LongScribe,Free,free,excluded,,,file size at 128 kbit/s MP3 (576 MB) exceeds the 94 MB per-file limit; 10 files exceed 3 files/month
 100h_600min,LongScribe,Free + one-time top-up,usage,excluded,,,file size at 128 kbit/s MP3 (576 MB) exceeds the 94 MB per-file limit
-100h_600min,LongScribe,Premium,monthly,estimate,19.99,9.99,includes 1 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued
+100h_600min,LongScribe,Premium,monthly,estimate_open_limits,19.99,9.99,per-file duration limit not published; includes 1 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued
 100h_600min,LongScribe,Premium (Accurate mode),monthly,separate_tier,29.99,9.99,different transcription mode; not comparable with standard-mode plans; includes 2 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued
-100h_600min,LongScribe,Premium Pro,monthly,estimate,14.99,14.99,
+100h_600min,LongScribe,Premium Pro,monthly,estimate_open_limits,14.99,14.99,per-file duration limit not published
 100h_600min,LongScribe,Premium Pro (Accurate mode),monthly,separate_tier,14.99,14.99,different transcription mode; not comparable with standard-mode plans
 100h_600min,LongScribe,High Accuracy,monthly,separate_tier,76.95,24.99,different transcription mode; not comparable with standard-mode plans; includes 4 extra block(s) of 1000 min; top-up bought in the month of need; carried-over minutes not valued
 100h_600min,TurboScribe,Free,free,excluded,,,file longer than the 30-minute per-file limit
@@ -2912,7 +2912,7 @@ scenario,provider,plan,billing,status,modeled_monthly_usd,upfront_usd,reason
 100h_600min,Clipchamp,Free autocaptions,free,unknown,,,billing cadence or allowance not published
 100h_600min,Riverside,Free transcription tool,free,estimate_open_limits,0.00,0.0,per-file duration limit not published; no published minute cap; fair use and throughput not verified; one speaker label for multi-speaker audio
 156h_3min,LongScribe,Free,free,excluded,,,3120 files exceed 3 files/month
-156h_3min,LongScribe,Free + one-time top-up,usage,estimate,10.00,0.0,1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
+156h_3min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,10.00,0.0,per-file duration limit not published; 1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
 156h_3min,LongScribe,Premium,monthly,excluded,,,3120 files exceed 500 files/month
 156h_3min,LongScribe,Premium (Accurate mode),monthly,excluded,,,3120 files exceed 500 files/month
 156h_3min,LongScribe,Premium Pro,monthly,excluded,,,3120 files exceed 2000 files/month
@@ -3016,10 +3016,10 @@ scenario,provider,plan,billing,status,modeled_monthly_usd,upfront_usd,reason
 156h_3min,Clipchamp,Free autocaptions,free,unknown,,,billing cadence or allowance not published
 156h_3min,Riverside,Free transcription tool,free,estimate_open_limits,0.00,0.0,per-file duration limit not published; no published minute cap; fair use and throughput not verified; one speaker label for multi-speaker audio
 156h_15min,LongScribe,Free,free,excluded,,,624 files exceed 3 files/month
-156h_15min,LongScribe,Free + one-time top-up,usage,estimate,10.00,0.0,1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
+156h_15min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,10.00,0.0,per-file duration limit not published; 1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
 156h_15min,LongScribe,Premium,monthly,excluded,,,624 files exceed 500 files/month
 156h_15min,LongScribe,Premium (Accurate mode),monthly,excluded,,,624 files exceed 500 files/month
-156h_15min,LongScribe,Premium Pro,monthly,estimate,14.99,14.99,
+156h_15min,LongScribe,Premium Pro,monthly,estimate_open_limits,14.99,14.99,per-file duration limit not published
 156h_15min,LongScribe,Premium Pro (Accurate mode),monthly,separate_tier,24.99,14.99,different transcription mode; not comparable with standard-mode plans; includes 1 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued
 156h_15min,LongScribe,High Accuracy,monthly,separate_tier,128.91,24.99,different transcription mode; not comparable with standard-mode plans; includes 8 extra block(s) of 1000 min; top-up bought in the month of need; carried-over minutes not valued
 156h_15min,TurboScribe,Free,free,excluded,,,21 files on peak day exceed 3 files/day
@@ -3120,10 +3120,10 @@ scenario,provider,plan,billing,status,modeled_monthly_usd,upfront_usd,reason
 156h_15min,Clipchamp,Free autocaptions,free,unknown,,,billing cadence or allowance not published
 156h_15min,Riverside,Free transcription tool,free,estimate_open_limits,0.00,0.0,per-file duration limit not published; no published minute cap; fair use and throughput not verified; one speaker label for multi-speaker audio
 156h_30min,LongScribe,Free,free,excluded,,,312 files exceed 3 files/month
-156h_30min,LongScribe,Free + one-time top-up,usage,estimate,10.00,0.0,1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
-156h_30min,LongScribe,Premium,monthly,estimate,19.99,9.99,includes 1 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued
+156h_30min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,10.00,0.0,per-file duration limit not published; 1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
+156h_30min,LongScribe,Premium,monthly,estimate_open_limits,19.99,9.99,per-file duration limit not published; includes 1 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued
 156h_30min,LongScribe,Premium (Accurate mode),monthly,separate_tier,39.99,9.99,different transcription mode; not comparable with standard-mode plans; includes 3 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued
-156h_30min,LongScribe,Premium Pro,monthly,estimate,14.99,14.99,
+156h_30min,LongScribe,Premium Pro,monthly,estimate_open_limits,14.99,14.99,per-file duration limit not published
 156h_30min,LongScribe,Premium Pro (Accurate mode),monthly,separate_tier,24.99,14.99,different transcription mode; not comparable with standard-mode plans; includes 1 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued
 156h_30min,LongScribe,High Accuracy,monthly,separate_tier,128.91,24.99,different transcription mode; not comparable with standard-mode plans; includes 8 extra block(s) of 1000 min; top-up bought in the month of need; carried-over minutes not valued
 156h_30min,TurboScribe,Free,free,excluded,,,11 files on peak day exceed 3 files/day
@@ -3224,10 +3224,10 @@ scenario,provider,plan,billing,status,modeled_monthly_usd,upfront_usd,reason
 156h_30min,Clipchamp,Free autocaptions,free,unknown,,,billing cadence or allowance not published
 156h_30min,Riverside,Free transcription tool,free,estimate_open_limits,0.00,0.0,per-file duration limit not published; no published minute cap; fair use and throughput not verified; one speaker label for multi-speaker audio
 156h_60min,LongScribe,Free,free,excluded,,,156 files exceed 3 files/month
-156h_60min,LongScribe,Free + one-time top-up,usage,estimate,10.00,0.0,1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
-156h_60min,LongScribe,Premium,monthly,estimate,19.99,9.99,includes 1 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued
+156h_60min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,10.00,0.0,per-file duration limit not published; 1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
+156h_60min,LongScribe,Premium,monthly,estimate_open_limits,19.99,9.99,per-file duration limit not published; includes 1 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued
 156h_60min,LongScribe,Premium (Accurate mode),monthly,separate_tier,39.99,9.99,different transcription mode; not comparable with standard-mode plans; includes 3 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued
-156h_60min,LongScribe,Premium Pro,monthly,estimate,14.99,14.99,
+156h_60min,LongScribe,Premium Pro,monthly,estimate_open_limits,14.99,14.99,per-file duration limit not published
 156h_60min,LongScribe,Premium Pro (Accurate mode),monthly,separate_tier,24.99,14.99,different transcription mode; not comparable with standard-mode plans; includes 1 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued
 156h_60min,LongScribe,High Accuracy,monthly,separate_tier,128.91,24.99,different transcription mode; not comparable with standard-mode plans; includes 8 extra block(s) of 1000 min; top-up bought in the month of need; carried-over minutes not valued
 156h_60min,TurboScribe,Free,free,excluded,,,file longer than the 30-minute per-file limit; 6 files on peak day exceed 3 files/day
@@ -3329,9 +3329,9 @@ scenario,provider,plan,billing,status,modeled_monthly_usd,upfront_usd,reason
 156h_60min,Riverside,Free transcription tool,free,estimate_open_limits,0.00,0.0,per-file duration limit not published; no published minute cap; fair use and throughput not verified; one speaker label for multi-speaker audio
 156h_180min,LongScribe,Free,free,excluded,,,file size at 128 kbit/s MP3 (173 MB) exceeds the 94 MB per-file limit; 52 files exceed 3 files/month
 156h_180min,LongScribe,Free + one-time top-up,usage,excluded,,,file size at 128 kbit/s MP3 (173 MB) exceeds the 94 MB per-file limit
-156h_180min,LongScribe,Premium,monthly,estimate,19.99,9.99,includes 1 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued
+156h_180min,LongScribe,Premium,monthly,estimate_open_limits,19.99,9.99,per-file duration limit not published; includes 1 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued
 156h_180min,LongScribe,Premium (Accurate mode),monthly,separate_tier,39.99,9.99,different transcription mode; not comparable with standard-mode plans; includes 3 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued
-156h_180min,LongScribe,Premium Pro,monthly,estimate,14.99,14.99,
+156h_180min,LongScribe,Premium Pro,monthly,estimate_open_limits,14.99,14.99,per-file duration limit not published
 156h_180min,LongScribe,Premium Pro (Accurate mode),monthly,separate_tier,24.99,14.99,different transcription mode; not comparable with standard-mode plans; includes 1 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued
 156h_180min,LongScribe,High Accuracy,monthly,separate_tier,128.91,24.99,different transcription mode; not comparable with standard-mode plans; includes 8 extra block(s) of 1000 min; top-up bought in the month of need; carried-over minutes not valued
 156h_180min,TurboScribe,Free,free,excluded,,,file longer than the 30-minute per-file limit
@@ -3433,9 +3433,9 @@ scenario,provider,plan,billing,status,modeled_monthly_usd,upfront_usd,reason
 156h_180min,Riverside,Free transcription tool,free,estimate_open_limits,0.00,0.0,per-file duration limit not published; no published minute cap; fair use and throughput not verified; one speaker label for multi-speaker audio
 156h_360min,LongScribe,Free,free,excluded,,,file size at 128 kbit/s MP3 (346 MB) exceeds the 94 MB per-file limit; 26 files exceed 3 files/month
 156h_360min,LongScribe,Free + one-time top-up,usage,excluded,,,file size at 128 kbit/s MP3 (346 MB) exceeds the 94 MB per-file limit
-156h_360min,LongScribe,Premium,monthly,estimate,19.99,9.99,includes 1 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued
+156h_360min,LongScribe,Premium,monthly,estimate_open_limits,19.99,9.99,per-file duration limit not published; includes 1 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued
 156h_360min,LongScribe,Premium (Accurate mode),monthly,separate_tier,39.99,9.99,different transcription mode; not comparable with standard-mode plans; includes 3 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued
-156h_360min,LongScribe,Premium Pro,monthly,estimate,14.99,14.99,
+156h_360min,LongScribe,Premium Pro,monthly,estimate_open_limits,14.99,14.99,per-file duration limit not published
 156h_360min,LongScribe,Premium Pro (Accurate mode),monthly,separate_tier,24.99,14.99,different transcription mode; not comparable with standard-mode plans; includes 1 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued
 156h_360min,LongScribe,High Accuracy,monthly,separate_tier,128.91,24.99,different transcription mode; not comparable with standard-mode plans; includes 8 extra block(s) of 1000 min; top-up bought in the month of need; carried-over minutes not valued
 156h_360min,TurboScribe,Free,free,excluded,,,file longer than the 30-minute per-file limit
@@ -3536,7 +3536,7 @@ scenario,provider,plan,billing,status,modeled_monthly_usd,upfront_usd,reason
 156h_360min,Clipchamp,Free autocaptions,free,unknown,,,billing cadence or allowance not published
 156h_360min,Riverside,Free transcription tool,free,estimate_open_limits,0.00,0.0,per-file duration limit not published; no published minute cap; fair use and throughput not verified; one speaker label for multi-speaker audio
 300h_3min,LongScribe,Free,free,excluded,,,6000 files exceed 3 files/month
-300h_3min,LongScribe,Free + one-time top-up,usage,estimate,20.00,0.0,2 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
+300h_3min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,20.00,0.0,per-file duration limit not published; 2 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
 300h_3min,LongScribe,Premium,monthly,excluded,,,6000 files exceed 500 files/month
 300h_3min,LongScribe,Premium (Accurate mode),monthly,excluded,,,6000 files exceed 500 files/month
 300h_3min,LongScribe,Premium Pro,monthly,excluded,,,6000 files exceed 2000 files/month
@@ -3640,10 +3640,10 @@ scenario,provider,plan,billing,status,modeled_monthly_usd,upfront_usd,reason
 300h_3min,Clipchamp,Free autocaptions,free,unknown,,,billing cadence or allowance not published
 300h_3min,Riverside,Free transcription tool,free,estimate_open_limits,0.00,0.0,per-file duration limit not published; no published minute cap; fair use and throughput not verified; one speaker label for multi-speaker audio
 300h_15min,LongScribe,Free,free,excluded,,,1200 files exceed 3 files/month
-300h_15min,LongScribe,Free + one-time top-up,usage,estimate,20.00,0.0,2 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
+300h_15min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,20.00,0.0,per-file duration limit not published; 2 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
 300h_15min,LongScribe,Premium,monthly,excluded,,,1200 files exceed 500 files/month
 300h_15min,LongScribe,Premium (Accurate mode),monthly,excluded,,,1200 files exceed 500 files/month
-300h_15min,LongScribe,Premium Pro,monthly,estimate,14.99,14.99,
+300h_15min,LongScribe,Premium Pro,monthly,estimate_open_limits,14.99,14.99,per-file duration limit not published
 300h_15min,LongScribe,Premium Pro (Accurate mode),monthly,separate_tier,54.99,14.99,different transcription mode; not comparable with standard-mode plans; includes 4 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued
 300h_15min,LongScribe,High Accuracy,monthly,separate_tier,232.83,24.99,different transcription mode; not comparable with standard-mode plans; includes 16 extra block(s) of 1000 min; top-up bought in the month of need; carried-over minutes not valued
 300h_15min,TurboScribe,Free,free,excluded,,,40 files on peak day exceed 3 files/day
@@ -3744,10 +3744,10 @@ scenario,provider,plan,billing,status,modeled_monthly_usd,upfront_usd,reason
 300h_15min,Clipchamp,Free autocaptions,free,unknown,,,billing cadence or allowance not published
 300h_15min,Riverside,Free transcription tool,free,estimate_open_limits,0.00,0.0,per-file duration limit not published; no published minute cap; fair use and throughput not verified; one speaker label for multi-speaker audio
 300h_30min,LongScribe,Free,free,excluded,,,600 files exceed 3 files/month
-300h_30min,LongScribe,Free + one-time top-up,usage,estimate,20.00,0.0,2 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
+300h_30min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,20.00,0.0,per-file duration limit not published; 2 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
 300h_30min,LongScribe,Premium,monthly,excluded,,,600 files exceed 500 files/month
 300h_30min,LongScribe,Premium (Accurate mode),monthly,excluded,,,600 files exceed 500 files/month
-300h_30min,LongScribe,Premium Pro,monthly,estimate,14.99,14.99,
+300h_30min,LongScribe,Premium Pro,monthly,estimate_open_limits,14.99,14.99,per-file duration limit not published
 300h_30min,LongScribe,Premium Pro (Accurate mode),monthly,separate_tier,54.99,14.99,different transcription mode; not comparable with standard-mode plans; includes 4 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued
 300h_30min,LongScribe,High Accuracy,monthly,separate_tier,232.83,24.99,different transcription mode; not comparable with standard-mode plans; includes 16 extra block(s) of 1000 min; top-up bought in the month of need; carried-over minutes not valued
 300h_30min,TurboScribe,Free,free,excluded,,,20 files on peak day exceed 3 files/day
@@ -3848,10 +3848,10 @@ scenario,provider,plan,billing,status,modeled_monthly_usd,upfront_usd,reason
 300h_30min,Clipchamp,Free autocaptions,free,unknown,,,billing cadence or allowance not published
 300h_30min,Riverside,Free transcription tool,free,estimate_open_limits,0.00,0.0,per-file duration limit not published; no published minute cap; fair use and throughput not verified; one speaker label for multi-speaker audio
 300h_60min,LongScribe,Free,free,excluded,,,300 files exceed 3 files/month
-300h_60min,LongScribe,Free + one-time top-up,usage,estimate,20.00,0.0,2 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
-300h_60min,LongScribe,Premium,monthly,estimate,29.99,9.99,includes 2 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued
+300h_60min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,20.00,0.0,per-file duration limit not published; 2 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)
+300h_60min,LongScribe,Premium,monthly,estimate_open_limits,29.99,9.99,per-file duration limit not published; includes 2 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued
 300h_60min,LongScribe,Premium (Accurate mode),monthly,separate_tier,59.99,9.99,different transcription mode; not comparable with standard-mode plans; includes 5 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued
-300h_60min,LongScribe,Premium Pro,monthly,estimate,14.99,14.99,
+300h_60min,LongScribe,Premium Pro,monthly,estimate_open_limits,14.99,14.99,per-file duration limit not published
 300h_60min,LongScribe,Premium Pro (Accurate mode),monthly,separate_tier,54.99,14.99,different transcription mode; not comparable with standard-mode plans; includes 4 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued
 300h_60min,LongScribe,High Accuracy,monthly,separate_tier,232.83,24.99,different transcription mode; not comparable with standard-mode plans; includes 16 extra block(s) of 1000 min; top-up bought in the month of need; carried-over minutes not valued
 300h_60min,TurboScribe,Free,free,excluded,,,file longer than the 30-minute per-file limit; 10 files on peak day exceed 3 files/day
@@ -3953,9 +3953,9 @@ scenario,provider,plan,billing,status,modeled_monthly_usd,upfront_usd,reason
 300h_60min,Riverside,Free transcription tool,free,estimate_open_limits,0.00,0.0,per-file duration limit not published; no published minute cap; fair use and throughput not verified; one speaker label for multi-speaker audio
 300h_180min,LongScribe,Free,free,excluded,,,file size at 128 kbit/s MP3 (173 MB) exceeds the 94 MB per-file limit; 100 files exceed 3 files/month
 300h_180min,LongScribe,Free + one-time top-up,usage,excluded,,,file size at 128 kbit/s MP3 (173 MB) exceeds the 94 MB per-file limit
-300h_180min,LongScribe,Premium,monthly,estimate,29.99,9.99,includes 2 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued
+300h_180min,LongScribe,Premium,monthly,estimate_open_limits,29.99,9.99,per-file duration limit not published; includes 2 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued
 300h_180min,LongScribe,Premium (Accurate mode),monthly,separate_tier,59.99,9.99,different transcription mode; not comparable with standard-mode plans; includes 5 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued
-300h_180min,LongScribe,Premium Pro,monthly,estimate,14.99,14.99,
+300h_180min,LongScribe,Premium Pro,monthly,estimate_open_limits,14.99,14.99,per-file duration limit not published
 300h_180min,LongScribe,Premium Pro (Accurate mode),monthly,separate_tier,54.99,14.99,different transcription mode; not comparable with standard-mode plans; includes 4 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued
 300h_180min,LongScribe,High Accuracy,monthly,separate_tier,232.83,24.99,different transcription mode; not comparable with standard-mode plans; includes 16 extra block(s) of 1000 min; top-up bought in the month of need; carried-over minutes not valued
 300h_180min,TurboScribe,Free,free,excluded,,,file longer than the 30-minute per-file limit; 4 files on peak day exceed 3 files/day
@@ -4057,9 +4057,9 @@ scenario,provider,plan,billing,status,modeled_monthly_usd,upfront_usd,reason
 300h_180min,Riverside,Free transcription tool,free,estimate_open_limits,0.00,0.0,per-file duration limit not published; no published minute cap; fair use and throughput not verified; one speaker label for multi-speaker audio
 300h_360min,LongScribe,Free,free,excluded,,,file size at 128 kbit/s MP3 (346 MB) exceeds the 94 MB per-file limit; 50 files exceed 3 files/month
 300h_360min,LongScribe,Free + one-time top-up,usage,excluded,,,file size at 128 kbit/s MP3 (346 MB) exceeds the 94 MB per-file limit
-300h_360min,LongScribe,Premium,monthly,estimate,29.99,9.99,includes 2 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued
+300h_360min,LongScribe,Premium,monthly,estimate_open_limits,29.99,9.99,per-file duration limit not published; includes 2 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued
 300h_360min,LongScribe,Premium (Accurate mode),monthly,separate_tier,59.99,9.99,different transcription mode; not comparable with standard-mode plans; includes 5 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued
-300h_360min,LongScribe,Premium Pro,monthly,estimate,14.99,14.99,
+300h_360min,LongScribe,Premium Pro,monthly,estimate_open_limits,14.99,14.99,per-file duration limit not published
 300h_360min,LongScribe,Premium Pro (Accurate mode),monthly,separate_tier,54.99,14.99,different transcription mode; not comparable with standard-mode plans; includes 4 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued
 300h_360min,LongScribe,High Accuracy,monthly,separate_tier,232.83,24.99,different transcription mode; not comparable with standard-mode plans; includes 16 extra block(s) of 1000 min; top-up bought in the month of need; carried-over minutes not valued
 300h_360min,TurboScribe,Free,free,excluded,,,file longer than the 30-minute per-file limit
@@ -4161,9 +4161,9 @@ scenario,provider,plan,billing,status,modeled_monthly_usd,upfront_usd,reason
 300h_360min,Riverside,Free transcription tool,free,estimate_open_limits,0.00,0.0,per-file duration limit not published; no published minute cap; fair use and throughput not verified; one speaker label for multi-speaker audio
 300h_600min,LongScribe,Free,free,excluded,,,file size at 128 kbit/s MP3 (576 MB) exceeds the 94 MB per-file limit; 30 files exceed 3 files/month
 300h_600min,LongScribe,Free + one-time top-up,usage,excluded,,,file size at 128 kbit/s MP3 (576 MB) exceeds the 94 MB per-file limit
-300h_600min,LongScribe,Premium,monthly,estimate,29.99,9.99,includes 2 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued
+300h_600min,LongScribe,Premium,monthly,estimate_open_limits,29.99,9.99,per-file duration limit not published; includes 2 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued
 300h_600min,LongScribe,Premium (Accurate mode),monthly,separate_tier,59.99,9.99,different transcription mode; not comparable with standard-mode plans; includes 5 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued
-300h_600min,LongScribe,Premium Pro,monthly,estimate,14.99,14.99,
+300h_600min,LongScribe,Premium Pro,monthly,estimate_open_limits,14.99,14.99,per-file duration limit not published
 300h_600min,LongScribe,Premium Pro (Accurate mode),monthly,separate_tier,54.99,14.99,different transcription mode; not comparable with standard-mode plans; includes 4 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued
 300h_600min,LongScribe,High Accuracy,monthly,separate_tier,232.83,24.99,different transcription mode; not comparable with standard-mode plans; includes 16 extra block(s) of 1000 min; top-up bought in the month of need; carried-over minutes not valued
 300h_600min,TurboScribe,Free,free,excluded,,,file longer than the 30-minute per-file limit
@@ -4265,9 +4265,9 @@ scenario,provider,plan,billing,status,modeled_monthly_usd,upfront_usd,reason
 300h_600min,Riverside,Free transcription tool,free,estimate_open_limits,0.00,0.0,per-file duration limit not published; no published minute cap; fair use and throughput not verified; one speaker label for multi-speaker audio
 20h_400min,LongScribe,Free,free,excluded,,,file size at 128 kbit/s MP3 (384 MB) exceeds the 94 MB per-file limit
 20h_400min,LongScribe,Free + one-time top-up,usage,excluded,,,file size at 128 kbit/s MP3 (384 MB) exceeds the 94 MB per-file limit
-20h_400min,LongScribe,Premium,monthly,estimate,9.99,9.99,
+20h_400min,LongScribe,Premium,monthly,estimate_open_limits,9.99,9.99,per-file duration limit not published
 20h_400min,LongScribe,Premium (Accurate mode),monthly,separate_tier,9.99,9.99,different transcription mode; not comparable with standard-mode plans
-20h_400min,LongScribe,Premium Pro,monthly,estimate,14.99,14.99,
+20h_400min,LongScribe,Premium Pro,monthly,estimate_open_limits,14.99,14.99,per-file duration limit not published
 20h_400min,LongScribe,Premium Pro (Accurate mode),monthly,separate_tier,14.99,14.99,different transcription mode; not comparable with standard-mode plans
 20h_400min,LongScribe,High Accuracy,monthly,separate_tier,24.99,24.99,different transcription mode; not comparable with standard-mode plans
 20h_400min,TurboScribe,Free,free,excluded,,,file longer than the 30-minute per-file limit

@@ -1,0 +1,160 @@
+provider,plan,billing,field,value_usd,result,checked_url,excerpt
+LongScribe,Premium,monthly,monthly_usd,9.99,found,https://longscribe.com/pricing,"me"": ""LongScribe Premium monthly"", ""price"": ""9.99"", ""priceCurrency"": ""USD"", ""url"": ""https://lo"
+LongScribe,Premium,monthly,upfront_usd,9.99,found,https://longscribe.com/pricing,"me"": ""LongScribe Premium monthly"", ""price"": ""9.99"", ""priceCurrency"": ""USD"", ""url"": ""https://lo"
+LongScribe,Premium (Accurate mode),monthly,monthly_usd,9.99,found,https://longscribe.com/pricing,"me"": ""LongScribe Premium monthly"", ""price"": ""9.99"", ""priceCurrency"": ""USD"", ""url"": ""https://lo"
+LongScribe,Premium (Accurate mode),monthly,upfront_usd,9.99,found,https://longscribe.com/pricing,"me"": ""LongScribe Premium monthly"", ""price"": ""9.99"", ""priceCurrency"": ""USD"", ""url"": ""https://lo"
+LongScribe,Premium Pro,monthly,monthly_usd,14.99,found,https://longscribe.com/pricing,"""LongScribe Premium Pro monthly"", ""price"": ""14.99"", ""priceCurrency"": ""USD"", ""url"": ""https://lo"
+LongScribe,Premium Pro,monthly,upfront_usd,14.99,found,https://longscribe.com/pricing,"""LongScribe Premium Pro monthly"", ""price"": ""14.99"", ""priceCurrency"": ""USD"", ""url"": ""https://lo"
+LongScribe,Premium Pro (Accurate mode),monthly,monthly_usd,14.99,found,https://longscribe.com/pricing,"""LongScribe Premium Pro monthly"", ""price"": ""14.99"", ""priceCurrency"": ""USD"", ""url"": ""https://lo"
+LongScribe,Premium Pro (Accurate mode),monthly,upfront_usd,14.99,found,https://longscribe.com/pricing,"""LongScribe Premium Pro monthly"", ""price"": ""14.99"", ""priceCurrency"": ""USD"", ""url"": ""https://lo"
+LongScribe,High Accuracy,monthly,monthly_usd,24.99,found,https://longscribe.com/pricing,"@type"": ""Answer"", ""text"": ""High Accuracy is $24.99/month for 2,000 minutes on LongScribe's accu"
+LongScribe,High Accuracy,monthly,upfront_usd,24.99,found,https://longscribe.com/pricing,"@type"": ""Answer"", ""text"": ""High Accuracy is $24.99/month for 2,000 minutes on LongScribe's accu"
+TurboScribe,Unlimited,monthly,monthly_usd,20.0,found_in_rendered_page,https://turboscribe.ai/pricing,Nielimitowany 20 USD / miesiąc 20 USD naliczane miesięcznie
+TurboScribe,Unlimited,monthly,upfront_usd,20.0,found_in_rendered_page,https://turboscribe.ai/pricing,20 USD naliczane miesięcznie
+TurboScribe,Unlimited,annual,monthly_usd,10.0,found_in_rendered_page,https://turboscribe.ai/pricing,TurboScribe Nielimitowany 10 USD / miesiąc 120 USD naliczane rocznie
+TurboScribe,Unlimited,annual,upfront_usd,120.0,found_in_rendered_page,https://turboscribe.ai/pricing,120 USD naliczane rocznie
+UniScribe,Basic,monthly,monthly_usd,10.0,found,https://www.uniscribe.co/pricing,"es are fixed packages for extra usage (Basic $10/500 min, Standard $15/1,000 min, Pro $20/3,0"
+UniScribe,Basic,monthly,upfront_usd,10.0,found,https://www.uniscribe.co/pricing,"es are fixed packages for extra usage (Basic $10/500 min, Standard $15/1,000 min, Pro $20/3,0"
+UniScribe,Basic,annual,monthly_usd,6.0,found,https://www.uniscribe.co/pricing,c Perfect for regular users and daily tasks. $ 6 $6 / month $10 $ 7 2 $72 billed yearly Save
+UniScribe,Basic,annual,upfront_usd,72.0,found,https://www.uniscribe.co/pricing,rs and daily tasks. $ 6 $6 / month $10 $ 7 2 $72 billed yearly Save $48 Billed monthly · Canc
+UniScribe,Standard,monthly,monthly_usd,20.0,found,https://www.uniscribe.co/pricing,"sic $10/500 min, Standard $15/1,000 min, Pro $20/3,000 min). They are available to subscripti"
+UniScribe,Standard,monthly,upfront_usd,20.0,found,https://www.uniscribe.co/pricing,"sic $10/500 min, Standard $15/1,000 min, Pro $20/3,000 min). They are available to subscripti"
+UniScribe,Standard,annual,monthly_usd,12.0,found,https://www.uniscribe.co/pricing,rd The best balance for growing needs. $ 1 2 $12 / month $20 $ 1 4 4 $144 billed yearly Save
+UniScribe,Standard,annual,upfront_usd,144.0,found,https://www.uniscribe.co/pricing,growing needs. $ 1 2 $12 / month $20 $ 1 4 4 $144 billed yearly Save $96 Billed monthly · Canc
+UniScribe,Pro,monthly,monthly_usd,30.0,found,https://www.uniscribe.co/pricing,gh-volume users and teams. $ 1 8 $18 / month $30 $ 2 1 6 $216 billed yearly Save $144 Billed
+UniScribe,Pro,monthly,upfront_usd,30.0,found,https://www.uniscribe.co/pricing,gh-volume users and teams. $ 1 8 $18 / month $30 $ 2 1 6 $216 billed yearly Save $144 Billed
+UniScribe,Pro,annual,monthly_usd,18.0,found,https://www.uniscribe.co/pricing,Ideal for high-volume users and teams. $ 1 8 $18 / month $30 $ 2 1 6 $216 billed yearly Save
+UniScribe,Pro,annual,upfront_usd,216.0,found,https://www.uniscribe.co/pricing,ers and teams. $ 1 8 $18 / month $30 $ 2 1 6 $216 billed yearly Save $144 Billed monthly · Can
+Notta,Pro,monthly,monthly_usd,13.49,found_in_rendered_page,https://www.notta.ai/en/pricing,"For professionals who want more minutes and features $13,49 USD/month Billed monthly"
+Notta,Pro,monthly,upfront_usd,13.49,found_in_rendered_page,https://www.notta.ai/en/pricing,"$13,49 USD/month Billed monthly"
+Notta,Pro,annual,monthly_usd,8.1658,found,https://www.notta.ai/en/pricing,sionals who want more minutes and features $ 8.17 USD/month Total $97.99 · Billed annually 1 s
+Notta,Pro,annual,upfront_usd,97.99,found,https://www.notta.ai/en/pricing,"minutes and features $ 8.17 USD/month Total $97.99 · Billed annually 1 seat 1,800 transcription"
+Notta,Business,monthly,monthly_usd,27.99,found_in_rendered_page,https://www.notta.ai/en/pricing,"For teams that need collaboration and administration features $27,99 USD/month Billed monthly"
+Notta,Business,monthly,upfront_usd,27.99,found_in_rendered_page,https://www.notta.ai/en/pricing,"$27,99 USD/month Billed monthly"
+Notta,Business,annual,monthly_usd,16.6658,found,https://www.notta.ai/en/pricing,collaboration and administration features $ 16.67 USD/month Total $199.99 · billed annually se
+Notta,Business,annual,upfront_usd,199.99,found,https://www.notta.ai/en/pricing,nistration features $ 16.67 USD/month Total $199.99 · billed annually seat(s) Unlimited transcri
+Otter,Pro,monthly,monthly_usd,16.99,found_in_rendered_page,https://otter.ai/pricing,Pro For individuals and small teams $16.99 /user/month
+Otter,Pro,monthly,upfront_usd,16.99,found_in_rendered_page,https://otter.ai/pricing,$16.99 /user/month
+Otter,Pro,annual,monthly_usd,8.33,found,https://otter.ai/pricing,e forever Get started Download Download Pro $8.33 user/month Buy now Business $19.99 user/mont
+Otter,Pro,annual,upfront_usd,99.96,derived_12x_printed_monthly_equivalent,https://otter.ai/pricing,
+Otter,Business,monthly,monthly_usd,30.0,found,https://otter.ai/pricing,s Business Best Value For medium-sized teams $30 $24 /user/month 20% off for 3 months + Buy n
+Otter,Business,monthly,upfront_usd,30.0,found,https://otter.ai/pricing,s Business Best Value For medium-sized teams $30 $24 /user/month 20% off for 3 months + Buy n
+Otter,Business,annual,monthly_usd,19.99,found,https://otter.ai/pricing,nload Pro $8.33 user/month Buy now Business $19.99 user/month Buy now Enterprise Schedule a dem
+Otter,Business,annual,upfront_usd,239.88,derived_12x_printed_monthly_equivalent,https://otter.ai/pricing,
+Sonix,Core,monthly,monthly_usd,25.0,found,https://sonix.ai/pricing,docs Core For individuals with steady needs $25/mo $275/yr Save $25 Start with Core Start wi
+Sonix,Core,monthly,upfront_usd,25.0,found,https://sonix.ai/pricing,docs Core For individuals with steady needs $25/mo $275/yr Save $25 Start with Core Start wi
+Sonix,Core,annual,monthly_usd,22.9167,derived_upfront_div_12,https://sonix.ai/pricing,
+Sonix,Core,annual,upfront_usd,275.0,found,https://sonix.ai/pricing,ore For individuals with steady needs $25/mo $275/yr Save $25 Start with Core Start with Core
+Sonix,Advanced,monthly,monthly_usd,50.0,found,https://sonix.ai/pricing,onse Most Popular Advanced For growing teams $50/mo $550/yr Save $50 Start with Advanced Star
+Sonix,Advanced,monthly,upfront_usd,50.0,found,https://sonix.ai/pricing,onse Most Popular Advanced For growing teams $50/mo $550/yr Save $50 Start with Advanced Star
+Sonix,Advanced,annual,monthly_usd,45.8333,derived_upfront_div_12,https://sonix.ai/pricing,
+Sonix,Advanced,annual,upfront_usd,550.0,found,https://sonix.ai/pricing,st Popular Advanced For growing teams $50/mo $550/yr Save $50 Start with Advanced Start with A
+Sonix,Pro,monthly,monthly_usd,80.0,found,https://sonix.ai/pricing,t 12-hour response Pro For high-volume teams $80/mo $880/yr Save $80 Start with Pro Start wit
+Sonix,Pro,monthly,upfront_usd,80.0,found,https://sonix.ai/pricing,t 12-hour response Pro For high-volume teams $80/mo $880/yr Save $80 Start with Pro Start wit
+Sonix,Pro,annual,monthly_usd,73.3333,derived_upfront_div_12,https://sonix.ai/pricing,
+Sonix,Pro,annual,upfront_usd,880.0,found,https://sonix.ai/pricing,ur response Pro For high-volume teams $80/mo $880/yr Save $80 Start with Pro Start with Pro 40
+HappyScribe,Basic,monthly,monthly_usd,17.0,found,https://help.happyscribe.com/en/articles/6906232-plans-and-pricing,iduals with light transcription needs Price: $17/month (or $8.50/month if billed annually) In
+HappyScribe,Basic,monthly,upfront_usd,17.0,found,https://help.happyscribe.com/en/articles/6906232-plans-and-pricing,iduals with light transcription needs Price: $17/month (or $8.50/month if billed annually) In
+HappyScribe,Basic,annual,monthly_usd,8.5,found,https://help.happyscribe.com/en/articles/6906232-plans-and-pricing,ht transcription needs Price: $17/month (or $8.50/month if billed annually) Includes: 120 minu
+HappyScribe,Basic,annual,upfront_usd,102.0,derived_12x_printed_monthly_equivalent,https://help.happyscribe.com/en/articles/6906232-plans-and-pricing,
+HappyScribe,Pro,monthly,monthly_usd,29.0,found,https://help.happyscribe.com/en/articles/6906232-plans-and-pricing,and small teams needing more capacity Price: $29/month (or $19/month if billed annually) Incl
+HappyScribe,Pro,monthly,upfront_usd,29.0,found,https://help.happyscribe.com/en/articles/6906232-plans-and-pricing,and small teams needing more capacity Price: $29/month (or $19/month if billed annually) Incl
+HappyScribe,Pro,annual,monthly_usd,19.0,found,https://help.happyscribe.com/en/articles/6906232-plans-and-pricing,s needing more capacity Price: $29/month (or $19/month if billed annually) Includes: 600 minu
+HappyScribe,Pro,annual,upfront_usd,228.0,derived_12x_printed_monthly_equivalent,https://help.happyscribe.com/en/articles/6906232-plans-and-pricing,
+HappyScribe,Business,monthly,monthly_usd,89.0,found,https://help.happyscribe.com/en/articles/6906232-plans-and-pricing,ms and agencies with larger workloads Price: $89/month (or $59/month if billed annually) Incl
+HappyScribe,Business,monthly,upfront_usd,89.0,found,https://help.happyscribe.com/en/articles/6906232-plans-and-pricing,ms and agencies with larger workloads Price: $89/month (or $59/month if billed annually) Incl
+HappyScribe,Business,annual,monthly_usd,59.0,found,https://help.happyscribe.com/en/articles/6906232-plans-and-pricing,"s with larger workloads Price: $89/month (or $59/month if billed annually) Includes: 6,000 mi"
+HappyScribe,Business,annual,upfront_usd,708.0,derived_12x_printed_monthly_equivalent,https://help.happyscribe.com/en/articles/6906232-plans-and-pricing,
+Descript,Hobbyist,monthly,monthly_usd,24.0,found,https://www.descript.com/pricing,ng up to 35% over monthly plan Hobbyist $ 16 $ 24 per person / month 1 person included Elevate
+Descript,Hobbyist,monthly,upfront_usd,24.0,found,https://www.descript.com/pricing,ng up to 35% over monthly plan Hobbyist $ 16 $ 24 per person / month 1 person included Elevate
+Descript,Hobbyist,annual,monthly_usd,16.0,found,https://www.descript.com/pricing,Saving up to 35% over monthly plan Hobbyist $ 16 $ 24 per person / month 1 person included El
+Descript,Hobbyist,annual,upfront_usd,192.0,derived_12x_printed_monthly_equivalent,https://www.descript.com/pricing,
+Descript,Creator,monthly,monthly_usd,35.0,found,https://www.descript.com/pricing,d video regenerate Most Popular Creator $ 24 $ 35 per person / month Scale to a team of 3 (bil
+Descript,Creator,monthly,upfront_usd,35.0,found,https://www.descript.com/pricing,d video regenerate Most Popular Creator $ 24 $ 35 per person / month Scale to a team of 3 (bil
+Descript,Creator,annual,monthly_usd,24.0,found,https://www.descript.com/pricing,ng up to 35% over monthly plan Hobbyist $ 16 $ 24 per person / month 1 person included Elevate
+Descript,Creator,annual,upfront_usd,288.0,derived_12x_printed_monthly_equivalent,https://www.descript.com/pricing,
+Descript,Business,monthly,monthly_usd,65.0,found,https://www.descript.com/pricing,ore media hours and AI credits Business $ 50 $ 65 per person / month Scale to a team of 5 (bil
+Descript,Business,monthly,upfront_usd,65.0,found,https://www.descript.com/pricing,ore media hours and AI credits Business $ 50 $ 65 per person / month Scale to a team of 5 (bil
+Descript,Business,annual,monthly_usd,50.0,found,https://www.descript.com/pricing,for more media hours and AI credits Business $ 50 $ 65 per person / month Scale to a team of 5
+Descript,Business,annual,upfront_usd,600.0,derived_12x_printed_monthly_equivalent,https://www.descript.com/pricing,
+Rev,Essentials,monthly,monthly_usd,29.99,found,https://www.rev.com/pricing,"platform"" }, ""name"": ""Essentials"", ""price"": ""29.99"", ""priceCurrency"": ""USD"", ""priceSpecificatio"
+Rev,Essentials,monthly,upfront_usd,29.99,found,https://www.rev.com/pricing,"platform"" }, ""name"": ""Essentials"", ""price"": ""29.99"", ""priceCurrency"": ""USD"", ""priceSpecificatio"
+Rev,Essentials,annual,monthly_usd,25.4917,found,https://www.rev.com/pricing,"nthly, or $305.90 per seat billed annually ($25.49 a month). English and Spanish; 10 files at o"
+Rev,Essentials,annual,upfront_usd,305.9,found,https://www.rev.com/pricing,"""Offer"", ""description"": ""Billed monthly, or $305.90 per seat billed annually ($25.49 a month). E"
+Rev,Pro,monthly,monthly_usd,59.99,found,https://www.rev.com/pricing,"v.com/#platform"" }, ""name"": ""Pro"", ""price"": ""59.99"", ""priceCurrency"": ""USD"", ""priceSpecificatio"
+Rev,Pro,monthly,upfront_usd,59.99,found,https://www.rev.com/pricing,"v.com/#platform"" }, ""name"": ""Pro"", ""price"": ""59.99"", ""priceCurrency"": ""USD"", ""priceSpecificatio"
+Rev,Pro,annual,monthly_usd,47.99,found,https://www.rev.com/pricing,"nthly, or $575.88 per seat billed annually ($47.99 a month). 37+ languages including Spanglish;"
+Rev,Pro,annual,upfront_usd,575.88,found,https://www.rev.com/pricing,"ription"": ""Most popular. Billed monthly, or $575.88 per seat billed annually ($47.99 a month). 3"
+Maestra,Lite,unresolved,monthly_usd,23.0,found,https://maestra.ai/pricing,in 125+ languages 60 mins Pay As You Go Lite $23 Save $72 per month What you get: Transcripti
+Maestra,Basic,unresolved,monthly_usd,39.0,found,https://maestra.ai/pricing,5+ languages 180 mins/mo Subscribe Now Basic $39 Save $117 per month What you get: Transcript
+Maestra,Premium,unresolved,monthly_usd,79.0,found,https://maestra.ai/pricing,straCloud file sharing Subscribe Now Premium $79 Save $237 per month What you get: Transcript
+Transkriptor,Lite,monthly,monthly_usd,9.99,found,https://transkriptor.com/pricing/,Save 60% Lite For individuals starting out $9.99 /month Get Started Main Features 300 minutes
+Transkriptor,Lite,monthly,upfront_usd,9.99,found,https://transkriptor.com/pricing/,Save 60% Lite For individuals starting out $9.99 /month Get Started Main Features 300 minutes
+Transkriptor,Pro,monthly,monthly_usd,19.99,found,https://transkriptor.com/pricing/,tes and advanced AI tools to save you hours $19.99 /month Get Started Includes everything in Li
+Transkriptor,Pro,monthly,upfront_usd,19.99,found,https://transkriptor.com/pricing/,tes and advanced AI tools to save you hours $19.99 /month Get Started Includes everything in Li
+Transkriptor,Pro,annual,monthly_usd,8.3325,found,https://transkriptor.com/pricing/,AI tools to save you hours $19.99 Save 60% $8.33 /month Get Started Annually billed amount: $
+Transkriptor,Pro,annual,upfront_usd,99.99,found,https://transkriptor.com/pricing/,"/month Get Started Annually billed amount: $99.99 Includes everything in Lite, plus: 2,400 min"
+Transkriptor,Bulk 100h,monthly,monthly_usd,60.0,found,https://transkriptor.com/pricing/,rs for You Monthly Annual Save 50% 100 Hours $60 /month 250 Hours $150 /month 500 Hours $300
+Transkriptor,Bulk 100h,monthly,upfront_usd,60.0,found,https://transkriptor.com/pricing/,rs for You Monthly Annual Save 50% 100 Hours $60 /month 250 Hours $150 /month 500 Hours $300
+Transkriptor,Bulk 100h,annual,monthly_usd,30.0,found,https://transkriptor.com/pricing/,ith shared spaces and advanced meeting tools $30 /month/seat Get Team Plan Includes everythin
+Transkriptor,Bulk 100h,annual,upfront_usd,360.0,found,https://transkriptor.com/pricing/,0 50% Off $30 /month Annually billed amount: $360 250 Hours $150 50% Off $75 /month Annually b
+Transkriptor,Bulk 250h,monthly,monthly_usd,150.0,found,https://transkriptor.com/pricing/,nual Save 50% 100 Hours $60 /month 250 Hours $150 /month 500 Hours $300 /month 1000 Hours $600
+Transkriptor,Bulk 250h,monthly,upfront_usd,150.0,found,https://transkriptor.com/pricing/,nual Save 50% 100 Hours $60 /month 250 Hours $150 /month 500 Hours $300 /month 1000 Hours $600
+Transkriptor,Bulk 250h,annual,monthly_usd,75.0,found,https://transkriptor.com/pricing/,y billed amount: $360 250 Hours $150 50% Off $75 /month Annually billed amount: $900 500 Hour
+Transkriptor,Bulk 250h,annual,upfront_usd,900.0,found,https://transkriptor.com/pricing/,0 50% Off $75 /month Annually billed amount: $900 500 Hours $300 50% Off $150 /month Annually
+Transkriptor,Bulk 500h,monthly,monthly_usd,300.0,found,https://transkriptor.com/pricing/,s $60 /month 250 Hours $150 /month 500 Hours $300 /month 1000 Hours $600 /month 100 Hours $60
+Transkriptor,Bulk 500h,monthly,upfront_usd,300.0,found,https://transkriptor.com/pricing/,s $60 /month 250 Hours $150 /month 500 Hours $300 /month 1000 Hours $600 /month 100 Hours $60
+Transkriptor,Bulk 500h,annual,monthly_usd,150.0,found,https://transkriptor.com/pricing/,nual Save 50% 100 Hours $60 /month 250 Hours $150 /month 500 Hours $300 /month 1000 Hours $600
+Transkriptor,Bulk 500h,annual,upfront_usd,1800.0,found,https://transkriptor.com/pricing/,50% Off $150 /month Annually billed amount: $1800 1000 Hours $600 50% Off $300 /month Annually
+Transkriptor,Bulk 1000h,monthly,monthly_usd,600.0,found,https://transkriptor.com/pricing/,$150 /month 500 Hours $300 /month 1000 Hours $600 /month 100 Hours $60 50% Off $30 /month Annu
+Transkriptor,Bulk 1000h,monthly,upfront_usd,600.0,found,https://transkriptor.com/pricing/,$150 /month 500 Hours $300 /month 1000 Hours $600 /month 100 Hours $60 50% Off $30 /month Annu
+Transkriptor,Bulk 1000h,annual,monthly_usd,300.0,found,https://transkriptor.com/pricing/,s $60 /month 250 Hours $150 /month 500 Hours $300 /month 1000 Hours $600 /month 100 Hours $60
+Transkriptor,Bulk 1000h,annual,upfront_usd,3600.0,found,https://transkriptor.com/pricing/,50% Off $300 /month Annually billed amount: $3600 Transkriptor For Education 50% Off on All Pl
+Transkriptor,Team,monthly,monthly_usd,30.0,found,https://transkriptor.com/pricing/,ith shared spaces and advanced meeting tools $30 /month/seat Get Team Plan Includes everythin
+Transkriptor,Team,monthly,upfront_usd,30.0,found,https://transkriptor.com/pricing/,ith shared spaces and advanced meeting tools $30 /month/seat Get Team Plan Includes everythin
+Transkriptor,Team,annual,monthly_usd,20.0,found,https://transkriptor.com/pricing/,aces and advanced meeting tools $30 Save 33% $20 /month/seat Get Team Plan Annually billed am
+Transkriptor,Team,annual,upfront_usd,240.0,found,https://transkriptor.com/pricing/,"h/seat Get Team Plan Annually billed amount: $240 Includes everything in Pro, plus: 3,000 minu"
+Transcribethis.io,Standard,monthly,monthly_usd,19.99,found,https://transcribethis.io/pricing,"""Offer"",""name"":""Standard (monthly)"",""price"":""19.99"",""priceCurrency"":""USD"",""url"":""https://transc"
+Transcribethis.io,Standard,monthly,upfront_usd,19.99,found,https://transcribethis.io/pricing,"""Offer"",""name"":""Standard (monthly)"",""price"":""19.99"",""priceCurrency"":""USD"",""url"":""https://transc"
+Transcribethis.io,Standard,annual,monthly_usd,8.3325,found,https://transcribethis.io/pricing,nnual billing. Pro is $99.99 once per year ($8.33/month equivalent) and Business is $139.99 on
+Transcribethis.io,Standard,annual,upfront_usd,99.99,found,https://transcribethis.io/pricing,":""Offer"",""name"":""Standard (annual)"",""price"":""99.99"",""priceCurrency"":""USD"",""url"":""https://transc"
+Transcribethis.io,Premium,monthly,monthly_usd,29.99,found,https://transcribethis.io/pricing,":""Offer"",""name"":""Premium (monthly)"",""price"":""29.99"",""priceCurrency"":""USD"",""url"":""https://transc"
+Transcribethis.io,Premium,monthly,upfront_usd,29.99,found,https://transcribethis.io/pricing,":""Offer"",""name"":""Premium (monthly)"",""price"":""29.99"",""priceCurrency"":""USD"",""url"":""https://transc"
+Transcribethis.io,Premium,annual,monthly_usd,11.6658,found,https://transcribethis.io/pricing,ent) and Business is $139.99 once per year ($11.67/month equivalent) — 58 % or more below payin
+Transcribethis.io,Premium,annual,upfront_usd,139.99,found,https://transcribethis.io/pricing,""":""Offer"",""name"":""Premium (annual)"",""price"":""139.99"",""priceCurrency"":""USD"",""url"":""https://transc"
+Transcribe by Wreally,Automatic,annual,monthly_usd,1.6667,derived_upfront_div_12,https://transcribe.wreally.com/pricing,
+Transcribe by Wreally,Automatic,annual,upfront_usd,20.0,found,https://transcribe.wreally.com/pricing,one of our options below Self Transcription $20 / year Integrated editor + media player Unli
+Simon Says,Starter,monthly,monthly_usd,20.0,found,https://www.simonsaysai.com/pricing,eelancers $15 per user/month billed annually $20 billed monthly Get Started No credit card re
+Simon Says,Starter,monthly,upfront_usd,20.0,found,https://www.simonsaysai.com/pricing,eelancers $15 per user/month billed annually $20 billed monthly Get Started No credit card re
+Simon Says,Starter,annual,monthly_usd,15.0,found,https://www.simonsaysai.com/pricing,quent user $0 per user/month billed annually $15/hour or $0.25 per minute (file duration) Get
+Simon Says,Starter,annual,upfront_usd,180.0,derived_12x_printed_monthly_equivalent,https://www.simonsaysai.com/pricing,
+Simon Says,Pro,monthly,monthly_usd,40.0,found,https://www.simonsaysai.com/pricing,all teams $33 per user/month billed annually $40 billed monthly Get Started No credit card re
+Simon Says,Pro,monthly,upfront_usd,40.0,found,https://www.simonsaysai.com/pricing,all teams $33 per user/month billed annually $40 billed monthly Get Started No credit card re
+Simon Says,Pro,annual,monthly_usd,33.0,found,https://www.simonsaysai.com/pricing,📽️️ Pro For production pros and small teams $33 per user/month billed annually $40 billed mo
+Simon Says,Pro,annual,upfront_usd,396.0,derived_12x_printed_monthly_equivalent,https://www.simonsaysai.com/pricing,
+Simon Says,Pro+,monthly,monthly_usd,150.0,found,https://www.simonsaysai.com/pricing,of work $125 per user/month billed annually $150 billed monthly Get Started No credit card re
+Simon Says,Pro+,monthly,upfront_usd,150.0,found,https://www.simonsaysai.com/pricing,of work $125 per user/month billed annually $150 billed monthly Get Started No credit card re
+Simon Says,Pro+,annual,monthly_usd,125.0,found,https://www.simonsaysai.com/pricing,nies that need to manage a portfolio of work $125 per user/month billed annually $150 billed m
+Simon Says,Pro+,annual,upfront_usd,1500.0,derived_12x_printed_monthly_equivalent,https://www.simonsaysai.com/pricing,
+Transcript LOL,Unlimited,annual,monthly_usd,10.0,found,https://transcript.lol/pricing,imited Unlimited usage for individuals $ 1 0 $10 /month billed $120 annually SAVE 50% Unlimit
+Transcript LOL,Unlimited,annual,upfront_usd,120.0,found,https://transcript.lol/pricing,sage for individuals $ 1 0 $10 /month billed $120 annually SAVE 50% Unlimited Transcripts Tran
+ScreenApp,Pro,monthly,monthly_usd,30.0,found,https://screenapp.io/pricing,ually Free $19/mo $34/mo billed monthly Free $30/mo $69/mo Start now Start free Start free tr
+ScreenApp,Pro,monthly,upfront_usd,30.0,found,https://screenapp.io/pricing,ually Free $19/mo $34/mo billed monthly Free $30/mo $69/mo Start now Start free Start free tr
+ScreenApp,Pro,annual,monthly_usd,19.0,found,https://screenapp.io/pricing,st popular Pro Start with a 7-day free trial $ 19 /mo billed annually Record or upload meeting
+ScreenApp,Pro,annual,upfront_usd,228.0,found,https://screenapp.io/pricing,requires a credit card. You will be charged $228 per year after the trial. Cancel during the
+ScreenApp,Max,monthly,monthly_usd,69.0,found,https://screenapp.io/pricing,ree $19/mo $34/mo billed monthly Free $30/mo $69/mo Start now Start free Start free trial Cho
+ScreenApp,Max,monthly,upfront_usd,69.0,found,https://screenapp.io/pricing,ree $19/mo $34/mo billed monthly Free $30/mo $69/mo Start now Start free Start free trial Cho
+ScreenApp,Max,annual,monthly_usd,34.0,found,https://screenapp.io/pricing,"ard required. Max For frequent, everyday use $ 34 /mo billed annually AI chats & templates: Un"
+ScreenApp,Max,annual,upfront_usd,408.0,derived_12x_printed_monthly_equivalent,https://screenapp.io/pricing,
+ElevenLabs,Starter,monthly,monthly_usd,6.0,found,https://elevenlabs.io/speech-to-text,"nth Free $0 per month Build for free Starter $6 per month , first month $1 Choose Starter Cr"
+ElevenLabs,Starter,monthly,upfront_usd,6.0,found,https://elevenlabs.io/speech-to-text,"nth Free $0 per month Build for free Starter $6 per month , first month $1 Choose Starter Cr"
+ElevenLabs,Creator,monthly,monthly_usd,22.0,found,https://elevenlabs.io/speech-to-text,"onth , first month $1 Choose Starter Creator $22 per month , first month $11 Choose Creator P"
+ElevenLabs,Creator,monthly,upfront_usd,22.0,found,https://elevenlabs.io/speech-to-text,"onth , first month $1 Choose Starter Creator $22 per month , first month $11 Choose Creator P"
+ElevenLabs,Pro,monthly,monthly_usd,99.0,found,https://elevenlabs.io/speech-to-text,"r month , first month $11 Choose Creator Pro $99 per month Choose Pro 10k credits per month 3"
+ElevenLabs,Pro,monthly,upfront_usd,99.0,found,https://elevenlabs.io/speech-to-text,"r month , first month $11 Choose Creator Pro $99 per month Choose Pro 10k credits per month 3"
+ElevenLabs,Starter,annual,monthly_usd,5.0,found,https://elevenlabs.io/pricing,"ed yearly, $60 a year regular price $6 , now $5 /mo 2 months free Choose Starter Everything"
+ElevenLabs,Starter,annual,upfront_usd,60.0,found,https://elevenlabs.io/pricing,"first month Then $6 per month Billed yearly, $60 a year regular price $6 , now $5 /mo 2 month"
+ElevenLabs,Creator,annual,monthly_usd,18.3333,found,https://elevenlabs.io/pricing,"yearly, $220 a year regular price $22 , now $18.33 /mo 2 months free Choose Creator Everything"
+ElevenLabs,Creator,annual,upfront_usd,220.0,found,https://elevenlabs.io/pricing,"irst month Then $22 per month Billed yearly, $220 a year regular price $22 , now $18.33 /mo 2"
+ElevenLabs,Pro,annual,monthly_usd,82.5,found,https://elevenlabs.io/pricing,"yearly, $990 a year regular price $99 , now $82.50 /mo 2 months free Choose Pro Everything in C"
+ElevenLabs,Pro,annual,upfront_usd,990.0,found,https://elevenlabs.io/pricing,"th Pro Billed monthly $99 /mo Billed yearly, $990 a year regular price $99 , now $82.50 /mo 2"

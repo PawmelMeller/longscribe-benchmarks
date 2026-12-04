@@ -24,6 +24,13 @@ SITE_FILES = {
     "results/scenario_results.json": "scenario_results.json",
     "results/summary_no_commitment.csv": "summary_no_commitment.csv",
     "results/summary_any_billing.csv": "summary_any_billing.csv",
+    "results/summary_documented_no_commitment.csv": "summary_documented_no_commitment.csv",
+    "results/summary_documented_any_billing.csv": "summary_documented_any_billing.csv",
+    "results/pack_cost_split.csv": "pack_cost_split.csv",
+    "results/pricing_transparency.csv": "pricing_transparency.csv",
+    "evidence/capture_manifest.csv": "capture_manifest.csv",
+    "evidence/price_checks.csv": "price_checks.csv",
+    "evidence/browser_checks.csv": "browser_checks.csv",
     "CITATION.cff": "CITATION.cff",
 }
 
@@ -34,7 +41,8 @@ def sha(path: Path) -> str:
 
 def package_sums() -> None:
     files = sorted(p for p in ROOT.rglob("*") if p.is_file() and p.name != "SHA256SUMS"
-                   and "__pycache__" not in p.parts and ".pytest_cache" not in p.parts)
+                   and "__pycache__" not in p.parts and ".pytest_cache" not in p.parts
+                   and "evidence-local" not in p.parts)
     lines = [f"{sha(p)}  {p.relative_to(ROOT).as_posix()}" for p in files]
     (ROOT / "SHA256SUMS").write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
     print(f"SHA256SUMS: {len(lines)} files")

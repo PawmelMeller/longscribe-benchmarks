@@ -1,5 +1,38 @@
 # Changelog
 
+## 1.2.0 — 2026-12-04
+
+Presentation, evidence and one correction of a rule that favoured LongScribe. No price, limit or
+modeled cost changed; 109 statuses changed.
+
+- **Correction: the same publication rule for LongScribe.** 1.1.0 did not flag a missing per-file
+  duration limit when the fact came from LongScribe's own code (status `estimate` instead of
+  `estimate_open_limits`). LongScribe's public pages do not state that there is no per-file
+  duration cap, so under the rule applied to everyone else that limit is unpublished. All 109
+  numeric LongScribe standard-mode results move from `estimate` to `estimate_open_limits` (†):
+  `estimate` 418 → 309, `estimate_open_limits` 2,070 → 2,179. Costs are unchanged.
+- **Documented vs conditional.** New `results/summary_documented_no_commitment.csv` and
+  `summary_documented_any_billing.csv` use only fully documented estimates (status `estimate`,
+  309 of 4,368 results, 7.1%). The report shows them first and the tables including conditional
+  (†) estimates second; the calculator gained a "fully documented only" filter; a new
+  "conditional only" label marks products whose only numbers depend on an unpublished limit.
+- **Source evidence archive.** `scripts/capture_evidence.py` captured all 28 public source URLs on
+  2026-12-04 (18:52 UTC, from Poland, no login) and records status and SHA-256 hashes in
+  `evidence/capture_manifest.csv`; copies stay local. `evidence/price_checks.csv` checks all 159
+  price fields: 133 in the page HTML, 10 only in the rendered page (`evidence/browser_checks.csv`:
+  TurboScribe blocks automated requests; Notta and Otter monthly prices appear after a toggle),
+  16 derived from a printed price. None unaccounted for.
+- **Pack split.** `results/pack_cost_split.csv` separates a pack bought in the month from the value
+  of the minutes used, with the vendor's validity for unused minutes. For LongScribe Free plus a
+  $10 pack at 100 hours: $10.00 bought, $5.00 of minutes used, 5,000 minutes left, no expiry.
+- **Pricing transparency (supplementary, post-hoc).** `results/pricing_transparency.csv`: six
+  published-condition criteria per provider, the same for LongScribe (its 2 GiB paid upload limit
+  is only in code, so it counts as unpublished). No score or ranking.
+- The overage description of the two LongScribe Accurate rows now states that the pack does not
+  expire (as for the standard rows); no number changed.
+- First finding rewritten around the documented share; findings keep their anchors.
+- A public correction and update procedure in the README.
+
 ## 1.1.0 DOI note — 2026-12-04
 
 Release 1.1.0 is archived on Zenodo as https://doi.org/10.5281/zenodo.24837336. Only `CITATION.cff`, the

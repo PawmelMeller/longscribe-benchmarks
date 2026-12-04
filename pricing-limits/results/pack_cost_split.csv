@@ -1,0 +1,219 @@
+scenario,provider,plan,billing,status,purchase_this_month_usd,consumed_value_usd,pack_minutes_bought,pack_minutes_used,unused_pack_minutes,unused_minutes_validity
+1h_3min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,10.00,0.00,10000,0,10000,no expiry
+1h_15min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,10.00,0.00,10000,0,10000,no expiry
+5h_3min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,10.00,0.00,10000,0,10000,no expiry
+5h_15min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,10.00,0.00,10000,0,10000,no expiry
+5h_30min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,10.00,0.00,10000,0,10000,no expiry
+5h_60min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,10.00,0.00,10000,0,10000,no expiry
+10h_3min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,10.00,0.00,10000,0,10000,no expiry
+10h_15min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,10.00,0.00,10000,0,10000,no expiry
+10h_30min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,10.00,0.00,10000,0,10000,no expiry
+10h_60min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,10.00,0.00,10000,0,10000,no expiry
+20h_3min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,10.00,0.20,10000,200,9800,no expiry
+20h_15min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,10.00,0.20,10000,200,9800,no expiry
+20h_30min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,10.00,0.20,10000,200,9800,no expiry
+20h_60min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,10.00,0.20,10000,200,9800,no expiry
+50h_3min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,10.00,2.00,10000,2000,8000,no expiry
+50h_15min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,10.00,2.00,10000,2000,8000,no expiry
+50h_30min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,10.00,2.00,10000,2000,8000,no expiry
+50h_60min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,10.00,2.00,10000,2000,8000,no expiry
+100h_3min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,10.00,5.00,10000,5000,5000,no expiry
+100h_15min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,10.00,5.00,10000,5000,5000,no expiry
+100h_30min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,10.00,5.00,10000,5000,5000,no expiry
+100h_60min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,10.00,5.00,10000,5000,5000,no expiry
+156h_3min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,10.00,8.36,10000,8360,1640,no expiry
+156h_15min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,10.00,8.36,10000,8360,1640,no expiry
+156h_30min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,10.00,8.36,10000,8360,1640,no expiry
+156h_60min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,10.00,8.36,10000,8360,1640,no expiry
+300h_3min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,20.00,17.00,20000,17000,3000,no expiry
+300h_15min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,20.00,17.00,20000,17000,3000,no expiry
+300h_30min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,20.00,17.00,20000,17000,3000,no expiry
+300h_60min,LongScribe,Free + one-time top-up,usage,estimate_open_limits,20.00,17.00,20000,17000,3000,no expiry
+100h_15min,LongScribe,Premium,monthly,estimate_open_limits,19.99,10.99,10000,1000,9000,no expiry
+100h_30min,LongScribe,Premium,monthly,estimate_open_limits,19.99,10.99,10000,1000,9000,no expiry
+100h_60min,LongScribe,Premium,monthly,estimate_open_limits,19.99,10.99,10000,1000,9000,no expiry
+100h_600min,LongScribe,Premium,monthly,estimate_open_limits,19.99,10.99,10000,1000,9000,no expiry
+156h_30min,LongScribe,Premium,monthly,estimate_open_limits,19.99,14.35,10000,4360,5640,no expiry
+156h_60min,LongScribe,Premium,monthly,estimate_open_limits,19.99,14.35,10000,4360,5640,no expiry
+156h_180min,LongScribe,Premium,monthly,estimate_open_limits,19.99,14.35,10000,4360,5640,no expiry
+156h_360min,LongScribe,Premium,monthly,estimate_open_limits,19.99,14.35,10000,4360,5640,no expiry
+300h_60min,LongScribe,Premium,monthly,estimate_open_limits,29.99,22.99,20000,13000,7000,no expiry
+300h_180min,LongScribe,Premium,monthly,estimate_open_limits,29.99,22.99,20000,13000,7000,no expiry
+300h_360min,LongScribe,Premium,monthly,estimate_open_limits,29.99,22.99,20000,13000,7000,no expiry
+300h_600min,LongScribe,Premium,monthly,estimate_open_limits,29.99,22.99,20000,13000,7000,no expiry
+50h_15min,LongScribe,Premium (Accurate mode),monthly,separate_tier,19.99,13.99,10000,4000,6000,no expiry
+50h_30min,LongScribe,Premium (Accurate mode),monthly,separate_tier,19.99,13.99,10000,4000,6000,no expiry
+50h_60min,LongScribe,Premium (Accurate mode),monthly,separate_tier,19.99,13.99,10000,4000,6000,no expiry
+50h_600min,LongScribe,Premium (Accurate mode),monthly,separate_tier,19.99,13.99,10000,4000,6000,no expiry
+100h_15min,LongScribe,Premium (Accurate mode),monthly,separate_tier,29.99,22.99,20000,13000,7000,no expiry
+100h_30min,LongScribe,Premium (Accurate mode),monthly,separate_tier,29.99,22.99,20000,13000,7000,no expiry
+100h_60min,LongScribe,Premium (Accurate mode),monthly,separate_tier,29.99,22.99,20000,13000,7000,no expiry
+100h_600min,LongScribe,Premium (Accurate mode),monthly,separate_tier,29.99,22.99,20000,13000,7000,no expiry
+156h_30min,LongScribe,Premium (Accurate mode),monthly,separate_tier,39.99,33.07,30000,23080,6920,no expiry
+156h_60min,LongScribe,Premium (Accurate mode),monthly,separate_tier,39.99,33.07,30000,23080,6920,no expiry
+156h_180min,LongScribe,Premium (Accurate mode),monthly,separate_tier,39.99,33.07,30000,23080,6920,no expiry
+156h_360min,LongScribe,Premium (Accurate mode),monthly,separate_tier,39.99,33.07,30000,23080,6920,no expiry
+300h_60min,LongScribe,Premium (Accurate mode),monthly,separate_tier,59.99,58.99,50000,49000,1000,no expiry
+300h_180min,LongScribe,Premium (Accurate mode),monthly,separate_tier,59.99,58.99,50000,49000,1000,no expiry
+300h_360min,LongScribe,Premium (Accurate mode),monthly,separate_tier,59.99,58.99,50000,49000,1000,no expiry
+300h_600min,LongScribe,Premium (Accurate mode),monthly,separate_tier,59.99,58.99,50000,49000,1000,no expiry
+156h_15min,LongScribe,Premium Pro (Accurate mode),monthly,separate_tier,24.99,23.07,10000,8080,1920,no expiry
+156h_30min,LongScribe,Premium Pro (Accurate mode),monthly,separate_tier,24.99,23.07,10000,8080,1920,no expiry
+156h_60min,LongScribe,Premium Pro (Accurate mode),monthly,separate_tier,24.99,23.07,10000,8080,1920,no expiry
+156h_180min,LongScribe,Premium Pro (Accurate mode),monthly,separate_tier,24.99,23.07,10000,8080,1920,no expiry
+156h_360min,LongScribe,Premium Pro (Accurate mode),monthly,separate_tier,24.99,23.07,10000,8080,1920,no expiry
+300h_15min,LongScribe,Premium Pro (Accurate mode),monthly,separate_tier,54.99,48.99,40000,34000,6000,no expiry
+300h_30min,LongScribe,Premium Pro (Accurate mode),monthly,separate_tier,54.99,48.99,40000,34000,6000,no expiry
+300h_60min,LongScribe,Premium Pro (Accurate mode),monthly,separate_tier,54.99,48.99,40000,34000,6000,no expiry
+300h_180min,LongScribe,Premium Pro (Accurate mode),monthly,separate_tier,54.99,48.99,40000,34000,6000,no expiry
+300h_360min,LongScribe,Premium Pro (Accurate mode),monthly,separate_tier,54.99,48.99,40000,34000,6000,no expiry
+300h_600min,LongScribe,Premium Pro (Accurate mode),monthly,separate_tier,54.99,48.99,40000,34000,6000,no expiry
+50h_3min,LongScribe,High Accuracy,monthly,separate_tier,37.98,37.98,1000,1000,0,not published
+50h_15min,LongScribe,High Accuracy,monthly,separate_tier,37.98,37.98,1000,1000,0,not published
+50h_30min,LongScribe,High Accuracy,monthly,separate_tier,37.98,37.98,1000,1000,0,not published
+50h_60min,LongScribe,High Accuracy,monthly,separate_tier,37.98,37.98,1000,1000,0,not published
+50h_600min,LongScribe,High Accuracy,monthly,separate_tier,37.98,37.98,1000,1000,0,not published
+100h_3min,LongScribe,High Accuracy,monthly,separate_tier,76.95,76.95,4000,4000,0,not published
+100h_15min,LongScribe,High Accuracy,monthly,separate_tier,76.95,76.95,4000,4000,0,not published
+100h_30min,LongScribe,High Accuracy,monthly,separate_tier,76.95,76.95,4000,4000,0,not published
+100h_60min,LongScribe,High Accuracy,monthly,separate_tier,76.95,76.95,4000,4000,0,not published
+100h_600min,LongScribe,High Accuracy,monthly,separate_tier,76.95,76.95,4000,4000,0,not published
+156h_3min,LongScribe,High Accuracy,monthly,separate_tier,128.91,120.60,8000,7360,640,not published
+156h_15min,LongScribe,High Accuracy,monthly,separate_tier,128.91,120.60,8000,7360,640,not published
+156h_30min,LongScribe,High Accuracy,monthly,separate_tier,128.91,120.60,8000,7360,640,not published
+156h_60min,LongScribe,High Accuracy,monthly,separate_tier,128.91,120.60,8000,7360,640,not published
+156h_180min,LongScribe,High Accuracy,monthly,separate_tier,128.91,120.60,8000,7360,640,not published
+156h_360min,LongScribe,High Accuracy,monthly,separate_tier,128.91,120.60,8000,7360,640,not published
+300h_3min,LongScribe,High Accuracy,monthly,separate_tier,232.83,232.83,16000,16000,0,not published
+300h_15min,LongScribe,High Accuracy,monthly,separate_tier,232.83,232.83,16000,16000,0,not published
+300h_30min,LongScribe,High Accuracy,monthly,separate_tier,232.83,232.83,16000,16000,0,not published
+300h_60min,LongScribe,High Accuracy,monthly,separate_tier,232.83,232.83,16000,16000,0,not published
+300h_180min,LongScribe,High Accuracy,monthly,separate_tier,232.83,232.83,16000,16000,0,not published
+300h_360min,LongScribe,High Accuracy,monthly,separate_tier,232.83,232.83,16000,16000,0,not published
+300h_600min,LongScribe,High Accuracy,monthly,separate_tier,232.83,232.83,16000,16000,0,not published
+50h_3min,UniScribe,Basic,monthly,estimate,50.00,46.00,2000,1800,200,90 days
+50h_15min,UniScribe,Basic,monthly,estimate,50.00,46.00,2000,1800,200,90 days
+50h_30min,UniScribe,Basic,monthly,estimate,50.00,46.00,2000,1800,200,90 days
+50h_60min,UniScribe,Basic,monthly,estimate,50.00,46.00,2000,1800,200,90 days
+100h_3min,UniScribe,Basic,monthly,estimate,110.00,106.00,5000,4800,200,90 days
+100h_15min,UniScribe,Basic,monthly,estimate,110.00,106.00,5000,4800,200,90 days
+100h_30min,UniScribe,Basic,monthly,estimate,110.00,106.00,5000,4800,200,90 days
+100h_60min,UniScribe,Basic,monthly,estimate,110.00,106.00,5000,4800,200,90 days
+156h_3min,UniScribe,Basic,monthly,estimate,180.00,173.20,8500,8160,340,90 days
+156h_15min,UniScribe,Basic,monthly,estimate,180.00,173.20,8500,8160,340,90 days
+156h_30min,UniScribe,Basic,monthly,estimate,180.00,173.20,8500,8160,340,90 days
+156h_60min,UniScribe,Basic,monthly,estimate,180.00,173.20,8500,8160,340,90 days
+156h_180min,UniScribe,Basic,monthly,estimate,180.00,173.20,8500,8160,340,90 days
+300h_3min,UniScribe,Basic,monthly,estimate,350.00,346.00,17000,16800,200,90 days
+300h_15min,UniScribe,Basic,monthly,estimate,350.00,346.00,17000,16800,200,90 days
+300h_30min,UniScribe,Basic,monthly,estimate,350.00,346.00,17000,16800,200,90 days
+300h_60min,UniScribe,Basic,monthly,estimate,350.00,346.00,17000,16800,200,90 days
+300h_180min,UniScribe,Basic,monthly,estimate,350.00,346.00,17000,16800,200,90 days
+50h_3min,UniScribe,Basic,annual,estimate,46.00,42.00,2000,1800,200,90 days
+50h_15min,UniScribe,Basic,annual,estimate,46.00,42.00,2000,1800,200,90 days
+50h_30min,UniScribe,Basic,annual,estimate,46.00,42.00,2000,1800,200,90 days
+50h_60min,UniScribe,Basic,annual,estimate,46.00,42.00,2000,1800,200,90 days
+100h_3min,UniScribe,Basic,annual,estimate,106.00,102.00,5000,4800,200,90 days
+100h_15min,UniScribe,Basic,annual,estimate,106.00,102.00,5000,4800,200,90 days
+100h_30min,UniScribe,Basic,annual,estimate,106.00,102.00,5000,4800,200,90 days
+100h_60min,UniScribe,Basic,annual,estimate,106.00,102.00,5000,4800,200,90 days
+156h_3min,UniScribe,Basic,annual,estimate,176.00,169.20,8500,8160,340,90 days
+156h_15min,UniScribe,Basic,annual,estimate,176.00,169.20,8500,8160,340,90 days
+156h_30min,UniScribe,Basic,annual,estimate,176.00,169.20,8500,8160,340,90 days
+156h_60min,UniScribe,Basic,annual,estimate,176.00,169.20,8500,8160,340,90 days
+156h_180min,UniScribe,Basic,annual,estimate,176.00,169.20,8500,8160,340,90 days
+300h_3min,UniScribe,Basic,annual,estimate,346.00,342.00,17000,16800,200,90 days
+300h_15min,UniScribe,Basic,annual,estimate,346.00,342.00,17000,16800,200,90 days
+300h_30min,UniScribe,Basic,annual,estimate,346.00,342.00,17000,16800,200,90 days
+300h_60min,UniScribe,Basic,annual,estimate,346.00,342.00,17000,16800,200,90 days
+300h_180min,UniScribe,Basic,annual,estimate,346.00,342.00,17000,16800,200,90 days
+100h_3min,UniScribe,Standard,monthly,estimate,65.00,65.00,3000,3000,0,90 days
+100h_15min,UniScribe,Standard,monthly,estimate,65.00,65.00,3000,3000,0,90 days
+100h_30min,UniScribe,Standard,monthly,estimate,65.00,65.00,3000,3000,0,90 days
+100h_60min,UniScribe,Standard,monthly,estimate,65.00,65.00,3000,3000,0,90 days
+156h_3min,UniScribe,Standard,monthly,estimate,125.00,115.40,7000,6360,640,90 days
+156h_15min,UniScribe,Standard,monthly,estimate,125.00,115.40,7000,6360,640,90 days
+156h_30min,UniScribe,Standard,monthly,estimate,125.00,115.40,7000,6360,640,90 days
+156h_60min,UniScribe,Standard,monthly,estimate,125.00,115.40,7000,6360,640,90 days
+156h_180min,UniScribe,Standard,monthly,estimate,125.00,115.40,7000,6360,640,90 days
+300h_3min,UniScribe,Standard,monthly,estimate,245.00,245.00,15000,15000,0,90 days
+300h_15min,UniScribe,Standard,monthly,estimate,245.00,245.00,15000,15000,0,90 days
+300h_30min,UniScribe,Standard,monthly,estimate,245.00,245.00,15000,15000,0,90 days
+300h_60min,UniScribe,Standard,monthly,estimate,245.00,245.00,15000,15000,0,90 days
+300h_180min,UniScribe,Standard,monthly,estimate,245.00,245.00,15000,15000,0,90 days
+100h_3min,UniScribe,Standard,annual,estimate,57.00,57.00,3000,3000,0,90 days
+100h_15min,UniScribe,Standard,annual,estimate,57.00,57.00,3000,3000,0,90 days
+100h_30min,UniScribe,Standard,annual,estimate,57.00,57.00,3000,3000,0,90 days
+100h_60min,UniScribe,Standard,annual,estimate,57.00,57.00,3000,3000,0,90 days
+156h_3min,UniScribe,Standard,annual,estimate,117.00,107.40,7000,6360,640,90 days
+156h_15min,UniScribe,Standard,annual,estimate,117.00,107.40,7000,6360,640,90 days
+156h_30min,UniScribe,Standard,annual,estimate,117.00,107.40,7000,6360,640,90 days
+156h_60min,UniScribe,Standard,annual,estimate,117.00,107.40,7000,6360,640,90 days
+156h_180min,UniScribe,Standard,annual,estimate,117.00,107.40,7000,6360,640,90 days
+300h_3min,UniScribe,Standard,annual,estimate,237.00,237.00,15000,15000,0,90 days
+300h_15min,UniScribe,Standard,annual,estimate,237.00,237.00,15000,15000,0,90 days
+300h_30min,UniScribe,Standard,annual,estimate,237.00,237.00,15000,15000,0,90 days
+300h_60min,UniScribe,Standard,annual,estimate,237.00,237.00,15000,15000,0,90 days
+300h_180min,UniScribe,Standard,annual,estimate,237.00,237.00,15000,15000,0,90 days
+156h_3min,UniScribe,Pro,monthly,estimate,70.00,52.40,6000,3360,2640,90 days
+156h_15min,UniScribe,Pro,monthly,estimate,70.00,52.40,6000,3360,2640,90 days
+156h_30min,UniScribe,Pro,monthly,estimate,70.00,52.40,6000,3360,2640,90 days
+156h_60min,UniScribe,Pro,monthly,estimate,70.00,52.40,6000,3360,2640,90 days
+156h_180min,UniScribe,Pro,monthly,estimate,70.00,52.40,6000,3360,2640,90 days
+300h_3min,UniScribe,Pro,monthly,estimate,110.00,110.00,12000,12000,0,90 days
+300h_15min,UniScribe,Pro,monthly,estimate,110.00,110.00,12000,12000,0,90 days
+300h_30min,UniScribe,Pro,monthly,estimate,110.00,110.00,12000,12000,0,90 days
+300h_60min,UniScribe,Pro,monthly,estimate,110.00,110.00,12000,12000,0,90 days
+300h_180min,UniScribe,Pro,monthly,estimate,110.00,110.00,12000,12000,0,90 days
+156h_3min,UniScribe,Pro,annual,estimate,58.00,40.40,6000,3360,2640,90 days
+156h_15min,UniScribe,Pro,annual,estimate,58.00,40.40,6000,3360,2640,90 days
+156h_30min,UniScribe,Pro,annual,estimate,58.00,40.40,6000,3360,2640,90 days
+156h_60min,UniScribe,Pro,annual,estimate,58.00,40.40,6000,3360,2640,90 days
+156h_180min,UniScribe,Pro,annual,estimate,58.00,40.40,6000,3360,2640,90 days
+300h_3min,UniScribe,Pro,annual,estimate,98.00,98.00,12000,12000,0,90 days
+300h_15min,UniScribe,Pro,annual,estimate,98.00,98.00,12000,12000,0,90 days
+300h_30min,UniScribe,Pro,annual,estimate,98.00,98.00,12000,12000,0,90 days
+300h_60min,UniScribe,Pro,annual,estimate,98.00,98.00,12000,12000,0,90 days
+300h_180min,UniScribe,Pro,annual,estimate,98.00,98.00,12000,12000,0,90 days
+1h_3min,Maestra,Pay As You Go,usage,estimate_open_limits,12.00,12.00,60,60,0,not published
+1h_15min,Maestra,Pay As You Go,usage,estimate_open_limits,12.00,12.00,60,60,0,not published
+1h_30min,Maestra,Pay As You Go,usage,estimate_open_limits,12.00,12.00,60,60,0,not published
+1h_60min,Maestra,Pay As You Go,usage,estimate_open_limits,12.00,12.00,60,60,0,not published
+5h_3min,Maestra,Pay As You Go,usage,estimate_open_limits,60.00,60.00,300,300,0,not published
+5h_15min,Maestra,Pay As You Go,usage,estimate_open_limits,60.00,60.00,300,300,0,not published
+5h_30min,Maestra,Pay As You Go,usage,estimate_open_limits,60.00,60.00,300,300,0,not published
+5h_60min,Maestra,Pay As You Go,usage,estimate_open_limits,60.00,60.00,300,300,0,not published
+10h_3min,Maestra,Pay As You Go,usage,estimate_open_limits,120.00,120.00,600,600,0,not published
+10h_15min,Maestra,Pay As You Go,usage,estimate_open_limits,120.00,120.00,600,600,0,not published
+10h_30min,Maestra,Pay As You Go,usage,estimate_open_limits,120.00,120.00,600,600,0,not published
+10h_60min,Maestra,Pay As You Go,usage,estimate_open_limits,120.00,120.00,600,600,0,not published
+10h_600min,Maestra,Pay As You Go,usage,estimate_open_limits,120.00,120.00,600,600,0,not published
+20h_3min,Maestra,Pay As You Go,usage,estimate_open_limits,240.00,240.00,1200,1200,0,not published
+20h_15min,Maestra,Pay As You Go,usage,estimate_open_limits,240.00,240.00,1200,1200,0,not published
+20h_30min,Maestra,Pay As You Go,usage,estimate_open_limits,240.00,240.00,1200,1200,0,not published
+20h_60min,Maestra,Pay As You Go,usage,estimate_open_limits,240.00,240.00,1200,1200,0,not published
+20h_600min,Maestra,Pay As You Go,usage,estimate_open_limits,240.00,240.00,1200,1200,0,not published
+50h_3min,Maestra,Pay As You Go,usage,estimate_open_limits,600.00,600.00,3000,3000,0,not published
+50h_15min,Maestra,Pay As You Go,usage,estimate_open_limits,600.00,600.00,3000,3000,0,not published
+50h_30min,Maestra,Pay As You Go,usage,estimate_open_limits,600.00,600.00,3000,3000,0,not published
+50h_60min,Maestra,Pay As You Go,usage,estimate_open_limits,600.00,600.00,3000,3000,0,not published
+50h_600min,Maestra,Pay As You Go,usage,estimate_open_limits,600.00,600.00,3000,3000,0,not published
+100h_3min,Maestra,Pay As You Go,usage,estimate_open_limits,1200.00,1200.00,6000,6000,0,not published
+100h_15min,Maestra,Pay As You Go,usage,estimate_open_limits,1200.00,1200.00,6000,6000,0,not published
+100h_30min,Maestra,Pay As You Go,usage,estimate_open_limits,1200.00,1200.00,6000,6000,0,not published
+100h_60min,Maestra,Pay As You Go,usage,estimate_open_limits,1200.00,1200.00,6000,6000,0,not published
+100h_600min,Maestra,Pay As You Go,usage,estimate_open_limits,1200.00,1200.00,6000,6000,0,not published
+156h_3min,Maestra,Pay As You Go,usage,estimate_open_limits,1872.00,1872.00,9360,9360,0,not published
+156h_15min,Maestra,Pay As You Go,usage,estimate_open_limits,1872.00,1872.00,9360,9360,0,not published
+156h_30min,Maestra,Pay As You Go,usage,estimate_open_limits,1872.00,1872.00,9360,9360,0,not published
+156h_60min,Maestra,Pay As You Go,usage,estimate_open_limits,1872.00,1872.00,9360,9360,0,not published
+156h_180min,Maestra,Pay As You Go,usage,estimate_open_limits,1872.00,1872.00,9360,9360,0,not published
+156h_360min,Maestra,Pay As You Go,usage,estimate_open_limits,1872.00,1872.00,9360,9360,0,not published
+300h_3min,Maestra,Pay As You Go,usage,estimate_open_limits,3600.00,3600.00,18000,18000,0,not published
+300h_15min,Maestra,Pay As You Go,usage,estimate_open_limits,3600.00,3600.00,18000,18000,0,not published
+300h_30min,Maestra,Pay As You Go,usage,estimate_open_limits,3600.00,3600.00,18000,18000,0,not published
+300h_60min,Maestra,Pay As You Go,usage,estimate_open_limits,3600.00,3600.00,18000,18000,0,not published
+300h_180min,Maestra,Pay As You Go,usage,estimate_open_limits,3600.00,3600.00,18000,18000,0,not published
+300h_360min,Maestra,Pay As You Go,usage,estimate_open_limits,3600.00,3600.00,18000,18000,0,not published
+300h_600min,Maestra,Pay As You Go,usage,estimate_open_limits,3600.00,3600.00,18000,18000,0,not published
+20h_400min,Maestra,Pay As You Go,usage,estimate_open_limits,240.00,240.00,1200,1200,0,not published

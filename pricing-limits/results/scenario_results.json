@@ -14,20 +14,20 @@
   "provider": "LongScribe",
   "plan": "Free + one-time top-up",
   "billing": "usage",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "10.00",
   "upfront_usd": 0.0,
-  "reason": "1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
+  "reason": "per-file duration limit not published; 1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
  },
  {
   "scenario": "1h_3min",
   "provider": "LongScribe",
   "plan": "Premium",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "9.99",
   "upfront_usd": 9.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "1h_3min",
@@ -44,10 +44,10 @@
   "provider": "LongScribe",
   "plan": "Premium Pro",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "14.99",
   "upfront_usd": 14.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "1h_3min",
@@ -1054,20 +1054,20 @@
   "provider": "LongScribe",
   "plan": "Free + one-time top-up",
   "billing": "usage",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "10.00",
   "upfront_usd": 0.0,
-  "reason": "1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
+  "reason": "per-file duration limit not published; 1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
  },
  {
   "scenario": "1h_15min",
   "provider": "LongScribe",
   "plan": "Premium",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "9.99",
   "upfront_usd": 9.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "1h_15min",
@@ -1084,10 +1084,10 @@
   "provider": "LongScribe",
   "plan": "Premium Pro",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "14.99",
   "upfront_usd": 14.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "1h_15min",
@@ -2084,30 +2084,30 @@
   "provider": "LongScribe",
   "plan": "Free",
   "billing": "free",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "0.00",
   "upfront_usd": 0.0,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "1h_30min",
   "provider": "LongScribe",
   "plan": "Free + one-time top-up",
   "billing": "usage",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "0.00",
   "upfront_usd": 0.0,
-  "reason": "workload fits the Free plan; no pack needed"
+  "reason": "per-file duration limit not published; workload fits the Free plan; no pack needed"
  },
  {
   "scenario": "1h_30min",
   "provider": "LongScribe",
   "plan": "Premium",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "9.99",
   "upfront_usd": 9.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "1h_30min",
@@ -2124,10 +2124,10 @@
   "provider": "LongScribe",
   "plan": "Premium Pro",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "14.99",
   "upfront_usd": 14.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "1h_30min",
@@ -3124,30 +3124,30 @@
   "provider": "LongScribe",
   "plan": "Free",
   "billing": "free",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "0.00",
   "upfront_usd": 0.0,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "1h_60min",
   "provider": "LongScribe",
   "plan": "Free + one-time top-up",
   "billing": "usage",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "0.00",
   "upfront_usd": 0.0,
-  "reason": "workload fits the Free plan; no pack needed"
+  "reason": "per-file duration limit not published; workload fits the Free plan; no pack needed"
  },
  {
   "scenario": "1h_60min",
   "provider": "LongScribe",
   "plan": "Premium",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "9.99",
   "upfront_usd": 9.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "1h_60min",
@@ -3164,10 +3164,10 @@
   "provider": "LongScribe",
   "plan": "Premium Pro",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "14.99",
   "upfront_usd": 14.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "1h_60min",
@@ -4174,20 +4174,20 @@
   "provider": "LongScribe",
   "plan": "Free + one-time top-up",
   "billing": "usage",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "10.00",
   "upfront_usd": 0.0,
-  "reason": "1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
+  "reason": "per-file duration limit not published; 1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
  },
  {
   "scenario": "5h_3min",
   "provider": "LongScribe",
   "plan": "Premium",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "9.99",
   "upfront_usd": 9.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "5h_3min",
@@ -4204,10 +4204,10 @@
   "provider": "LongScribe",
   "plan": "Premium Pro",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "14.99",
   "upfront_usd": 14.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "5h_3min",
@@ -5214,20 +5214,20 @@
   "provider": "LongScribe",
   "plan": "Free + one-time top-up",
   "billing": "usage",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "10.00",
   "upfront_usd": 0.0,
-  "reason": "1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
+  "reason": "per-file duration limit not published; 1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
  },
  {
   "scenario": "5h_15min",
   "provider": "LongScribe",
   "plan": "Premium",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "9.99",
   "upfront_usd": 9.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "5h_15min",
@@ -5244,10 +5244,10 @@
   "provider": "LongScribe",
   "plan": "Premium Pro",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "14.99",
   "upfront_usd": 14.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "5h_15min",
@@ -6254,20 +6254,20 @@
   "provider": "LongScribe",
   "plan": "Free + one-time top-up",
   "billing": "usage",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "10.00",
   "upfront_usd": 0.0,
-  "reason": "1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
+  "reason": "per-file duration limit not published; 1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
  },
  {
   "scenario": "5h_30min",
   "provider": "LongScribe",
   "plan": "Premium",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "9.99",
   "upfront_usd": 9.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "5h_30min",
@@ -6284,10 +6284,10 @@
   "provider": "LongScribe",
   "plan": "Premium Pro",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "14.99",
   "upfront_usd": 14.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "5h_30min",
@@ -7294,20 +7294,20 @@
   "provider": "LongScribe",
   "plan": "Free + one-time top-up",
   "billing": "usage",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "10.00",
   "upfront_usd": 0.0,
-  "reason": "1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
+  "reason": "per-file duration limit not published; 1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
  },
  {
   "scenario": "5h_60min",
   "provider": "LongScribe",
   "plan": "Premium",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "9.99",
   "upfront_usd": 9.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "5h_60min",
@@ -7324,10 +7324,10 @@
   "provider": "LongScribe",
   "plan": "Premium Pro",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "14.99",
   "upfront_usd": 14.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "5h_60min",
@@ -8334,20 +8334,20 @@
   "provider": "LongScribe",
   "plan": "Free + one-time top-up",
   "billing": "usage",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "10.00",
   "upfront_usd": 0.0,
-  "reason": "1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
+  "reason": "per-file duration limit not published; 1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
  },
  {
   "scenario": "10h_3min",
   "provider": "LongScribe",
   "plan": "Premium",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "9.99",
   "upfront_usd": 9.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "10h_3min",
@@ -8364,10 +8364,10 @@
   "provider": "LongScribe",
   "plan": "Premium Pro",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "14.99",
   "upfront_usd": 14.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "10h_3min",
@@ -9374,20 +9374,20 @@
   "provider": "LongScribe",
   "plan": "Free + one-time top-up",
   "billing": "usage",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "10.00",
   "upfront_usd": 0.0,
-  "reason": "1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
+  "reason": "per-file duration limit not published; 1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
  },
  {
   "scenario": "10h_15min",
   "provider": "LongScribe",
   "plan": "Premium",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "9.99",
   "upfront_usd": 9.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "10h_15min",
@@ -9404,10 +9404,10 @@
   "provider": "LongScribe",
   "plan": "Premium Pro",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "14.99",
   "upfront_usd": 14.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "10h_15min",
@@ -10414,20 +10414,20 @@
   "provider": "LongScribe",
   "plan": "Free + one-time top-up",
   "billing": "usage",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "10.00",
   "upfront_usd": 0.0,
-  "reason": "1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
+  "reason": "per-file duration limit not published; 1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
  },
  {
   "scenario": "10h_30min",
   "provider": "LongScribe",
   "plan": "Premium",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "9.99",
   "upfront_usd": 9.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "10h_30min",
@@ -10444,10 +10444,10 @@
   "provider": "LongScribe",
   "plan": "Premium Pro",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "14.99",
   "upfront_usd": 14.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "10h_30min",
@@ -11454,20 +11454,20 @@
   "provider": "LongScribe",
   "plan": "Free + one-time top-up",
   "billing": "usage",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "10.00",
   "upfront_usd": 0.0,
-  "reason": "1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
+  "reason": "per-file duration limit not published; 1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
  },
  {
   "scenario": "10h_60min",
   "provider": "LongScribe",
   "plan": "Premium",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "9.99",
   "upfront_usd": 9.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "10h_60min",
@@ -11484,10 +11484,10 @@
   "provider": "LongScribe",
   "plan": "Premium Pro",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "14.99",
   "upfront_usd": 14.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "10h_60min",
@@ -12504,10 +12504,10 @@
   "provider": "LongScribe",
   "plan": "Premium",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "9.99",
   "upfront_usd": 9.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "10h_600min",
@@ -12524,10 +12524,10 @@
   "provider": "LongScribe",
   "plan": "Premium Pro",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "14.99",
   "upfront_usd": 14.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "10h_600min",
@@ -13534,20 +13534,20 @@
   "provider": "LongScribe",
   "plan": "Free + one-time top-up",
   "billing": "usage",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "10.00",
   "upfront_usd": 0.0,
-  "reason": "1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
+  "reason": "per-file duration limit not published; 1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
  },
  {
   "scenario": "20h_3min",
   "provider": "LongScribe",
   "plan": "Premium",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "9.99",
   "upfront_usd": 9.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "20h_3min",
@@ -13564,10 +13564,10 @@
   "provider": "LongScribe",
   "plan": "Premium Pro",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "14.99",
   "upfront_usd": 14.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "20h_3min",
@@ -14574,20 +14574,20 @@
   "provider": "LongScribe",
   "plan": "Free + one-time top-up",
   "billing": "usage",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "10.00",
   "upfront_usd": 0.0,
-  "reason": "1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
+  "reason": "per-file duration limit not published; 1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
  },
  {
   "scenario": "20h_15min",
   "provider": "LongScribe",
   "plan": "Premium",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "9.99",
   "upfront_usd": 9.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "20h_15min",
@@ -14604,10 +14604,10 @@
   "provider": "LongScribe",
   "plan": "Premium Pro",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "14.99",
   "upfront_usd": 14.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "20h_15min",
@@ -15614,20 +15614,20 @@
   "provider": "LongScribe",
   "plan": "Free + one-time top-up",
   "billing": "usage",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "10.00",
   "upfront_usd": 0.0,
-  "reason": "1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
+  "reason": "per-file duration limit not published; 1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
  },
  {
   "scenario": "20h_30min",
   "provider": "LongScribe",
   "plan": "Premium",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "9.99",
   "upfront_usd": 9.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "20h_30min",
@@ -15644,10 +15644,10 @@
   "provider": "LongScribe",
   "plan": "Premium Pro",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "14.99",
   "upfront_usd": 14.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "20h_30min",
@@ -16654,20 +16654,20 @@
   "provider": "LongScribe",
   "plan": "Free + one-time top-up",
   "billing": "usage",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "10.00",
   "upfront_usd": 0.0,
-  "reason": "1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
+  "reason": "per-file duration limit not published; 1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
  },
  {
   "scenario": "20h_60min",
   "provider": "LongScribe",
   "plan": "Premium",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "9.99",
   "upfront_usd": 9.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "20h_60min",
@@ -16684,10 +16684,10 @@
   "provider": "LongScribe",
   "plan": "Premium Pro",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "14.99",
   "upfront_usd": 14.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "20h_60min",
@@ -17704,10 +17704,10 @@
   "provider": "LongScribe",
   "plan": "Premium",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "9.99",
   "upfront_usd": 9.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "20h_600min",
@@ -17724,10 +17724,10 @@
   "provider": "LongScribe",
   "plan": "Premium Pro",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "14.99",
   "upfront_usd": 14.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "20h_600min",
@@ -18734,10 +18734,10 @@
   "provider": "LongScribe",
   "plan": "Free + one-time top-up",
   "billing": "usage",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "10.00",
   "upfront_usd": 0.0,
-  "reason": "1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
+  "reason": "per-file duration limit not published; 1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
  },
  {
   "scenario": "50h_3min",
@@ -18764,10 +18764,10 @@
   "provider": "LongScribe",
   "plan": "Premium Pro",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "14.99",
   "upfront_usd": 14.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "50h_3min",
@@ -19774,20 +19774,20 @@
   "provider": "LongScribe",
   "plan": "Free + one-time top-up",
   "billing": "usage",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "10.00",
   "upfront_usd": 0.0,
-  "reason": "1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
+  "reason": "per-file duration limit not published; 1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
  },
  {
   "scenario": "50h_15min",
   "provider": "LongScribe",
   "plan": "Premium",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "9.99",
   "upfront_usd": 9.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "50h_15min",
@@ -19804,10 +19804,10 @@
   "provider": "LongScribe",
   "plan": "Premium Pro",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "14.99",
   "upfront_usd": 14.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "50h_15min",
@@ -20814,20 +20814,20 @@
   "provider": "LongScribe",
   "plan": "Free + one-time top-up",
   "billing": "usage",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "10.00",
   "upfront_usd": 0.0,
-  "reason": "1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
+  "reason": "per-file duration limit not published; 1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
  },
  {
   "scenario": "50h_30min",
   "provider": "LongScribe",
   "plan": "Premium",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "9.99",
   "upfront_usd": 9.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "50h_30min",
@@ -20844,10 +20844,10 @@
   "provider": "LongScribe",
   "plan": "Premium Pro",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "14.99",
   "upfront_usd": 14.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "50h_30min",
@@ -21854,20 +21854,20 @@
   "provider": "LongScribe",
   "plan": "Free + one-time top-up",
   "billing": "usage",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "10.00",
   "upfront_usd": 0.0,
-  "reason": "1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
+  "reason": "per-file duration limit not published; 1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
  },
  {
   "scenario": "50h_60min",
   "provider": "LongScribe",
   "plan": "Premium",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "9.99",
   "upfront_usd": 9.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "50h_60min",
@@ -21884,10 +21884,10 @@
   "provider": "LongScribe",
   "plan": "Premium Pro",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "14.99",
   "upfront_usd": 14.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "50h_60min",
@@ -22904,10 +22904,10 @@
   "provider": "LongScribe",
   "plan": "Premium",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "9.99",
   "upfront_usd": 9.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "50h_600min",
@@ -22924,10 +22924,10 @@
   "provider": "LongScribe",
   "plan": "Premium Pro",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "14.99",
   "upfront_usd": 14.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "50h_600min",
@@ -23934,10 +23934,10 @@
   "provider": "LongScribe",
   "plan": "Free + one-time top-up",
   "billing": "usage",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "10.00",
   "upfront_usd": 0.0,
-  "reason": "1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
+  "reason": "per-file duration limit not published; 1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
  },
  {
   "scenario": "100h_3min",
@@ -23964,10 +23964,10 @@
   "provider": "LongScribe",
   "plan": "Premium Pro",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "14.99",
   "upfront_usd": 14.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "100h_3min",
@@ -24974,20 +24974,20 @@
   "provider": "LongScribe",
   "plan": "Free + one-time top-up",
   "billing": "usage",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "10.00",
   "upfront_usd": 0.0,
-  "reason": "1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
+  "reason": "per-file duration limit not published; 1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
  },
  {
   "scenario": "100h_15min",
   "provider": "LongScribe",
   "plan": "Premium",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "19.99",
   "upfront_usd": 9.99,
-  "reason": "includes 1 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued"
+  "reason": "per-file duration limit not published; includes 1 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued"
  },
  {
   "scenario": "100h_15min",
@@ -25004,10 +25004,10 @@
   "provider": "LongScribe",
   "plan": "Premium Pro",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "14.99",
   "upfront_usd": 14.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "100h_15min",
@@ -26014,20 +26014,20 @@
   "provider": "LongScribe",
   "plan": "Free + one-time top-up",
   "billing": "usage",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "10.00",
   "upfront_usd": 0.0,
-  "reason": "1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
+  "reason": "per-file duration limit not published; 1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
  },
  {
   "scenario": "100h_30min",
   "provider": "LongScribe",
   "plan": "Premium",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "19.99",
   "upfront_usd": 9.99,
-  "reason": "includes 1 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued"
+  "reason": "per-file duration limit not published; includes 1 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued"
  },
  {
   "scenario": "100h_30min",
@@ -26044,10 +26044,10 @@
   "provider": "LongScribe",
   "plan": "Premium Pro",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "14.99",
   "upfront_usd": 14.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "100h_30min",
@@ -27054,20 +27054,20 @@
   "provider": "LongScribe",
   "plan": "Free + one-time top-up",
   "billing": "usage",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "10.00",
   "upfront_usd": 0.0,
-  "reason": "1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
+  "reason": "per-file duration limit not published; 1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
  },
  {
   "scenario": "100h_60min",
   "provider": "LongScribe",
   "plan": "Premium",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "19.99",
   "upfront_usd": 9.99,
-  "reason": "includes 1 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued"
+  "reason": "per-file duration limit not published; includes 1 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued"
  },
  {
   "scenario": "100h_60min",
@@ -27084,10 +27084,10 @@
   "provider": "LongScribe",
   "plan": "Premium Pro",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "14.99",
   "upfront_usd": 14.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "100h_60min",
@@ -28104,10 +28104,10 @@
   "provider": "LongScribe",
   "plan": "Premium",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "19.99",
   "upfront_usd": 9.99,
-  "reason": "includes 1 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued"
+  "reason": "per-file duration limit not published; includes 1 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued"
  },
  {
   "scenario": "100h_600min",
@@ -28124,10 +28124,10 @@
   "provider": "LongScribe",
   "plan": "Premium Pro",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "14.99",
   "upfront_usd": 14.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "100h_600min",
@@ -29134,10 +29134,10 @@
   "provider": "LongScribe",
   "plan": "Free + one-time top-up",
   "billing": "usage",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "10.00",
   "upfront_usd": 0.0,
-  "reason": "1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
+  "reason": "per-file duration limit not published; 1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
  },
  {
   "scenario": "156h_3min",
@@ -30174,10 +30174,10 @@
   "provider": "LongScribe",
   "plan": "Free + one-time top-up",
   "billing": "usage",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "10.00",
   "upfront_usd": 0.0,
-  "reason": "1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
+  "reason": "per-file duration limit not published; 1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
  },
  {
   "scenario": "156h_15min",
@@ -30204,10 +30204,10 @@
   "provider": "LongScribe",
   "plan": "Premium Pro",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "14.99",
   "upfront_usd": 14.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "156h_15min",
@@ -31214,20 +31214,20 @@
   "provider": "LongScribe",
   "plan": "Free + one-time top-up",
   "billing": "usage",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "10.00",
   "upfront_usd": 0.0,
-  "reason": "1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
+  "reason": "per-file duration limit not published; 1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
  },
  {
   "scenario": "156h_30min",
   "provider": "LongScribe",
   "plan": "Premium",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "19.99",
   "upfront_usd": 9.99,
-  "reason": "includes 1 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued"
+  "reason": "per-file duration limit not published; includes 1 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued"
  },
  {
   "scenario": "156h_30min",
@@ -31244,10 +31244,10 @@
   "provider": "LongScribe",
   "plan": "Premium Pro",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "14.99",
   "upfront_usd": 14.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "156h_30min",
@@ -32254,20 +32254,20 @@
   "provider": "LongScribe",
   "plan": "Free + one-time top-up",
   "billing": "usage",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "10.00",
   "upfront_usd": 0.0,
-  "reason": "1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
+  "reason": "per-file duration limit not published; 1 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
  },
  {
   "scenario": "156h_60min",
   "provider": "LongScribe",
   "plan": "Premium",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "19.99",
   "upfront_usd": 9.99,
-  "reason": "includes 1 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued"
+  "reason": "per-file duration limit not published; includes 1 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued"
  },
  {
   "scenario": "156h_60min",
@@ -32284,10 +32284,10 @@
   "provider": "LongScribe",
   "plan": "Premium Pro",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "14.99",
   "upfront_usd": 14.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "156h_60min",
@@ -33304,10 +33304,10 @@
   "provider": "LongScribe",
   "plan": "Premium",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "19.99",
   "upfront_usd": 9.99,
-  "reason": "includes 1 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued"
+  "reason": "per-file duration limit not published; includes 1 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued"
  },
  {
   "scenario": "156h_180min",
@@ -33324,10 +33324,10 @@
   "provider": "LongScribe",
   "plan": "Premium Pro",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "14.99",
   "upfront_usd": 14.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "156h_180min",
@@ -34344,10 +34344,10 @@
   "provider": "LongScribe",
   "plan": "Premium",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "19.99",
   "upfront_usd": 9.99,
-  "reason": "includes 1 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued"
+  "reason": "per-file duration limit not published; includes 1 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued"
  },
  {
   "scenario": "156h_360min",
@@ -34364,10 +34364,10 @@
   "provider": "LongScribe",
   "plan": "Premium Pro",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "14.99",
   "upfront_usd": 14.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "156h_360min",
@@ -35374,10 +35374,10 @@
   "provider": "LongScribe",
   "plan": "Free + one-time top-up",
   "billing": "usage",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "20.00",
   "upfront_usd": 0.0,
-  "reason": "2 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
+  "reason": "per-file duration limit not published; 2 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
  },
  {
   "scenario": "300h_3min",
@@ -36414,10 +36414,10 @@
   "provider": "LongScribe",
   "plan": "Free + one-time top-up",
   "billing": "usage",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "20.00",
   "upfront_usd": 0.0,
-  "reason": "2 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
+  "reason": "per-file duration limit not published; 2 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
  },
  {
   "scenario": "300h_15min",
@@ -36444,10 +36444,10 @@
   "provider": "LongScribe",
   "plan": "Premium Pro",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "14.99",
   "upfront_usd": 14.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "300h_15min",
@@ -37454,10 +37454,10 @@
   "provider": "LongScribe",
   "plan": "Free + one-time top-up",
   "billing": "usage",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "20.00",
   "upfront_usd": 0.0,
-  "reason": "2 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
+  "reason": "per-file duration limit not published; 2 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
  },
  {
   "scenario": "300h_30min",
@@ -37484,10 +37484,10 @@
   "provider": "LongScribe",
   "plan": "Premium Pro",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "14.99",
   "upfront_usd": 14.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "300h_30min",
@@ -38494,20 +38494,20 @@
   "provider": "LongScribe",
   "plan": "Free + one-time top-up",
   "billing": "usage",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "20.00",
   "upfront_usd": 0.0,
-  "reason": "2 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
+  "reason": "per-file duration limit not published; 2 pack(s) bought this month; unused minutes carry over but are not valued (first-month cash outlay)"
  },
  {
   "scenario": "300h_60min",
   "provider": "LongScribe",
   "plan": "Premium",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "29.99",
   "upfront_usd": 9.99,
-  "reason": "includes 2 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued"
+  "reason": "per-file duration limit not published; includes 2 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued"
  },
  {
   "scenario": "300h_60min",
@@ -38524,10 +38524,10 @@
   "provider": "LongScribe",
   "plan": "Premium Pro",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "14.99",
   "upfront_usd": 14.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "300h_60min",
@@ -39544,10 +39544,10 @@
   "provider": "LongScribe",
   "plan": "Premium",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "29.99",
   "upfront_usd": 9.99,
-  "reason": "includes 2 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued"
+  "reason": "per-file duration limit not published; includes 2 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued"
  },
  {
   "scenario": "300h_180min",
@@ -39564,10 +39564,10 @@
   "provider": "LongScribe",
   "plan": "Premium Pro",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "14.99",
   "upfront_usd": 14.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "300h_180min",
@@ -40584,10 +40584,10 @@
   "provider": "LongScribe",
   "plan": "Premium",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "29.99",
   "upfront_usd": 9.99,
-  "reason": "includes 2 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued"
+  "reason": "per-file duration limit not published; includes 2 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued"
  },
  {
   "scenario": "300h_360min",
@@ -40604,10 +40604,10 @@
   "provider": "LongScribe",
   "plan": "Premium Pro",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "14.99",
   "upfront_usd": 14.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "300h_360min",
@@ -41624,10 +41624,10 @@
   "provider": "LongScribe",
   "plan": "Premium",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "29.99",
   "upfront_usd": 9.99,
-  "reason": "includes 2 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued"
+  "reason": "per-file duration limit not published; includes 2 extra block(s) of 10000 min; top-up bought in the month of need; carried-over minutes not valued"
  },
  {
   "scenario": "300h_600min",
@@ -41644,10 +41644,10 @@
   "provider": "LongScribe",
   "plan": "Premium Pro",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "14.99",
   "upfront_usd": 14.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "300h_600min",
@@ -42664,10 +42664,10 @@
   "provider": "LongScribe",
   "plan": "Premium",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "9.99",
   "upfront_usd": 9.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "20h_400min",
@@ -42684,10 +42684,10 @@
   "provider": "LongScribe",
   "plan": "Premium Pro",
   "billing": "monthly",
-  "status": "estimate",
+  "status": "estimate_open_limits",
   "modeled_monthly_usd": "14.99",
   "upfront_usd": 14.99,
-  "reason": ""
+  "reason": "per-file duration limit not published"
  },
  {
   "scenario": "20h_400min",

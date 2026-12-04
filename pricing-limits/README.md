@@ -3,7 +3,7 @@
 Published list prices and usage limits of **104 plan and billing variants of 22 AI transcription
 products**, evaluated with a deterministic cost model on **42 monthly saved-file workloads**
 (1 to 300 hours a month) — **4,368 plan × workload results**. Prices and limits observed on
-vendor pages on **2026-12-04**. Version **1.1.0**.
+vendor pages on **2026-12-04**. Version **1.2.0**.
 
 Report: https://longscribe.com/research/ai-transcription-pricing-benchmark/
 
@@ -17,14 +17,19 @@ capacity or checkout. Unpublished limits are never treated as unlimited.
 
 ## Results at a glance
 
-`results/summary_no_commitment.csv` and `results/summary_any_billing.csv` give each product's
-lowest modeled monthly cost for seven reference workloads. A dagger in the report (status
-`estimate_open_limits`) means a price exists but a limit relevant to the workload is not published.
+Only **309 of 4,368 results (7.1%) are fully documented**: every limit relevant to the workload is
+published. Since 1.2.0 the summaries come in two kinds:
+
+- `results/summary_documented_*.csv`: each product's lowest **fully documented** monthly cost for
+  seven reference workloads (status `estimate` only).
+- `results/summary_no_commitment.csv`, `results/summary_any_billing.csv`: the same including
+  **conditional** estimates (status `estimate_open_limits`, † in the report), where a price exists
+  but a relevant limit is not published. A conditional figure is not a certain cost.
 
 | Status | Results |
 | --- | --- |
-| estimate (all relevant limits published) | 418 |
-| estimate_open_limits (†) | 2,070 |
+| estimate (all relevant limits published) | 309 |
+| estimate_open_limits (†) | 2,179 |
 | unknown (allowance, cadence, seats or overage not published) | 880 |
 | excluded (a published limit fails) | 883 |
 | separate_tier (LongScribe Accurate / High Accuracy) | 117 |
@@ -43,13 +48,21 @@ lowest modeled monthly cost for seven reference workloads. A dagger in the repor
 | `data/competitor_promotions.csv` | Promotions seen, not used in the baseline |
 | `data/historical_quality.csv` | Earlier public30 WER results, context only, never combined with prices |
 | `results/scenario_results.csv`, `.json` | Every plan × workload result: status, monthly cost, reason |
-| `results/summary_*.csv` | The two summary tables of the report |
+| `results/summary_documented_*.csv` | Summary tables, fully documented estimates only |
+| `results/summary_no_commitment.csv`, `summary_any_billing.csv` | Summary tables including conditional estimates |
+| `results/pack_cost_split.csv` | Pack purchases split into the value of minutes used and minutes left (validity) |
+| `results/pricing_transparency.csv` | Supplementary, post-hoc: published conditions per provider |
+| `evidence/capture_manifest.csv` | One capture per source URL: time (UTC), HTTP status, SHA-256 of raw response and text |
+| `evidence/price_checks.csv` | Every price field checked against the captured source, with a short excerpt |
+| `evidence/browser_checks.csv` | Prices visible only in a browser-rendered page, with time and excerpt |
 | `results/longscribe_intro_offer.csv` | LongScribe first-month offer ($4.99, then $9.99) |
 | `results/longscribe_mode_capacity.csv` | Standard vs Accurate capacity |
 | `results/summary.json` | Counts and version |
 | `scripts/plans.py`, `scripts/build.py` | Model inputs and model |
 | `scripts/audit_independent.py` | Recomputes every gate and cost from the CSVs alone |
 | `scripts/evidence.py` | Writes the evidence ledgers |
+| `scripts/capture_evidence.py` | Captures sources (network) or re-checks prices from local copies (`--offline`) |
+| `scripts/transparency.py` | Builds the supplementary transparency table |
 | `scripts/render_report.py` | Builds `report/index.html` and the calculator data |
 | `report/` | Published page, calculator script and data |
 | `tests/` | Regression tests (pytest) |
@@ -63,6 +76,8 @@ Python 3.10+ standard library; pytest for the tests.
 ```
 python pricing-limits/scripts/evidence.py
 python pricing-limits/scripts/build.py
+python pricing-limits/scripts/capture_evidence.py --offline   # needs the local copies; skip otherwise
+python pricing-limits/scripts/transparency.py
 python pricing-limits/scripts/audit_independent.py
 python pricing-limits/scripts/render_report.py
 python -m pytest -q pricing-limits/tests
@@ -70,14 +85,24 @@ python -m pytest -q pricing-limits/tests
 
 A fresh build reproduces the committed `data/` and `results/` byte for byte (tested).
 
+The local source copies (`evidence-local/`) are third-party pages and are not distributed; the
+manifest's hashes let anyone holding a copy verify it. A capture records what a server returned at
+that time from one location (Poland, no login); it is not evidence of earlier page contents.
+
 ## Cite
 
-LongScribe (2026). *AI Transcription Pricing & Free Limits Benchmark 2026.* Version 1.1.0, prices
-observed 2026-12-04. https://doi.org/10.5281/zenodo.24837336 — report:
+LongScribe (2026). *AI Transcription Pricing & Free Limits Benchmark 2026.* Version 1.2.0, prices
+observed 2026-12-04. All versions: https://doi.org/10.5281/zenodo.24837335 (1.1.0:
+https://doi.org/10.5281/zenodo.24837336) — report:
 https://longscribe.com/research/ai-transcription-pricing-benchmark/ — see
 `CITATION.cff`. Data licence CC BY 4.0; vendor names and trademarks belong to their owners.
 
-## Corrections
+## Corrections and updates
 
-Open an issue with the vendor page that shows a different price or limit. Verified corrections get
-a new version and a changelog entry; earlier versions stay available.
+1. Open an issue with the product, plan, the value you believe is wrong, and the vendor page (URL)
+   that shows it. Vendors can use the same route; no link or reciprocity is asked for.
+2. We re-check the page, record the capture in `evidence/`, and reply in the issue.
+3. A verified change to a price or limit produces a new minor version (data and results rebuilt,
+   changelog entry, new checksums and DOI version). Wording or presentation fixes produce a patch
+   version. Earlier versions, tags and DOIs stay available and are never edited.
+4. A correction is applied only from the vendor's own public page, never from a private message alone.

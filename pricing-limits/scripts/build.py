@@ -16,7 +16,7 @@ from plans import FIELDS, OBSERVED, PLANS
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 RESULTS = ROOT / "results"
-VERSION = "1.1.0"
+VERSION = "1.2.0"
 
 # A file's size is not part of any workload description, but several plans cap
 # size rather than duration. To apply those caps we assume one common format:
@@ -82,7 +82,9 @@ def gate_violations(p: dict, s: dict) -> list[str]:
 def open_limits(p: dict) -> list[str]:
     """Limits that matter for the workload but are not published (or not verified)."""
     out = []
-    if p["max_file_minutes"] is None and p["evidence"] != "own_code_and_production":
+    # Applied to LongScribe too: its lack of a per-file duration cap is known from its own code but
+    # is not stated on its public pages (1.2.0 correction; 1.1.0 exempted code-verified facts).
+    if p["max_file_minutes"] is None:
         out.append("per-file duration limit not published")
     if p["minute_pool"] == "none_published":
         out.append("no published minute cap; fair use and throughput not verified")
@@ -214,27 +216,35 @@ SUMMARY_SCENARIOS = ["1h_30min", "5h_60min", "20h_60min", "20h_400min", "50h_60m
 NO_COMMITMENT = {"free", "monthly", "usage"}
 
 
-def cheapest(results: list[dict], provider: str, scenario: str, allow_annual: bool) -> dict | None:
+def cheapest(results: list[dict], provider: str, scenario: str, allow_annual: bool,
+             statuses: tuple = NUMERIC) -> dict | None:
     rows = [r for r in results if r["provider"] == provider and r["scenario"] == scenario
-            and r["status"] in NUMERIC and (allow_annual or r["billing"] in NO_COMMITMENT)]
+            and r["status"] in statuses and (allow_annual or r["billing"] in NO_COMMITMENT)]
     if not rows:
         return None
     rank = {"estimate": 0, "estimate_open_limits": 1}
     return min(rows, key=lambda r: (D(r["modeled_monthly_usd"]), rank[r["status"]], r["billing"] != "monthly"))
 
 
-def build_summary(results: list[dict], providers: list[str], allow_annual: bool) -> list[dict]:
+def build_summary(results: list[dict], providers: list[str], allow_annual: bool,
+                  statuses: tuple = NUMERIC) -> list[dict]:
+    """Cheapest eligible plan per provider and workload. With statuses=("estimate",) only
+    fully documented estimates count; a provider whose only numeric results depend on an
+    unpublished limit is then shown as "conditional only"."""
     out = []
     for provider in providers:
         row = {"provider": provider}
         for scenario in SUMMARY_SCENARIOS:
-            best = cheapest(results, provider, scenario, allow_annual)
+            best = cheapest(results, provider, scenario, allow_annual, statuses)
             if best is None:
-                statuses = {r["status"] for r in results if r["provider"] == provider and r["scenario"] == scenario}
-                annual_only = cheapest(results, provider, scenario, True) is not None
+                seen = {r["status"] for r in results if r["provider"] == provider and r["scenario"] == scenario}
+                annual_only = cheapest(results, provider, scenario, True, statuses) is not None
+                conditional = cheapest(results, provider, scenario, allow_annual) is not None
                 if annual_only:
                     row[scenario] = "annual billing only"
-                elif statuses <= {"unknown", "separate_tier"}:
+                elif conditional:
+                    row[scenario] = "conditional only"
+                elif seen <= {"unknown", "separate_tier"}:
                     row[scenario] = "not costed"
                 else:
                     row[scenario] = "no eligible plan"
@@ -245,6 +255,53 @@ def build_summary(results: list[dict], providers: list[str], allow_annual: bool)
                 row[f"{scenario}_plan"] = f"{best['plan']} ({best['billing']})"
                 row[f"{scenario}_status"] = best["status"]
         out.append(row)
+    return out
+
+
+def pack_validity(p: dict) -> str:
+    terms = (p["overage_terms"] or "").lower()
+    if "does not expire" in terms:
+        return "no expiry"
+    if "valid 90 days" in terms:
+        return "90 days"
+    return "not published"
+
+
+def pack_cost_split(plans: list[dict], scenarios: list[dict], results: list[dict]) -> list[dict]:
+    """For plans sold in whole blocks (packs), separate this month's purchase from the value of
+    the minutes actually used. The modeled cost elsewhere is the purchase (cash outlay); the
+    consumed value prices only the used minutes at the pack's per-minute rate. Unused minutes
+    carry over only where the vendor says so; their later use is not modeled."""
+    by_key = {(r["scenario"], r["provider"], r["plan"], r["billing"]): r for r in results}
+    out = []
+    for p in plans:
+        if p["overage_rounding"] != "whole_block" or not p["overage_block_minutes"]:
+            continue
+        for s in scenarios:
+            r = by_key[(s["scenario"], p["provider"], p["plan"], p["billing"])]
+            if r["modeled_monthly_usd"] is None:
+                continue
+            demand = s["minutes"] * (ACCURATE_MULTIPLIER if "Accurate" in p["plan"] else 1)
+            total = demand * 12 if p["quota_period"] == "year" else demand
+            excess = max(0, total - (p["quota_minutes"] or 0))
+            block = p["overage_block_minutes"]
+            if is_ls(p, "Free + one-time top-up") and s["files"] > 3:
+                blocks = max(1, math.ceil(excess / block))  # a positive balance lifts the 3-recording cap
+            elif excess:
+                blocks = math.ceil(excess / block)
+            else:
+                continue
+            per_minute = D(p["overage_block_usd"]) / D(block)
+            purchase = D(r["modeled_monthly_usd"])
+            unused_value = D(blocks * block - excess) * per_minute
+            if p["quota_period"] == "year":
+                unused_value = unused_value / 12
+            out.append(dict(
+                scenario=s["scenario"], provider=p["provider"], plan=p["plan"], billing=p["billing"],
+                status=r["status"], purchase_this_month_usd=money(purchase),
+                consumed_value_usd=money(purchase - unused_value), pack_minutes_bought=blocks * block,
+                pack_minutes_used=excess, unused_pack_minutes=blocks * block - excess,
+                unused_minutes_validity=pack_validity(p)))
     return out
 
 
@@ -328,6 +385,12 @@ def main() -> None:
     providers = sorted({p["provider"] for p in plans}, key=str.lower)
     write_csv(RESULTS / "summary_no_commitment.csv", build_summary(results, providers, allow_annual=False))
     write_csv(RESULTS / "summary_any_billing.csv", build_summary(results, providers, allow_annual=True))
+    documented = ("estimate",)
+    write_csv(RESULTS / "summary_documented_no_commitment.csv",
+              build_summary(results, providers, allow_annual=False, statuses=documented))
+    write_csv(RESULTS / "summary_documented_any_billing.csv",
+              build_summary(results, providers, allow_annual=True, statuses=documented))
+    write_csv(RESULTS / "pack_cost_split.csv", pack_cost_split(plans, scenarios, results))
 
     promo = promotions(results)
     write_csv(RESULTS / "longscribe_intro_offer.csv", promo)

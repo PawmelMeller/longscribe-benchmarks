@@ -8,6 +8,7 @@
   var lenSel = document.getElementById("calc-length");
   var annual = document.getElementById("calc-annual");
   var showAll = document.getElementById("calc-all");
+  var documented = document.getElementById("calc-documented");
   var out = document.querySelector("#calc-out tbody");
   var wrap = document.getElementById("calc-wrap");
   var summary = document.getElementById("calc-summary");
@@ -43,6 +44,7 @@
     var rows = data.results[sc.id].filter(function (r) {
       var p = data.plans[r[0]];
       if (!annual.checked && (p.billing === "annual" || p.billing === "unresolved")) return false;
+      if (documented.checked) return r[1] === 0;
       return showAll.checked || r[1] <= 1;
     });
     rows.sort(function (a, b) {
@@ -65,8 +67,10 @@
       out.appendChild(tr);
     });
     var numeric = data.results[sc.id].filter(function (r) { return r[1] <= 1; }).length;
+    var full = data.results[sc.id].filter(function (r) { return r[1] === 0; }).length;
     summary.textContent = sc.files + " files of " + sc.file_minutes + " minutes (" + h + " h) per month: " +
-      numeric + " of " + data.plans.length + " plan variants have a numeric estimate; showing " + rows.length +
+      numeric + " of " + data.plans.length + " plan variants have a numeric estimate, " + full +
+      " of them fully documented (the rest are conditional, marked †); showing " + rows.length +
       ". Prices observed " + data.observed + ", model " + data.version + ".";
     wrap.hidden = false;
   }
@@ -76,7 +80,7 @@
     fillLengths();
     render();
     hoursSel.addEventListener("change", function () { fillLengths(); render(); });
-    [lenSel, annual, showAll].forEach(function (el) { el.addEventListener("change", render); });
+    [lenSel, annual, showAll, documented].forEach(function (el) { el.addEventListener("change", render); });
   }).catch(function () {
     summary.textContent = "The calculator data could not be loaded; use the tables above or scenario_results.csv.";
   });

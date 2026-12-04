@@ -1,0 +1,11 @@
+provider,plan,billing,field,value_usd,url,checked_at_utc,how,excerpt
+TurboScribe,Unlimited,monthly,monthly_usd,20.0,https://turboscribe.ai/pricing,2026-12-04T18:52:50Z,"Chrome, existing free account; served as /pl/pricing with USD prices; Monthly toggle","Nielimitowany 20 USD / miesiąc 20 USD naliczane miesięcznie"
+TurboScribe,Unlimited,monthly,upfront_usd,20.0,https://turboscribe.ai/pricing,2026-12-04T18:52:50Z,"Chrome, existing free account; served as /pl/pricing with USD prices; Monthly toggle","20 USD naliczane miesięcznie"
+TurboScribe,Unlimited,annual,monthly_usd,10.0,https://turboscribe.ai/pricing,2026-12-04T18:52:37Z,"Chrome, existing free account; served as /pl/pricing with USD prices; Annual toggle (default)","TurboScribe Nielimitowany 10 USD / miesiąc 120 USD naliczane rocznie"
+TurboScribe,Unlimited,annual,upfront_usd,120.0,https://turboscribe.ai/pricing,2026-12-04T18:52:37Z,"Chrome, existing free account; served as /pl/pricing with USD prices; Annual toggle (default)","120 USD naliczane rocznie"
+Notta,Pro,monthly,monthly_usd,13.49,https://www.notta.ai/en/pricing,2026-12-04T18:53:00Z,"Chrome, Monthly toggle; Polish locale prints a decimal comma","For professionals who want more minutes and features $13,49 USD/month Billed monthly"
+Notta,Pro,monthly,upfront_usd,13.49,https://www.notta.ai/en/pricing,2026-12-04T18:53:00Z,"Chrome, Monthly toggle; Polish locale prints a decimal comma","$13,49 USD/month Billed monthly"
+Notta,Business,monthly,monthly_usd,27.99,https://www.notta.ai/en/pricing,2026-12-04T18:53:00Z,"Chrome, Monthly toggle; Polish locale prints a decimal comma","For teams that need collaboration and administration features $27,99 USD/month Billed monthly"
+Notta,Business,monthly,upfront_usd,27.99,https://www.notta.ai/en/pricing,2026-12-04T18:53:00Z,"Chrome, Monthly toggle; Polish locale prints a decimal comma","$27,99 USD/month Billed monthly"
+Otter,Pro,monthly,monthly_usd,16.99,https://otter.ai/pricing,2026-12-04T18:53:11Z,"Chrome, Monthly tab","Pro For individuals and small teams $16.99 /user/month"
+Otter,Pro,monthly,upfront_usd,16.99,https://otter.ai/pricing,2026-12-04T18:53:11Z,"Chrome, Monthly tab","$16.99 /user/month"

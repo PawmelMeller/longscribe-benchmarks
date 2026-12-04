@@ -67,7 +67,7 @@ def test_longscribe_entitlements_from_code():
     assert ev("LongScribe", "Premium", "monthly", "20h_400min")["cost"] == Decimal("9.99")  # 2 GiB chunked upload
     # PR 1675: a positive top-up balance lifts the free 3-recordings cap.
     r = ev("LongScribe", "Free + one-time top-up", "usage", "20h_60min")
-    assert (r["status"], r["cost"]) == ("estimate", Decimal("10.00"))
+    assert (r["status"], r["cost"]) == ("estimate_open_limits", Decimal("10.00"))  # per-file duration cap not published
     assert ev("LongScribe", "Free + one-time top-up", "usage", "100h_60min")["cost"] == Decimal("10.00")
     assert ev("LongScribe", "Free + one-time top-up", "usage", "300h_60min")["cost"] == Decimal("20.00")
     assert ev("LongScribe", "Free + one-time top-up", "usage", "20h_400min")["status"] == "excluded"  # 90 MB
