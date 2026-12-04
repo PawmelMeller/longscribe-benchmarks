@@ -1,6 +1,7 @@
 # YouTube Transcription Tools Benchmark: prospective wave 2 design
 
-Status: **registered design, not started.** Registered by the commit that adds this file to the public repository (its commit date is the
+Status: **registered design, not started; amended 2026-12-05 (amendment 1, section 12), before any wave 2
+video was selected.** Where amendment 1 and an earlier section differ, amendment 1 applies. Registered by the commit that adds this file to the public repository (its commit date is the
 registration date), before
 any wave 2 video is selected, uploaded or run. It extends the existing benchmark
 (https://longscribe.com/research/youtube-transcription-tools-benchmark/); it is not a new benchmark and gets no new
@@ -135,4 +136,60 @@ Inputs and scripts: `youtube-tools/scripts/` (wave 1 pipeline), `extensions-2026
 
 ## 12. Amendments
 
-None.
+### Amendment 1 (2026-12-05, before any selection, upload or run)
+
+Registered after a feasibility audit (`WAVE2_FEASIBILITY_2026-12-05.md`, `scripts/wave2_feasibility.py`; counts
+only, no speaker or sentence was ranked or chosen) showed that sections 2 and 5 cannot be carried out as written.
+No wave 2 output exists. Original text above is kept for the record.
+
+**A1.1 R-EN core videos (replaces "12 videos of about 10 minutes" for R-EN).** LibriSpeech test-clean and
+test-other have 73 speakers; 59 were used in wave 1 or public30; 14 remain, 13 of them with at least 8 minutes
+(longest 10.31 min). Each R-EN core video is **all test utterances of one remaining speaker with at least 8.0
+minutes, in corpus order** (8.0 to 10.3 minutes; no trimming). The 6 R-EN core speakers are the first 6 eligible
+speakers by the section 2 hash rank. Reserves: the next eligible speakers by rank.
+
+**A1.2 Long set (replaces the 3 single-speaker 30-35 minute videos).** No LibriSpeech test speaker has 30 minutes,
+so single-speaker long videos are impossible. The long set becomes **at most one multi-speaker video**: the speakers
+left after A1.1 and its reserves (two), in hash-rank order, each speaker's utterances in corpus order, concatenated
+until the total first reaches 30:00 and trimmed at the last utterance boundary before 35:00. If the remaining
+speakers give less than 30:00, there is no long set; this is recorded, not filled from another source. The long
+video is multi-speaker, so it is a functional and per-video WER description only, never a statistical unit.
+
+**A1.3 Non-English strata (replaces FLEURS for F-ES, F-PL, F-DE).** FLEURS cannot serve: (a) its metadata has no
+speaker id (columns: id, file, raw and normalized text, phonemes, samples, gender), so one-video-per-speaker and
+speaker independence cannot be shown; (b) only 10 test sentence ids per language are unused by free-tools Tests A,
+C and EXT, and module S uses them as its control files; (c) all 150 dev sentence ids were used in wave 1. Candidate
+replacement: the **Multilingual LibriSpeech (MLS) test split** for Spanish, Polish and German (read audiobooks,
+speaker ids in the metadata). Before any selection, feasibility check F-2 is committed: the licence text shipped
+with the downloaded archives, the per-speaker minutes in each test split and the speakers with at least 8.0
+minutes. Selection then follows A1.1 per language (2 videos each, one speaker per video, all of the speaker's test
+utterances in corpus order, trimmed at the last utterance boundary before 10:30). If a language has fewer than 2
+eligible speakers, or the licence does not permit public videos and per-video error counts, that stratum shrinks
+or is dropped and the change is recorded before selection; no other corpus is substituted after F-2. MLS training
+data are public and widely used; the test split is public since 2020; products may have trained on either. Stated,
+not testable.
+
+**A1.4 Products with a 30-minute file limit (replaces "cut at 30:00 is recorded as partial").** As for wave R c05
+(1,801.26 s), a video longer than a product's documented per-file limit is **not uploaded to that product**. The
+cell is listed in `wave2/unattempted.csv` with reason `exceeds_file_limit`, is never a failure and is never
+replaced by a trimmed version. TurboScribe Free (30 minutes per file) gets no long-set cell; the same applies to any
+product whose limit, read on the start day, is below the video length.
+
+**A1.5 Statistical plan (makes section 8 exact).**
+- Unit: one core video. With A1.1 and A1.3 every core video is one speaker, and no speaker appears in two videos,
+  so videos are the independent units under the sign-flip null; utterances inside a video are not units.
+- Statistic: for a pair (a, b) and the common completed videos i, d_i = errors_a,i - errors_b,i (N1 S+D+I); the
+  observed statistic is |sum d_i|, whose sign and size equal the micro-WER difference times the summed reference
+  words. Null: each d_i is symmetric about 0 (sign exchangeability). Videos with d_i = 0 drop out; exact
+  enumeration of all 2^k sign vectors for k <= 20 nonzero videos; the two-sided p counts both tails, so the
+  smallest attainable p is 2/2^k (`youtube-tools/tests/test_wave2_plan_math.py`).
+- Families for Holm (0.05): **F1** = all pairs among the URL products that complete every core video with no
+  caption track (planned: TurboScribe, TubeTranscript.io, Recall; m = 3 pairs; a pair can pass only if k >= 7,
+  since 2/2^7 = 0.0156 <= 0.05/3). whisper.cpp (file path) is a reference row, outside F1. **F2** = LongScribe
+  against each F1 product on LongScribe's videos (m = number of F1 products; with 9 videos the smallest p is
+  0.0039). YouTubeTranscript.dev (4 videos) is descriptive only: 2/2^4 = 0.125 cannot pass. Families are fixed
+  here; a product that drops out shrinks its family, which is recorded.
+- Decision words as in section 8 (all of N1, N2, N3 agree in sign; otherwise "not distinguishable"); leave-one-
+  video-out on every reported difference.
+
+**A1.6 Module S is unchanged.** This amendment does not touch addendum S, its queue, files or embargo.
