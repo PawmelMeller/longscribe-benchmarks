@@ -1,6 +1,8 @@
-# December 2026 wave R: aggregate results
+# December 2026 wave R: aggregate results (version 1.0.1)
 
-LongScribe designed, funds and publishes these benchmarks and is a tested product. This is a vendor study, not an independent evaluation. These results are a separate period and do not replace or pool historical results. Wave S is still collecting and is not included or scored.
+Correction from 1.0.0: the repeat flag remains separate from the variant; Buzz Test B repeats now retain their primary/tiny and controlled/small configurations. Other repeats retain their recorded primary/controlled variant when available; `unspecified` means no such variant was recorded. Clarifies that the c05 omission was the planned TurboScribe test. Scores and historical files are unchanged.
+
+LongScribe designed, funds and publishes these benchmarks and is a tested product. This is a vendor study, not an independent evaluation. These results are a separate period and do not replace or pool historical results. As of December 4, 2026, module S is still collecting and is not included or scored.
 
 `free-tools-public30-aggregate.json` contains 47 records: 46 scored and one unscored hash-only repeat. Results are descriptive, one observation per product and cell. `repeat` rows are not pooled or used for pairwise comparisons; byte-identical exports of repeated uploads count as one observation and may reflect caching or deterministic decoding. Trial results carry `existing_trial` and are separate from free and local-free plans. `status` preserves the recorded outcome; `partial_by_deletion_rule` separately flags N1 deletion share above 20% under section 1.3, even where an export was recorded as completed. Missing cells and restrictions are listed below.
 
@@ -10,7 +12,7 @@ Collection and scoring deviated from the pre-specified order: runs were scored a
 
 TurboScribe's EXT English output omitted a middle passage; Riverside EXT English output also omitted substantial portions. Both are retained without quality-based retry. Product formatting, timestamps, labels and promotional lines can affect WER; compare all normalization columns and deletion share, not just one number. Local controlled settings and trials do not represent a service's Free plan.
 
-`youtube-caption-aggregate.json` is one automatic-caption extraction, not an audio-ASR comparison. One credit was charged; seven planned caption-path cells were not attempted because no credits remained. YouTube c05 was not attempted because 1801.26 s exceeded the frozen <=30-minute condition. Recall had no unfilled core cell. Sonix trial ES/PL were outside the queue; Otter trial credits were exhausted. LongScribe Free's three later runs were deferred until renewal; Notta's Free export remained locked. Unattempted cells are not failures.
+`youtube-caption-aggregate.json` is one automatic-caption extraction, not an audio-ASR comparison. One credit was charged; seven planned caption-path cells were not attempted because no credits remained. The planned TurboScribe wave R c05 run was not attempted because 1801.26 s exceeded its frozen <=30-minute condition. Recall had no unfilled core cell. Sonix trial ES/PL were outside the queue; Otter trial credits were exhausted. LongScribe Free's three later runs were deferred until renewal; Notta's Free export remained locked. Unattempted cells are not failures.
 
 Data are aggregate counts only. This package excludes audio, references, vendor transcripts, account information and credentials; therefore it does not by itself permit independent rescoring. The independently reproducible scoring check was performed against private stored inputs; those inputs are not included because rights and privacy for the combined meeting audio and transcript exports have not been established. Source corpora retain their own licenses. Aggregate results and documentation follow this repository's CC BY 4.0 license.
 
