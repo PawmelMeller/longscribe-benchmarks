@@ -3,7 +3,7 @@
 Published list prices and usage limits of **104 plan and billing variants of 22 AI transcription
 products**, evaluated with a deterministic cost model on **42 monthly saved-file workloads**
 (1 to 300 hours a month) — **4,368 plan × workload results**. Prices and limits observed on
-vendor pages on **2026-12-04**. Version **1.4.1**.
+vendor pages on **2026-12-04**. Version **1.4.2**.
 
 Report: https://longscribe.com/research/ai-transcription-pricing-benchmark/
 
@@ -79,7 +79,7 @@ published. Since 1.2.0 the summaries come in two kinds:
 | `scripts/check_limits.py` | Checks limits and tax statements against the local source copies |
 | `scripts/archive_sources.py` | Saves every source URL to the Internet Archive |
 | `scripts/sensitivity.py`, `scripts/twelve_months.py` | Sensitivity analysis and twelve-month view |
-| `scripts/attribution_audit.py` | Plan-attribution audit (needs the local copies) |
+| `scripts/attribution_audit.py`, `scripts/plan_names.py` | Plan-attribution audit (needs the local copies); plan-name matching shared with the evidence checks |
 | `scripts/robustness.py`, `scripts/replication_compare.py` | Robustness grid and variants; replication comparison |
 | `scripts/check_page.py` | Static checks of the rendered report |
 | `scripts/render_report.py` | Builds `report/index.html` and the calculator data |
@@ -121,9 +121,9 @@ that time from one location (Poland, no login); it is not evidence of earlier pa
 
 ## Cite
 
-LongScribe (2026). *AI Transcription Pricing & Free Limits Benchmark 2026.* Version 1.4.1, prices
-observed 2026-12-04. https://doi.org/10.5281/zenodo.24845689 (all versions:
-https://doi.org/10.5281/zenodo.24837335; 1.4.0:
+LongScribe (2026). *AI Transcription Pricing & Free Limits Benchmark 2026.* Version 1.4.2, prices
+observed 2026-12-04. All versions: https://doi.org/10.5281/zenodo.24837335 (1.4.1:
+https://doi.org/10.5281/zenodo.24845689; 1.4.0:
 https://doi.org/10.5281/zenodo.24844610; 1.3.0:
 https://doi.org/10.5281/zenodo.24844108; 1.2.0:
 https://doi.org/10.5281/zenodo.24842629; 1.1.0: https://doi.org/10.5281/zenodo.24837336) — report:

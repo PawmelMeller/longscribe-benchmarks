@@ -25,11 +25,11 @@ import re
 from decimal import Decimal
 from pathlib import Path
 
-from capture_evidence import price_patterns
+from capture_evidence import is_pack_price, price_patterns
 from check_limits import CONTEXT, load_texts, patterns
+from plan_names import WINDOW, aliases, nearest_plan, provider_names  # noqa: F401
 
 ROOT = Path(__file__).resolve().parents[1]
-WINDOW = 1500
 # Values not checked in the static HTML. Rendered-page and archive confirmations were recorded with
 # an excerpt that names the plan (evidence/browser_checks.csv; reviewed in 1.4.0); derived values
 # are arithmetic on a checked printed value; own_code values have no public source to attribute.
@@ -42,38 +42,11 @@ NOT_TEXT = {
 }
 
 
-def aliases(plan: str) -> list[str]:
-    base = re.sub(r"\s*\(.*?\)", "", plan).strip()
-    names = {plan, base}
-    if base.startswith("Bulk "):
-        names.add(base.replace("Bulk ", "").replace("h", " hours"))
-    if base == "Free + one-time top-up":
-        names = {"top-up", "top up", "Top-up"}
-    return sorted(n for n in names if n)
-
-
-def nearest_plan(text: str, pos: int, plan_names: dict[str, list[str]]) -> str | None:
-    """The plan whose name occurs closest before pos (longest name wins at equal position)."""
-    start = max(0, pos - WINDOW)
-    best = None
-    for plan, names in plan_names.items():
-        for name in names:
-            flags = re.I if "hours" in name else 0
-            # A name that starts exactly at the value ("100 Hours $60") counts as before it.
-            for m in re.finditer(r"(?<![A-Za-z])" + re.escape(name) + r"(?![A-Za-z+])", text[start:pos + 40], flags):
-                if m.start() > pos - start:
-                    continue
-                key = (m.start(), len(name))
-                if best is None or key > best[0]:
-                    best = (key, plan)
-    return best[1] if best else None
-
-
 def occurrences(text: str, row: dict, plan: dict) -> list[int]:
     field = row["field"]
     if field in ("monthly_usd", "upfront_usd"):
         pats = price_patterns(row["value_usd"])
-        return [m.start() for p in pats for m in re.finditer(p, text)]
+        return [m.start() for p in pats for m in re.finditer(p, text) if not is_pack_price(text, m)]
     out = []
     for pat in patterns(field, row["value"], plan):
         for m in re.finditer(pat, text, re.I):
@@ -83,13 +56,27 @@ def occurrences(text: str, row: dict, plan: dict) -> list[int]:
     return out
 
 
+def excerpt_plan(text: str, excerpt: str, occ: list[int], plan_names: dict) -> list[str]:
+    """The plan printed nearest before the value inside the recorded excerpt (1.4.2). The value sits
+    about 45 characters into the excerpt, so the occurrence closest to that point is the matched one.
+    Where the same excerpt text is printed several times (one card per plan), the copy printed for
+    the given plans is reported: the recorded text is evidence for each copy."""
+    found = []
+    start = text.find(excerpt)
+    while start >= 0 and excerpt:
+        inside = [o for o in occ if start <= o < start + len(excerpt)]
+        if inside:
+            pos = min(inside, key=lambda o: abs(o - (start + 45)))
+            found.append(nearest_plan(text, pos, plan_names) or "")
+        start = text.find(excerpt, start + 1)
+    return found
+
+
 def main() -> None:
     texts = load_texts()
     plans = list(csv.DictReader((ROOT / "data" / "plans.csv").open(encoding="utf-8")))
     by_key = {(p["provider"], p["plan"], p["billing"]): p for p in plans}
-    names: dict[str, dict[str, list[str]]] = {}
-    for p in plans:
-        names.setdefault(p["provider"], {})[p["plan"]] = aliases(p["plan"])
+    names = provider_names(plans)
     review_path = ROOT / "evidence" / "attribution_review.csv"
     review = {}
     if review_path.exists():
@@ -101,7 +88,8 @@ def main() -> None:
     for kind, r in sources:
         value = r.get("value_usd") or r.get("value")
         out = dict(kind=kind, provider=r["provider"], plan=r["plan"], billing=r["billing"], field=r["field"],
-                   value=value, check_result=r["result"], automatic="", nearest_plan_name="", review_verdict="",
+                   value=value, check_result=r["result"], automatic="", nearest_plan_name="", excerpt_plan="",
+                   review_verdict="",
                    review_note="", final="")
         if r["result"] != "found":
             out["automatic"] = "not_text_checked"
@@ -109,7 +97,10 @@ def main() -> None:
         else:
             text = texts[r["checked_url"]]
             p = by_key[(r["provider"], r["plan"], r["billing"])]
-            near = [nearest_plan(text, pos, names[r["provider"]]) for pos in occurrences(text, r, p)]
+            occ = occurrences(text, r, p)
+            near = [nearest_plan(text, pos, names[r["provider"]]) for pos in occ]
+            copies = excerpt_plan(text, r["excerpt"], occ, names[r["provider"]])
+            out["excerpt_plan"] = r["plan"] if r["plan"] in copies else (copies[0] if copies else "")
             if r["plan"] in near:
                 out["automatic"], out["nearest_plan_name"] = "same_plan", r["plan"]
                 out["final"] = "attributed"

@@ -25,6 +25,7 @@ from decimal import Decimal
 from pathlib import Path
 
 from capture_evidence import price_patterns
+from plan_names import pick, provider_names
 
 ROOT = Path(__file__).resolve().parents[1]
 FIELDS = ("quota_minutes", "max_file_minutes", "max_file_mb", "files_month", "files_day", "files_lifetime",
@@ -34,7 +35,11 @@ MINUTE_UNIT = r"[^\d.$]{0,40}?\b(?:min|mins|minutes|minute)\b"
 HOUR_UNIT = r"[^\d.$]{0,40}?\b(?:h|hr|hrs|hour|hours)\b"
 PER_MINUTE = r"(?:per\s+(?:audio\s+)?minute|/\s?min\b|/\s?minute)"
 PER_HOUR = r"(?:per\s+(?:additional\s+)?hour|/\s?hr\b|/\s?hour)"
-FILE_UNIT = r"[^.\d]{0,30}?\b(?:files?|recordings?|uploads?|transcriptions?|videos?|audios?|imports?|transcripts?)\b"
+FILE_WORD = r"\b(?:files?|recordings?|uploads?|transcriptions?|videos?|audios?|imports?|transcripts?)\b"
+FILE_UNIT = r"[^.\d]{0,30}?" + FILE_WORD
+# "Transcriptions per month: 50" (label, colon, number) is tried first, so the number is not read as the
+# count of the label printed before it ("AI chats per month: 50 Transcriptions per month: 50") (1.4.2).
+FILE_LABEL_FIRST = FILE_WORD + r"[^.\d:]{0,30}?:\s?"
 
 
 def number_forms(n: int) -> list[str]:
@@ -87,7 +92,7 @@ def patterns(field: str, value: str, p: dict) -> list[str]:
             return [pp + r"\s?" + PER_HOUR for pp in prices]
         return [pp + r"[^\d$]{0,12}" + num_re(number_forms(n)) + MINUTE_UNIT for pp in prices]
     if field in ("files_month", "files_day", "files_lifetime"):
-        return [num_re(number_forms(n)) + FILE_UNIT]
+        return [FILE_LABEL_FIRST + num_re(number_forms(n)), num_re(number_forms(n)) + FILE_UNIT]
     out = [num_re(number_forms(n)) + MINUTE_UNIT]
     if n % 60 == 0:
         out.append(num_re(number_forms(n // 60)) + HOUR_UNIT)
@@ -97,14 +102,17 @@ def patterns(field: str, value: str, p: dict) -> list[str]:
     return out
 
 
-def find(text: str, field: str, value: str, p: dict):
+def find(text: str, field: str, value: str, p: dict, names: dict | None = None):
+    """A qualifying match, in pattern order: the first one printed for the row's own plan if there is
+    one (1.4.2), else the first match of the first pattern that has one."""
     context = CONTEXT[field]
+    matches = []
     for pat in patterns(field, value, p):
         for m in re.finditer(pat, text, re.I):
             window = text[max(0, m.start() - 60):m.end() + 60]
             if not context or pat.startswith("(?#exact)") or re.search(context, window, re.I):
-                return m
-    return None
+                matches.append(m)
+    return pick(text, matches, p["plan"], names)
 
 
 def load_texts() -> dict[str, str]:
@@ -133,6 +141,7 @@ def main() -> None:
     rows = []
     with (ROOT / "data" / "plans.csv").open(encoding="utf-8") as handle:
         plans = list(csv.DictReader(handle))
+    names = provider_names(plans)
     for p in plans:
         sources = [u for u in (p["source"], p["source_2"]) if u.startswith("https://")]
         for field in FIELDS:
@@ -145,7 +154,7 @@ def main() -> None:
                 if not text:
                     continue
                 result, where = "not_in_static_html", url
-                match = find(text, field, value, p)
+                match = find(text, field, value, p, names[p["provider"]])
                 if match:
                     start, end = max(0, match.start() - 45), min(len(text), match.end() + 45)
                     result, excerpt = "found", text[start:end].strip()
