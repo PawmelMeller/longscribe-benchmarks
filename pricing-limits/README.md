@@ -3,7 +3,7 @@
 Published list prices and usage limits of **104 plan and billing variants of 22 AI transcription
 products**, evaluated with a deterministic cost model on **42 monthly saved-file workloads**
 (1 to 300 hours a month) — **4,368 plan × workload results**. Prices and limits observed on
-vendor pages on **2026-12-04**. Version **1.4.5**.
+vendor pages on **2026-12-04**. Version **1.4.6**.
 
 Report: https://longscribe.com/research/ai-transcription-pricing-benchmark/
 
@@ -121,9 +121,9 @@ that time from one location (Poland, no login); it is not evidence of earlier pa
 
 ## Cite
 
-LongScribe (2026). *AI Transcription Pricing & Free Limits Benchmark 2026.* Version 1.4.5, prices
-observed 2026-12-04. https://doi.org/10.5281/zenodo.24862029 (all versions:
-https://doi.org/10.5281/zenodo.24837335; 1.4.4:
+LongScribe (2026). *AI Transcription Pricing & Free Limits Benchmark 2026.* Version 1.4.6, prices
+observed 2026-12-04. https://doi.org/10.5281/zenodo.24837335 (all versions; 1.4.5:
+https://doi.org/10.5281/zenodo.24862029; 1.4.4:
 https://doi.org/10.5281/zenodo.24861427; 1.4.3:
 https://doi.org/10.5281/zenodo.24848050; 1.4.2:
 https://doi.org/10.5281/zenodo.24846086; 1.4.1:

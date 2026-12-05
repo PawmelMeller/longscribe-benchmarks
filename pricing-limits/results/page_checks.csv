@@ -19,7 +19,7 @@ every linked download is exported,pass,
 downloads carry ?v=<version> (CDN cache),pass,
 JSON-LD parses,pass,
 JSON-LD types,pass,"BreadcrumbList, Dataset, FAQPage, TechArticle"
-Dataset version matches release,pass,1.4.5
+Dataset version matches release,pass,1.4.6
 Dataset license,pass,
 Dataset distribution files exported,pass,20 files
 FAQ answers present,pass,13
