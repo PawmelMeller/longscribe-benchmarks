@@ -23,11 +23,12 @@ DESCRIPTION = ("What 22 AI transcription tools cost for 42 monthly workloads (1-
 PUBLISHED = "2026-12-04"
 REPO = "https://github.com/PawmelMeller/longscribe-benchmarks"
 HF_DATASET = "https://huggingface.co/datasets/LongScribe/ai-transcription-pricing-benchmark-2026"
-RELEASE_TAG = "ai-transcription-pricing-benchmark-2026-v1.4.3"
+RELEASE_TAG = "ai-transcription-pricing-benchmark-2026-v1.4.4"
 MODIFIED = "2026-12-05"
-DOI = "10.5281/zenodo.24848050"  # Zenodo version DOI of release 1.4.3
+DOI = ""  # Zenodo version DOI of release 1.4.4 (added after the Zenodo upload)
 CONCEPT_DOI = "10.5281/zenodo.24837335"  # resolves to the latest version
-PREVIOUS_DOI = "10.5281/zenodo.24846086"  # release 1.4.2
+PREVIOUS_DOI = "10.5281/zenodo.24848050"  # release 1.4.3
+DOI_142 = "10.5281/zenodo.24846086"  # release 1.4.2
 DOI_141 = "10.5281/zenodo.24845689"  # release 1.4.1
 DOI_140 = "10.5281/zenodo.24844610"  # release 1.4.0
 DOI_130 = "10.5281/zenodo.24844108"  # release 1.3.0
@@ -143,6 +144,9 @@ def fmt_list(items, n=None) -> str:
 r20_verified = ranked("20h_60min", no_commit, verified_only=True)
 r20_all = ranked("20h_60min", no_commit)
 r20_annual = ranked("20h_60min", any_billing)
+# 1.4.4: a free plan needs no prepayment, so the annual-billing answers list paid plans only and name free options apart.
+r20_annual_paid = [x for x in r20_annual if not x[2].rstrip("†").endswith("(free)")]
+r20_annual_free = [x for x in r20_annual if x not in r20_annual_paid]
 r100 = ranked("100h_60min", no_commit)
 r300 = ranked("300h_60min", no_commit)
 # 1.4.3: the summary writes "limits exceeded" when every month-to-month plan breaks a published limit. Up to 1.4.2 this
@@ -309,7 +313,8 @@ FINDINGS = [
     ("finding-annual-commitment",
      "Annual prepayment changes the order",
      f"Allowing annual billing, the lowest fully documented monthly equivalents for the same 20 hours are {fmt_list(r20_doc_annual, 4)}; "
-     f"including conditional estimates: {fmt_list(r20_annual, 6)}. "
+     f"including conditional estimates: {fmt_list(r20_annual_paid, 6)}. "
+     f"Free options need no prepayment and are not annual plans ({fmt_list(r20_annual_free) or 'none'}). "
      "The annual figures are the invoice divided by 12 and require paying the whole year upfront; LongScribe has no annual plan."),
     ("finding-per-minute-scaling",
      "Per-minute pricing scales linearly",
@@ -361,7 +366,7 @@ FINDINGS = [
      f"for 20 one-hour files the cheapest paid option becomes {paid(paid20_doc)}. Unpublished limits, not the model's "
      "assumptions, are the main source of uncertainty."),
     ("finding-replication",
-     "Two blind re-implementations reproduce every result",
+     "The second blind re-implementation reproduces every result",
      f"A separate AI agent rebuilt the model from the written methodology and the input files only, without the code or "
      f"results. The first run (methodology 1.3.0) matched {repl['identical cost to the cent']:,} of "
      f"{repl['costs compared (both numeric)']:,} costs to the cent and {repl['same status']:,} of "
@@ -387,12 +392,13 @@ def findings_html() -> str:
 
 
 QA = [
-    ("How many of the benchmark's cost results are certain?",
+    ("How many cost results rest on fully published limits?",
      f"{counts['estimate']:,} of {meta['evaluations']:,} plan × workload results ({documented_pct}%) rest on fully published limits. "
      f"{counts['estimate_open_limits']:,} are conditional on a limit the vendor does not publish, and {counts['unknown']:,} cannot be costed. "
-     "All are list-price models; nothing was bought."),
+     "All are list-price models, not measured bills; nothing was bought."),
     ("What is the cheapest AI transcription plan for 20 hours a month?",
-     f"With monthly billing and only published limits: {fmt_list(r20_verified, 2)}. With annual prepayment: {fmt_list(r20_annual, 2)}. "
+     f"With monthly billing and only published limits: {fmt_list(r20_verified, 2)}. Allowing annual prepayment, the cheapest paid plans: {fmt_list(r20_annual_paid, 2)}. "
+     f"Free options without prepayment: {fmt_list(r20_annual_free) or 'none'}. "
      "No plan is cheapest for every workload."),
     ("Which AI transcription service is cheapest for 10 hours per month?",
      f"For ten one-hour files a month without an annual commitment, the lowest costs with every relevant limit published are: "
@@ -965,7 +971,8 @@ def page() -> str:
 
 <section id="changes">
   <h2>Audit and changes</h2>
-  <p class="small">Version 1.4.3 ({MODIFIED}) corrects the text of one finding and adds answers; no price, limit, cost or status changed. Up to 1.4.2 the long-file finding looked for a summary label the model never writes, so it printed "0 of 22 products" with an empty list; it now reports the {len(long_none)} products whose month-to-month plans all break a published limit at three 400-minute files, and that none of the {len(long_numeric)} modeled prices for that workload rests on fully published limits. Five quick answers were added (10 and 100 hours a month, free minutes, annual commitments, free-plan exports), each computed from the result files. Temi's home page now first shows a Rev promotion; its "continue using Temi" link leads to the same $0.25 per minute and one-transcript trial recorded on 2026-12-04 (rechecked 2026-12-05). Release 1.4.2 remains available (DOI <a href="https://doi.org/{PREVIOUS_DOI}">{PREVIOUS_DOI}</a>).</p>
+  <p class="small">Version 1.4.4 ({MODIFIED}) changes report wording only; no price, limit, cost or status changed. After a reading of the published page by an AI assistant (not an independent review), three phrasings that overstated the evidence were corrected: the replication finding's title said that two blind re-implementations reproduce every result, but the first matched every cost and not every status, and only the second matched all of them; the quick answer titled "How many of the benchmark's cost results are certain?" is now "How many cost results rest on fully published limits?", because every result is a list-price model; and the annual-prepayment answers listed Riverside's free tool, which needs no prepayment, among annual plans; they now list paid plans and name free options separately. Release 1.4.3 remains available (DOI <a href="https://doi.org/{PREVIOUS_DOI}">{PREVIOUS_DOI}</a>).</p>
+  <p class="small">Version 1.4.3 (2026-12-05) corrects the text of one finding and adds answers; no price, limit, cost or status changed. Up to 1.4.2 the long-file finding looked for a summary label the model never writes, so it printed "0 of 22 products" with an empty list; it now reports the {len(long_none)} products whose month-to-month plans all break a published limit at three 400-minute files, and that none of the {len(long_numeric)} modeled prices for that workload rests on fully published limits. Five quick answers were added (10 and 100 hours a month, free minutes, annual commitments, free-plan exports), each computed from the result files. Temi's home page now first shows a Rev promotion; its "continue using Temi" link leads to the same $0.25 per minute and one-transcript trial recorded on 2026-12-04 (rechecked 2026-12-05). Release 1.4.2 remains available (DOI <a href="https://doi.org/{DOI_142}">{DOI_142}</a>).</p>
   <p class="small">Version 1.4.2 (2026-12-04) corrects evidence excerpts without changing any price, limit, cost or status. Each checked value's excerpt is now taken from the occurrence printed for the row's own plan, the one the attribution audit relies on, instead of the first occurrence on the page, and a plan price is never matched to a pack or per-unit price. 67 excerpts (18 prices, 49 limits) move to the right card or sentence, including the four the 1.4.1 blind check flagged and two it could not see (UniScribe Standard $20 had pointed to a minute pack, Simon Says Starter $15 to the hourly rate); all {excerpt_own} automatically attributed excerpts now sit at their own plan. Release 1.4.1 remains available (DOI <a href="https://doi.org/{DOI_141}">{DOI_141}</a>).</p>
   <p class="small">Version 1.4.1 adds two checks without changing any price, limit, cost or status: a second blind replication from the corrected methodology ({repl2['same status']:,} of {repl2['plan x workload results']:,} statuses and {repl2['identical cost to the cent']:,} of {repl2['costs compared (both numeric)']:,} costs identical) and a blind check of the {len(blind_check)} automatic plan attributions (none attributed to another plan; {blind['value_confirmed_elsewhere_on_page']} automatic excerpts pointed to the wrong sentence, the values are confirmed elsewhere on the same page). It writes down the rule for free plans that transcribe only the first minutes of a file. Release 1.4.0 remains available (DOI <a href="https://doi.org/{DOI_140}">{DOI_140}</a>).</p>
   <p class="small">Version 1.4.0 adds checks without changing any price, limit, cost or status: a plan-attribution audit of all {len(attribution)} checked values ({attr_wrong} misattributed), a blind replication by a separate AI agent ({repl['identical cost to the cent']:,} of {repl['costs compared (both numeric)']:,} costs identical), a combined robustness grid on all 42 workloads, a LongScribe public-information-only variant and tax variants. It fixes the methodology's outdated sentence on LongScribe's per-file duration and writes down the evaluation order and edge rules the replication had to guess. Release 1.3.0 remains available (DOI <a href="https://doi.org/{DOI_130}">{DOI_130}</a>).</p>
