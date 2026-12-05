@@ -2,7 +2,8 @@
 
 ## 1.4.5 — 2026-12-05
 
-Report wording only. No price, limit, modeled cost or status changed. Prompted by a second reading
+Report wording only. No price, limit, modeled cost or status changed. Version DOI
+10.5281/zenodo.24862029. Prompted by a second reading
 of the published pages by an AI assistant (ChatGPT, at the publisher's request); not an independent
 review.
 
