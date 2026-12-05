@@ -16,7 +16,7 @@ from plans import FIELDS, OBSERVED, PLANS
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 RESULTS = ROOT / "results"
-VERSION = "1.4.4"
+VERSION = "1.4.5"
 
 # A file's size is not part of any workload description, but several plans cap
 # size rather than duration. To apply those caps we assume one common format:
