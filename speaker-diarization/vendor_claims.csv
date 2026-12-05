@@ -1,0 +1,43 @@
+product,field,claim,source_url,note,status,checked
+otter,speaker_labels_free,yes,https://otter.ai/pricing,Basic lists 'Speaker identification',vendor_claim,2026-12-05
+otter,file_import_free,3 lifetime imports (Basic); 10/month Pro,https://otter.ai/pricing,pre-recorded files for import,vendor_claim,2026-12-05
+otter,exports,"mp3, txt, pdf, docx, srt (Pro)",https://otter.ai/pricing,Pro exports,vendor_claim,2026-12-05
+otter,max_length_free,30 min per conversation,https://otter.ai/pricing,,vendor_claim,2026-12-05
+otter,cheapest_paid,Pro $16.99/user/month monthly; $8.33 annual,https://otter.ai/pricing,,vendor_claim,2026-12-05
+notta,speaker_labels_free,yes,https://www.notta.ai/en/pricing,model-summarised page,vendor_claim,2026-12-05
+notta,rename_speakers,yes,https://www.notta.ai/en/pricing,'Edit speaker name',vendor_claim,2026-12-05
+notta,free_limits,120 min/month; 3 min per conversation; 50 uploads/month,https://www.notta.ai/en/pricing,,vendor_claim,2026-12-05
+notta,exports_free,locked (export on Pro),https://www.notta.ai/en/pricing,observed in earlier benchmarks too,vendor_claim,2026-12-05
+descript,speaker_labels_free,yes,https://www.descript.com/pricing,'Detect 8+ speakers' on all plans,vendor_claim,2026-12-05
+descript,free_limits,60 media minutes/month,https://www.descript.com/pricing,,vendor_claim,2026-12-05
+descript,transcript_exports,"DOCX, HTML, MD, TXT, RTF; speaker labels and timecodes adjustable",https://www.descript.com/tools/video-transcript-generator,,vendor_claim,2026-12-05
+descript,cheapest_paid,Hobbyist $16/month annual ($24 monthly),https://www.descript.com/pricing,,vendor_claim,2026-12-05
+riverside,speaker_labels_free_tool,no: free tool assigns all text to one speaker,https://riverside.com/transcription,FAQ,vendor_claim,2026-12-05
+riverside,speaker_labels_paid,"yes, paid plans ('speaker detection')",https://riverside.com/transcription,,vendor_claim,2026-12-05
+riverside,exports_free_tool,"TXT, SRT",https://riverside.com/transcription,,vendor_claim,2026-12-05
+riverside,cheapest_paid,Pro $29/month or $24/month annual,https://riverside.com/pricing,,vendor_claim,2026-12-05
+transkriptor,speaker_labels,'Multiple Speaker Identification' (plan not stated),https://transkriptor.com/pricing/,,vendor_claim,2026-12-05
+transkriptor,exports,"TXT, SRT, Word",https://transkriptor.com/pricing/,,vendor_claim,2026-12-05
+transkriptor,free_limits,90 minutes (FAQ),https://transkriptor.com/pricing/,,vendor_claim,2026-12-05
+sonix,speaker_labels,'Speaker labels & timestamps' (plan not stated),https://sonix.ai/pricing,,vendor_claim,2026-12-05
+sonix,exports,"DOCX, PDF, TXT, SRT, VTT",https://sonix.ai/pricing,,vendor_claim,2026-12-05
+sonix,free_limits,30 min trial,https://sonix.ai/pricing,,vendor_claim,2026-12-05
+elevenlabs,speaker_labels,"yes, up to 32 speakers automatically",https://elevenlabs.io/speech-to-text,Scribe v3,vendor_claim,2026-12-05
+elevenlabs,free_limits,10k credits/month; 330 credits per minute,https://elevenlabs.io/pricing,about 30 min by arithmetic,vendor_claim,2026-12-05
+elevenlabs,cheapest_paid,Starter $6/month,https://elevenlabs.io/pricing,,vendor_claim,2026-12-05
+rev,free_limits,"45 AI min/month, English only",https://www.rev.com/pricing,,vendor_claim,2026-12-05
+rev,speaker_labels,not stated on pricing page,https://www.rev.com/pricing,,vendor_claim,2026-12-05
+cockatoo,speaker_labels_free,no: 'Free V4-Flash transcripts don't include speaker labels',https://www.cockatoo.com/,,vendor_claim,2026-12-05
+cockatoo,exports_free,"DOCX, PDF, TXT, SRT, VTT, CSV, JSON",https://www.cockatoo.com/,,vendor_claim,2026-12-05
+cockatoo,rename_speakers,yes,https://www.cockatoo.com/,,vendor_claim,2026-12-05
+cockatoo,cheapest_paid_with_labels,Pro $30/month,https://www.cockatoo.com/,,vendor_claim,2026-12-05
+turboscribe,speaker_labels_free,Speaker Recognition option (third-party descriptions; vendor page returned 403 to our fetcher),https://turboscribe.ai/free-audio-and-video-transcription,to be observed,vendor_claim,2026-12-05
+turboscribe,free_limits,"3 files/day, 30 min each",https://turboscribe.ai/,observed in earlier benchmarks,vendor_claim,2026-12-05
+amberscript,speaker_labels,Starter (EUR 19/month) and above,https://www.amberscript.com/en/pricing/,,vendor_claim,2026-12-05
+amberscript,exports,"Word, JSON, TXT, CSV; SRT, VTT, EBU-STL",https://www.amberscript.com/en/pricing/,,vendor_claim,2026-12-05
+clipchamp,speaker_labels,not stated,https://support.microsoft.com/en-us/Clipchamp/how-to-use-autocaptions-in-clipchamp,,vendor_claim,2026-12-05
+whisperx,overlap,'Overlapping speech is not handled particularly well',https://github.com/m-bain/whisperX,,vendor_claim,2026-12-05
+whisperx,known_count,--min_speakers / --max_speakers,https://github.com/m-bain/whisperX,,vendor_claim,2026-12-05
+pyannote-community-1,published_DER,"AMI IHM 17.0, VoxConverse 11.2, DIHARD3 20.2 (no collar, overlap scored)",https://huggingface.co/pyannote/speaker-diarization-community-1,,vendor_claim,2026-12-05
+noscribe,speaker_labels,up to eight speakers,https://github.com/kaixxx/noScribe,,vendor_claim,2026-12-05
+longscribe,speaker_labels,Premium feature ('speaker labels where available'); Free not listed,https://longscribe.com/pricing,own product,vendor_claim,2026-12-05

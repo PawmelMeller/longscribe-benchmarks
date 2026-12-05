@@ -1,0 +1,28 @@
+name: speaker-diarization
+
+on:
+  push:
+    branches: [main]
+    paths: ["speaker-diarization/**", ".github/workflows/speaker-diarization.yml"]
+  pull_request:
+    paths: ["speaker-diarization/**", ".github/workflows/speaker-diarization.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install pinned scoring dependencies (no torch needed)
+        run: python -m pip install -r speaker-diarization/requirements-scoring.txt
+      - name: Unit tests (reference implementation cross-checked against pyannote.metrics and MeetEval)
+        run: python -m pytest -q speaker-diarization/tests
+      - name: Checksums
+        run: cd speaker-diarization && sha256sum -c SHA256SUMS
+      - name: Independent recomputation of published scores
+        run: python speaker-diarization/scripts/crosscheck.py

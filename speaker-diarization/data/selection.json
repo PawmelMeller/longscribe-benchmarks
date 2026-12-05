@@ -1,0 +1,89 @@
+{
+ "annotation_archives": {
+  "ICSI_core_NXT.zip": "cf4860245b9ca9c9ed11a66e5a74cfea2a99a686a52f7580aa0a6bc2225895a9",
+  "ami_public_manual_1.6.2.zip": "b56e5babb2496b8795deeeda7e71178d7fbc9963f94276cf2a3f4b56ebbc9f9d"
+ },
+ "candidate_counts": {
+  "2": 59,
+  "3": 339,
+  "4": 737,
+  "5-6": 716
+ },
+ "controlled_speakers": {
+  "C2-1": [
+   "6295",
+   "1919"
+  ],
+  "C3-1": [
+   "4323",
+   "6267",
+   "2086"
+  ],
+  "C6-1": [
+   "3663",
+   "8288",
+   "1650",
+   "8254",
+   "4831",
+   "1255"
+  ]
+ },
+ "librispeech_archives": {
+  "dev-clean.tar.gz": "76f87d090650617fca0cac8f88b9416e0ebf80350acb97b343a85fa903728ab3",
+  "dev-other.tar.gz": "12661c48e8c3fe1de2c1caa4c3e135193bfb1811584f11f569dd12645aa84365"
+ },
+ "natural": {
+  "N2-1": {
+   "bucket": "2",
+   "coverage": 0.7502,
+   "end": 2460.0,
+   "n_speakers": 2,
+   "n_speakers_5s": 2,
+   "rank": "03992524b18634700a04c1d60265bd31c57a54147a5ae36640816472db4420e5",
+   "session": "Bed013",
+   "source": "ICSI",
+   "speakers": [
+    "me045",
+    "mn015"
+   ],
+   "start": 2250.56
+  },
+  "N4-1": {
+   "bucket": "4",
+   "coverage": 0.9146,
+   "end": 777.12,
+   "n_speakers": 4,
+   "n_speakers_5s": 3,
+   "rank": "00250bcfa4b150e458fd29366273ab3a3a9e28e8b534c8c31ed6fde842304e8e",
+   "session": "IS1009a",
+   "source": "AMI",
+   "speakers": [
+    "FIE088",
+    "FIO084",
+    "FIO087",
+    "FIO089"
+   ],
+   "start": 565.87
+  },
+  "N56-1": {
+   "bucket": "5-6",
+   "coverage": 0.8609,
+   "end": 3810.08,
+   "n_speakers": 6,
+   "n_speakers_5s": 6,
+   "rank": "007db8c0d72ee7ce9a5322a0d132cc06bce48a7983ceab2436f322e4267a2f61",
+   "session": "Btr001",
+   "source": "ICSI",
+   "speakers": [
+    "fe008",
+    "fe066",
+    "fe067",
+    "fe068",
+    "fe069",
+    "me070"
+   ],
+   "start": 3604.02
+  }
+ },
+ "seed": "longscribe-speaker-diarization-2026-v1"
+}

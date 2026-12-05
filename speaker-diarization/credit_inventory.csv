@@ -1,0 +1,8 @@
+product,plan,allowance_rule,reserved_for_other_benchmarks,needed_for_wave1,evidence
+turboscribe,Free,"3 transcriptions / rolling 24 h, <= 30 min each","module S en/es/pl s2, s3, c (9 files) first",6 files x 1 slot,credit inventory 2026-12-03; memory of module S queue; not re-read today
+descript,Free,60 media min/month (vendor),module S used 12 files (~22 min) in 2026-12,6 files x ~3.5 min = ~21 min,"observed 2026-12-05 23:30 CET in the app header: 7 media minutes and 100 AI credits left; reset date not shown"
+rev,Free,45 AI min/month,module S pl-s2..pl-c after reset ~2026-12-28,~21 min,wave R notes 2026-12-03 (15/45 left)
+notta,Free,120 min/month; 110 used until 2026-12-28,none,~21 min,credit inventory 2026-12-02
+sonix,Trial,~4 min 29 s left,none,1 file,wave R note
+longscribe,Free,3 jobs/month; 0 left until 2027-01-01,1 job reserved for module S in 2027-01,n/a (no labels on Free),credit inventory 2026-12-01
+local tools,local CPU,no quota,none,CPU time only,2026-12-05

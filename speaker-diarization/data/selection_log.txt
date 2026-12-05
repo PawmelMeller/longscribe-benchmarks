@@ -1,0 +1,14 @@
+seed longscribe-speaker-diarization-2026-v1
+excluded sessions: 134
+eligible AMI test meetings: ['EN2002b', 'EN2002c', 'ES2004b', 'ES2004c', 'ES2004d', 'IS1009a', 'IS1009d', 'TS3003a', 'TS3003d']
+eligible ICSI meetings (24): ['Bed003', 'Bed008', 'Bed011', 'Bed013', 'Bed017', 'Bmr007', 'Bmr011', 'Bmr024', 'Bmr028', 'Bmr030', 'Bro008', 'Bro010', 'Bro012', 'Bro015', 'Bro018', 'Bro019', 'Bro022', 'Bro023', 'Bro026', 'Bro027', 'Bro028', 'Btr001', 'Btr002', 'Buw001']
+bucket 2: 59 eligible windows in 13 sessions
+bucket 3: 339 eligible windows in 20 sessions
+bucket 4: 737 eligible windows in 29 sessions
+bucket 5-6: 716 eligible windows in 22 sessions
+N2-1: ICSI Bed013 2250.56-2460.00 speakers=2 (>=5 s: 2) coverage=0.7502
+N4-1: AMI IS1009a 565.87-777.12 speakers=4 (>=5 s: 3) coverage=0.9146
+N56-1: ICSI Btr001 3604.02-3810.08 speakers=6 (>=5 s: 6) coverage=0.8609
+C2-1: LibriSpeech dev speakers ['6295', '1919'] sexes ['M', 'F']
+C3-1: LibriSpeech dev speakers ['4323', '6267', '2086'] sexes ['F', 'M', 'M']
+C6-1: LibriSpeech dev speakers ['3663', '8288', '1650', '8254', '4831', '1255'] sexes ['F', 'M', 'M', 'F', 'F', 'M']

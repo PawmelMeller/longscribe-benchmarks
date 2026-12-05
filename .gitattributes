@@ -11,3 +11,5 @@ dataset_manifest.public30.json -text
 results.public30.* -text
 youtube-tools/*.csv -text
 youtube-tools/*.json -text
+# Speaker diarization benchmark files are hashed byte-for-byte (SHA256SUMS).
+speaker-diarization/** -text
