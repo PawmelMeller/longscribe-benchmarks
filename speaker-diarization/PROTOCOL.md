@@ -77,19 +77,23 @@ Seed: `SEED = "longscribe-speaker-diarization-2026-v1"`.
 2. Speaker order: all dev speakers ranked by `sha256(SEED|"spk"|speaker_id)`. Recordings take speakers in that order;
    no speaker appears in two recordings. Each recording with >= 2 speakers must contain at least one female and one
    male speaker (SPEAKERS.TXT); a speaker that would break this is deferred to the next recording.
-3. Utterances per speaker: ranked by `sha256(SEED|"utt"|utterance_id)`. "Short" utterances are those of <= 2.5 s after
-   trimming (rule 6), used for interjections; if a speaker has none, <= 3.5 s.
-4. Turn script: a random generator seeded with `int(sha256(SEED|recording_id))[:16]` picks the next speaker uniformly
-   among the others (never the same speaker twice in a row), takes that speaker's next unused utterance, and appends it
-   after a gap drawn uniformly from 0.2-0.8 s, until the timeline reaches 210 s; the last utterance that would end
-   after 215 s is dropped. Interjections are inserted at the required count by replacing the utterance of a seeded
-   choice of turns with a short utterance. For the returning-speaker condition, the chosen speaker is excluded from
-   turns starting between its first appearance + 10 s and that time + 70 s, and must reappear afterwards.
+3. Utterances per speaker: ranked by `sha256(SEED|"utt"|utterance_id)`, after trimming and levelling (rule 6).
+   Normal turns use utterances of 2.5-12 s; "short" utterances are those of <= 2.5 s, used for interjections; if a
+   speaker has none, <= 3.5 s.
+4. Turn script: a random generator seeded with `int(sha256(SEED|recording_id)[:16], 16)` (Python `random.Random`)
+   picks the next speaker uniformly among the others (never the same speaker twice in a row) and takes that speaker's
+   next unused utterance. The first turn starts at 0.5 s; each later turn starts after a gap drawn uniformly from
+   0.2-0.8 s; the script stops at the first utterance that would end after 215 s; the file ends 0.5 s after the last
+   utterance. Interjections: before the loop, the required number of turn indices is drawn from 2..19; those turns
+   use the speaker's next short utterance. Returning speaker: a seeded speaker is excluded from turns starting between
+   its first appearance + 10 s and + 70 s; the first turn after that window is given to it if it is allowed by the
+   no-repeat rule; the build fails if it never returns.
 5. Overlap: for overlap profiles, a seeded 20% of turn changes start 0.5-1.5 s (uniform) before the previous utterance
    ends (never before it starts + 1.0 s).
 6. Trimming and level: each utterance is trimmed of leading/trailing audio whose 20 ms frame RMS is below -45 dBFS,
    then scaled to -26 dBFS RMS. The level-difference profile scales one seeded speaker by -6 dB. Pink noise (seeded,
-   Voss-McCartney) is added at 15 dB SNR relative to the whole speech mixture. Output is clipped-checked (peak <= -1
+   Voss-McCartney) is added at 15 dB SNR relative to the RMS of the speech mixture over samples where reference
+   speech is active. Output is clipped-checked (peak <= -1
    dBFS, else the whole file is scaled down) and written as 16 kHz mono 16-bit PCM WAV.
 7. Reference: one RTTM turn per trimmed utterance (exact sample positions); STM/JSON text = LibriSpeech transcript of
    that utterance. Pauses inside an utterance count as speech for that speaker (stated limitation; identical for all
