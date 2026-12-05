@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, cite it as below. LongScribe publishes the benchmark and is a candidate product."
+title: "Speaker Diarization Benchmark 2026: AI Transcription Tools Compared"
+type: dataset
+authors:
+  - name: "LongScribe"
+url: "https://longscribe.com/research/speaker-diarization-benchmark/"
+repository-code: "https://github.com/PawmelMeller/longscribe-benchmarks/tree/main/speaker-diarization"
+license: CC-BY-4.0
+version: "protocol-v1.0.0"
+date-released: "2026-12-05"
+keywords: [speaker diarization, transcription, cpWER, DER, benchmark]

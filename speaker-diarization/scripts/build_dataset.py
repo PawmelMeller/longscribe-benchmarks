@@ -569,10 +569,22 @@ def build(args) -> None:
             "speech_s": round(speech_s, 3), "overlap_s": round(ov, 3), "n_ref_words": words_n,
             "file": fn, "sha256": sha256_file(aud / fn), "sources": sources})
     (out / "reference.rttm").write_text("\n".join(rttm) + "\n", encoding="utf-8", newline="\n")
-    (out / "reference.stm").write_text("\n".join(stm) + "\n", encoding="utf-8", newline="\n")
     (out / "uem.uem").write_text("\n".join(uem) + "\n", encoding="utf-8", newline="\n")
-    (out / "reference.json").write_text(json.dumps(refjson, indent=1, ensure_ascii=False) + "\n",
-                                        encoding="utf-8", newline="\n")
+    # Full text references (incl. AMI/ICSI meeting text) go to the private directory; the public copy keeps
+    # meeting segments without text (SOURCE_LICENCES.md: meeting text is not redistributed).
+    priv = pathlib.Path(args.private_out)
+    priv.mkdir(parents=True, exist_ok=True)
+    (priv / "reference.stm").write_text("\n".join(stm) + "\n", encoding="utf-8", newline="\n")
+    (priv / "reference.json").write_text(json.dumps(refjson, indent=1, ensure_ascii=False) + "\n",
+                                         encoding="utf-8", newline="\n")
+    pub = {rid: ([{**g, "text": None} for g in segs] if rid.startswith("N") else segs)
+           for rid, segs in refjson.items() if rid != "_words"}
+    (out / "reference.public.json").write_text(json.dumps(pub, indent=1, ensure_ascii=False) + "\n",
+                                               encoding="utf-8", newline="\n")
+    (out / "reference.public.stm").write_text("\n".join(x for x in stm if x.startswith("C")) + "\n",
+                                              encoding="utf-8", newline="\n")
+    (priv / "SHA256SUMS").write_text("".join(f"{sha256_file(priv / n)}  {n}\n" for n in
+                                             ("reference.stm", "reference.json")), encoding="utf-8", newline="\n")
     (out / "dataset_manifest.json").write_text(json.dumps({"seed": SEED, "recordings": manifest}, indent=1) + "\n",
                                                encoding="utf-8", newline="\n")
     with open(out / "dataset_manifest.csv", "w", newline="", encoding="utf-8") as f:
@@ -606,14 +618,37 @@ def overlap_seconds(segs: list[dict]) -> float:
     return tot
 
 
+def build_pilot(args) -> None:
+    """PROTOCOL 12: pilot file P-1 from the three LibriSpeech dev speakers ranked LAST; never compared."""
+    data = pathlib.Path(args.data)
+    aud = pathlib.Path(args.audio_out)
+    aud.mkdir(parents=True, exist_ok=True)
+    lib = Libri(data / "downloads")
+    spks = lib.dev_speakers()[-3:]
+    log: list[str] = []
+    x, turns, info = build_controlled(lib, "P-1", spks, {"overlap_rate": 0.2, "interjections": 2}, log)
+    write_wav(aud / "sdb26-P-1.wav", x)
+    lab = {s: f"spk{i + 1}" for i, s in enumerate(spks)}
+    segs = [{"speaker": lab[t["speaker"]], "start": round(t["start_sample"] / SR, 4),
+             "end": round(t["end_sample"] / SR, 4), "text": lib.text[t["utt"]]} for t in turns]
+    out = pathlib.Path(args.out) / "pilot"
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "P-1.reference.json").write_text(json.dumps({"P-1": segs, "speakers": spks, "info": info,
+                                                        "duration_s": len(x) / SR,
+                                                        "sha256": sha256_file(aud / "sdb26-P-1.wav")}, indent=1)
+                                            + "\n", encoding="utf-8", newline="\n")
+    print("\n".join(log))
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("stage", choices=["select", "build"])
+    ap.add_argument("stage", choices=["select", "build", "pilot"])
     ap.add_argument("--data", required=True)
     ap.add_argument("--out", required=True)
     ap.add_argument("--audio-out")
+    ap.add_argument("--private-out", default=None)
     a = ap.parse_args()
-    select(a) if a.stage == "select" else build(a)
+    {"select": select, "build": build, "pilot": build_pilot}[a.stage](a)
 
 
 if __name__ == "__main__":

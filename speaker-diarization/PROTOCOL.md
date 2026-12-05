@@ -1,9 +1,10 @@
 # Speaker Diarization Benchmark 2026: protocol
 
-Status: **v1.0.0-draft** (sections 1-5 written and committed before any recording was selected; the whole document
-is frozen as v1.0.0 before the first product run, see section 14).
-Publisher: LongScribe (longscribe.com). LongScribe is a tested product in this benchmark. This is a vendor study,
-not an independent evaluation.
+Status: **v1.0.0, frozen 2026-12-05** before the first wave-1 attempt (tag `speaker-diarization-protocol-v1.0.0`).
+Selection rules (section 3) were committed before any recording was selected (commit 01b4c51); amendments made
+before the freeze are listed in DEVIATIONS.md D-1 to D-5; the pilot is reported in PILOT.md.
+Publisher: LongScribe (longscribe.com), which sells a competing product and is a candidate in this benchmark (its
+Free plan has no speaker labels; see eligibility_matrix.csv). This is a vendor study, not an independent evaluation.
 
 ## 0. What this benchmark is and is not
 
@@ -151,6 +152,8 @@ once, after this section is committed; its log is published.
 - Queue order: recordings in the order N4-1, C2-1, N56-1, C3-1, N2-1, C6-1 (fixed here, before selection; it
   interleaves types so a product that stops part-way still covers both). Products in the order of
   `eligibility_matrix.csv`.
+- A product may spread its queue over several allowance periods inside the collection window, always in queue
+  order; the date and allowance of each attempt are recorded.
 - Allowances reserved for other benchmarks are not used (TurboScribe daily slots for module S until its queue says
   otherwise; Rev minutes; LongScribe Free jobs reserved for module S). Nothing is bought, no account is created, no
   limit is circumvented.
@@ -160,7 +163,7 @@ once, after this section is committed; its log is published.
 - Completed attempt: the product returned a transcript for the full file and an export (or page-text capture, labelled)
   was saved and hashed.
 - Outcome codes: `completed`, `completed_no_speaker_labels`, `partial` (stops before the end of the file),
-  `failed_processing`, `export_locked`, `quota_exhausted`, `refused_input`, `not_attempted_reserved`,
+  `failed_processing`, `export_locked`, `quota_exhausted`, `refused_input`, `not_attempted_file_limit`, `not_attempted_reserved`,
   `not_attempted_no_access`, `not_attempted_no_feature`.
 - Repeat only for a predefined technical failure: upload error, processing error message, browser crash, export
   download failure. Never because of accuracy. Each repeat is a new attempt number; the first completed attempt is

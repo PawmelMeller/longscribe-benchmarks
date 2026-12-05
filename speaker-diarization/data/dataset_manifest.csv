@@ -1,0 +1,7 @@
+recording_id,type,type_label,bucket,n_speakers,duration_s,speech_s,overlap_s,n_ref_words,file,sha256,source_summary
+C2-1,C,controlled synthetic mixture of real speech,2,2,212.584,194.6,0.0,597,sdb26-C2-1.wav,f5ad98e693a145069a3add0a76353315b9ec9745f6b257ae45a02ef32b89ba5e,"LibriSpeech dev speakers 6295,1919"
+C3-1,C,controlled synthetic mixture of real speech,3,3,213.551,195.905,5.095,648,sdb26-C3-1.wav,e1c87c95facd426559bf45efeeb2b7e048fd03fc56a324f42016572d95ce104e,"LibriSpeech dev speakers 4323,6267,2086"
+C6-1,C,controlled synthetic mixture of real speech,6,6,209.169,191.78,0.0,567,sdb26-C6-1.wav,9a2c5cca72bd7e0fe1d2a9de589152bf775ed0300bbb83fa186176e232e5fb21,"LibriSpeech dev speakers 3663,8288,1650,8254,4831,1255"
+N2-1,N,natural meeting excerpt,2,2,209.44,157.12,4.98,628,sdb26-N2-1.wav,9812e9ebcfdc5487efa1fef789a5d6bb41c9e6cb2e6f8eeec7b7b82995678ced,ICSI Bed013 2250.56-2460.00
+N4-1,N,natural meeting excerpt,4,4,211.25,193.21,30.31,709,sdb26-N4-1.wav,781b891165a344ba93a58f40fb35d95022efee6f70baf874d8f6439ad7085b0e,AMI IS1009a 565.87-777.12
+N56-1,N,natural meeting excerpt,5-6,6,206.06,177.387,64.218,914,sdb26-N56-1.wav,4700c5034469f416ea9c81dbc378b539d0bb27b891681d588dfdf49f9edc8a96,ICSI Btr001 3604.02-3810.08

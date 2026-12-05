@@ -1,0 +1,322 @@
+{
+ "seed": "longscribe-speaker-diarization-2026-v1",
+ "recordings": [
+  {
+   "recording_id": "C2-1",
+   "type": "C",
+   "type_label": "controlled synthetic mixture of real speech",
+   "bucket": "2",
+   "n_speakers": 2,
+   "duration_s": 212.584,
+   "speech_s": 194.6,
+   "overlap_s": 0.0,
+   "n_ref_words": 597,
+   "file": "sdb26-C2-1.wav",
+   "sha256": "f5ad98e693a145069a3add0a76353315b9ec9745f6b257ae45a02ef32b89ba5e",
+   "sources": {
+    "corpus": "LibriSpeech dev-clean/dev-other (OpenSLR SLR12)",
+    "utterances": [
+     "1919-142785-0033",
+     "6295-244435-0039",
+     "1919-142785-0013",
+     "6295-64301-0022",
+     "1919-142785-0030",
+     "6295-244435-0023",
+     "1919-142785-0053",
+     "6295-244435-0011",
+     "1919-142785-0031",
+     "6295-244435-0017",
+     "1919-142785-0009",
+     "6295-244435-0015",
+     "1919-142785-0046",
+     "6295-244435-0018",
+     "1919-142785-0025",
+     "6295-244435-0002",
+     "1919-142785-0060",
+     "6295-244435-0028",
+     "1919-142785-0015",
+     "6295-244435-0020",
+     "1919-142785-0040",
+     "6295-244435-0034",
+     "1919-142785-0042",
+     "6295-64301-0004",
+     "1919-142785-0034",
+     "6295-244435-0003",
+     "1919-142785-0059",
+     "6295-244435-0013",
+     "1919-142785-0020",
+     "6295-244435-0022",
+     "1919-142785-0043",
+     "6295-244435-0032",
+     "1919-142785-0057",
+     "6295-64301-0006",
+     "1919-142785-0026"
+    ],
+    "speaker_map": {
+     "6295": "spk1",
+     "1919": "spk2"
+    },
+    "speakers": [
+     "6295",
+     "1919"
+    ],
+    "returning_speaker": null,
+    "quiet_speaker": "6295",
+    "interjection_turn_indices": [
+     7,
+     11,
+     12,
+     17
+    ],
+    "n_turns": 35,
+    "n_short_turns": 4,
+    "n_overlapping_turn_changes": 0,
+    "profile": {
+     "interjections": 4,
+     "quiet_speaker_db": -6.0
+    }
+   }
+  },
+  {
+   "recording_id": "C3-1",
+   "type": "C",
+   "type_label": "controlled synthetic mixture of real speech",
+   "bucket": "3",
+   "n_speakers": 3,
+   "duration_s": 213.551,
+   "speech_s": 195.905,
+   "overlap_s": 5.095,
+   "n_ref_words": 648,
+   "file": "sdb26-C3-1.wav",
+   "sha256": "e1c87c95facd426559bf45efeeb2b7e048fd03fc56a324f42016572d95ce104e",
+   "sources": {
+    "corpus": "LibriSpeech dev-clean/dev-other (OpenSLR SLR12)",
+    "utterances": [
+     "2086-149220-0048",
+     "4323-18416-0032",
+     "6267-65525-0038",
+     "4323-13259-0009",
+     "6267-65525-0050",
+     "4323-18416-0014",
+     "6267-53049-0028",
+     "4323-55228-0022",
+     "6267-65525-0013",
+     "4323-55228-0030",
+     "6267-53049-0007",
+     "4323-18416-0031",
+     "6267-65525-0056",
+     "4323-13259-0014",
+     "2086-149220-0029",
+     "4323-55228-0034",
+     "6267-65525-0019",
+     "4323-55228-0015",
+     "6267-53049-0009",
+     "2086-149220-0037",
+     "4323-13259-0020",
+     "6267-65525-0059",
+     "2086-149220-0033",
+     "6267-65525-0028",
+     "2086-149220-0034",
+     "6267-53049-0027",
+     "2086-149220-0031",
+     "4323-18416-0010",
+     "2086-149220-0049",
+     "4323-18416-0004",
+     "2086-149220-0044",
+     "6267-53049-0014",
+     "4323-55228-0004",
+     "2086-149220-0035",
+     "4323-55228-0009",
+     "2086-149220-0004",
+     "4323-18416-0018"
+    ],
+    "speaker_map": {
+     "4323": "spk1",
+     "6267": "spk2",
+     "2086": "spk3"
+    },
+    "speakers": [
+     "4323",
+     "6267",
+     "2086"
+    ],
+    "returning_speaker": "2086",
+    "quiet_speaker": null,
+    "interjection_turn_indices": [],
+    "n_turns": 37,
+    "n_short_turns": 0,
+    "n_overlapping_turn_changes": 5,
+    "profile": {
+     "overlap_rate": 0.2,
+     "returning_speaker": true
+    }
+   }
+  },
+  {
+   "recording_id": "C6-1",
+   "type": "C",
+   "type_label": "controlled synthetic mixture of real speech",
+   "bucket": "6",
+   "n_speakers": 6,
+   "duration_s": 209.169,
+   "speech_s": 191.78,
+   "overlap_s": 0.0,
+   "n_ref_words": 567,
+   "file": "sdb26-C6-1.wav",
+   "sha256": "9a2c5cca72bd7e0fe1d2a9de589152bf775ed0300bbb83fa186176e232e5fb21",
+   "sources": {
+    "corpus": "LibriSpeech dev-clean/dev-other (OpenSLR SLR12)",
+    "utterances": [
+     "4831-25894-0030",
+     "8288-274162-0052",
+     "3663-172528-0046",
+     "8254-115543-0012",
+     "1650-173552-0008",
+     "4831-25894-0027",
+     "1650-157641-0007",
+     "1255-74899-0006",
+     "8288-274162-0030",
+     "8254-115543-0007",
+     "3663-172528-0020",
+     "8288-274162-0012",
+     "1650-167613-0032",
+     "8254-84205-0044",
+     "3663-172005-0004",
+     "8288-274162-0057",
+     "1650-157641-0000",
+     "8254-115543-0004",
+     "3663-172528-0045",
+     "4831-18525-0002",
+     "1255-74899-0014",
+     "3663-172528-0040",
+     "1650-167613-0028",
+     "3663-172528-0027",
+     "1255-138279-0010",
+     "1650-167613-0004",
+     "1255-74899-0001",
+     "4831-18525-0010",
+     "8288-274162-0009",
+     "1255-90413-0006",
+     "3663-172528-0024",
+     "1650-157641-0002"
+    ],
+    "speaker_map": {
+     "3663": "spk1",
+     "8288": "spk2",
+     "1650": "spk3",
+     "8254": "spk4",
+     "4831": "spk5",
+     "1255": "spk6"
+    },
+    "speakers": [
+     "3663",
+     "8288",
+     "1650",
+     "8254",
+     "4831",
+     "1255"
+    ],
+    "returning_speaker": null,
+    "quiet_speaker": null,
+    "interjection_turn_indices": [
+     7,
+     11
+    ],
+    "n_turns": 32,
+    "n_short_turns": 2,
+    "n_overlapping_turn_changes": 0,
+    "profile": {
+     "pink_noise_snr_db": 15.0,
+     "interjections": 2
+    }
+   }
+  },
+  {
+   "recording_id": "N2-1",
+   "type": "N",
+   "type_label": "natural meeting excerpt",
+   "bucket": "2",
+   "n_speakers": 2,
+   "duration_s": 209.44,
+   "speech_s": 157.12,
+   "overlap_s": 4.98,
+   "n_ref_words": 628,
+   "file": "sdb26-N2-1.wav",
+   "sha256": "9812e9ebcfdc5487efa1fef789a5d6bb41c9e6cb2e6f8eeec7b7b82995678ced",
+   "sources": {
+    "corpus": "ICSI",
+    "session": "Bed013",
+    "window_start": 2250.56,
+    "window_end": 2460.0,
+    "signal": "Bed013.interaction.wav",
+    "signal_sha256": "0f2a96f427f9e1bf6210ca66480c020fff2cf142c97d8fa96811c2fa6c42baee",
+    "speaker_map": {
+     "mn015": "spk1",
+     "me045": "spk2"
+    },
+    "n_speakers_5s": 2,
+    "coverage": 0.7502
+   }
+  },
+  {
+   "recording_id": "N4-1",
+   "type": "N",
+   "type_label": "natural meeting excerpt",
+   "bucket": "4",
+   "n_speakers": 4,
+   "duration_s": 211.25,
+   "speech_s": 193.21,
+   "overlap_s": 30.31,
+   "n_ref_words": 709,
+   "file": "sdb26-N4-1.wav",
+   "sha256": "781b891165a344ba93a58f40fb35d95022efee6f70baf874d8f6439ad7085b0e",
+   "sources": {
+    "corpus": "AMI",
+    "session": "IS1009a",
+    "window_start": 565.87,
+    "window_end": 777.12,
+    "signal": "IS1009a.Mix-Headset.wav",
+    "signal_sha256": "6eb5a0ede0d9e72794f976ce7bea5b78133eae969f99b4c5418b43c2468d25b1",
+    "speaker_map": {
+     "FIO089": "spk1",
+     "FIE088": "spk2",
+     "FIO084": "spk3",
+     "FIO087": "spk4"
+    },
+    "n_speakers_5s": 3,
+    "coverage": 0.9146
+   }
+  },
+  {
+   "recording_id": "N56-1",
+   "type": "N",
+   "type_label": "natural meeting excerpt",
+   "bucket": "5-6",
+   "n_speakers": 6,
+   "duration_s": 206.06,
+   "speech_s": 177.387,
+   "overlap_s": 64.218,
+   "n_ref_words": 914,
+   "file": "sdb26-N56-1.wav",
+   "sha256": "4700c5034469f416ea9c81dbc378b539d0bb27b891681d588dfdf49f9edc8a96",
+   "sources": {
+    "corpus": "ICSI",
+    "session": "Btr001",
+    "window_start": 3604.02,
+    "window_end": 3810.08,
+    "signal": "Btr001.interaction.wav",
+    "signal_sha256": "560451445da33a916be8f13aced3a92f647dc410a0bf0575f9cb03d746791c3e",
+    "speaker_map": {
+     "fe066": "spk1",
+     "me070": "spk2",
+     "fe069": "spk3",
+     "fe068": "spk4",
+     "fe067": "spk5",
+     "fe008": "spk6"
+    },
+    "n_speakers_5s": 6,
+    "coverage": 0.8609
+   }
+  }
+ ]
+}

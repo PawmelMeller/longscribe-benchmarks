@@ -1,0 +1,24 @@
+queue_order,product,access_class,eligible_primary_auto,status_at_freeze,planned_window,reason,checked
+1,turboscribe,free,yes,not_attempted_reserved,"from ~2026-12-09 evening (after module S batches), 3 files per 24 h","diarization option on Free (to be observed); allowance shared with module S, which has priority",2026-12-05
+2,descript,free,yes,waiting_allowance_7_of_21_min,when remaining minutes >= 21 (current month or after reset),speaker detection on Free (vendor); minutes must be read in app first,2026-12-05
+3,rev,free,yes,not_attempted_reserved,"January 2027 cycle, after module S Rev files",labels observed in earlier exports; minutes reserved for module S now,2026-12-05
+4,notta,free,no,not_attempted_file_limit,none,"Free plan allows 3 min per file (pricing benchmark plans.csv, 2026-12-04); wave-1 files are 3.4-3.6 min; exports also locked on Free",2026-12-05
+5,otter,free,no,quota_exhausted,none,lifetime Basic imports used,2026-12-05
+6,happyscribe,free,no,quota_exhausted,none,0 min,2026-12-05
+7,longscribe,free,no,not_attempted_no_feature,Free plan check in 2027-01 (observe whether labels are offered),speaker labels are Premium only (own pricing FAQ),2026-12-05
+8,longscribe,paid,no,not_attempted_no_access,none,no ordinary paid account; admin account never used,2026-12-05
+9,transkriptor,existing_trial,no,quota_exhausted,none,0 min,2026-12-05
+10,sonix,existing_trial,exploratory,pending_allowance_check,one file <= 4 min 29 s if balance confirmed,"trial; exploratory only, never ranked",2026-12-05
+11,riverside,public_free_tool,yes,pending,any time,vendor says free tool gives one speaker; run to observe (T4 expected),2026-12-05
+12,cockatoo,free,no,not_attempted_no_access,none,no existing account,2026-12-05
+13,elevenlabs,public_demo,no,not_attempted_no_access,none,no account; demo not ranked,2026-12-05
+14,amberscript,none,no,not_attempted_no_access,none,no account,2026-12-05
+15,trint,none,no,not_attempted_no_access,none,no account,2026-12-05
+16,fireflies,none,no,not_attempted_no_access,none,free sign-in needs calendar scope,2026-12-05
+17,clipchamp,free,no,not_attempted_no_feature,none,no speaker labels claimed,2026-12-05
+18,veed,free,no,export_locked,none,export paywall,2026-12-05
+19,pyannote-community-1,local_open_source,yes,pending,wave 1 now,local CPU,2026-12-05
+20,pyannote-3.1,local_open_source,yes,pending,wave 1 now,local CPU,2026-12-05
+21,whisperx,local_open_source,yes,pending,wave 1 now,local CPU,2026-12-05
+22,noscribe,local_open_source,no,not_tested,none,GUI app; not automatable here,2026-12-05
+23,nvidia-sortformer,local_open_source,no,not_tested,none,toolkit build not possible locally,2026-12-05
