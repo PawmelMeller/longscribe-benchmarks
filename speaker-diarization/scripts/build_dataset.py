@@ -288,7 +288,10 @@ def parse_ami(ann: pathlib.Path, meeting: str) -> tuple[list[dict], float, dict]
     m = re.search(r'<meeting [^>]*observation="%s"[^>]*duration="([\d.]+)"[^>]*>(.*?)</meeting>' % meeting,
                   meetings, re.S)
     duration = float(m.group(1))
-    agents = {a: g for a, g in re.findall(r'nxt_agent="(\w)" global_name="(\w+)"', m.group(2))}
+    agents = {}
+    for sp in re.findall(r"<speaker [^>]*>", m.group(2)):
+        at = dict(re.findall(r'([\w:-]+)="([^"]*)"', sp))
+        agents[at["nxt_agent"]] = at["global_name"]
     words = []
     for p in sorted((ann / "ami" / "words").glob(f"{meeting}.*.words.xml")):
         agent = p.name.split(".")[1]
@@ -310,18 +313,24 @@ def parse_icsi(ann: pathlib.Path, meeting: str) -> tuple[list[dict], float, dict
     for segp in sorted((base / "Segments").glob(f"{meeting}.*.segs.xml")):
         ch = segp.name.split(".")[1]
         wtext = (base / "Words" / f"{meeting}.{ch}.words.xml").read_text(encoding="latin-1")
-        elems = re.findall(r'<(\w+) nite:id="([^"]+)"([^>]*?)(?:/>|>([^<]*)</\1>)', wtext)
+        elems = []
+        for e in re.finditer(r'<(\w+)\s([^>]*?)(?:/>|>([^<]*)</\1>)', wtext):
+            eid = re.search(r'nite:id="([^"]+)"', e.group(2))
+            if eid:
+                elems.append((e.group(1), eid.group(1), e.group(2), e.group(3) or ""))
         idx = {e[1]: i for i, e in enumerate(elems)}
-        for seg in re.finditer(r'<segment [^>]*starttime="([^"]*)" endtime="([^"]*)" participant="(\w+)"[^>]*>'
-                               r'\s*<nite:child href="[^#]+#id\(([^)]+)\)(?:\.\.id\(([^)]+)\))?"', segp.read_text(
-                                   encoding="latin-1")):
-            s0, s1, part, a, b = seg.groups()
-            if not s0 or not s1:
+        for seg in re.finditer(r"<segment ([^>]*)>(.*?)</segment>", segp.read_text(encoding="latin-1"), re.S):
+            sat = dict(re.findall(r'([\w:-]+)="([^"]*)"', seg.group(1)))
+            s0, s1, part = sat.get("starttime"), sat.get("endtime"), sat.get("participant")
+            if not s0 or not s1 or not part:
                 continue
             agents[ch] = part
-            i0, i1 = idx[a], idx[b or a]
+            span = []
+            for a, b in re.findall(r'#id\(([^)]+)\)(?:\.\.id\(([^)]+)\))?', seg.group(2)):
+                if a in idx and (b or a) in idx:
+                    span.extend(elems[idx[a]: idx[b or a] + 1])
             seg_words = []
-            for tag, _id, attrs, txt in elems[i0:i1 + 1]:
+            for tag, _id, attrs, txt in span:
                 if tag != "w":
                     continue
                 at = dict(re.findall(r'([\w:-]+)="([^"]*)"', attrs))
@@ -380,11 +389,11 @@ def speaker_segments(words: list[dict]) -> dict[str, list[tuple[float, float]]]:
 
 
 def quiet_point(segs_all: list[tuple[float, float]], nominal: float) -> float | None:
-    steps = sorted(range(-1000, 1001), key=lambda k: (abs(k), k))
-    for k in steps:
+    near = [(s, e) for s, e in segs_all if e > nominal - 10.5 and s < nominal + 10.5]
+    for k in sorted(range(-1000, 1001), key=lambda k: (abs(k), k)):
         p = nominal + k * 0.01
         a, b = p - 0.15, p + 0.15
-        if all(e <= a or s >= b for s, e in segs_all):
+        if all(e <= a or s >= b for s, e in near):
             return round(p, 2)
     return None
 
