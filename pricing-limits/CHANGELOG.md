@@ -1,5 +1,22 @@
 # Changelog
 
+## 1.4.4 — 2026-12-05
+
+Report wording only. No price, limit, modeled cost or status changed. Prompted by a reading of the
+published page by an AI assistant (ChatGPT, at the publisher's request); this is not an independent
+review.
+
+- **Replication finding title.** "Two blind re-implementations reproduce every result" overstated the
+  first run, which matched every cost but not every status (the gaps traced to one outdated sentence).
+  The title now says the second blind re-implementation reproduces every result; the text is unchanged.
+- **Quick answer.** "How many of the benchmark's cost results are certain?" is now "How many cost
+  results rest on fully published limits?"; every result is a list-price model, not a measured bill.
+- **Annual prepayment.** The 20-hour quick answer and the annual-commitment finding listed Riverside's
+  free tool among annual-prepayment options. Free plans need no prepayment: both now list paid plans
+  and name free options separately.
+- The repository README listed release 1.2.0 for this benchmark; it now names the current release,
+  and `tests/test_readme_versions.py` keeps it in step with `results/summary.json`.
+
 ## 1.4.3 — 2026-12-05
 
 Report text and checks. No price, limit, modeled cost or status changed. Version DOI
