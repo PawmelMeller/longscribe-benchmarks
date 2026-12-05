@@ -192,4 +192,8 @@ product whose limit, read on the start day, is below the video length.
 - Decision words as in section 8 (all of N1, N2, N3 agree in sign; otherwise "not distinguishable"); leave-one-
   video-out on every reported difference.
 
+**F-2 record (2026-12-05).** `WAVE2_F2_MLS_2026-12-05.md`: MLS is CC BY 4.0; test speakers with at least 8
+minutes: Spanish 20, Polish 4, German 30; all three strata are feasible (Polish without further reserves). No
+selection was made.
+
 **A1.6 Module S is unchanged.** This amendment does not touch addendum S, its queue, files or embargo.
