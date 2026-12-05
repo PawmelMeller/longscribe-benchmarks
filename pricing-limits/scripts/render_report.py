@@ -23,11 +23,12 @@ DESCRIPTION = ("What 22 AI transcription tools cost for 42 monthly workloads (1-
 PUBLISHED = "2026-12-04"
 REPO = "https://github.com/PawmelMeller/longscribe-benchmarks"
 HF_DATASET = "https://huggingface.co/datasets/LongScribe/ai-transcription-pricing-benchmark-2026"
-RELEASE_TAG = "ai-transcription-pricing-benchmark-2026-v1.4.5"
+RELEASE_TAG = "ai-transcription-pricing-benchmark-2026-v1.4.6"
 MODIFIED = "2026-12-05"
-DOI = "10.5281/zenodo.24862029"  # Zenodo version DOI of release 1.4.5
+DOI = ""  # Zenodo version DOI of release 1.4.6 (added after the Zenodo upload)
 CONCEPT_DOI = "10.5281/zenodo.24837335"  # resolves to the latest version
-PREVIOUS_DOI = "10.5281/zenodo.24861427"  # release 1.4.4
+PREVIOUS_DOI = "10.5281/zenodo.24862029"  # release 1.4.5
+DOI_144 = "10.5281/zenodo.24861427"  # release 1.4.4
 DOI_143 = "10.5281/zenodo.24848050"  # release 1.4.3
 DOI_142 = "10.5281/zenodo.24846086"  # release 1.4.2
 DOI_141 = "10.5281/zenodo.24845689"  # release 1.4.1
@@ -296,8 +297,8 @@ FINDINGS = [
      f"({doc_cells_pct}%) compared with also counting conditional estimates: a product's cheapest plan, or whether it has one at "
      "all, usually hinges on a per-file or fair-use limit the vendor does not print. The file-size assumption changes none of "
      f"them, and across every combination of size and upload schedule the cheapest fully documented paid plan never changes "
-     f"({rv('stable_documented_only_all')} workload cells). Which evidence rule a reader applies matters more than any "
-     "modeling assumption."),
+     f"({rv('stable_documented_only_all')} workload cells). Which evidence rule a reader applies matters more than the modeling "
+     "assumptions we varied (file size and upload schedule)."),
     ("finding-unknowns",
      "Fewer than one result in ten rests on fully published limits",
      f"Of {meta['evaluations']:,} plan × workload combinations, {counts['estimate']:,} ({documented_pct}%) are fully documented: "
@@ -319,8 +320,8 @@ FINDINGS = [
      "The annual figures are the invoice divided by 12 and require paying the whole year upfront; LongScribe has no annual plan."),
     ("finding-per-minute-scaling",
      "Per-minute pricing scales linearly",
-     f"At 100 one-hour files a month the metered services cost {', '.join(f'{p} {usd(c)}' for c, p in sorted(metered))}, "
-     f"while the lowest no-commitment options are {fmt_list(r100, 4)}. The 'unlimited' plans publish no fair-use number, "
+     f"At 100 one-hour files a month the modeled list-price costs of the metered services are {', '.join(f'{p} {usd(c)}' for c, p in sorted(metered))}, "
+     f"while the lowest modeled no-commitment options are {fmt_list(r100, 4)}; these are models, not measured bills. The 'unlimited' plans publish no fair-use number, "
      "so their capacity at this volume is not verified."),
     ("finding-free-plans",
      "Few free plans carry a recurring workload",
@@ -388,11 +389,11 @@ FINDINGS = [
 
 # 1.4.5: each finding states its sample, its main limitation and the file it is computed from, so it can be cited alone.
 FINDING_CONTEXT = {
-    "finding-documented-only": ("sensitivity_cell_changes.csv", "the conditional results assume unpublished limits do not bind"),
+    "finding-documented-only": ("sensitivity_cell_changes.csv", "only file size and upload schedule were varied; conditional results assume unpublished limits do not bind"),
     "finding-unknowns": ("scenario_results.csv", "a result that cannot be costed is not evidence that a plan fails"),
-    "finding-no-commitment-20h": ("summary_no_commitment.csv", "list prices before tax for one modeled month"),
+    "finding-no-commitment-20h": ("summary_no_commitment.csv", f"list prices for one modeled month; tax is not modeled, and only {len(tax_yes)} of {len(tax_rows)} products state whether their prices include it"),
     "finding-annual-commitment": ("summary_any_billing.csv", "annual figures are the invoice divided by 12, paid upfront"),
-    "finding-per-minute-scaling": ("summary_no_commitment.csv", "no capacity at this volume was tested"),
+    "finding-per-minute-scaling": ("summary_no_commitment.csv", "modeled from list prices, not measured bills; no capacity at this volume was tested"),
     "finding-free-plans": ("summary_no_commitment.csv", "free allowances were read from vendor pages, not tested with uploads"),
     "finding-long-files": ("scenario_results.csv", "published limits only; vendors may accept files their pages do not mention"),
     "finding-longscribe": ("longscribe_audit.csv", "LongScribe publishes this benchmark; some of its limits are known only from its code"),
@@ -996,7 +997,8 @@ def page() -> str:
 
 <section id="changes">
   <h2>Audit and changes</h2>
-  <p class="small">Version 1.4.5 ({MODIFIED}) changes report wording only; no price, limit, cost or status changed. Following a second AI reading of the pages (not an independent review): the introduction no longer says that every limit comes from a vendor page, because {limit_counts['own_code']} LongScribe values are known only from its code; the quick answer "Has the model been independently replicated?", which began "Technically, yes", is now "Has the model been re-implemented blind?" and states that no independent external replication has been done; and each key finding now names its sample, its main limitation and its data file, so it can be cited on its own. Release 1.4.4 remains available (DOI <a href="https://doi.org/{PREVIOUS_DOI}">{PREVIOUS_DOI}</a>).</p>
+  <p class="small">Version 1.4.6 ({MODIFIED}) changes report wording only; no price, limit, cost or status changed. After a third AI reading of the pages (not an independent review), three key findings were made more precise: the documented-only finding now compares the evidence rule only with the assumptions actually varied (file size and upload schedule), not with "any modeling assumption"; the per-minute finding calls its figures modeled list-price costs, not measured bills; and the 20-hour finding's limitation says that tax is not modeled and that most products do not state whether prices include it, instead of "before tax". Release 1.4.5 remains available (DOI <a href="https://doi.org/{PREVIOUS_DOI}">{PREVIOUS_DOI}</a>).</p>
+  <p class="small">Version 1.4.5 (2026-12-05) changes report wording only; no price, limit, cost or status changed. Following a second AI reading of the pages (not an independent review): the introduction no longer says that every limit comes from a vendor page, because {limit_counts['own_code']} LongScribe values are known only from its code; the quick answer "Has the model been independently replicated?", which began "Technically, yes", is now "Has the model been re-implemented blind?" and states that no independent external replication has been done; and each key finding now names its sample, its main limitation and its data file, so it can be cited on its own. Release 1.4.4 remains available (DOI <a href="https://doi.org/{DOI_144}">{DOI_144}</a>).</p>
   <p class="small">Version 1.4.4 (2026-12-05) changes report wording only; no price, limit, cost or status changed. After a reading of the published page by an AI assistant (not an independent review), three phrasings that overstated the evidence were corrected: the replication finding's title said that two blind re-implementations reproduce every result, but the first matched every cost and not every status, and only the second matched all of them; the quick answer titled "How many of the benchmark's cost results are certain?" is now "How many cost results rest on fully published limits?", because every result is a list-price model; and the annual-prepayment answers listed Riverside's free tool, which needs no prepayment, among annual plans; they now list paid plans and name free options separately. Release 1.4.3 remains available (DOI <a href="https://doi.org/{DOI_143}">{DOI_143}</a>).</p>
   <p class="small">Version 1.4.3 (2026-12-05) corrects the text of one finding and adds answers; no price, limit, cost or status changed. Up to 1.4.2 the long-file finding looked for a summary label the model never writes, so it printed "0 of 22 products" with an empty list; it now reports the {len(long_none)} products whose month-to-month plans all break a published limit at three 400-minute files, and that none of the {len(long_numeric)} modeled prices for that workload rests on fully published limits. Five quick answers were added (10 and 100 hours a month, free minutes, annual commitments, free-plan exports), each computed from the result files. Temi's home page now first shows a Rev promotion; its "continue using Temi" link leads to the same $0.25 per minute and one-transcript trial recorded on 2026-12-04 (rechecked 2026-12-05). Release 1.4.2 remains available (DOI <a href="https://doi.org/{DOI_142}">{DOI_142}</a>).</p>
   <p class="small">Version 1.4.2 (2026-12-04) corrects evidence excerpts without changing any price, limit, cost or status. Each checked value's excerpt is now taken from the occurrence printed for the row's own plan, the one the attribution audit relies on, instead of the first occurrence on the page, and a plan price is never matched to a pack or per-unit price. 67 excerpts (18 prices, 49 limits) move to the right card or sentence, including the four the 1.4.1 blind check flagged and two it could not see (UniScribe Standard $20 had pointed to a minute pack, Simon Says Starter $15 to the hourly rate); all {excerpt_own} automatically attributed excerpts now sit at their own plan. Release 1.4.1 remains available (DOI <a href="https://doi.org/{DOI_141}">{DOI_141}</a>).</p>

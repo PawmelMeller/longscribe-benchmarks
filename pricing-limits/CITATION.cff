@@ -4,8 +4,8 @@ title: "AI Transcription Pricing & Free Limits Benchmark 2026"
 type: dataset
 authors:
   - name: LongScribe
-version: "1.4.5"
-doi: "10.5281/zenodo.24862029"
+version: "1.4.6"
+doi: "10.5281/zenodo.24837335"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.24862029"

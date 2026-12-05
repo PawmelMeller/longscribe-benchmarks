@@ -8,7 +8,7 @@ participant in each of them. None of them is an independent evaluation.
 | public30 English WER benchmark | https://longscribe.com/research/transcription-benchmark-2026-11-28/ | 1.0.0 (re-analysis; 0.9.0 files at the root), tag `transcription-benchmark-2026-11-28-v1.0.1` | `public30/v1.0.0/`, root files |
 | Free AI Transcription Tools Benchmark 2026 | https://longscribe.com/research/free-ai-transcription-benchmark/ | 1.1.0 analysis, tag `free-ai-transcription-benchmark-2026-v1.1.1` (1.0.0 DOI 10.5281/zenodo.24712359) | `free-tools/` |
 | YouTube Transcription Tools Benchmark 2026 | https://longscribe.com/research/youtube-transcription-tools-benchmark/ | results 1.0.0, tag `youtube-transcription-tools-benchmark-2026-results-v1.0.1` (protocol 1.2.0) | `youtube-tools/` |
-| AI Transcription Pricing & Free Limits Benchmark 2026 | https://longscribe.com/research/ai-transcription-pricing-benchmark/ | 1.4.5, tag `ai-transcription-pricing-benchmark-2026-v1.4.5`, all-versions DOI 10.5281/zenodo.24837335 (list prices and published limits observed 2026-12-04; no accuracy runs) | `pricing-limits/` |
+| AI Transcription Pricing & Free Limits Benchmark 2026 | https://longscribe.com/research/ai-transcription-pricing-benchmark/ | 1.4.6, tag `ai-transcription-pricing-benchmark-2026-v1.4.6`, all-versions DOI 10.5281/zenodo.24837335 (list prices and published limits observed 2026-12-04; no accuracy runs) | `pricing-limits/` |
 
 **Statistical interpretation correction:** Read [the 2026-12-03 review note](STATISTICAL_REVIEW_CORRECTION_2026-12-03.md) alongside the release files. The re-analysis and sign-flip checks are conditional and post-hoc relative to the original results.
 

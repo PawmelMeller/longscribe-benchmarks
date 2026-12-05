@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.4.6 — 2026-12-05
+
+Report wording only. No price, limit, modeled cost or status changed. Prompted by a third reading of
+the published pages by an AI assistant (ChatGPT, at the publisher's request); not an independent
+review.
+
+- `#finding-documented-only` compares the evidence rule with the assumptions actually varied (file
+  size and upload schedule), not with "any modeling assumption".
+- `#finding-per-minute-scaling` calls its figures modeled list-price costs, not measured bills.
+- `#finding-no-commitment-20h`: the limitation says tax is not modeled and most products do not state
+  whether prices include it (it said "before tax").
+- `tests/test_checks_146.py`.
+
 ## 1.4.5 — 2026-12-05
 
 Report wording only. No price, limit, modeled cost or status changed. Version DOI
