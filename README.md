@@ -10,6 +10,8 @@ participant in each of them. None of them is an independent evaluation.
 | YouTube Transcription Tools Benchmark 2026 | https://longscribe.com/research/youtube-transcription-tools-benchmark/ | results 1.0.0, tag `youtube-transcription-tools-benchmark-2026-results-v1.0.1` (protocol 1.2.0) | `youtube-tools/` |
 | AI Transcription Pricing & Free Limits Benchmark 2026 | https://longscribe.com/research/ai-transcription-pricing-benchmark/ | 1.4.6, tag `ai-transcription-pricing-benchmark-2026-v1.4.6`, all-versions DOI 10.5281/zenodo.24837335 (list prices and published limits observed 2026-12-04; no accuracy runs) | `pricing-limits/` |
 
+**External review:** [EXTERNAL_REVIEW.md](EXTERNAL_REVIEW.md) lists what we ask a reviewer to check and how to reproduce each benchmark. No external review has been received.
+
 **Statistical interpretation correction:** Read [the 2026-12-03 review note](STATISTICAL_REVIEW_CORRECTION_2026-12-03.md) alongside the release files. The re-analysis and sign-flip checks are conditional and post-hoc relative to the original results.
 
 The 2026-12 upgrade (`extensions-2026-12/`) adds a frozen extension protocol, a re-analysis of all three benchmarks
