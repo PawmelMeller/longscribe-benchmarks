@@ -124,6 +124,10 @@ def main():
         if a.include and product not in a.include:
             continue
         if rid not in man:
+            if (data / "withdrawn" / rid).is_dir():  # kept and listed, never scored (DEVIATIONS.md D-6)
+                attempts.append({"product": product, "access_class": run.get("access_class"), "config": config,
+                                 "recording": rid, "attempt": rj.parts[-2], "outcome": run.get("outcome"),
+                                 "input_sha256_ok": "", "outcome_note": "recording withdrawn (amendment 1.1.0)"})
             continue  # pilot or unknown recording ids are never scored here
         row = {"product": product, "access_class": run.get("access_class"), "config": config, "recording": rid,
                "attempt": rj.parts[-2], "outcome": run.get("outcome"), "input_sha256_ok":
@@ -170,7 +174,7 @@ def summarize(attempts, scores, man):
         groups.setdefault((s["product"], s["access_class"], s["config"], s["tier"]), []).append(s)
     res = []
     for (p, cls, cfg, tier), ss in sorted(groups.items()):
-        att = [x for x in attempts if x["product"] == p and x["config"] == cfg]
+        att = [x for x in attempts if x["product"] == p and x["config"] == cfg and x["recording"] in man]
         done = [x for x in att if x["outcome"] in ("completed", "completed_no_speaker_labels")]
         r = {"product": p, "access_class": cls, "config": cfg, "tier": tier, "recordings_scored": len(ss),
              "attempted": len({x["recording"] for x in att}), "completed": len({x["recording"] for x in done}),

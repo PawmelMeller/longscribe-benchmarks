@@ -1,6 +1,7 @@
 # Speaker Diarization Benchmark 2026: protocol
 
-Status: **v1.0.0, frozen 2026-12-05** before the first wave-1 attempt (tag `speaker-diarization-protocol-v1.0.0`).
+Status: **v1.1.0** (amendment of 2026-12-06, DEVIATIONS.md D-6). v1.0.0 was frozen 2026-12-05 before the first wave-1
+attempt (tag `speaker-diarization-protocol-v1.0.0`); v1.1.0 adds rule 3.4.4a and replaces the withdrawn N56-1 by N56-2.
 Selection rules (section 3) were committed before any recording was selected (commit 01b4c51); amendments made
 before the freeze are listed in DEVIATIONS.md D-1 to D-5; the pilot is reported in PILOT.md.
 Publisher: LongScribe (longscribe.com), which sells a competing product and is a candidate in this benchmark (its
@@ -64,7 +65,7 @@ Speaker-count buckets: 2, 3, 4, 5-6. Full design: 3 C + 3 N recordings per bucke
 | C6-1 | C | 6 | additive pink noise, 15 dB SNR against the speech mixture; >= 2 short interjections |
 | N2-1 | N | 2 | natural; selected by rule 3.4 |
 | N4-1 | N | 4 | natural; selected by rule 3.4 |
-| N56-1 | N | 5-6 | natural; selected by rule 3.4 |
+| N56-2 | N | 5-6 | natural; selected by rule 3.4 (replaces N56-1, withdrawn under v1.1.0: DEVIATIONS.md D-6) |
 
 Remaining design (not run in wave 1): C2-2, C2-3, C3-2, C3-3, C4-1..3, C56-2..3 (5 or 6 speakers alternately),
 N2-2..3, N3-1..3, N4-2..3, N56-2..3, built by the same rules with the next items in the seeded order.
@@ -121,6 +122,9 @@ Seed: `SEED = "longscribe-speaker-diarization-2026-v1"`.
 4. Candidate windows: start every 30 s from 60 s into the meeting; length 210 s; each boundary is moved to the closest
    point within +/- 10 s where no speaker has speech for 0.3 s (the window is dropped if none exists). Eligible if
    reference speech covers >= 70% of the window.
+   4a. (v1.1.0) A window is chosen only if every 10 s block of it in the source mix has an RMS level of at least
+   -60 dBFS, so the reference never describes speech the audio does not contain. Checked on the window about to be
+   chosen; a rejected window is logged and the next one in rank order is tried.
 5. Speaker count of a window = speakers with at least one reference word in it (secondary count: speakers with >= 5 s
    of speech). Bucket by primary count.
 6. Choice: per bucket, candidates ranked by `sha256(SEED|"win"|session|start_ms)`; take the first window whose
@@ -149,7 +153,7 @@ once, after this section is committed; its log is published.
 - Identical input: the same 16 kHz mono WAV files for every product. Products that refuse WAV get a FLAC or MP3
   conversion only if this is recorded before upload (MP3 adds codec delay; the offset is measured on the file and
   reported, never corrected per product).
-- Queue order: recordings in the order N4-1, C2-1, N56-1, C3-1, N2-1, C6-1 (fixed here, before selection; it
+- Queue order: recordings in the order N4-1, C2-1, N56-2, C3-1, N2-1, C6-1 (fixed here, before selection; it
   interleaves types so a product that stops part-way still covers both). Products in the order of
   `eligibility_matrix.csv`.
 - A product may spread its queue over several allowance periods inside the collection window, always in queue

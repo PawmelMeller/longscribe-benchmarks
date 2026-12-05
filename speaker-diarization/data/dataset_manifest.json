@@ -288,34 +288,33 @@
    }
   },
   {
-   "recording_id": "N56-1",
+   "recording_id": "N56-2",
    "type": "N",
    "type_label": "natural meeting excerpt",
    "bucket": "5-6",
-   "n_speakers": 6,
-   "duration_s": 206.06,
-   "speech_s": 177.387,
-   "overlap_s": 64.218,
-   "n_ref_words": 914,
-   "file": "sdb26-N56-1.wav",
-   "sha256": "4700c5034469f416ea9c81dbc378b539d0bb27b891681d588dfdf49f9edc8a96",
+   "n_speakers": 5,
+   "duration_s": 209.88,
+   "speech_s": 165.657,
+   "overlap_s": 13.079,
+   "n_ref_words": 706,
+   "file": "sdb26-N56-2.wav",
+   "sha256": "8968e000dfb13230146439d112800b915c9d0742edc93b68c5732178f60716eb",
    "sources": {
     "corpus": "ICSI",
-    "session": "Btr001",
-    "window_start": 3604.02,
-    "window_end": 3810.08,
-    "signal": "Btr001.interaction.wav",
-    "signal_sha256": "560451445da33a916be8f13aced3a92f647dc410a0bf0575f9cb03d746791c3e",
+    "session": "Bmr024",
+    "window_start": 2309.58,
+    "window_end": 2519.46,
+    "signal": "Bmr024.interaction.wav",
+    "signal_sha256": "203844abce9f1853220ea1f9647c47ea5b5d5b015871fd1b61a10fa20ab97d3c",
     "speaker_map": {
-     "fe066": "spk1",
-     "me070": "spk2",
-     "fe069": "spk3",
-     "fe068": "spk4",
-     "fe067": "spk5",
-     "fe008": "spk6"
+     "mn017": "spk1",
+     "me013": "spk2",
+     "me011": "spk3",
+     "fe016": "spk4",
+     "me018": "spk5"
     },
-    "n_speakers_5s": 6,
-    "coverage": 0.8609
+    "n_speakers_5s": 5,
+    "coverage": 0.7893
    }
   }
  ]

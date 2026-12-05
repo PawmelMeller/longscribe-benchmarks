@@ -24,3 +24,21 @@ what was known when it was made.
   computed locally by the reference implementation in `scripts/sdb_metrics.py`; MeetEval cpWER/tcpWER and
   pyannote.metrics run as the second implementation in the repository's Linux CI on the published C-recording data.
   tcpWER is reported only where CI computed it.
+
+## After the freeze (v1.0.0)
+
+- **D-6 (2026-12-06, protocol v1.1.0). N56-1 withdrawn and replaced by N56-2.** The first scored output on N56-1
+  (pyannote community-1, automatic count) had a diarization error rate of 0.92, almost all of it missed speech. On
+  inspection the source mix `Btr001.interaction.wav` is digital silence (-72 dBFS) from about 3675 s to its end, while
+  the ICSI annotation continues: from 70 s into the 206 s window the audio is silent while the reference marks 124.8 s
+  of speech (union over speakers). The reference was
+  therefore wrong for this audio, which is the withdrawal condition of section 5. What was known when the decision was
+  made: pyannote community-1 (automatic count) outputs on N4-1, C2-1, N56-1, C3-1 and N2-1 (C6-1 running); no other
+  product or configuration had run. Changes: rule 3.4.4a (every 10 s block of a chosen window at least -60 dBFS in the source mix) added to
+  `build_dataset.py select`; selection re-run with the same seed. N2-1 and N4-1 are chosen before the 5-6 bucket and
+  are unchanged; the C recordings do not depend on N selection. All five other WAV files, their RTTM lines and UEM
+  lines are byte-identical to v1.0.0. The 5-6 bucket rejected Btr001 3604.02-3810.08 (logged) and chose ICSI Bmr024
+  2309.58-2519.46 (5 speakers, coverage 0.79) as N56-2; it takes N56-1's place in the queue. N56-1's reference,
+  manifest entry and selection entry are kept in `data/withdrawn/N56-1/`; outputs already produced on it are kept in
+  `runs/` and listed in `results/attempts.csv` as withdrawn, never scored. The rule is about signal presence only and
+  uses no product output beyond the observation that led to the check.

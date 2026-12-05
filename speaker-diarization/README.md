@@ -52,7 +52,7 @@ sha256sum <WAV_DIR>/*.wav    # compare with data/dataset_manifest.csv
 
 `<DATA>/downloads` holds `dev-clean.tar.gz`, `dev-other.tar.gz` (OpenSLR SLR12), `ami_public_manual_1.6.2.zip`,
 `ICSI_core_NXT.zip`, unpacked into `<DATA>/ann/ami` and `<DATA>/ann/icsi`; `<DATA>/signals` holds
-`IS1009a.Mix-Headset.wav`, `Bed013.interaction.wav`, `Btr001.interaction.wav` from the University of Edinburgh.
+`IS1009a.Mix-Headset.wav`, `Bed013.interaction.wav`, `Bmr024.interaction.wav` (and `Btr001.interaction.wav` for the withdrawn N56-1) from the University of Edinburgh.
 
 ## Licence
 

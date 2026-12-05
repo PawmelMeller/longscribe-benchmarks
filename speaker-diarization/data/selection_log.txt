@@ -8,7 +8,8 @@ bucket 4: 737 eligible windows in 29 sessions
 bucket 5-6: 716 eligible windows in 22 sessions
 N2-1: ICSI Bed013 2250.56-2460.00 speakers=2 (>=5 s: 2) coverage=0.7502
 N4-1: AMI IS1009a 565.87-777.12 speakers=4 (>=5 s: 3) coverage=0.9146
-N56-1: ICSI Btr001 3604.02-3810.08 speakers=6 (>=5 s: 6) coverage=0.8609
+N56-2: ICSI Btr001 3604.02-3810.08 rejected by rule 3.4.4a (block at 3674.0 s has -72.1 dBFS)
+N56-2: ICSI Bmr024 2309.58-2519.46 speakers=5 (>=5 s: 5) coverage=0.7893
 C2-1: LibriSpeech dev speakers ['6295', '1919'] sexes ['M', 'F']
 C3-1: LibriSpeech dev speakers ['4323', '6267', '2086'] sexes ['F', 'M', 'M']
 C6-1: LibriSpeech dev speakers ['3663', '8288', '1650', '8254', '4831', '1255'] sexes ['F', 'M', 'M', 'F', 'F', 'M']

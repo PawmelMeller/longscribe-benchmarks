@@ -217,3 +217,25 @@ def test_promo_lines_in_other_languages_and_srt_cues_removed():
            "2\n00:00:02,000 --> 00:00:03,000\nSpeaker 1: hi\n")
     hs = pe.parse_subtitles(srt, "srt")
     assert len(hs["segments"]) == 1 and hs["segments"][0]["speaker"] == "Speaker 1"
+
+
+def test_signal_rule_rejects_silent_block(tmp_path):
+    """Rule 3.4.4a (amendment 1.1.0): a window with a digitally silent 10 s block is rejected."""
+    import wave
+
+    import numpy as np
+
+    import build_dataset as bd
+    sr = 16000
+    rng = np.random.default_rng(0)
+    x = (rng.standard_normal(sr * 60) * 3000).astype("<i2")
+    x[sr * 35:] = 0  # silent from 35 s
+    (tmp_path / "signals").mkdir()
+    with wave.open(str(tmp_path / "signals" / "Bxx001.interaction.wav"), "wb") as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(sr)
+        w.writeframes(x.tobytes())
+    ok, _ = bd.signal_ok(tmp_path, {"source": "ICSI", "session": "Bxx001", "start": 0.0, "end": 30.0})
+    bad, why = bd.signal_ok(tmp_path, {"source": "ICSI", "session": "Bxx001", "start": 10.0, "end": 55.0})
+    assert ok and not bad and "40.0 s" in why
