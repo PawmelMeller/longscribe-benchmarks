@@ -1,5 +1,21 @@
 # Changelog
 
+## 1.4.5 — 2026-12-05
+
+Report wording only. No price, limit, modeled cost or status changed. Prompted by a second reading
+of the published pages by an AI assistant (ChatGPT, at the publisher's request); not an independent
+review.
+
+- **Introduction.** "Every price and limit comes from the vendor's own public page" contradicted the
+  5 LongScribe limit values known only from LongScribe's code (paid-plan upload size caps, High
+  Accuracy pack size). The sentence now states that exception.
+- **Quick answer.** "Has the model been independently replicated?", answered "Technically, yes", is
+  now "Has the model been re-implemented blind?": yes, by AI agents; no independent external
+  replication or human peer review has been done.
+- **Citable findings.** Each key finding now names its sample, its main limitation and the data file
+  it is computed from, under its existing anchor.
+- `tests/test_checks_145.py`.
+
 ## 1.4.4 — 2026-12-05
 
 Report wording only. No price, limit, modeled cost or status changed. Version DOI
