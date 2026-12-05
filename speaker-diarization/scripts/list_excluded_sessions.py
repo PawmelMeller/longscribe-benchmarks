@@ -19,6 +19,7 @@ def canon(s: str) -> str:
 
 
 def main(dirs):
+    sys.stdout.reconfigure(newline="\n")  # LF output on every OS (checksums)
     found = set()
     for d in dirs:
         for p in pathlib.Path(d).rglob("*"):
