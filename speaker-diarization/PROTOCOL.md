@@ -105,12 +105,17 @@ Seed: `SEED = "longscribe-speaker-diarization-2026-v1"`.
    only the official full-corpus-ASR **test** meetings (EN2002, ES2004, IS1009, TS3003) are eligible, because the
    train/dev meetings are in the training data of open diarization models; ICSI meetings are all eligible unless
    excluded.
-3. Reference words: NXT words with start and end times; speaker = the word's agent/participant. Non-word vocal
-   sounds, punctuation tokens and words without times are not reference words. A speaker's reference speech is the
-   union of its word intervals, with gaps <= 0.25 s merged.
+3. Reference words: NXT `w` elements that are words (AMI: no `punc` attribute; ICSI: `c="W"`), excluding truncated
+   words (`trunc="true"`); speaker = the word's agent (AMI via `meetings.xml` global name, ICSI via the segment's
+   `participant`). Non-word vocal sounds and punctuation tokens are not reference words. About 11% of ICSI words carry
+   no times (checked on Bmr011 before selection); they get times by linear interpolation by character count between
+   the nearest timed neighbours of the same channel, bounded by their segment's start and end. A speaker's reference
+   speech is the union of its word intervals, with gaps <= 0.25 s merged. (Amendment before selection, 2026-12-05:
+   the interpolation and the truncated-word rule were added and the "channel marked missing" clause of rule 4 was
+   removed because NXT has no such marker; no window had been computed.)
 4. Candidate windows: start every 30 s from 60 s into the meeting; length 210 s; each boundary is moved to the closest
    point within +/- 10 s where no speaker has speech for 0.3 s (the window is dropped if none exists). Eligible if
-   reference speech covers >= 70% of the window and no speaker channel is marked missing.
+   reference speech covers >= 70% of the window.
 5. Speaker count of a window = speakers with at least one reference word in it (secondary count: speakers with >= 5 s
    of speech). Bucket by primary count.
 6. Choice: per bucket, candidates ranked by `sha256(SEED|"win"|session|start_ms)`; take the first window whose
