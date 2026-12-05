@@ -7,7 +7,7 @@ Checked 2026-12-05 against the publishers' pages and the licence files inside th
 | --- | --- | --- | --- |
 | LibriSpeech ASR corpus (OpenSLR SLR12) | `dev-clean.tar.gz`, `dev-other.tar.gz` | CC BY 4.0 (OpenSLR page and `LibriSpeech/LICENSE.TXT` in each archive), (c) 2014 Vassil Panayotov | C recordings (controlled synthetic mixtures of real read speech) and pilot file P-1 |
 | AMI Meeting Corpus (University of Edinburgh) | `ami_public_manual_1.6.2.zip` (manual NXT annotations) and `IS1009a.Mix-Headset.wav` | CC BY 4.0 for signals and transcriptions ([licence](https://groups.inf.ed.ac.uk/ami/corpus/license.shtml)); `LICENCE.txt` in the archive | N4-1 |
-| ICSI Meeting Corpus (University of Edinburgh distribution) | `ICSI_core_NXT.zip` and `Bed013.interaction.wav`, `Btr001.interaction.wav` | CC BY 4.0 for signals and transcriptions ([licence](https://groups.inf.ed.ac.uk/ami/icsi/license.shtml)); `ICSI/LICENCE.txt` in the archive | N2-1, N56-1 |
+| ICSI Meeting Corpus (University of Edinburgh distribution) | `ICSI_core_NXT.zip` and `Bed013.interaction.wav`, `Bmr024.interaction.wav`, `Btr001.interaction.wav` (withdrawn N56-1) | CC BY 4.0 for signals and transcriptions ([licence](https://groups.inf.ed.ac.uk/ami/icsi/license.shtml)); `ICSI/LICENCE.txt` in the archive | N2-1, N56-2 (N56-1 withdrawn) |
 
 Considered and not used: VoxConverse (annotations are CC BY 4.0 but the audio comes from YouTube videos whose
 rights are not granted by the dataset; we do not treat public availability on YouTube as permission), Multilingual

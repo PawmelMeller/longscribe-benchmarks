@@ -4,7 +4,8 @@ Implements PROTOCOL.md section 3. Two stages:
 
   python build_dataset.py select --data <DATA> --out <speaker-diarization/data>
       reads the pinned annotation archives (unpacked under <DATA>/ann) and LibriSpeech dev tarballs
-      (<DATA>/downloads), writes data/selection.json and data/selection_log.txt. Needs no meeting audio.
+      (<DATA>/downloads), writes data/selection.json and data/selection_log.txt. Needs the meeting mix of each window
+      about to be chosen under <DATA>/signals (rule 3.4.4a signal check).
 
   python build_dataset.py build --data <DATA> --out <speaker-diarization/data> --audio-out <DIR>
       needs the meeting WAVs listed in selection.json under <DATA>/signals; writes the 16 kHz mono WAV test files,
@@ -43,7 +44,7 @@ WAVE1 = [
     ("C6-1", "C", 6, {"pink_noise_snr_db": 15.0, "interjections": 2}),
     ("N2-1", "N", "2", {}),
     ("N4-1", "N", "4", {}),
-    ("N56-1", "N", "5-6", {}),
+    ("N56-2", "N", "5-6", {}),  # N56-1 withdrawn (amendment 1.1.0); see DEVIATIONS.md D-6
 ]
 AMI_TEST = ["EN2002a", "EN2002b", "EN2002c", "EN2002d", "ES2004a", "ES2004b", "ES2004c", "ES2004d",
             "IS1009a", "IS1009b", "IS1009c", "IS1009d", "TS3003a", "TS3003b", "TS3003c", "TS3003d"]
@@ -430,6 +431,43 @@ def candidate_windows(source: str, meeting: str, words, duration) -> list[dict]:
     return out
 
 
+SIGNAL_BLOCK_S = 10.0
+SIGNAL_MIN_DBFS = -60.0
+
+
+def signal_path(data: pathlib.Path, c: dict) -> pathlib.Path:
+    return data / "signals" / (f"{c['session']}.Mix-Headset.wav" if c["source"] == "AMI"
+                               else f"{c['session']}.interaction.wav")
+
+
+def signal_ok(data: pathlib.Path, c: dict) -> tuple[bool, str]:
+    """Rule 3.4.4a (amendment 1.1.0): every 10 s block of the window in the source mix must have an RMS level of at
+    least -60 dBFS, so the reference never describes speech that the audio does not contain. Added after the source
+    file of N56-1 (Btr001.interaction.wav) was found to be digital silence from about 3675 s while the annotation
+    continues. Checked only for the window about to be chosen; needs that meeting's mix under <DATA>/signals."""
+    p = signal_path(data, c)
+    if not p.exists():
+        raise SystemExit(f"rule 3.4.4a needs {p.name} under {p.parent} (download it, then run select again)")
+    with wave.open(str(p), "rb") as w:
+        sr, nch, sw = w.getframerate(), w.getnchannels(), w.getsampwidth()
+        assert sw == 2, p
+        worst = 0.0
+        t = c["start"]
+        while t < c["end"] - 1e-6:
+            dur = min(SIGNAL_BLOCK_S, c["end"] - t)
+            w.setpos(int(round(t * sr)))
+            x = np.frombuffer(w.readframes(int(round(dur * sr))), dtype="<i2").astype(np.float64)
+            if nch > 1:
+                x = x.reshape(-1, nch).mean(axis=1)
+            rms = math.sqrt(float(np.mean(x * x))) if x.size else 0.0
+            db = 20 * math.log10(max(rms, 1.0) / 32768.0)
+            worst = min(worst, db)
+            if db < SIGNAL_MIN_DBFS:
+                return False, f"block at {t:.1f} s has {db:.1f} dBFS"
+            t += SIGNAL_BLOCK_S
+    return True, f"quietest block {worst:.1f} dBFS"
+
+
 def select(args) -> None:
     data = pathlib.Path(args.data)
     out = pathlib.Path(args.out)
@@ -463,7 +501,17 @@ def select(args) -> None:
         b = bk
         while True:
             pool = sorted(by_b[b], key=lambda c: c["rank"])
-            pick = next((c for c in pool if c["session"] not in used_s and not (set(c["speakers"]) & used_p)), None)
+            pick = None
+            for c in pool:
+                if c["session"] in used_s or set(c["speakers"]) & used_p:
+                    continue
+                ok, why = signal_ok(data, c)  # amendment 1.1.0, rule 3.4.4a
+                if not ok:
+                    log.append(f"{rid}: {c['source']} {c['session']} {c['start']:.2f}-{c['end']:.2f} "
+                               f"rejected by rule 3.4.4a ({why})")
+                    continue
+                pick = c
+                break
             if pick or b == "5-6":
                 break
             log.append(f"{rid}: no eligible window in bucket {b}; substituting next larger bucket (rule 3.4.7)")

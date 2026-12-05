@@ -1,0 +1,31 @@
+{
+ "recording_id": "N56-1",
+ "type": "N",
+ "type_label": "natural meeting excerpt",
+ "bucket": "5-6",
+ "n_speakers": 6,
+ "duration_s": 206.06,
+ "speech_s": 177.387,
+ "overlap_s": 64.218,
+ "n_ref_words": 914,
+ "file": "sdb26-N56-1.wav",
+ "sha256": "4700c5034469f416ea9c81dbc378b539d0bb27b891681d588dfdf49f9edc8a96",
+ "sources": {
+  "corpus": "ICSI",
+  "session": "Btr001",
+  "window_start": 3604.02,
+  "window_end": 3810.08,
+  "signal": "Btr001.interaction.wav",
+  "signal_sha256": "560451445da33a916be8f13aced3a92f647dc410a0bf0575f9cb03d746791c3e",
+  "speaker_map": {
+   "fe066": "spk1",
+   "me070": "spk2",
+   "fe069": "spk3",
+   "fe068": "spk4",
+   "fe067": "spk5",
+   "fe008": "spk6"
+  },
+  "n_speakers_5s": 6,
+  "coverage": 0.8609
+ }
+}

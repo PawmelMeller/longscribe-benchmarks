@@ -1,5 +1,12 @@
 # Changelog
 
+## protocol-v1.1.0 (2026-12-06)
+
+- Amendment D-6: N56-1 withdrawn (source audio silent for most of the window while the annotation continues);
+  rule 3.4.4a added; N56-2 (ICSI Bmr024, 5 speakers) replaces it. Other recordings byte-identical.
+- `run_local.py --resume`; `score.py` lists runs on withdrawn recordings without scoring them;
+  `scripts/build_feature_matrix.py` and `feature_matrix.csv`; `QUEUE.md`.
+
 ## protocol-v1.0.0 (2026-12-05)
 
 - Protocol frozen before the first wave-1 attempt. Dataset wave 1 built (6 recordings, SHA-256 in

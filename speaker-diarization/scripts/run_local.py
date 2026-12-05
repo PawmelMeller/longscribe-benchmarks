@@ -17,7 +17,10 @@ import pathlib
 import platform
 import time
 
-ORDER = ["N4-1", "C2-1", "N56-1", "C3-1", "N2-1", "C6-1"]
+ORDER = ["N4-1", "C2-1", "N56-2", "C3-1", "N2-1", "C6-1"]  # N56-1 withdrawn, replaced in place (amendment 1.1.0)
+
+
+RESUME = False
 
 
 def sha(p: pathlib.Path) -> str:
@@ -30,6 +33,8 @@ def attempt_dir(runs: pathlib.Path, name: str, config: str, rid: str, repeat_rea
     while (base / f"attempt-{n:02d}").exists():
         n += 1
     if n > 1 and not repeat_reason:
+        if RESUME:
+            return None  # first attempt exists: skip, never overwrite
         raise SystemExit(f"{base} already has attempts; repeats need --repeat-reason (technical failure only)")
     d = base / f"attempt-{n:02d}"
     d.mkdir(parents=True)
@@ -70,6 +75,9 @@ def run_pyannote(a) -> None:
     for rid in (a.recordings or ORDER):
         wav = pathlib.Path(a.audio) / f"sdb26-{rid}.wav"
         d = attempt_dir(pathlib.Path(a.runs), a.name, a.config, rid, a.repeat_reason)
+        if d is None:
+            print(rid, "skipped (attempt-01 exists)", flush=True)
+            continue
         kw = {"num_speakers": counts[rid]} if a.config == "known_count" else {}
         t0 = time.time()
         started = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
@@ -93,7 +101,7 @@ def run_pyannote(a) -> None:
             "repeat_reason": a.repeat_reason,
         }
         (d / "run.json").write_text(json.dumps(rec, indent=1) + "\n", encoding="utf-8", newline="\n")
-        print(rid, outcome, rec["runtime_s"], len(turns))
+        print(rid, outcome, rec["runtime_s"], len(turns), flush=True)
 
 
 def run_whisperx(a) -> None:
@@ -105,6 +113,9 @@ def run_whisperx(a) -> None:
     for rid in (a.recordings or ORDER):
         wav = pathlib.Path(a.audio) / f"sdb26-{rid}.wav"
         d = attempt_dir(pathlib.Path(a.runs), a.name, a.config, rid, a.repeat_reason)
+        if d is None:
+            print(rid, "skipped (attempt-01 exists)", flush=True)
+            continue
         t0 = time.time()
         started = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
         kw = {"num_speakers": counts[rid]} if a.config == "known_count" else {}
@@ -135,7 +146,7 @@ def run_whisperx(a) -> None:
             "repeat_reason": a.repeat_reason,
         }
         (d / "run.json").write_text(json.dumps(rec, indent=1) + "\n", encoding="utf-8", newline="\n")
-        print(rid, outcome, rec["runtime_s"])
+        print(rid, outcome, rec["runtime_s"], flush=True)
 
 
 def main():
@@ -149,9 +160,12 @@ def main():
     ap.add_argument("--runs", required=True)
     ap.add_argument("--config", default="auto", choices=["auto", "known_count"])
     ap.add_argument("--repeat-reason")
+    ap.add_argument("--resume", action="store_true", help="skip recordings that already have a first attempt")
     ap.add_argument("--recordings", nargs="*", help="pilot only: e.g. P-1 (default: the wave-1 queue order)")
     a = ap.parse_args()
     a.name = a.name or a.tool
+    global RESUME
+    RESUME = a.resume
     run_pyannote(a) if a.tool == "pyannote" else run_whisperx(a)
 
 

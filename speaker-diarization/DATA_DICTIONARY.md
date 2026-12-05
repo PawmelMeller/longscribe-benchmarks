@@ -2,7 +2,7 @@
 
 ## data/
 
-- `dataset_manifest.csv/json`: `recording_id` (C2-1 ... N56-1), `type` (C controlled synthetic mixture of real speech,
+- `dataset_manifest.csv/json`: `recording_id` (C2-1 ... N56-2; N56-1 withdrawn, kept in `data/withdrawn/N56-1/`), `type` (C controlled synthetic mixture of real speech,
   N natural meeting excerpt), `bucket` (speaker-count bucket), `n_speakers` (reference speakers with >= 1 word),
   `duration_s`, `speech_s` (union of reference speech), `overlap_s` (time with >= 2 reference speakers),
   `n_ref_words`, `file`, `sha256` (of the 16 kHz mono WAV), `sources` (utterance ids or session/window, speaker map,

@@ -4,4 +4,4 @@ C3-1,C,controlled synthetic mixture of real speech,3,3,213.551,195.905,5.095,648
 C6-1,C,controlled synthetic mixture of real speech,6,6,209.169,191.78,0.0,567,sdb26-C6-1.wav,9a2c5cca72bd7e0fe1d2a9de589152bf775ed0300bbb83fa186176e232e5fb21,"LibriSpeech dev speakers 3663,8288,1650,8254,4831,1255"
 N2-1,N,natural meeting excerpt,2,2,209.44,157.12,4.98,628,sdb26-N2-1.wav,9812e9ebcfdc5487efa1fef789a5d6bb41c9e6cb2e6f8eeec7b7b82995678ced,ICSI Bed013 2250.56-2460.00
 N4-1,N,natural meeting excerpt,4,4,211.25,193.21,30.31,709,sdb26-N4-1.wav,781b891165a344ba93a58f40fb35d95022efee6f70baf874d8f6439ad7085b0e,AMI IS1009a 565.87-777.12
-N56-1,N,natural meeting excerpt,5-6,6,206.06,177.387,64.218,914,sdb26-N56-1.wav,4700c5034469f416ea9c81dbc378b539d0bb27b891681d588dfdf49f9edc8a96,ICSI Btr001 3604.02-3810.08
+N56-2,N,natural meeting excerpt,5-6,5,209.88,165.657,13.079,706,sdb26-N56-2.wav,8968e000dfb13230146439d112800b915c9d0742edc93b68c5732178f60716eb,ICSI Bmr024 2309.58-2519.46
