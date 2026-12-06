@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- D-7: interim pilot publication of the closed local-tool results; see DEVIATIONS.md.
+- Results for wave 1 local tools (`results/`, `runs/`, `feature_matrix.csv`).
+
 ## protocol-v1.1.0 (2026-12-06)
 
 - Amendment D-6: N56-1 withdrawn (source audio silent for most of the window while the annotation continues);

@@ -42,3 +42,15 @@ what was known when it was made.
   manifest entry and selection entry are kept in `data/withdrawn/N56-1/`; outputs already produced on it are kept in
   `runs/` and listed in `results/attempts.csv` as withdrawn, never scored. The rule is about signal presence only and
   uses no product output beyond the observation that led to the check.
+
+## D-7 (2026-12-06): interim pilot publication before the consumer-app queue closes
+
+Protocol section 9.1 says results are published only after all `auto` attempts allowed by the queue for a wave are
+closed. On 2026-12-06 the three local open-source tools (pyannote community-1, pyannote 3.1, WhisperX; `auto` and
+`known_count`, all six recordings) were closed, and consumer apps are blocked by free allowances (TurboScribe
+about 2026-12-09, Descript after its reset, Rev January 2027). Decision: publish the closed local-tool results now
+as a "pilot / preliminary" release (section 9.5), descriptive only, with no ranking. What 9.1 protects against, a
+selective re-run after numbers are seen, does not apply: no local run is repeated, and consumer-app results will be
+added as new versions and never replace published ones. The decision was recommended by an external methodology
+check and taken after all local scores were known; it changes the timing of publication, not any recording, metric
+or run.
