@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Fix: MeetEval 0.4.3 keyword names in the tcpWER cross-check (`ref_pseudo_word_timing`, `hyp_pseudo_word_timing`); scores unchanged.
 - D-7: interim pilot publication of the closed local-tool results; see DEVIATIONS.md.
 - Results for wave 1 local tools (`results/`, `runs/`, `feature_matrix.csv`).
 
