@@ -1,0 +1,30 @@
+{
+ "product": "whisperx",
+ "model": "whisperx large-v3 int8 + default diarization pipeline (pyannote/speaker-diarization-community-1)",
+ "access_class": "local_open_source",
+ "config": "auto",
+ "settings": "defaults (language en, automatic number of speakers)",
+ "recording": "C6-1",
+ "input_file": "sdb26-C6-1.wav",
+ "input_sha256": "9a2c5cca72bd7e0fe1d2a9de589152bf775ed0300bbb83fa186176e232e5fb21",
+ "started_utc": "2026-12-06T02:32:32+00:00",
+ "runtime_s": 533.21,
+ "outcome": "completed",
+ "error": null,
+ "export_files": {
+  "output.json": "cc1fbb9d1a597557754c21dcf24995e2ff60c7169a810db48d659ff114f072cb"
+ },
+ "tier": "T1",
+ "labels_origin": "pipeline output",
+ "times_origin": "pipeline output (segment level)",
+ "software": {
+  "whisperx": "3.8.6",
+  "pyannote.audio": "4.2.0",
+  "faster-whisper": "1.2.1",
+  "ctranslate2": "4.9.2",
+  "torch": "2.8.0+cpu",
+  "python": "3.12.0",
+  "device": "cpu"
+ },
+ "repeat_reason": null
+}
