@@ -89,14 +89,14 @@ sonix,Sonix,existing_trial,exports,"DOCX, PDF, TXT, SRT, VTT",vendor_claim,https
 sonix,Sonix,existing_trial,observed_diarization_wave1,,not_tested,,
 sonix,Sonix,existing_trial,cheapest_paid_monthly_usd,25.00 (Core),pricing_data,"pricing-limits/data/plans.csv (v1.4.6, DOI 10.5281/zenodo.24862598)",2026-12-04
 sonix,Sonix,existing_trial,cheapest_paid_annual_usd_per_month,22.92 (Core),pricing_data,"pricing-limits/data/plans.csv (v1.4.6, DOI 10.5281/zenodo.24862598)",2026-12-04
-riverside,Riverside free transcription tool,public_free_tool,labels_free_access,no: free tool assigns all text to one speaker,unavailable,https://riverside.com/transcription,2026-12-05
+riverside,Riverside free transcription tool,public_free_tool,labels_free_access,observed: no speaker labels in any export (tier T4),observed,runs/,
 riverside,Riverside free transcription tool,public_free_tool,labels_paid_plan,"yes, paid plans ('speaker detection')",vendor_claim,https://riverside.com/transcription,2026-12-05
 riverside,Riverside free transcription tool,public_free_tool,labels_any_plan,,unknown,,
 riverside,Riverside free transcription tool,public_free_tool,set_speaker_count,,unknown,,
 riverside,Riverside free transcription tool,public_free_tool,rename_speakers,,unknown,,
 riverside,Riverside free transcription tool,public_free_tool,overlap_handling,,unknown,,
-riverside,Riverside free transcription tool,public_free_tool,exports,"TXT, SRT",vendor_claim,https://riverside.com/transcription,2026-12-05
-riverside,Riverside free transcription tool,public_free_tool,observed_diarization_wave1,,not_tested,,
+riverside,Riverside free transcription tool,public_free_tool,exports,"observed formats: srt, txt",observed,runs/,
+riverside,Riverside free transcription tool,public_free_tool,observed_diarization_wave1,auto: 6/6 completed,observed,runs/,
 riverside,Riverside free transcription tool,public_free_tool,cheapest_paid_monthly_usd,,unknown,,
 riverside,Riverside free transcription tool,public_free_tool,cheapest_paid_annual_usd_per_month,,unknown,,
 cockatoo,Cockatoo,none,labels_free_access,no: 'Free V4-Flash transcripts don't include speaker labels',unavailable,https://www.cockatoo.com/,2026-12-05

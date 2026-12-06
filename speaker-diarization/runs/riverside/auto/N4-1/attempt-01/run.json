@@ -1,0 +1,27 @@
+{
+ "product": "riverside",
+ "model": "Riverside free AI transcription tool (riverside.com/transcription), no account",
+ "access_class": "public_free_tool",
+ "config": "auto",
+ "settings": "language English; content type 'Other'; purpose 'Other' (neutral choices); no speaker option offered",
+ "recording": "N4-1",
+ "input_file": "sdb26-N4-1.wav",
+ "input_sha256": "781b891165a344ba93a58f40fb35d95022efee6f70baf874d8f6439ad7085b0e",
+ "started_local": "2026-12-06 about 12:00 (Europe/Warsaw)",
+ "runtime_s": null,
+ "outcome": "completed",
+ "error": null,
+ "export_files": {
+  "export.txt": "4c4d735f58d5d374188db48f9f390f20a56994b66eb88e16f5efc59b2644b924",
+  "export.srt": "1cd7c221387b8905517fba7a5c3e9d57adc30316f2498992120c2b3a4ae87cf5"
+ },
+ "tier": "T4",
+ "labels_origin": "none (tool offers no speaker labels; vendor page markets labels in its paid recorder)",
+ "times_origin": "SRT cue times from the tool",
+ "software": {
+  "web_tool": "riverside.com/transcription",
+  "version": "not shown"
+ },
+ "notes": "Upsell popup shown after the first download click; closed without signing up. Exports are not redistributed (contain meeting text); SHA-256 only.",
+ "repeat_reason": null
+}

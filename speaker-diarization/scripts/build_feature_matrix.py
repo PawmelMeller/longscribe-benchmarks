@@ -70,6 +70,22 @@ def observed():
     return res
 
 
+def observed_exports():
+    """product -> (tiers seen, export file extensions seen) from first attempts of published runs."""
+    res = {}
+    for rj in sorted((HERE / "runs").glob("*/*/*/attempt-01/run.json")) if (HERE / "runs").exists() else []:
+        try:
+            d = json.loads(rj.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        if d.get("outcome") != "completed":
+            continue
+        tiers, exts = res.setdefault(rj.parts[-5], (set(), set()))
+        tiers.add(d.get("tier"))
+        exts.update(pathlib.Path(f).suffix.lstrip(".") for f in d.get("export_files", {}))
+    return res
+
+
 def main():
     tools = list(csv.DictReader((HERE / "tools_manifest.csv").open(encoding="utf-8")))
     claims = list(csv.DictReader((HERE / "vendor_claims.csv").open(encoding="utf-8")))
@@ -88,6 +104,12 @@ def main():
                                            "tools_manifest.csv", t["checked"])
         if t["access_class"] == "local_open_source":
             cells.setdefault("labels_any_plan", ("yes (open-source pipeline)", "vendor_claim", t["url"], t["checked"]))
+        oe = observed_exports().get(p)
+        if oe and not p.startswith(("pyannote", "whisperx")):
+            tiers, exts = oe
+            if tiers == {"T4"}:
+                cells["labels_free_access"] = ("observed: no speaker labels in any export (tier T4)", "observed", "runs/", "")
+            cells["exports"] = ("observed formats: " + ", ".join(sorted(exts)), "observed", "runs/", "")
         if p in obs:
             cells["observed_diarization_wave1"] = ("; ".join(obs[p]), "observed", "runs/", "")
         else:

@@ -1,0 +1,27 @@
+{
+ "product": "riverside",
+ "model": "Riverside free AI transcription tool (riverside.com/transcription), no account",
+ "access_class": "public_free_tool",
+ "config": "auto",
+ "settings": "language English; content type 'Other'; purpose 'Other' (neutral choices); no speaker option offered",
+ "recording": "C6-1",
+ "input_file": "sdb26-C6-1.wav",
+ "input_sha256": "9a2c5cca72bd7e0fe1d2a9de589152bf775ed0300bbb83fa186176e232e5fb21",
+ "started_local": "2026-12-06 about 12:21 (Europe/Warsaw)",
+ "runtime_s": null,
+ "outcome": "completed",
+ "error": null,
+ "export_files": {
+  "export.txt": "104b938cc406c015d76bc6b30aebed37536f28be36e02c75991b74ba290442e2",
+  "export.srt": "10c7b60f252a27c57a2dc84eb99a3b7966c8734869975623215feba1daaba712"
+ },
+ "tier": "T4",
+ "labels_origin": "none (tool offers no speaker labels; vendor page markets labels in its paid recorder)",
+ "times_origin": "SRT cue times from the tool",
+ "software": {
+  "web_tool": "riverside.com/transcription",
+  "version": "not shown"
+ },
+ "notes": "Exports are not redistributed (contain corpus text); SHA-256 only. Upsell popup closed without signing up.",
+ "repeat_reason": null
+}
