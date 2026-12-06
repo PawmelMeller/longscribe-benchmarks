@@ -1,0 +1,27 @@
+{
+ "product": "pyannote-community-1",
+ "model": "pyannote/speaker-diarization-community-1",
+ "access_class": "local_open_source",
+ "config": "auto",
+ "settings": "defaults (automatic number of speakers)",
+ "recording": "N56-1",
+ "input_file": "sdb26-N56-1.wav",
+ "input_sha256": "4700c5034469f416ea9c81dbc378b539d0bb27b891681d588dfdf49f9edc8a96",
+ "started_utc": "2026-12-05T23:06:26+00:00",
+ "runtime_s": 707.73,
+ "outcome": "completed",
+ "error": null,
+ "export_files": {
+  "output.rttm": "144d78b032c495729d52941d9dd5997d540f965925c841354f52e713e9934c2c"
+ },
+ "tier": "T1",
+ "labels_origin": "pipeline output",
+ "times_origin": "pipeline output",
+ "software": {
+  "pyannote.audio": "4.2.0",
+  "torch": "2.8.0+cpu",
+  "python": "3.12.0",
+  "device": "cpu"
+ },
+ "repeat_reason": null
+}

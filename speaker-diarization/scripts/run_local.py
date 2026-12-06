@@ -12,6 +12,7 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import hashlib
+import importlib.metadata
 import json
 import pathlib
 import platform
@@ -134,14 +135,15 @@ def run_whisperx(a) -> None:
         except Exception as e:  # noqa: BLE001
             outcome, err = "failed_processing", repr(e)
         rec = {
-            "product": a.name, "model": f"whisperx {a.whisper_model} int8 + default diarization pipeline",
+            "product": a.name, "model": f"whisperx {a.whisper_model} int8 + default diarization pipeline (pyannote/speaker-diarization-community-1)",
             "access_class": "local_open_source", "config": a.config,
             "settings": kw or "defaults (language en, automatic number of speakers)", "recording": rid,
             "input_file": wav.name, "input_sha256": sha(wav), "started_utc": started,
             "runtime_s": round(time.time() - t0, 2), "outcome": outcome, "error": err,
             "export_files": {"output.json": sha(d / "output.json")} if outcome == "completed" else {},
             "tier": "T1", "labels_origin": "pipeline output", "times_origin": "pipeline output (segment level)",
-            "software": {"whisperx": getattr(whisperx, "__version__", "see requirements"),
+            "software": {**{k: importlib.metadata.version(k) for k in ("whisperx", "pyannote.audio", "faster-whisper",
+                                                                        "ctranslate2", "torch")},
                          "python": platform.python_version(), "device": "cpu"},
             "repeat_reason": a.repeat_reason,
         }

@@ -167,8 +167,8 @@ def cpwer_meeteval(ref, hyp, session="rec") -> dict:
 def tcpwer_meeteval(ref, hyp, session="rec", collar=5.0) -> dict:
     import meeteval
     r = meeteval.wer.tcpwer(_seglst(ref, session), _seglst(hyp, session), collar=collar,
-                            reference_pseudo_word_level_timing="character_based",
-                            hypothesis_pseudo_word_level_timing="character_based")
+                            ref_pseudo_word_timing="character_based",
+                            hyp_pseudo_word_timing="character_based")
     e = r[session]
     return {"tcpwer": e.error_rate, "errors": e.errors, "length": e.length}
 

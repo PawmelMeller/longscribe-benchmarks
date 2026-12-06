@@ -28,3 +28,11 @@
 13. **Second implementation scope.** pyannote.metrics and MeetEval recompute only published hypotheses (local
     tools, C-recording text). Consumer exports are not redistributed, so their scores can be re-checked only by
     re-running the products or on request.
+14. **Word-timed meeting references (observed 2026-12-06, after the first outputs; no rule changed).** Meeting
+    references are built from word times (ICSI partly interpolated) with gaps above 0.25 s left as non-speech. On the
+    ICSI recordings most "false alarm" time of the first pyannote outputs lies within 0.5 s of reference speech
+    (N2-1: 34.0 of 37.2 s; N56-2: 29.5 of 30.2 s), i.e. at turn edges and short pauses, not in unannotated talk. This
+    raises collar-0 DER on N recordings for every product alike; the collar-0.25 s figures are reported beside it.
+15. **Withdrawn recording.** N56-1 was withdrawn after the freeze because its source audio is silent for most of the
+    window (DEVIATIONS.md D-6); the 5-6 speaker natural slot is N56-2 (5 speakers), so wave 1 has no natural
+    recording with 6 speakers.

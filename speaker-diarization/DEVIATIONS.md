@@ -42,3 +42,26 @@ what was known when it was made.
   manifest entry and selection entry are kept in `data/withdrawn/N56-1/`; outputs already produced on it are kept in
   `runs/` and listed in `results/attempts.csv` as withdrawn, never scored. The rule is about signal presence only and
   uses no product output beyond the observation that led to the check.
+
+## D-7 (2026-12-06): interim pilot publication before the consumer-app queue closes
+
+Protocol section 9.1 says results are published only after all `auto` attempts allowed by the queue for a wave are
+closed. On 2026-12-06 the three local open-source tools (pyannote community-1, pyannote 3.1, WhisperX; `auto` and
+`known_count`, all six recordings) were closed, and consumer apps are blocked by free allowances (TurboScribe
+about 2026-12-09, Descript after its reset, Rev January 2027). Decision: publish the closed local-tool results now
+as a "pilot / preliminary" release (section 9.5), descriptive only, with no ranking. What 9.1 protects against, a
+selective re-run after numbers are seen, does not apply: no local run is repeated, and consumer-app results will be
+added as new versions and never replace published ones. The decision was recommended by an external methodology
+check and taken after all local scores were known; it changes the timing of publication, not any recording, metric
+or run.
+
+## D-8 (2026-12-06): scoring uses reference times rounded to 1 ms
+
+The first CI cross-check (Linux, MeetEval) found 17 of 30 rows where the library DER recomputed from the published
+`data/reference.rttm` differed from `results/scores.csv` by up to 2.1e-5 (all on LibriSpeech mixtures, which carry
+four-decimal reference times in the private reference; RTTM stores three). Both independent DER implementations agreed
+with each other and disagreed with the published number, so the cause was the reference precision, not a metric bug.
+Decision: `score.py` rounds reference start and duration to 1 ms, exactly as in `reference.rttm`, so every published
+score can be reproduced from the public files. All runs were re-scored; DER and JER changed by at most 3e-5 per
+recording (fourth decimal place at most in a macro mean), cpWER and WER are unchanged (text, not times). No tool
+output, recording or metric definition changed, and no ranking exists.

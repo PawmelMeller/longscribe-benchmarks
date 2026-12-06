@@ -69,6 +69,9 @@ def main() -> int:
         w = csv.DictWriter(fh, fieldnames=cols, lineterminator="\n")
         w.writeheader()
         w.writerows(rows)
+    for r in rows:
+        if r.get("status") == "MISMATCH":
+            print("MISMATCH", {k: v for k, v in r.items() if k != "status"})
     print(f"{len(rows)} rows recomputed, {bad} mismatches")
     return 1 if bad else 0
 
