@@ -54,3 +54,14 @@ selective re-run after numbers are seen, does not apply: no local run is repeate
 added as new versions and never replace published ones. The decision was recommended by an external methodology
 check and taken after all local scores were known; it changes the timing of publication, not any recording, metric
 or run.
+
+## D-8 (2026-12-06): scoring uses reference times rounded to 1 ms
+
+The first CI cross-check (Linux, MeetEval) found 17 of 30 rows where the library DER recomputed from the published
+`data/reference.rttm` differed from `results/scores.csv` by up to 2.1e-5 (all on LibriSpeech mixtures, which carry
+four-decimal reference times in the private reference; RTTM stores three). Both independent DER implementations agreed
+with each other and disagreed with the published number, so the cause was the reference precision, not a metric bug.
+Decision: `score.py` rounds reference start and duration to 1 ms, exactly as in `reference.rttm`, so every published
+score can be reproduced from the public files. All runs were re-scored; DER and JER changed by at most 3e-5 per
+recording (fourth decimal place at most in a macro mean), cpWER and WER are unchanged (text, not times). No tool
+output, recording or metric definition changed, and no ranking exists.

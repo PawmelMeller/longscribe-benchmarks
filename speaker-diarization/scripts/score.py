@@ -34,6 +34,12 @@ def load_refs(data: pathlib.Path, private: pathlib.Path | None):
     src = private / "reference.json" if private else data / "reference.public.json"
     ref = json.loads(src.read_text(encoding="utf-8"))
     ref.pop("_words", None)
+    # Score on the times as published in data/reference.rttm (start and duration rounded to 1 ms) so that every
+    # published score can be reproduced exactly from the public files (CHANGELOG, protocol-v1.1.0 follow-up).
+    for segs in ref.values():
+        for s in segs:
+            st, du = round(s["start"], 3), round(s["end"] - s["start"], 3)
+            s["start"], s["end"] = st, st + du
     return {r["recording_id"]: r for r in man["recordings"]}, uem, ref, ("full" if private else "public")
 
 
