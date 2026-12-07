@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Review corrections 2026-12-07 (DEVIATIONS.md D-9, D-10; LIMITATIONS.md 16, 17): outcome code for Riverside,
+  no speaker count for unlabelled output, secondary speaker count, two feature-matrix cells corrected.
+
 - D-8: reference times rounded to 1 ms in scoring (reproducible from public RTTM); all runs re-scored, changes at most 3e-5 per recording.
 - Fix: MeetEval 0.4.3 keyword names in the tcpWER cross-check (`ref_pseudo_word_timing`, `hyp_pseudo_word_timing`); scores unchanged.
 - D-7: interim pilot publication of the closed local-tool results; see DEVIATIONS.md.

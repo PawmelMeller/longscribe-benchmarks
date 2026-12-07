@@ -9,7 +9,7 @@
  "input_sha256": "f5ad98e693a145069a3add0a76353315b9ec9745f6b257ae45a02ef32b89ba5e",
  "started_local": "2026-12-06 about 12:05 (Europe/Warsaw)",
  "runtime_s": null,
- "outcome": "completed",
+ "outcome": "completed_no_speaker_labels",
  "error": null,
  "export_files": {
   "export.txt": "a9ba8cc56ed74ed53dfe325a67817b6e59ca954c3071089d4a7ec2ff965aed00",

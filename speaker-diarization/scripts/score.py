@@ -66,7 +66,13 @@ def score_attempt(rid, refsegs, uem, hyp, text_ok):
     segs = hyp["segments"]
     nref = len({s["speaker"] for s in refsegs})
     nhyp = m.speaker_count(segs) if tier != "T4" else (1 if segs else 0)
-    out.update({"n_ref_speakers": nref, "n_hyp_speakers": nhyp, "count_error": nhyp - nref,
+    spoken = {}
+    for s in refsegs:
+        spoken[s["speaker"]] = spoken.get(s["speaker"], 0.0) + s["end"] - s["start"]
+    # an output without labels (T4) has no speaker count; its cpWER is still computed (PROTOCOL section 5)
+    out.update({"speaker_labels": "none" if tier == "T4" else "yes", "n_ref_speakers": nref,
+                "n_ref_speakers_5s": sum(v >= 5.0 for v in spoken.values()),
+                "n_hyp_speakers": "" if tier == "T4" else nhyp, "count_error": "" if tier == "T4" else nhyp - nref,
                 "label_coverage": m.label_coverage(segs) if tier != "T1" or any(s.get("text") for s in segs)
                 else float("nan")})
     if tier in ("T1", "T2"):
@@ -200,9 +206,10 @@ def summarize(attempts, scores, man):
         if any("cpwer_errors" in s for s in ss):
             r["cpwer_micro"] = sum(s["cpwer_errors"] for s in ss if "cpwer_errors" in s) / sum(
                 s["ref_words"] for s in ss if "cpwer_errors" in s)
-        ce = [s["count_error"] for s in ss]
-        r.update({"count_exact_rate": sum(c == 0 for c in ce) / len(ce), "count_mae": statistics.fmean(
-            abs(c) for c in ce), "overcount": sum(c > 0 for c in ce), "undercount": sum(c < 0 for c in ce)})
+        ce = [s["count_error"] for s in ss if s["count_error"] != ""]
+        if ce:
+            r.update({"count_exact_rate": sum(c == 0 for c in ce) / len(ce), "count_mae": statistics.fmean(
+                abs(c) for c in ce), "overcount": sum(c > 0 for c in ce), "undercount": sum(c < 0 for c in ce)})
         res.append(r)
     return res
 

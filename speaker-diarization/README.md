@@ -20,7 +20,7 @@ published first because it cannot be selectively re-run.
 
 | Path | Content |
 | --- | --- |
-| `PROTOCOL.md` | Frozen protocol (tag `speaker-diarization-protocol-v1.0.0`) |
+| `PROTOCOL.md` | Frozen protocol (tag `speaker-diarization-protocol-v1.0.0`, amended in `-v1.1.0`) |
 | `PRIOR_KNOWLEDGE.md` | What was known before the freeze |
 | `DEVIATIONS.md` | Every amendment, with date and reason |
 | `SOURCE_LICENCES.md` | Corpus licences, upload rights, what is and is not redistributed |
@@ -39,9 +39,12 @@ published first because it cannot be selectively re-run.
 ```
 pip install -r requirements-scoring.txt
 python -m pytest -q tests                       # metric and parser unit tests
-python scripts/score.py --data data --runs runs --out results        # public mode (no meeting text)
+python scripts/score.py --data data --runs runs --out repro          # public mode; do not write over results/
 python scripts/crosscheck.py                    # pyannote.metrics + MeetEval vs the reference implementation
 ```
+
+Public mode reproduces 30 of the 42 scored rows. The other 12 need outputs that are not redistributed because they
+contain meeting text or vendor exports (Riverside, and WhisperX on the three meeting recordings).
 
 Rebuild the test files byte-exactly (needs the pinned public archives listed in `data/selection.json` and ffmpeg):
 
