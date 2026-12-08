@@ -61,6 +61,7 @@ def main() -> int:
                 row["status"] = "MISMATCH"
             if hyp["tier"] in ("T1", "T2"):
                 row["tcpwer_meeteval_c5"] = m.tcpwer_meeteval(ref[rid], hyp["segments"], session=rid)["tcpwer"]
+                print("TCPWER", product, config, rid, f'{row["tcpwer_meeteval_c5"]:.6f}')
         row.setdefault("status", "ok")
         rows.append(row)
     out = ROOT / "results" / "crosscheck.csv"

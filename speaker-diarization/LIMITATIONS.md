@@ -36,3 +36,9 @@
 15. **Withdrawn recording.** N56-1 was withdrawn after the freeze because its source audio is silent for most of the
     window (DEVIATIONS.md D-6); the 5-6 speaker natural slot is N56-2 (5 speakers), so wave 1 has no natural
     recording with 6 speakers.
+16. **WhisperX is scored at segment level (found in review 2026-12-07).** The runner saved one speaker label per
+    WhisperX segment (a sentence, sometimes more than 20 s) and did not save the word-level speaker labels that
+    WhisperX also produces. A segment that spans two speakers is therefore charged to one of them. WhisperX DER, JER
+    and cpWER here describe segment-level output; word-level output may score differently. It was not re-run.
+17. **Speaker count and one-word speakers.** N4-1 has 4 speakers with at least one word and 3 with at least 5 s of
+    speech (`n_ref_speakers_5s` in `results/scores.csv`).

@@ -13,8 +13,12 @@ Usage: python scripts/build_feature_matrix.py   (run from speaker-diarization/)
 import csv
 import json
 import pathlib
+import re
 
 HERE = pathlib.Path(__file__).resolve().parent.parent
+DONE = ("completed", "completed_no_speaker_labels")
+WAVE = {r["recording_id"] for r in json.loads((HERE / "data" / "dataset_manifest.json").read_text(
+    encoding="utf-8"))["recordings"]}  # withdrawn and pilot files are not counted
 PLANS = HERE.parent / "pricing-limits" / "data" / "plans.csv"
 PRICING_SRC = "pricing-limits/data/plans.csv (v1.4.6, DOI 10.5281/zenodo.24862598)"
 
@@ -31,7 +35,9 @@ FEATURES = ["labels_free_access", "labels_paid_plan", "labels_any_plan", "set_sp
 
 def status_of(claim):
     c = claim.strip().lower()
-    return "unavailable" if c.startswith("no") or c.startswith("locked") else "vendor_claim"
+    if c.startswith(("not stated", "not mentioned", "not listed", "unknown")):
+        return "unknown"  # silence of a vendor page is not evidence that the feature is missing
+    return "unavailable" if re.match(r"(no|not available|not offered|locked)(?![a-z])", c) else "vendor_claim"
 
 
 def cheapest(provider, billing):
@@ -60,8 +66,10 @@ def observed():
             d = json.loads(rj.read_text(encoding="utf-8"))
         except Exception:
             continue
+        if rj.parts[-3] not in WAVE:
+            continue
         key = (rj.parts[-5], rj.parts[-4])
-        tot, ok = out.setdefault(key, [0, 0]), d.get("outcome") == "completed"
+        tot, ok = out.setdefault(key, [0, 0]), d.get("outcome") in DONE
         tot[0] += 1
         tot[1] += int(ok)
     res = {}
@@ -78,7 +86,7 @@ def observed_exports():
             d = json.loads(rj.read_text(encoding="utf-8"))
         except Exception:
             continue
-        if d.get("outcome") != "completed":
+        if d.get("outcome") not in DONE or rj.parts[-3] not in WAVE:
             continue
         tiers, exts = res.setdefault(rj.parts[-5], (set(), set()))
         tiers.add(d.get("tier"))
@@ -110,6 +118,8 @@ def main():
             if tiers == {"T4"}:
                 cells["labels_free_access"] = ("observed: no speaker labels in any export (tier T4)", "observed", "runs/", "")
             cells["exports"] = ("observed formats: " + ", ".join(sorted(exts)), "observed", "runs/", "")
+        if any(x.startswith("known_count") for x in obs.get(p, [])):
+            cells["set_speaker_count"] = ("observed: accepted a given number of speakers", "observed", "runs/", "")
         if p in obs:
             cells["observed_diarization_wave1"] = ("; ".join(obs[p]), "observed", "runs/", "")
         else:

@@ -51,7 +51,7 @@ notta,Notta,free,cheapest_paid_monthly_usd,13.49 (Pro),pricing_data,"pricing-lim
 notta,Notta,free,cheapest_paid_annual_usd_per_month,8.17 (Pro),pricing_data,"pricing-limits/data/plans.csv (v1.4.6, DOI 10.5281/zenodo.24862598)",2026-12-04
 rev,Rev,free,labels_free_access,observed in earlier wave: raw exports carry speaker labels,unknown,tools_manifest.csv,2026-12-05
 rev,Rev,free,labels_paid_plan,,unknown,,
-rev,Rev,free,labels_any_plan,not stated on pricing page,unavailable,https://www.rev.com/pricing,2026-12-05
+rev,Rev,free,labels_any_plan,not stated on pricing page,unknown,https://www.rev.com/pricing,2026-12-05
 rev,Rev,free,set_speaker_count,,unknown,,
 rev,Rev,free,rename_speakers,,unknown,,
 rev,Rev,free,overlap_handling,,unknown,,
@@ -131,7 +131,7 @@ fireflies,Fireflies.ai,none,cheapest_paid_monthly_usd,,unknown,,
 fireflies,Fireflies.ai,none,cheapest_paid_annual_usd_per_month,,unknown,,
 clipchamp,Microsoft Clipchamp,free,labels_free_access,not stated (no speaker labels in docs),unknown,tools_manifest.csv,2026-12-05
 clipchamp,Microsoft Clipchamp,free,labels_paid_plan,,unknown,,
-clipchamp,Microsoft Clipchamp,free,labels_any_plan,not stated,unavailable,https://support.microsoft.com/en-us/Clipchamp/how-to-use-autocaptions-in-clipchamp,2026-12-05
+clipchamp,Microsoft Clipchamp,free,labels_any_plan,not stated,unknown,https://support.microsoft.com/en-us/Clipchamp/how-to-use-autocaptions-in-clipchamp,2026-12-05
 clipchamp,Microsoft Clipchamp,free,set_speaker_count,,unknown,,
 clipchamp,Microsoft Clipchamp,free,rename_speakers,,unknown,,
 clipchamp,Microsoft Clipchamp,free,overlap_handling,,unknown,,
@@ -192,7 +192,7 @@ noscribe,noScribe,local_open_source,cheapest_paid_annual_usd_per_month,,unknown,
 whisperx,WhisperX,local_open_source,labels_free_access,,unknown,,
 whisperx,WhisperX,local_open_source,labels_paid_plan,,unknown,,
 whisperx,WhisperX,local_open_source,labels_any_plan,yes (open-source pipeline),vendor_claim,https://github.com/m-bain/whisperX,2026-12-05
-whisperx,WhisperX,local_open_source,set_speaker_count,--min_speakers / --max_speakers,vendor_claim,https://github.com/m-bain/whisperX,2026-12-05
+whisperx,WhisperX,local_open_source,set_speaker_count,observed: accepted a given number of speakers,observed,runs/,
 whisperx,WhisperX,local_open_source,rename_speakers,,unknown,,
 whisperx,WhisperX,local_open_source,overlap_handling,'Overlapping speech is not handled particularly well',vendor_claim,https://github.com/m-bain/whisperX,2026-12-05
 whisperx,WhisperX,local_open_source,exports,,unknown,,
@@ -202,17 +202,17 @@ whisperx,WhisperX,local_open_source,cheapest_paid_annual_usd_per_month,,unknown,
 pyannote-community-1,pyannote speaker-diarization-community-1,local_open_source,labels_free_access,,unknown,,
 pyannote-community-1,pyannote speaker-diarization-community-1,local_open_source,labels_paid_plan,,unknown,,
 pyannote-community-1,pyannote speaker-diarization-community-1,local_open_source,labels_any_plan,yes (open-source pipeline),vendor_claim,https://huggingface.co/pyannote/speaker-diarization-community-1,2026-12-05
-pyannote-community-1,pyannote speaker-diarization-community-1,local_open_source,set_speaker_count,,unknown,,
+pyannote-community-1,pyannote speaker-diarization-community-1,local_open_source,set_speaker_count,observed: accepted a given number of speakers,observed,runs/,
 pyannote-community-1,pyannote speaker-diarization-community-1,local_open_source,rename_speakers,,unknown,,
 pyannote-community-1,pyannote speaker-diarization-community-1,local_open_source,overlap_handling,,unknown,,
 pyannote-community-1,pyannote speaker-diarization-community-1,local_open_source,exports,,unknown,,
-pyannote-community-1,pyannote speaker-diarization-community-1,local_open_source,observed_diarization_wave1,auto: 7/7 completed; known_count: 6/6 completed,observed,runs/,
+pyannote-community-1,pyannote speaker-diarization-community-1,local_open_source,observed_diarization_wave1,auto: 6/6 completed; known_count: 6/6 completed,observed,runs/,
 pyannote-community-1,pyannote speaker-diarization-community-1,local_open_source,cheapest_paid_monthly_usd,,unknown,,
 pyannote-community-1,pyannote speaker-diarization-community-1,local_open_source,cheapest_paid_annual_usd_per_month,,unknown,,
 pyannote-3.1,pyannote speaker-diarization-3.1,local_open_source,labels_free_access,,unknown,,
 pyannote-3.1,pyannote speaker-diarization-3.1,local_open_source,labels_paid_plan,,unknown,,
 pyannote-3.1,pyannote speaker-diarization-3.1,local_open_source,labels_any_plan,yes (open-source pipeline),vendor_claim,https://huggingface.co/pyannote/speaker-diarization-3.1,2026-12-05
-pyannote-3.1,pyannote speaker-diarization-3.1,local_open_source,set_speaker_count,,unknown,,
+pyannote-3.1,pyannote speaker-diarization-3.1,local_open_source,set_speaker_count,observed: accepted a given number of speakers,observed,runs/,
 pyannote-3.1,pyannote speaker-diarization-3.1,local_open_source,rename_speakers,,unknown,,
 pyannote-3.1,pyannote speaker-diarization-3.1,local_open_source,overlap_handling,,unknown,,
 pyannote-3.1,pyannote speaker-diarization-3.1,local_open_source,exports,,unknown,,

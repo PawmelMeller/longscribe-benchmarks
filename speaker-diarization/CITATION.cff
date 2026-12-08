@@ -8,5 +8,5 @@ url: "https://longscribe.com/research/speaker-diarization-benchmark/"
 repository-code: "https://github.com/PawmelMeller/longscribe-benchmarks/tree/main/speaker-diarization"
 license: CC-BY-4.0
 version: "protocol-v1.1.0"
-date-released: "2026-12-05"
+date-released: "2026-12-06"
 keywords: [speaker diarization, transcription, cpWER, DER, benchmark]

@@ -65,3 +65,22 @@ Decision: `score.py` rounds reference start and duration to 1 ms, exactly as in 
 score can be reproduced from the public files. All runs were re-scored; DER and JER changed by at most 3e-5 per
 recording (fourth decimal place at most in a macro mean), cpWER and WER are unchanged (text, not times). No tool
 output, recording or metric definition changed, and no ranking exists.
+
+## D-9 (recorded 2026-12-07): one consumer tool published before the queue closed
+
+Protocol sections 9.1 and 10 allow early publication only for the `local_open_source` class, and D-7 covered only
+those tools. The first release also published Riverside's free tool (`public_free_tool`). Its six `auto` attempts
+were all closed before publication and none was repeated, so no selective re-run was possible. The results stay
+published; the departure was found in an internal review and is recorded here after the fact.
+
+## D-10 (recorded 2026-12-07): corrections from the internal review
+
+No audio, reference, tool output or metric definition changed, and no DER, JER, cpWER or WER value changed.
+- Riverside `run.json` outcome code `completed` -> `completed_no_speaker_labels` (the code section 5 defines).
+- Speaker counts are no longer given for output without labels; its cpWER (all words on one speaker, section 5) is
+  now shown on the report page with that status.
+- The secondary speaker count of section 3 (speakers with at least 5 s) was announced in LIMITATIONS.md but missing
+  from the results; added as `n_ref_speakers_5s`.
+- Feature matrix: "not stated on the vendor page" had been coded `unavailable` (Rev, Microsoft Clipchamp); it is
+  `unknown`. Run counts no longer include the withdrawn N56-1.
+- tcpWER is computed by MeetEval in CI for the three controlled recordings only (D-5).
