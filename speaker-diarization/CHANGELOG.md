@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Zenodo DOI of pilot-v1.0.1 added: 10.5281/zenodo.24969938 (all versions: 10.5281/zenodo.24969937).
+
 ## pilot-v1.0.1 (2026-12-08)
 
 - Review corrections 2026-12-07 (DEVIATIONS.md D-9, D-10; LIMITATIONS.md 16, 17): outcome code for Riverside,

@@ -6,6 +6,7 @@ authors:
   - name: "LongScribe"
 url: "https://longscribe.com/research/speaker-diarization-benchmark/"
 repository-code: "https://github.com/PawmelMeller/longscribe-benchmarks/tree/main/speaker-diarization"
+doi: 10.5281/zenodo.24969938
 license: CC-BY-4.0
 version: "pilot-v1.0.1"
 date-released: "2026-12-08"

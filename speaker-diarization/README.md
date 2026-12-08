@@ -20,6 +20,7 @@ published first because it cannot be selectively re-run.
 
 | Path | Content |
 | --- | --- |
+| `CITATION.cff` | Citation metadata; DOI [10.5281/zenodo.24969938](https://doi.org/10.5281/zenodo.24969938) |
 | `PROTOCOL.md` | Frozen protocol (tag `speaker-diarization-protocol-v1.0.0`, amended in `-v1.1.0`) |
 | `PRIOR_KNOWLEDGE.md` | What was known before the freeze |
 | `DEVIATIONS.md` | Every amendment, with date and reason |
