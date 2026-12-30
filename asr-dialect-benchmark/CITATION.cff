@@ -5,7 +5,7 @@ type: dataset
 authors:
   - name: LongScribe
 doi: 10.5281/zenodo.25788091
-version: "1.0.0"
+version: "1.1.0"
 date-released: "2026-12-30"
 url: "https://longscribe.com/research/asr-dialect-benchmark/"
 repository-code: "https://github.com/PawmelMeller/longscribe-benchmarks/tree/main/asr-dialect-benchmark"
@@ -14,6 +14,8 @@ abstract: >-
   Exploratory benchmark (protocol dialect-bench-v1, one run) of Whisper large-v3,
   Whisper large-v3-turbo, ElevenLabs Scribe v2 and Scribe v3 on Norwegian conversations
   from five dialect areas, Norwegian parliamentary speech and Bernese Swiss German.
+  Version 1.1.0 adds Wave A1: read speech in Nigerian English, Chilean, Colombian and
+  Peruvian Spanish and Niger and Gabon French, plus an exploratory Wu analysis (CER only).
   Published by a vendor of transcription services; not an independent evaluation.
 keywords:
   - speech recognition
@@ -21,6 +23,8 @@ keywords:
   - word error rate
   - Norwegian
   - Swiss German
+  - regional varieties
+  - accents
 references:
   - type: article
     title: "Swiss Parliaments Corpus Re-Imagined (SPC_R): Enhanced Transcription with RAG-based Correction and Predicted BLEU"
