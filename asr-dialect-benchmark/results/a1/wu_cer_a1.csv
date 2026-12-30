@@ -1,0 +1,9 @@
+language_mode,role,model,cer
+auto,primary,Whisper large-v3-turbo,87.1
+auto,primary,Whisper large-v3,76.9
+auto,primary,Scribe v2,68.6
+auto,primary,Scribe v3,44.2
+forced,supplementary,Whisper large-v3-turbo,74.6
+forced,supplementary,Whisper large-v3,75.3
+forced,supplementary,Scribe v2,66.5
+forced,supplementary,Scribe v3,43.2

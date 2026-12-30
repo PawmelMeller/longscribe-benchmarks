@@ -5,6 +5,9 @@
 | NB Samtale (test split) | Norwegian conversations, five dialect areas | CC0 | Norwegian Language Bank (Språkbanken, National Library of Norway) |
 | NPSC (Norwegian Parliamentary Speech Corpus) | Norwegian parliamentary speech | CC0 | Norwegian Language Bank (Språkbanken) |
 | SPC_R (test split) | Bernese Swiss German | CC BY 4.0 (attribution required) | Swiss Parliaments Corpus Re-Imagined (SPC_R), https://huggingface.co/datasets/i4ds/spc_r |
+| OpenSLR 70, 71, 72, 73 (Nigerian English; Chilean, Colombian, Peruvian Spanish) | Wave A1, read speech | CC BY-SA 4.0 | https://www.openslr.org/70/ to /73/ (Google) |
+| OpenSLR 57 (African Accented French; Niger and Gabon subsets) | Wave A1, read speech | Apache 2.0 | https://www.openslr.org/57/ |
+| WenetSpeech-Wu-Bench (ASR task) | Wave A1, exploratory Wu | Apache 2.0 | WenetSpeech-Wu-Bench release (ASR parquet) |
 
 Audio and reference transcripts are not redistributed in this repository. Cite the original
 corpus papers when you use the data. Licences were taken from each corpus's official download

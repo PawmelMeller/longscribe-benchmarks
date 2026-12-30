@@ -1,0 +1,134 @@
+{
+ "seed": "20261230",
+ "target_minutes": 45.0,
+ "clip_s": [
+  2.0,
+  30.0
+ ],
+ "min_speakers": 10,
+ "varieties": [
+  {
+   "corpus": "openslr-70",
+   "dialect": "nigerian-english",
+   "language": "en",
+   "clips": 429,
+   "minutes": 45.1,
+   "speakers_selected": 31,
+   "speakers_eligible": 31,
+   "candidates": 3359,
+   "runnable": true,
+   "sample_rates": [
+    48000
+   ]
+  },
+  {
+   "corpus": "openslr-71",
+   "dialect": "chilean-spanish",
+   "language": "es",
+   "clips": 460,
+   "minutes": 45.1,
+   "speakers_selected": 31,
+   "speakers_eligible": 31,
+   "candidates": 4374,
+   "runnable": true,
+   "sample_rates": [
+    48000
+   ]
+  },
+  {
+   "corpus": "openslr-72",
+   "dialect": "colombian-spanish",
+   "language": "es",
+   "clips": 490,
+   "minutes": 45.0,
+   "speakers_selected": 33,
+   "speakers_eligible": 33,
+   "candidates": 4903,
+   "runnable": true,
+   "sample_rates": [
+    48000
+   ]
+  },
+  {
+   "corpus": "openslr-73",
+   "dialect": "peruvian-spanish",
+   "language": "es",
+   "clips": 455,
+   "minutes": 45.0,
+   "speakers_selected": 38,
+   "speakers_eligible": 38,
+   "candidates": 5447,
+   "runnable": true,
+   "sample_rates": [
+    48000
+   ]
+  },
+  {
+   "corpus": "openslr-57",
+   "dialect": "french-cameroon",
+   "language": "fr",
+   "clips": 38,
+   "minutes": 2.0,
+   "speakers_selected": 3,
+   "speakers_eligible": 3,
+   "candidates": 72,
+   "runnable": false
+  },
+  {
+   "corpus": "openslr-57",
+   "dialect": "french-chad",
+   "language": "fr",
+   "clips": 18,
+   "minutes": 1.3,
+   "speakers_selected": 1,
+   "speakers_eligible": 1,
+   "candidates": 20,
+   "runnable": false
+  },
+  {
+   "corpus": "openslr-57",
+   "dialect": "french-congo",
+   "language": "fr",
+   "clips": 13,
+   "minutes": 0.8,
+   "speakers_selected": 1,
+   "speakers_eligible": 1,
+   "candidates": 13,
+   "runnable": false
+  },
+  {
+   "corpus": "openslr-57",
+   "dialect": "french-gabon",
+   "language": "fr",
+   "clips": 615,
+   "minutes": 31.8,
+   "speakers_selected": 23,
+   "speakers_eligible": 23,
+   "candidates": 891,
+   "runnable": true
+  },
+  {
+   "corpus": "openslr-57",
+   "dialect": "french-niger",
+   "language": "fr",
+   "clips": 705,
+   "minutes": 45.0,
+   "speakers_selected": 23,
+   "speakers_eligible": 23,
+   "candidates": 986,
+   "runnable": true
+  },
+  {
+   "corpus": "wenetspeech-wu-bench",
+   "dialect": "wu-mixed",
+   "language": "zh",
+   "clips": 358,
+   "minutes": 45.0,
+   "speakers_selected": 358,
+   "speakers_eligible": 2590,
+   "candidates": 4851,
+   "runnable": true,
+   "note": "no per-utterance sub-dialect label; speaker unit is the recording id; Mandarin forced language"
+  }
+ ]
+}

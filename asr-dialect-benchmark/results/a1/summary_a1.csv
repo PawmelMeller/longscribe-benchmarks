@@ -1,0 +1,25 @@
+stratum,model,clips,speakers,reference_words,wer,wer_digits_to_words,mean_speaker_wer,cer
+openslr-57/french-gabon,Whisper large-v3-turbo,615,23,4325,18.4,16.5,20.3,6.5
+openslr-57/french-gabon,Whisper large-v3,615,23,4325,18.7,16.7,20.2,6.6
+openslr-57/french-gabon,Scribe v2,615,23,4325,13.3,12.8,14.2,2.1
+openslr-57/french-gabon,Scribe v3,615,23,4325,13.6,12.7,14.8,2.7
+openslr-57/french-niger,Whisper large-v3-turbo,705,23,6042,20.5,20.2,20.0,5.2
+openslr-57/french-niger,Whisper large-v3,705,23,6042,20.1,19.8,19.8,4.8
+openslr-57/french-niger,Scribe v2,705,23,6042,16.7,16.5,16.6,2.2
+openslr-57/french-niger,Scribe v3,705,23,6042,16.7,16.5,16.6,2.2
+openslr-70/nigerian-english,Whisper large-v3-turbo,429,31,5384,7.9,9.1,7.8,3.6
+openslr-70/nigerian-english,Whisper large-v3,429,31,5384,8.6,9.0,8.7,4.5
+openslr-70/nigerian-english,Scribe v2,429,31,5384,5.1,5.9,5.1,2.7
+openslr-70/nigerian-english,Scribe v3,429,31,5384,5.0,5.7,5.0,2.9
+openslr-71/chilean-spanish,Whisper large-v3-turbo,460,31,4359,4.0,3.6,4.0,2.2
+openslr-71/chilean-spanish,Whisper large-v3,460,31,4359,5.0,3.7,5.0,3.2
+openslr-71/chilean-spanish,Scribe v2,460,31,4359,4.1,3.1,4.1,2.0
+openslr-71/chilean-spanish,Scribe v3,460,31,4359,4.7,3.5,4.7,2.4
+openslr-72/colombian-spanish,Whisper large-v3-turbo,490,33,4521,5.2,4.6,5.3,4.6
+openslr-72/colombian-spanish,Whisper large-v3,490,33,4521,6.4,5.0,6.3,5.8
+openslr-72/colombian-spanish,Scribe v2,490,33,4521,3.6,2.6,3.4,2.1
+openslr-72/colombian-spanish,Scribe v3,490,33,4521,4.6,3.2,4.4,3.0
+openslr-73/peruvian-spanish,Whisper large-v3-turbo,455,38,4115,4.3,4.0,4.3,3.4
+openslr-73/peruvian-spanish,Whisper large-v3,455,38,4115,5.3,4.5,5.3,4.4
+openslr-73/peruvian-spanish,Scribe v2,455,38,4115,3.1,2.4,3.0,1.6
+openslr-73/peruvian-spanish,Scribe v3,455,38,4115,3.5,2.7,3.4,2.0

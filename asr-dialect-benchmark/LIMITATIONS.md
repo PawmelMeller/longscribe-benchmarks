@@ -25,3 +25,4 @@
   recordings is unmeasured.
 - Noise, recording quality and long recordings were not tested (only 20 silence/noise clips).
 - Not independent: LongScribe sells a product that uses these models.
+- Wave A1: OpenSLR 70-73 and 57 are read speech; OpenSLR 57 comes from a military-related recruitment project and is not representative of a country; Spanish sets repeat prompts (386-425 unique sentences per variety); Wu has no sub-dialect or speaker labels and ASR-generated references, so it is exploratory and CER-only; public corpora may have been seen in training by any model; a non-significant difference is not equivalence.
