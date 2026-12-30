@@ -1,6 +1,6 @@
 # LongScribe transcription benchmarks
 
-Protocols, run records, aggregate results and scripts for four benchmarks published by LongScribe, which is also a
+Protocols, run records, aggregate results and scripts for benchmarks published by LongScribe, which is also a
 participant in each of them. None of them is an independent evaluation.
 
 | Benchmark | Report | Current release | Folder |
@@ -9,6 +9,7 @@ participant in each of them. None of them is an independent evaluation.
 | Free AI Transcription Tools Benchmark 2026 | https://longscribe.com/research/free-ai-transcription-benchmark/ | 1.1.0 analysis, tag `free-ai-transcription-benchmark-2026-v1.1.1` (1.0.0 DOI 10.5281/zenodo.24712359) | `free-tools/` |
 | YouTube Transcription Tools Benchmark 2026 | https://longscribe.com/research/youtube-transcription-tools-benchmark/ | results 1.0.0, tag `youtube-transcription-tools-benchmark-2026-results-v1.0.1` (protocol 1.2.0) | `youtube-tools/` |
 | AI Transcription Pricing & Free Limits Benchmark 2026 | https://longscribe.com/research/ai-transcription-pricing-benchmark/ | 1.4.6, tag `ai-transcription-pricing-benchmark-2026-v1.4.6`, all-versions DOI 10.5281/zenodo.24837335 (list prices and published limits observed 2026-12-04; no accuracy runs) | `pricing-limits/` |
+| Whisper vs ElevenLabs Scribe on Norwegian and Swiss German speech (dialect ASR benchmark, exploratory, one run) | https://longscribe.com/research/asr-dialect-benchmark/ | 1.0.0, tag `asr-dialect-benchmark-v1.0.0` (metrics only, no audio) | `asr-dialect-benchmark/` |
 
 **External review:** [EXTERNAL_REVIEW.md](EXTERNAL_REVIEW.md) lists what we ask a reviewer to check and how to reproduce each benchmark. No external review has been received.
 
