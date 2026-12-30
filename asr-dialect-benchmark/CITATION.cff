@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, cite it as below. LongScribe publishes the benchmark and sells transcription that uses the tested models."
+title: "Whisper vs ElevenLabs Scribe on Norwegian and Swiss German Speech: ASR Benchmark"
+type: dataset
+authors:
+  - name: LongScribe
+version: "1.0.0"
+date-released: "2026-12-30"
+url: "https://longscribe.com/research/asr-dialect-benchmark/"
+repository-code: "https://github.com/PawmelMeller/longscribe-benchmarks/tree/main/asr-dialect-benchmark"
+license: CC-BY-4.0
+abstract: >-
+  Exploratory benchmark (protocol dialect-bench-v1, one run) of Whisper large-v3,
+  Whisper large-v3-turbo, ElevenLabs Scribe v2 and Scribe v3 on Norwegian conversations
+  from five dialect areas, Norwegian parliamentary speech and Bernese Swiss German.
+  Published by a vendor of transcription services; not an independent evaluation.
+keywords:
+  - speech recognition
+  - dialects
+  - word error rate
+  - Norwegian
+  - Swiss German
+references:
+  - type: article
+    title: "Swiss Parliaments Corpus Re-Imagined (SPC_R): Enhanced Transcription with RAG-based Correction and Predicted BLEU"
+    authors:
+      - family-names: Timmel
+        given-names: Vincenzo
+      - family-names: Vogel
+        given-names: Manfred
+      - family-names: Perruchoud
+        given-names: Daniel
+      - family-names: Kakooee
+        given-names: Reza
+    year: 2025
+    notes: "arXiv:2506.07726; reference transcripts of the SPC_R test split used in this benchmark"
