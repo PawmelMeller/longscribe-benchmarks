@@ -87,5 +87,5 @@ their own licences.
 See `CITATION.cff`, or: LongScribe (2026). *Whisper vs ElevenLabs Scribe on Norwegian and
 Swiss German Speech: ASR Benchmark.* Exploratory, protocol dialect-bench-v1.
 https://longscribe.com/research/asr-dialect-benchmark/
-DOI: https://doi.org/10.5281/zenodo.25788091 (all versions: https://doi.org/10.5281/zenodo.25788090)
+DOI: https://doi.org/10.5281/zenodo.25806908 (version 1.1.0; all versions: https://doi.org/10.5281/zenodo.25788090; version 1.0.0: https://doi.org/10.5281/zenodo.25788091)
 Hugging Face (metrics only): https://huggingface.co/datasets/LongScribe/asr-dialect-benchmark-2026
