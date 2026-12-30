@@ -29,3 +29,6 @@ Same models, scorer and statistics as dialect-bench-v1. Decisions fixed here, af
    ("Wave A1-Control") with its own comparison family; the A1 run is not delayed for it.
 10. Wording rule: no "best for dialects" claims; results are specific to the recordings, API configurations and
     protocol; a non-significant difference is not equivalence; all results are published whichever model wins.
+
+## Erratum (added at publication, 2026-12-30)
+Item 8 above mentioned military-related recruitment for OpenSLR 57; we could not verify that from the corpus files and do not repeat it. OpenSLR 57 is only described as not representative of a country. Wu references are described by the dataset card as manually curated, not ASR-generated; the Wu set mixes Shanghainese, Suzhounese and Mandarin code-mixed speech and has no sub-dialect labels. The rules and results are unchanged.
