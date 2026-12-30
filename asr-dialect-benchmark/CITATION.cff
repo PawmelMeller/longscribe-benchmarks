@@ -4,6 +4,7 @@ title: "Whisper vs ElevenLabs Scribe on Norwegian and Swiss German Speech: ASR B
 type: dataset
 authors:
   - name: LongScribe
+doi: 10.5281/zenodo.25788091
 version: "1.0.0"
 date-released: "2026-12-30"
 url: "https://longscribe.com/research/asr-dialect-benchmark/"
