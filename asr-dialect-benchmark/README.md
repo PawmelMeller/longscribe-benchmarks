@@ -40,7 +40,7 @@ All strata, character error rate and insertion rate: [`results/summary.csv`](res
 (checksum in `results/SHA256SUMS`).
 
 ## Wave A1 (added 30 December 2026)
-Same models, scorer and statistics, plus the rules in `PROTOCOL-A1-ADDENDUM.md` (written and hashed before the run). Read speech in regional varieties (OpenSLR 70-73, 57), not spontaneous dialect conversation; OpenSLR 57 is not representative of a country. WER, lower is better:
+Same models, scorer and statistics, plus the rules in `PROTOCOL-A1-ADDENDUM.md` (written and hashed before the run). Read speech in regional varieties (OpenSLR 70-73, 57), not spontaneous dialect conversation; OpenSLR 57 speakers were recorded at military courses and exercises (Niger: officers and sergeants; Gabon: a UN exercise) and do not represent a country. WER, lower is better:
 
 | Variety | Clips | Speakers | Whisper turbo | Whisper large-v3 | Scribe v2 | Scribe v3 | Reduction large-v3 to Scribe v2 (95% CI, pp) | Strong? |
 |---|---|---|---|---|---|---|---|---|
