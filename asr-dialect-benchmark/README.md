@@ -39,10 +39,25 @@ public corpora; they do not show that any model is best on dialects in general.
 All strata, character error rate and insertion rate: [`results/summary.csv`](results/summary.csv)
 (checksum in `results/SHA256SUMS`).
 
+## Wave A1 (added 30 December 2026)
+Same models, scorer and statistics, plus the rules in `PROTOCOL-A1-ADDENDUM.md` (written and hashed before the run). Read speech in regional varieties (OpenSLR 70-73, 57), not spontaneous dialect conversation; OpenSLR 57 speakers were recorded at military courses and exercises (Niger: officers and sergeants; Gabon: a UN exercise) and do not represent a country. WER, lower is better:
+
+| Variety | Clips | Speakers | Whisper turbo | Whisper large-v3 | Scribe v2 | Scribe v3 | Reduction large-v3 to Scribe v2 (95% CI, pp) | Strong? |
+|---|---|---|---|---|---|---|---|---|
+| Nigerian English | 429 | 31 | 7.9% | 8.6% | 5.1% | 5.0% | 41% (2.7 to 4.5 pp) | yes |
+| Chilean Spanish | 460 | 31 | 4.0% | 5.0% | 4.1% | 4.7% | 18% (0.3 to 1.4 pp) | no |
+| Colombian Spanish | 490 | 33 | 5.2% | 6.4% | 3.6% | 4.6% | 44% (2.0 to 3.7 pp) | yes |
+| Peruvian Spanish | 455 | 38 | 4.3% | 5.3% | 3.1% | 3.5% | 42% (1.4 to 3.2 pp) | yes |
+| French, Niger | 705 | 23 | 20.5% | 20.1% | 16.7% | 16.7% | 17% (2.4 to 4.5 pp) | no |
+| French, Gabon | 615 | 23 | 18.4% | 18.7% | 13.3% | 13.6% | 29% (4.3 to 6.7 pp) | yes |
+
+Scribe v2 had a lower WER than Whisper large-v3 in all six varieties; it is not better than Whisper large-v3-turbo on Chilean Spanish. Wu (WenetSpeech-Wu-Bench, no sub-dialect or speaker labels, mixed Wu varieties and Mandarin code-mixing) is a separate exploratory analysis by CER only: with automatic language detection (primary) Whisper large-v3-turbo 87.1%; Whisper large-v3 76.9%; Scribe v2 68.6%; Scribe v3 44.2%; with Mandarin forced (supplementary) Whisper large-v3-turbo 74.6%; Whisper large-v3 75.3%; Scribe v2 66.5%; Scribe v3 43.2%. Files: `results/a1/summary_a1.csv`, `comparisons_a1.csv`, `wu_cer_a1.csv`, `wu_pairs_a1.csv`, `selection_report.json`; scripts `scripts/a1_secondary_metrics.py` and `scripts/a1_wu_cer.py` are the analysis code as it was run (they contain local paths).
+
 ## Contents
 - `PROTOCOL.md` - the protocol written before any result existed (models, settings,
   scoring, decision rule for "strong advantage").
-- `results/` - metrics only: `summary.csv`, `results.json` (same numbers) and `clip_scores.csv` (per-clip error counts, no text).
+- `PROTOCOL-A1-ADDENDUM.md` - extra rules for Wave A1, frozen before its run.
+- `results/` - metrics only (`results/a1/` for Wave A1): `summary.csv`, `results.json` (same numbers) and `clip_scores.csv` (per-clip error counts, no text).
 - `benchmarking/`, `scripts/`, `tests/` - the code that plans, runs and scores a benchmark.
 - `CORPORA.md` - sources, licences and attribution of the public corpora.
 - `LIMITATIONS.md` - what this benchmark cannot tell you.
